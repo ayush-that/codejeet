@@ -5,8 +5,8 @@
 //   bun run import:data
 //
 // What it does:
-//   - Clones (or pulls) https://github.com/liquidslr/interview-company-wise-problems
-//     into .liquidslr/ (gitignored).
+//   - Clones (or pulls) https://github.com/liquidslr/leetcode-company-wise-problems
+//     (formerly interview-company-wise-problems) into .liquidslr/ (gitignored).
 //   - For each liquidslr company: emits one row per (problem, recency bucket) with a
 //     Timeframe column (30_days / 3_months / 6_months / more_than_6m / all).
 //   - Topics come from liquidslr (he scrapes them now). ID is backfilled from our
@@ -30,7 +30,7 @@ const { parse } = require("csv-parse/sync");
 
 const COMPANIES_DIR = path.join(REPO, "data", "companies");
 const LIQUID_DIR = process.env.LIQUIDSLR_DIR || path.join(REPO, ".liquidslr");
-const LIQUID_REPO = "https://github.com/liquidslr/interview-company-wise-problems";
+const LIQUID_REPO = "https://github.com/liquidslr/leetcode-company-wise-problems";
 
 const OUT_HEADER = [
   "ID",
@@ -50,6 +50,16 @@ const TIMEFRAME_MAP = {
   "4. More Than Six Months": "more_than_6m",
   "5. All": "all",
 };
+
+const TIMEFRAMES = new Set(Object.values(TIMEFRAME_MAP));
+
+// A row we keep keeps the recency bucket it was already published under, so an
+// empty snapshot cannot drop questions out of the recent-period filters. Anything
+// missing or unrecognised falls back to "all", which is what the loader does too.
+function existingTimeframe(row) {
+  const value = (row.Timeframe ?? row.timeframe ?? "").toString().trim();
+  return TIMEFRAMES.has(value) ? value : "all";
+}
 
 // --- clone / pull liquidslr ------------------------------------------------
 
@@ -187,7 +197,7 @@ export function importCompanies({ companiesDir, liquidDir }) {
       "", // Acceptance %: sourced from scraped problem JSON at build time
       (r["Frequency %"] ?? "").toString(),
       (r.Topics ?? r.topics ?? "").toString(),
-      "all",
+      existingTimeframe(r),
     ]);
   }
 
@@ -195,27 +205,12 @@ export function importCompanies({ companiesDir, liquidDir }) {
     existingKept = 0,
     newAdded = 0,
     unreadableKept = 0,
+    emptySnapshotKept = 0,
+    emptyBoth = 0,
     totalRows = 0;
   const timeframeCounts = {};
 
-  for (const slug of new Set([...E, ...L])) {
-    if (unreadable.has(slug) && !L.has(slug)) {
-      unreadableKept++;
-      console.error(`WARN: leaving ${slug}.csv unchanged because it could not be read`);
-      continue;
-    }
-    let rows;
-    if (L.has(slug)) {
-      rows = buildLiquidRows(liquidBySlug.get(slug));
-      if (E.has(slug)) {
-        overlapRefreshed++;
-      } else {
-        newAdded++;
-      }
-    } else {
-      rows = buildExistingRows(slug);
-      existingKept++;
-    }
+  const write = (slug, rows) => {
     for (const row of rows) {
       totalRows++;
       timeframeCounts[row[7]] = (timeframeCounts[row[7]] || 0) + 1;
@@ -225,11 +220,54 @@ export function importCompanies({ companiesDir, liquidDir }) {
       [csvRow(OUT_HEADER), ...rows.map(csvRow)].join("\n") + "\n",
       "utf8"
     );
+  };
+
+  for (const slug of new Set([...E, ...L])) {
+    const liquidRows = L.has(slug) ? buildLiquidRows(liquidBySlug.get(slug)) : null;
+
+    // An upstream folder whose CSVs are all empty carries no data (liquidslr ships
+    // several such folders). Overwriting our CSV with it would silently delete a
+    // company we already have, so keep our rows instead.
+    if (liquidRows && liquidRows.length === 0 && E.has(slug)) {
+      if (unreadable.has(slug)) {
+        unreadableKept++;
+        console.error(`WARN: leaving ${slug}.csv unchanged because it could not be read`);
+        continue;
+      }
+      const rows = buildExistingRows(slug);
+      if (rows.length > 0) {
+        emptySnapshotKept++;
+        console.error(
+          `WARN: keeping existing ${slug}.csv (${rows.length} rows); upstream snapshot is empty`
+        );
+      } else {
+        emptyBoth++;
+      }
+      write(slug, rows);
+      continue;
+    }
+
+    if (unreadable.has(slug) && !L.has(slug)) {
+      unreadableKept++;
+      console.error(`WARN: leaving ${slug}.csv unchanged because it could not be read`);
+      continue;
+    }
+    if (liquidRows) {
+      write(slug, liquidRows);
+      if (E.has(slug)) {
+        overlapRefreshed++;
+      } else {
+        newAdded++;
+      }
+    } else {
+      write(slug, buildExistingRows(slug));
+      existingKept++;
+    }
   }
 
   console.log("\n==================== IMPORT REPORT ====================");
   console.log(
-    `Companies: ${overlapRefreshed + existingKept + newAdded + unreadableKept} (refreshed ${overlapRefreshed}, kept ${existingKept}, new ${newAdded}, unreadable ${unreadableKept})`
+    `Companies: ${overlapRefreshed + existingKept + newAdded + unreadableKept + emptySnapshotKept + emptyBoth} (refreshed ${overlapRefreshed}, kept ${existingKept}, new ${newAdded}, unreadable ${unreadableKept}, kept-empty-snapshot ${emptySnapshotKept}, empty-both ${emptyBoth})`
   );
   console.log(`Total rows: ${totalRows}`);
   for (const k of ["30_days", "3_months", "6_months", "more_than_6m", "all"]) {
