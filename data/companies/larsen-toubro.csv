@@ -1,5 +1,5 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-3105,https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray,Longest Strictly Increasing or Strictly Decreasing Subarray,Easy,,100.0%,Array,more_than_6m
-3079,https://leetcode.com/problems/find-the-sum-of-encrypted-integers,Find the Sum of Encrypted Integers,Easy,,100.0%,"Array, Math",more_than_6m
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,100.0%,"Array, String, Trie",more_than_6m
 3079,https://leetcode.com/problems/find-the-sum-of-encrypted-integers,Find the Sum of Encrypted Integers,Easy,,100.0%,"Array, Math",all
 3105,https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray,Longest Strictly Increasing or Strictly Decreasing Subarray,Easy,,100.0%,Array,all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,71.1%,"Array, String, Trie",all

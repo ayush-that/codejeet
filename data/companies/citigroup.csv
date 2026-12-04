@@ -1,6 +1,14 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-724,https://leetcode.com/problems/find-pivot-index,Find Pivot Index,Easy,,100.0%,"Array, Prefix Sum",more_than_6m
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",more_than_6m
-724,https://leetcode.com/problems/find-pivot-index,Find Pivot Index,Easy,,100.0%,"Array, Prefix Sum",all
-1944,https://leetcode.com/problems/number-of-visible-people-in-a-queue,Number of Visible People in a Queue,Hard,,100.0%,"Array, Stack, Monotonic Stack",all
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",more_than_6m
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,81.9%,"Array, Dynamic Programming",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,81.9%,"Hash Table, String, Sliding Window",more_than_6m
+150,https://leetcode.com/problems/evaluate-reverse-polish-notation,Evaluate Reverse Polish Notation,Medium,,81.9%,"Array, Math, Stack",more_than_6m
+48,https://leetcode.com/problems/rotate-image,Rotate Image,Medium,,81.9%,"Array, Math, Matrix",more_than_6m
+209,https://leetcode.com/problems/minimum-size-subarray-sum,Minimum Size Subarray Sum,Medium,,81.9%,"Array, Binary Search, Sliding Window, Prefix Sum",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,92.3%,"Array, Dynamic Programming",all
+150,https://leetcode.com/problems/evaluate-reverse-polish-notation,Evaluate Reverse Polish Notation,Medium,,81.4%,"Array, Math, Stack",all
+48,https://leetcode.com/problems/rotate-image,Rotate Image,Medium,,81.4%,"Array, Math, Matrix",all
+209,https://leetcode.com/problems/minimum-size-subarray-sum,Minimum Size Subarray Sum,Medium,,81.4%,"Array, Binary Search, Sliding Window, Prefix Sum",all
+1944,https://leetcode.com/problems/number-of-visible-people-in-a-queue,Number of Visible People in a Queue,Hard,,81.4%,"Array, Stack, Monotonic Stack",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,81.4%,"Hash Table, String, Sliding Window",all

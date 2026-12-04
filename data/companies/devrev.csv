@@ -1,7 +1,14 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-1497,https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k,Check If Array Pairs Are Divisible by k,Medium,,100.0%,"Array, Hash Table, Counting",more_than_6m
+862,https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k,Shortest Subarray with Sum at Least K,Hard,,100.0%,"Array, Binary Search, Queue, Sliding Window, Heap (Priority Queue), Prefix Sum, Monotonic Queue",3_months
+2542,https://leetcode.com/problems/maximum-subsequence-score,Maximum Subsequence Score,Medium,,74.6%,"Array, Greedy, Sorting, Heap (Priority Queue)",3_months
+1277,https://leetcode.com/problems/count-square-submatrices-with-all-ones,Count Square Submatrices with All Ones,Medium,,74.6%,"Array, Dynamic Programming, Matrix",3_months
+862,https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k,Shortest Subarray with Sum at Least K,Hard,,100.0%,"Array, Binary Search, Queue, Sliding Window, Heap (Priority Queue), Prefix Sum, Monotonic Queue",6_months
+2542,https://leetcode.com/problems/maximum-subsequence-score,Maximum Subsequence Score,Medium,,74.6%,"Array, Greedy, Sorting, Heap (Priority Queue)",6_months
+1277,https://leetcode.com/problems/count-square-submatrices-with-all-ones,Count Square Submatrices with All Ones,Medium,,74.6%,"Array, Dynamic Programming, Matrix",6_months
 1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",more_than_6m
 460,https://leetcode.com/problems/lfu-cache,LFU Cache,Hard,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
-1497,https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k,Check If Array Pairs Are Divisible by k,Medium,,100.0%,"Array, Hash Table, Counting",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",all
-460,https://leetcode.com/problems/lfu-cache,LFU Cache,Hard,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+862,https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k,Shortest Subarray with Sum at Least K,Hard,,100.0%,"Array, Binary Search, Queue, Sliding Window, Heap (Priority Queue), Prefix Sum, Monotonic Queue",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,72.0%,"Array, Hash Table",all
+460,https://leetcode.com/problems/lfu-cache,LFU Cache,Hard,,72.0%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+2542,https://leetcode.com/problems/maximum-subsequence-score,Maximum Subsequence Score,Medium,,72.0%,"Array, Greedy, Sorting, Heap (Priority Queue)",all
+1277,https://leetcode.com/problems/count-square-submatrices-with-all-ones,Count Square Submatrices with All Ones,Medium,,72.0%,"Array, Dynamic Programming, Matrix",all

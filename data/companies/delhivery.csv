@@ -1,11 +1,7 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-180,https://leetcode.com/problems/consecutive-numbers,Consecutive Numbers,Medium,,100.0%,Database,more_than_6m
-273,https://leetcode.com/problems/integer-to-english-words,Integer to English Words,Hard,,100.0%,"Math, String, Recursion",more_than_6m
 1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",more_than_6m
 152,https://leetcode.com/problems/maximum-product-subarray,Maximum Product Subarray,Medium,,100.0%,"Array, Dynamic Programming",more_than_6m
 33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,100.0%,"Array, Binary Search",more_than_6m
-180,https://leetcode.com/problems/consecutive-numbers,Consecutive Numbers,Medium,,100.0%,Database,all
-273,https://leetcode.com/problems/integer-to-english-words,Integer to English Words,Hard,,100.0%,"Math, String, Recursion",all
 1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",all
 152,https://leetcode.com/problems/maximum-product-subarray,Maximum Product Subarray,Medium,,100.0%,"Array, Dynamic Programming",all
 33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,100.0%,"Array, Binary Search",all

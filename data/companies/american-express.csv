@@ -1,48 +1,49 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,100.0%,"Hash Table, String, Sorting",6_months
-2997,https://leetcode.com/problems/minimum-number-of-operations-to-make-array-xor-equal-to-k,Minimum Number of Operations to Make Array XOR Equal to K,Medium,,100.0%,"Array, Bit Manipulation",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,87.6%,"Array, Hash Table",more_than_6m
-1647,https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique,Minimum Deletions to Make Character Frequencies Unique,Medium,,77.7%,"Hash Table, String, Greedy, Sorting",more_than_6m
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,77.7%,"Hash Table, String, Sliding Window",more_than_6m
-1224,https://leetcode.com/problems/maximum-equal-frequency,Maximum Equal Frequency,Hard,,70.7%,"Array, Hash Table",more_than_6m
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,70.7%,"Hash Table, String, Sorting",more_than_6m
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,70.7%,"Array, Dynamic Programming",more_than_6m
-1304,https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero,Find N Unique Integers Sum up to Zero,Easy,,70.7%,"Array, Math",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,60.8%,"Array, Two Pointers, Sorting",more_than_6m
-2202,https://leetcode.com/problems/maximize-the-topmost-element-after-k-moves,Maximize the Topmost Element After K Moves,Medium,,60.8%,"Array, Greedy",more_than_6m
-2317,https://leetcode.com/problems/maximum-xor-after-operations,Maximum XOR After Operations,Medium,,60.8%,"Array, Math, Bit Manipulation",more_than_6m
-1521,https://leetcode.com/problems/find-a-value-of-a-mysterious-function-closest-to-target,Find a Value of a Mysterious Function Closest to Target,Hard,,60.8%,"Array, Binary Search, Bit Manipulation, Segment Tree",more_than_6m
-1775,https://leetcode.com/problems/equal-sum-arrays-with-minimum-number-of-operations,Equal Sum Arrays With Minimum Number of Operations,Medium,,60.8%,"Array, Hash Table, Greedy, Counting",more_than_6m
-1201,https://leetcode.com/problems/ugly-number-iii,Ugly Number III,Medium,,60.8%,"Math, Binary Search, Combinatorics, Number Theory",more_than_6m
-3013,https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-ii,Divide an Array Into Subarrays With Minimum Cost II,Hard,,60.8%,"Array, Hash Table, Sliding Window, Heap (Priority Queue)",more_than_6m
-2278,https://leetcode.com/problems/percentage-of-letter-in-string,Percentage of Letter in String,Easy,,60.8%,String,more_than_6m
-3010,https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-i,Divide an Array Into Subarrays With Minimum Cost I,Easy,,60.8%,"Array, Sorting, Enumeration",more_than_6m
-189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,60.8%,"Array, Math, Two Pointers",more_than_6m
-46,https://leetcode.com/problems/permutations,Permutations,Medium,,60.8%,"Array, Backtracking",more_than_6m
-205,https://leetcode.com/problems/isomorphic-strings,Isomorphic Strings,Easy,,60.8%,"Hash Table, String",more_than_6m
-142,https://leetcode.com/problems/linked-list-cycle-ii,Linked List Cycle II,Medium,,60.8%,"Hash Table, Linked List, Two Pointers",more_than_6m
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,60.8%,"Array, String, Trie",more_than_6m
-180,https://leetcode.com/problems/consecutive-numbers,Consecutive Numbers,Medium,,60.8%,Database,more_than_6m
-1647,https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique,Minimum Deletions to Make Character Frequencies Unique,Medium,,100.0%,"Hash Table, String, Greedy, Sorting",all
-3013,https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-ii,Divide an Array Into Subarrays With Minimum Cost II,Hard,,97.8%,"Array, Hash Table, Sliding Window, Heap (Priority Queue)",all
-1224,https://leetcode.com/problems/maximum-equal-frequency,Maximum Equal Frequency,Hard,,97.8%,"Array, Hash Table",all
-1521,https://leetcode.com/problems/find-a-value-of-a-mysterious-function-closest-to-target,Find a Value of a Mysterious Function Closest to Target,Hard,,95.5%,"Array, Binary Search, Bit Manipulation, Segment Tree",all
-3010,https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-i,Divide an Array Into Subarrays With Minimum Cost I,Easy,,95.5%,"Array, Sorting, Enumeration",all
-1201,https://leetcode.com/problems/ugly-number-iii,Ugly Number III,Medium,,95.5%,"Math, Binary Search, Combinatorics, Number Theory",all
-2278,https://leetcode.com/problems/percentage-of-letter-in-string,Percentage of Letter in String,Easy,,95.5%,String,all
-2202,https://leetcode.com/problems/maximize-the-topmost-element-after-k-moves,Maximize the Topmost Element After K Moves,Medium,,95.5%,"Array, Greedy",all
-2317,https://leetcode.com/problems/maximum-xor-after-operations,Maximum XOR After Operations,Medium,,95.5%,"Array, Math, Bit Manipulation",all
-1775,https://leetcode.com/problems/equal-sum-arrays-with-minimum-number-of-operations,Equal Sum Arrays With Minimum Number of Operations,Medium,,95.5%,"Array, Hash Table, Greedy, Counting",all
-2997,https://leetcode.com/problems/minimum-number-of-operations-to-make-array-xor-equal-to-k,Minimum Number of Operations to Make Array XOR Equal to K,Medium,,95.5%,"Array, Bit Manipulation",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,82.8%,"Array, Hash Table",all
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,78.3%,"Hash Table, String, Sorting",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,72.7%,"Hash Table, String, Sliding Window",all
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,65.6%,"Array, Dynamic Programming",all
-1304,https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero,Find N Unique Integers Sum up to Zero,Easy,,65.6%,"Array, Math",all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,55.6%,"Array, Two Pointers, Sorting",all
-189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,55.6%,"Array, Math, Two Pointers",all
-46,https://leetcode.com/problems/permutations,Permutations,Medium,,55.6%,"Array, Backtracking",all
-205,https://leetcode.com/problems/isomorphic-strings,Isomorphic Strings,Easy,,55.6%,"Hash Table, String",all
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,55.6%,"Array, String, Trie",all
-142,https://leetcode.com/problems/linked-list-cycle-ii,Linked List Cycle II,Medium,,55.6%,"Hash Table, Linked List, Two Pointers",all
-180,https://leetcode.com/problems/consecutive-numbers,Consecutive Numbers,Medium,,55.6%,Database,all
+2850,https://leetcode.com/problems/minimum-moves-to-spread-stones-over-grid,Minimum Moves to Spread Stones Over Grid,Medium,,100.0%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Matrix, Bitmask",3_months
+,https://leetcode.com/problems/maximum-area-of-two-non-overlapping-square-submatrices,Maximum Area of Two Non-Overlapping Square Submatrices,Medium,,89.6%,"Array, Binary Search, Dynamic Programming, Matrix",3_months
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,89.6%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",3_months
+2850,https://leetcode.com/problems/minimum-moves-to-spread-stones-over-grid,Minimum Moves to Spread Stones Over Grid,Medium,,100.0%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Matrix, Bitmask",6_months
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,89.0%,"Array, Sorting, Quicksort",6_months
+,https://leetcode.com/problems/maximum-area-of-two-non-overlapping-square-submatrices,Maximum Area of Two Non-Overlapping Square Submatrices,Medium,,89.0%,"Array, Binary Search, Dynamic Programming, Matrix",6_months
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,89.0%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",6_months
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",more_than_6m
+242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,92.8%,"Hash Table, String, Sorting",more_than_6m
+,https://leetcode.com/problems/maximum-area-of-two-non-overlapping-square-submatrices,Maximum Area of Two Non-Overlapping Square Submatrices,Medium,,88.2%,"Array, Binary Search, Dynamic Programming, Matrix",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,82.6%,"Hash Table, String, Sliding Window",more_than_6m
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,82.6%,"Array, Dynamic Programming",more_than_6m
+1304,https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero,Find N Unique Integers Sum up to Zero,Easy,,75.4%,"Array, Math",more_than_6m
+189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,65.3%,"Array, Math, Two Pointers",more_than_6m
+46,https://leetcode.com/problems/permutations,Permutations,Medium,,65.3%,"Array, Backtracking",more_than_6m
+205,https://leetcode.com/problems/isomorphic-strings,Isomorphic Strings,Easy,,65.3%,"Hash Table, String",more_than_6m
+142,https://leetcode.com/problems/linked-list-cycle-ii,Linked List Cycle II,Medium,,65.3%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",more_than_6m
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,65.3%,"Array, String, Trie",more_than_6m
+23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,65.3%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",more_than_6m
+1647,https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique,Minimum Deletions to Make Character Frequencies Unique,Medium,,65.3%,"Hash Table, String, Greedy, Sorting",more_than_6m
+,https://leetcode.com/problems/maximum-area-of-two-non-overlapping-square-submatrices,Maximum Area of Two Non-Overlapping Square Submatrices,Medium,,100.0%,"Array, Binary Search, Dynamic Programming, Matrix",all
+1647,https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique,Minimum Deletions to Make Character Frequencies Unique,Medium,,90.5%,"Hash Table, String, Greedy, Sorting",all
+3013,https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-ii,Divide an Array Into Subarrays With Minimum Cost II,Hard,,88.0%,"Array, Hash Table, Sliding Window, Heap (Priority Queue)",all
+1201,https://leetcode.com/problems/ugly-number-iii,Ugly Number III,Medium,,88.0%,"Math, Binary Search, Combinatorics, Number Theory, Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle",all
+1224,https://leetcode.com/problems/maximum-equal-frequency,Maximum Equal Frequency,Hard,,88.0%,"Array, Hash Table",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,85.2%,"Array, Hash Table",all
+1521,https://leetcode.com/problems/find-a-value-of-a-mysterious-function-closest-to-target,Find a Value of a Mysterious Function Closest to Target,Hard,,85.2%,"Array, Binary Search, Bit Manipulation, Segment Tree, Sparse Table",all
+3010,https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-i,Divide an Array Into Subarrays With Minimum Cost I,Easy,,85.2%,"Array, Sorting, Enumeration",all
+2278,https://leetcode.com/problems/percentage-of-letter-in-string,Percentage of Letter in String,Easy,,85.2%,String,all
+2202,https://leetcode.com/problems/maximize-the-topmost-element-after-k-moves,Maximize the Topmost Element After K Moves,Medium,,85.2%,"Array, Greedy",all
+2317,https://leetcode.com/problems/maximum-xor-after-operations,Maximum XOR After Operations,Medium,,85.2%,"Array, Math, Bit Manipulation",all
+1775,https://leetcode.com/problems/equal-sum-arrays-with-minimum-number-of-operations,Equal Sum Arrays With Minimum Number of Operations,Medium,,85.2%,"Array, Hash Table, Greedy, Counting",all
+242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,78.5%,"Hash Table, String, Sorting",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,74.2%,"Array, Dynamic Programming",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,69.0%,"Hash Table, String, Sliding Window",all
+2850,https://leetcode.com/problems/minimum-moves-to-spread-stones-over-grid,Minimum Moves to Spread Stones Over Grid,Medium,,69.0%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Matrix, Bitmask",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,62.2%,"Array, String, Trie",all
+1304,https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero,Find N Unique Integers Sum up to Zero,Easy,,62.2%,"Array, Math",all
+189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,52.8%,"Array, Math, Two Pointers",all
+46,https://leetcode.com/problems/permutations,Permutations,Medium,,52.8%,"Array, Backtracking",all
+205,https://leetcode.com/problems/isomorphic-strings,Isomorphic Strings,Easy,,52.8%,"Hash Table, String",all
+142,https://leetcode.com/problems/linked-list-cycle-ii,Linked List Cycle II,Medium,,52.8%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",all
+1250,https://leetcode.com/problems/check-if-it-is-a-good-array,Check If It Is a Good Array,Hard,,52.8%,"Array, Math, Number Theory, Bézout's Lemma, Euclidean Algorithm, Greatest Common Divisor, Extended Euclidean Algorithm",all
+239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,52.8%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,52.8%,"Array, Sorting, Quicksort",all
+23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,52.8%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",all
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,52.8%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
+1277,https://leetcode.com/problems/count-square-submatrices-with-all-ones,Count Square Submatrices with All Ones,Medium,,52.8%,"Array, Dynamic Programming, Matrix",all

@@ -1,12 +1,14 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack",more_than_6m
-2264,https://leetcode.com/problems/largest-3-same-digit-number-in-string,Largest 3-Same-Digit Number in String,Easy,,88.5%,String,more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,88.5%,"Two Pointers, String, Dynamic Programming",more_than_6m
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,88.5%,"Array, String, Trie",more_than_6m
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,88.5%,"Array, Dynamic Programming",more_than_6m
+1823,https://leetcode.com/problems/find-the-winner-of-the-circular-game,Find the Winner of the Circular Game,Medium,,100.0%,"Array, Math, Recursion, Queue, Simulation",6_months
+1652,https://leetcode.com/problems/defuse-the-bomb,Defuse the Bomb,Easy,,100.0%,"Array, Sliding Window",6_months
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,100.0%,"Array, String, Trie",6_months
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,100.0%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,100.0%,"Array, String, Trie",more_than_6m
 2264,https://leetcode.com/problems/largest-3-same-digit-number-in-string,Largest 3-Same-Digit Number in String,Easy,,100.0%,String,all
-3662,https://leetcode.com/problems/filter-characters-by-frequency,Filter Characters by Frequency,Easy,,95.1%,"Hash Table, String, Counting",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,73.6%,"String, Stack",all
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,64.7%,"Array, String, Trie",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,64.7%,"Two Pointers, String, Dynamic Programming",all
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,64.7%,"Array, Dynamic Programming",all
+3662,https://leetcode.com/problems/filter-characters-by-frequency,Filter Characters by Frequency,Easy,,100.0%,"Hash Table, String, Counting",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,83.7%,"Array, String, Trie",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,67.4%,"String, Stack, Bracket Sequences",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,67.4%,"Two Pointers, String, Dynamic Programming, Manacher",all
+1823,https://leetcode.com/problems/find-the-winner-of-the-circular-game,Find the Winner of the Circular Game,Medium,,67.4%,"Array, Math, Recursion, Queue, Simulation",all
+1652,https://leetcode.com/problems/defuse-the-bomb,Defuse the Bomb,Easy,,67.4%,"Array, Sliding Window",all

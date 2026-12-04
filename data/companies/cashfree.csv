@@ -1,7 +1,10 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-2560,https://leetcode.com/problems/house-robber-iv,House Robber IV,Medium,,100.0%,"Array, Binary Search, Dynamic Programming, Greedy",more_than_6m
-1695,https://leetcode.com/problems/maximum-erasure-value,Maximum Erasure Value,Medium,,100.0%,"Array, Hash Table, Sliding Window",more_than_6m
-665,https://leetcode.com/problems/non-decreasing-array,Non-decreasing Array,Medium,,100.0%,Array,more_than_6m
+658,https://leetcode.com/problems/find-k-closest-elements,Find K Closest Elements,Medium,,100.0%,"Array, Two Pointers, Binary Search, Sliding Window, Sorting, Heap (Priority Queue)",more_than_6m
+2858,https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable,Minimum Edge Reversals So Every Node Is Reachable,Hard,,100.0%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory",more_than_6m
+13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,100.0%,"Hash Table, Math, String",more_than_6m
 2560,https://leetcode.com/problems/house-robber-iv,House Robber IV,Medium,,100.0%,"Array, Binary Search, Dynamic Programming, Greedy",all
-1695,https://leetcode.com/problems/maximum-erasure-value,Maximum Erasure Value,Medium,,100.0%,"Array, Hash Table, Sliding Window",all
-665,https://leetcode.com/problems/non-decreasing-array,Non-decreasing Array,Medium,,66.3%,Array,all
+1695,https://leetcode.com/problems/maximum-erasure-value,Maximum Erasure Value,Medium,,95.2%,"Array, Hash Table, Sliding Window",all
+658,https://leetcode.com/problems/find-k-closest-elements,Find K Closest Elements,Medium,,65.6%,"Array, Two Pointers, Binary Search, Sliding Window, Sorting, Heap (Priority Queue)",all
+2858,https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable,Minimum Edge Reversals So Every Node Is Reachable,Hard,,65.6%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory",all
+907,https://leetcode.com/problems/sum-of-subarray-minimums,Sum of Subarray Minimums,Medium,,65.6%,"Array, Dynamic Programming, Stack, Monotonic Stack",all
+13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,65.6%,"Hash Table, Math, String",all

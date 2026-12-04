@@ -1,7 +1,3 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-545,https://leetcode.com/problems/boundary-of-binary-tree,Boundary of Binary Tree,Medium,,100.0%,"Tree, Depth-First Search, Binary Tree",more_than_6m
-322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,100.0%,"Array, Dynamic Programming, Breadth-First Search",more_than_6m
-445,https://leetcode.com/problems/add-two-numbers-ii,Add Two Numbers II,Medium,,100.0%,"Linked List, Math, Stack",more_than_6m
-545,https://leetcode.com/problems/boundary-of-binary-tree,Boundary of Binary Tree,Medium,,100.0%,"Tree, Depth-First Search, Binary Tree",all
-322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,100.0%,"Array, Dynamic Programming, Breadth-First Search",all
-445,https://leetcode.com/problems/add-two-numbers-ii,Add Two Numbers II,Medium,,100.0%,"Linked List, Math, Stack",all
+39,https://leetcode.com/problems/combination-sum,Combination Sum,Medium,,100.0%,"Array, Backtracking",more_than_6m
+39,https://leetcode.com/problems/combination-sum,Combination Sum,Medium,,100.0%,"Array, Backtracking",all

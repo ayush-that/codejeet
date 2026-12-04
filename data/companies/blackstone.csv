@@ -1,5 +1,5 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-780,https://leetcode.com/problems/reaching-points,Reaching Points,Hard,,100.0%,Math,more_than_6m
+780,https://leetcode.com/problems/reaching-points,Reaching Points,Hard,,100.0%,"Math, Euclidean Algorithm, Greatest Common Divisor",more_than_6m
 1544,https://leetcode.com/problems/make-the-string-great,Make The String Great,Easy,,89.7%,"String, Stack",more_than_6m
-780,https://leetcode.com/problems/reaching-points,Reaching Points,Hard,,100.0%,Math,all
-1544,https://leetcode.com/problems/make-the-string-great,Make The String Great,Easy,,89.7%,"String, Stack",all
+780,https://leetcode.com/problems/reaching-points,Reaching Points,Hard,,100.0%,"Math, Euclidean Algorithm, Greatest Common Divisor",all
+1544,https://leetcode.com/problems/make-the-string-great,Make The String Great,Easy,,83.4%,"String, Stack",all

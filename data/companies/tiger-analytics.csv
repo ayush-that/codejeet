@@ -1,7 +1,6 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,92.9%,"Array, Hash Table",more_than_6m
-2239,https://leetcode.com/problems/find-closest-number-to-zero,Find Closest Number to Zero,Easy,,83.0%,Array,more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,88.1%,"Array, Hash Table",more_than_6m
 2239,https://leetcode.com/problems/find-closest-number-to-zero,Find Closest Number to Zero,Easy,,100.0%,Array,all
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,85.3%,"Array, Dynamic Programming",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,74.6%,"Array, Hash Table",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,89.6%,"Array, Dynamic Programming",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,78.2%,"Array, Hash Table",all

@@ -1,7 +1,9 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,100.0%,"Array, Binary Search, Design, Queue, Data Stream",6_months
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,89.8%,"Array, Two Pointers, Sorting",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,89.3%,"Array, Two Pointers, Sorting",all
-362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,89.3%,"Array, Binary Search, Design, Queue, Data Stream",all
+122,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,Best Time to Buy and Sell Stock II,Medium,,100.0%,"Array, Dynamic Programming, Greedy",more_than_6m
+362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,89.3%,"Array, Binary Search, Design, Queue, Data Stream",more_than_6m
+1094,https://leetcode.com/problems/car-pooling,Car Pooling,Medium,,89.3%,"Array, Sorting, Heap (Priority Queue), Simulation, Prefix Sum",more_than_6m
+485,https://leetcode.com/problems/max-consecutive-ones,Max Consecutive Ones,Easy,,89.3%,Array,more_than_6m
+122,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,Best Time to Buy and Sell Stock II,Medium,,100.0%,"Array, Dynamic Programming, Greedy",all
+362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,89.2%,"Array, Binary Search, Design, Queue, Data Stream",all
+1094,https://leetcode.com/problems/car-pooling,Car Pooling,Medium,,89.2%,"Array, Sorting, Heap (Priority Queue), Simulation, Prefix Sum",all
+485,https://leetcode.com/problems/max-consecutive-ones,Max Consecutive Ones,Easy,,89.2%,Array,all

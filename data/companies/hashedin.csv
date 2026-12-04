@@ -1,42 +1,56 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,100.0%,"Array, Two Pointers, Greedy",3_months
-2448,https://leetcode.com/problems/minimum-cost-to-make-array-equal,Minimum Cost to Make Array Equal,Hard,,100.0%,"Array, Binary Search, Greedy, Sorting, Prefix Sum",6_months
-31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,100.0%,"Array, Two Pointers",6_months
-810,https://leetcode.com/problems/chalkboard-xor-game,Chalkboard XOR Game,Hard,,100.0%,"Array, Math, Bit Manipulation, Brainteaser, Game Theory",6_months
-45,https://leetcode.com/problems/jump-game-ii,Jump Game II,Medium,,100.0%,"Array, Dynamic Programming, Greedy",6_months
-72,https://leetcode.com/problems/edit-distance,Edit Distance,Medium,,100.0%,"String, Dynamic Programming",6_months
-11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,100.0%,"Array, Two Pointers, Greedy",6_months
-3051,https://leetcode.com/problems/find-candidates-for-data-scientist-position,Find Candidates for Data Scientist Position,Easy,,100.0%,Database,more_than_6m
-3052,https://leetcode.com/problems/maximize-items,Maximize Items,Hard,,100.0%,Database,more_than_6m
-2999,https://leetcode.com/problems/count-the-number-of-powerful-integers,Count the Number of Powerful Integers,Hard,,83.9%,"Math, String, Dynamic Programming",more_than_6m
-3012,https://leetcode.com/problems/minimize-length-of-array-using-operations,Minimize Length of Array Using Operations,Medium,,83.9%,"Array, Math, Greedy, Number Theory",more_than_6m
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,72.1%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,62.7%,"Array, Dynamic Programming",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,62.7%,"Array, Two Pointers, Sorting",more_than_6m
-3143,https://leetcode.com/problems/maximum-points-inside-the-square,Maximum Points Inside the Square,Medium,,62.7%,"Array, Hash Table, String, Binary Search, Sorting",more_than_6m
-152,https://leetcode.com/problems/maximum-product-subarray,Maximum Product Subarray,Medium,,62.7%,"Array, Dynamic Programming",more_than_6m
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,62.7%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
-2594,https://leetcode.com/problems/minimum-time-to-repair-cars,Minimum Time to Repair Cars,Medium,,62.7%,"Array, Binary Search",more_than_6m
-3051,https://leetcode.com/problems/find-candidates-for-data-scientist-position,Find Candidates for Data Scientist Position,Easy,,100.0%,Database,all
-3052,https://leetcode.com/problems/maximize-items,Maximize Items,Hard,,100.0%,Database,all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,100.0%,"Array, Hash Table, String, Sorting",6_months
+992,https://leetcode.com/problems/subarrays-with-k-different-integers,Subarrays with K Different Integers,Hard,,100.0%,"Array, Hash Table, Sliding Window, Counting",more_than_6m
+55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,88.6%,"Array, Dynamic Programming, Greedy",more_than_6m
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,88.6%,"Array, Hash Table, String, Sorting",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,88.6%,"Hash Table, String, Sliding Window",more_than_6m
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,80.5%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
+2594,https://leetcode.com/problems/minimum-time-to-repair-cars,Minimum Time to Repair Cars,Medium,,80.5%,"Array, Binary Search",more_than_6m
+45,https://leetcode.com/problems/jump-game-ii,Jump Game II,Medium,,80.5%,"Array, Dynamic Programming, Greedy",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,80.5%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
+974,https://leetcode.com/problems/subarray-sums-divisible-by-k,Subarray Sums Divisible by K,Medium,,80.5%,"Array, Hash Table, Prefix Sum",more_than_6m
+152,https://leetcode.com/problems/maximum-product-subarray,Maximum Product Subarray,Medium,,69.1%,"Array, Dynamic Programming",more_than_6m
+2448,https://leetcode.com/problems/minimum-cost-to-make-array-equal,Minimum Cost to Make Array Equal,Hard,,69.1%,"Array, Binary Search, Greedy, Sorting, Prefix Sum",more_than_6m
+31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,69.1%,"Array, Two Pointers",more_than_6m
+810,https://leetcode.com/problems/chalkboard-xor-game,Chalkboard XOR Game,Hard,,69.1%,"Array, Math, Bit Manipulation, Brainteaser, Game Theory, Zero-Sum Game, Impartial Game",more_than_6m
+526,https://leetcode.com/problems/beautiful-arrangement,Beautiful Arrangement,Medium,,69.1%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",more_than_6m
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,69.1%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,69.1%,"Array, Binary Search",more_than_6m
+72,https://leetcode.com/problems/edit-distance,Edit Distance,Medium,,69.1%,"String, Dynamic Programming",more_than_6m
+11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,69.1%,"Array, Two Pointers, Greedy",more_than_6m
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,69.1%,"Array, String, Trie",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,69.1%,"Array, Hash Table",more_than_6m
+,https://leetcode.com/problems/minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits,Minimum Possible Integer After at Most K Adjacent Swaps On Digits,Hard,,69.1%,"String, Greedy, Binary Indexed Tree, Segment Tree",more_than_6m
+188,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv,Best Time to Buy and Sell Stock IV,Hard,,69.1%,"Array, Dynamic Programming",more_than_6m
+1345,https://leetcode.com/problems/jump-game-iv,Jump Game IV,Hard,,69.1%,"Array, Hash Table, Breadth-First Search",more_than_6m
+75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,69.1%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",more_than_6m
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,69.1%,"String, Stack, Recursion",more_than_6m
+93,https://leetcode.com/problems/restore-ip-addresses,Restore IP Addresses,Medium,,69.1%,"String, Backtracking",more_than_6m
 3143,https://leetcode.com/problems/maximum-points-inside-the-square,Maximum Points Inside the Square,Medium,,100.0%,"Array, Hash Table, String, Binary Search, Sorting",all
-2999,https://leetcode.com/problems/count-the-number-of-powerful-integers,Count the Number of Powerful Integers,Hard,,83.0%,"Math, String, Dynamic Programming",all
-3012,https://leetcode.com/problems/minimize-length-of-array-using-operations,Minimize Length of Array Using Operations,Medium,,83.0%,"Array, Math, Greedy, Number Theory",all
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,70.5%,"Array, Dynamic Programming",all
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,70.5%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,70.5%,"Array, Divide and Conquer, Dynamic Programming",all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,60.6%,"Array, Two Pointers, Sorting",all
-2594,https://leetcode.com/problems/minimum-time-to-repair-cars,Minimum Time to Repair Cars,Medium,,60.6%,"Array, Binary Search",all
-11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,60.6%,"Array, Two Pointers, Greedy",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,60.6%,"Array, Hash Table, String, Sorting",all
-205,https://leetcode.com/problems/isomorphic-strings,Isomorphic Strings,Easy,,60.6%,"Hash Table, String",all
-72,https://leetcode.com/problems/edit-distance,Edit Distance,Medium,,60.6%,"String, Dynamic Programming",all
-152,https://leetcode.com/problems/maximum-product-subarray,Maximum Product Subarray,Medium,,60.6%,"Array, Dynamic Programming",all
-810,https://leetcode.com/problems/chalkboard-xor-game,Chalkboard XOR Game,Hard,,60.6%,"Array, Math, Bit Manipulation, Brainteaser, Game Theory",all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,60.6%,"Array, Depth-First Search, Breadth-First Search, Union Find, Matrix",all
-526,https://leetcode.com/problems/beautiful-arrangement,Beautiful Arrangement,Medium,,60.6%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",all
-55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,60.6%,"Array, Dynamic Programming, Greedy",all
-45,https://leetcode.com/problems/jump-game-ii,Jump Game II,Medium,,60.6%,"Array, Dynamic Programming, Greedy",all
-31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,60.6%,"Array, Two Pointers",all
-2448,https://leetcode.com/problems/minimum-cost-to-make-array-equal,Minimum Cost to Make Array Equal,Hard,,60.6%,"Array, Binary Search, Greedy, Sorting, Prefix Sum",all
-875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,60.6%,"Array, Binary Search",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,89.6%,"Array, Hash Table, String, Sorting",all
+992,https://leetcode.com/problems/subarrays-with-k-different-integers,Subarrays with K Different Integers,Hard,,89.6%,"Array, Hash Table, Sliding Window, Counting",all
+55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,79.3%,"Array, Dynamic Programming, Greedy",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,79.3%,"Hash Table, String, Sliding Window",all
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,72.0%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
+45,https://leetcode.com/problems/jump-game-ii,Jump Game II,Medium,,72.0%,"Array, Dynamic Programming, Greedy",all
+2594,https://leetcode.com/problems/minimum-time-to-repair-cars,Minimum Time to Repair Cars,Medium,,72.0%,"Array, Binary Search",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,72.0%,"Two Pointers, String, Dynamic Programming, Manacher",all
+974,https://leetcode.com/problems/subarray-sums-divisible-by-k,Subarray Sums Divisible by K,Medium,,72.0%,"Array, Hash Table, Prefix Sum",all
+2448,https://leetcode.com/problems/minimum-cost-to-make-array-equal,Minimum Cost to Make Array Equal,Hard,,61.7%,"Array, Binary Search, Greedy, Sorting, Prefix Sum",all
+31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,61.7%,"Array, Two Pointers",all
+810,https://leetcode.com/problems/chalkboard-xor-game,Chalkboard XOR Game,Hard,,61.7%,"Array, Math, Bit Manipulation, Brainteaser, Game Theory, Zero-Sum Game, Impartial Game",all
+526,https://leetcode.com/problems/beautiful-arrangement,Beautiful Arrangement,Medium,,61.7%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",all
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,61.7%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+152,https://leetcode.com/problems/maximum-product-subarray,Maximum Product Subarray,Medium,,61.7%,"Array, Dynamic Programming",all
+72,https://leetcode.com/problems/edit-distance,Edit Distance,Medium,,61.7%,"String, Dynamic Programming",all
+11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,61.7%,"Array, Two Pointers, Greedy",all
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,61.7%,"Array, Binary Search",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,61.7%,"Array, String, Trie",all
+188,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv,Best Time to Buy and Sell Stock IV,Hard,,61.7%,"Array, Dynamic Programming",all
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,61.7%,"String, Stack, Recursion",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,61.7%,"Array, Hash Table",all
+,https://leetcode.com/problems/minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits,Minimum Possible Integer After at Most K Adjacent Swaps On Digits,Hard,,61.7%,"String, Greedy, Binary Indexed Tree, Segment Tree",all
+93,https://leetcode.com/problems/restore-ip-addresses,Restore IP Addresses,Medium,,61.7%,"String, Backtracking",all
+1345,https://leetcode.com/problems/jump-game-iv,Jump Game IV,Hard,,61.7%,"Array, Hash Table, Breadth-First Search",all
+75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,61.7%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",all
+322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,61.7%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",all

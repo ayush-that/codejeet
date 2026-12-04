@@ -1,5 +1,22 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-74,https://leetcode.com/problems/search-a-2d-matrix,Search a 2D Matrix,Medium,,100.0%,"Array, Binary Search, Matrix",more_than_6m
 128,https://leetcode.com/problems/longest-consecutive-sequence,Longest Consecutive Sequence,Medium,,100.0%,"Array, Hash Table, Union-Find",more_than_6m
+36,https://leetcode.com/problems/valid-sudoku,Valid Sudoku,Medium,,100.0%,"Array, Hash Table, Matrix",more_than_6m
+76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,100.0%,"Hash Table, String, Sliding Window",more_than_6m
+80,https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii,Remove Duplicates from Sorted Array II,Medium,,100.0%,"Array, Two Pointers",more_than_6m
+26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,100.0%,"Array, Two Pointers",more_than_6m
+15,https://leetcode.com/problems/3sum,3Sum,Medium,,100.0%,"Array, Two Pointers, Sorting",more_than_6m
+74,https://leetcode.com/problems/search-a-2d-matrix,Search a 2D Matrix,Medium,,88.4%,"Array, Binary Search, Matrix",more_than_6m
+451,https://leetcode.com/problems/sort-characters-by-frequency,Sort Characters By Frequency,Medium,,88.4%,"Hash Table, String, Sorting, Heap (Priority Queue), Bucket Sort, Counting",more_than_6m
+54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,88.4%,"Array, Matrix, Simulation",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,88.4%,"Hash Table, String, Sliding Window",more_than_6m
 128,https://leetcode.com/problems/longest-consecutive-sequence,Longest Consecutive Sequence,Medium,,100.0%,"Array, Hash Table, Union-Find",all
-74,https://leetcode.com/problems/search-a-2d-matrix,Search a 2D Matrix,Medium,,100.0%,"Array, Binary Search, Matrix",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,100.0%,"Hash Table, String, Sliding Window",all
+36,https://leetcode.com/problems/valid-sudoku,Valid Sudoku,Medium,,100.0%,"Array, Hash Table, Matrix",all
+76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,100.0%,"Hash Table, String, Sliding Window",all
+15,https://leetcode.com/problems/3sum,3Sum,Medium,,100.0%,"Array, Two Pointers, Sorting",all
+80,https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii,Remove Duplicates from Sorted Array II,Medium,,100.0%,"Array, Two Pointers",all
+54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,100.0%,"Array, Matrix, Simulation",all
+26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,100.0%,"Array, Two Pointers",all
+74,https://leetcode.com/problems/search-a-2d-matrix,Search a 2D Matrix,Medium,,88.0%,"Array, Binary Search, Matrix",all
+451,https://leetcode.com/problems/sort-characters-by-frequency,Sort Characters By Frequency,Medium,,88.0%,"Hash Table, String, Sorting, Heap (Priority Queue), Bucket Sort, Counting",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,88.0%,"Array, Hash Table, String, Sorting",all

@@ -1,15 +1,20 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",6_months
-50,https://leetcode.com/problems/powx-n,"Pow(x, n)",Medium,,100.0%,"Math, Recursion",more_than_6m
-1283,https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold,Find the Smallest Divisor Given a Threshold,Medium,,100.0%,"Array, Binary Search",more_than_6m
-991,https://leetcode.com/problems/broken-calculator,Broken Calculator,Medium,,100.0%,"Math, Greedy",more_than_6m
-2035,https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference,Partition Array Into Two Arrays to Minimize Sum Difference,Hard,,100.0%,"Array, Two Pointers, Binary Search, Dynamic Programming, Bit Manipulation, Ordered Set, Bitmask",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack",more_than_6m
-647,https://leetcode.com/problems/palindromic-substrings,Palindromic Substrings,Medium,,100.0%,"Two Pointers, String, Dynamic Programming",more_than_6m
-50,https://leetcode.com/problems/powx-n,"Pow(x, n)",Medium,,100.0%,"Math, Recursion",all
-1283,https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold,Find the Smallest Divisor Given a Threshold,Medium,,100.0%,"Array, Binary Search",all
-991,https://leetcode.com/problems/broken-calculator,Broken Calculator,Medium,,100.0%,"Math, Greedy",all
-2035,https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference,Partition Array Into Two Arrays to Minimize Sum Difference,Hard,,100.0%,"Array, Two Pointers, Binary Search, Dynamic Programming, Bit Manipulation, Ordered Set, Bitmask",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack",all
-647,https://leetcode.com/problems/palindromic-substrings,Palindromic Substrings,Medium,,100.0%,"Two Pointers, String, Dynamic Programming",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",more_than_6m
+2484,https://leetcode.com/problems/count-palindromic-subsequences,Count Palindromic Subsequences,Hard,,100.0%,"String, Dynamic Programming",more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,86.8%,"Array, Sorting, Quicksort",more_than_6m
+2603,https://leetcode.com/problems/collect-coins-in-a-tree,Collect Coins in a Tree,Hard,,86.8%,"Array, Tree, Graph Theory, Topological Sort",more_than_6m
+301,https://leetcode.com/problems/remove-invalid-parentheses,Remove Invalid Parentheses,Hard,,76.3%,"String, Backtracking, Breadth-First Search",more_than_6m
+139,https://leetcode.com/problems/word-break,Word Break,Medium,,76.3%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",more_than_6m
+437,https://leetcode.com/problems/path-sum-iii,Path Sum III,Medium,,76.3%,"Tree, Depth-First Search, Binary Tree",more_than_6m
+98,https://leetcode.com/problems/validate-binary-search-tree,Validate Binary Search Tree,Medium,,76.3%,"Tree, Depth-First Search, Binary Search Tree, Binary Tree",more_than_6m
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,76.3%,"Array, Hash Table, String, Sorting",more_than_6m
 121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",all
+2484,https://leetcode.com/problems/count-palindromic-subsequences,Count Palindromic Subsequences,Hard,,100.0%,"String, Dynamic Programming",all
+2603,https://leetcode.com/problems/collect-coins-in-a-tree,Collect Coins in a Tree,Hard,,86.7%,"Array, Tree, Graph Theory, Topological Sort",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,86.7%,"Array, Sorting, Quicksort",all
+301,https://leetcode.com/problems/remove-invalid-parentheses,Remove Invalid Parentheses,Hard,,76.1%,"String, Backtracking, Breadth-First Search",all
+139,https://leetcode.com/problems/word-break,Word Break,Medium,,76.1%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",all
+437,https://leetcode.com/problems/path-sum-iii,Path Sum III,Medium,,76.1%,"Tree, Depth-First Search, Binary Tree",all
+98,https://leetcode.com/problems/validate-binary-search-tree,Validate Binary Search Tree,Medium,,76.1%,"Tree, Depth-First Search, Binary Search Tree, Binary Tree",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,76.1%,"Array, Hash Table, String, Sorting",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,76.1%,"Hash Table, Linked List, Design, Doubly-Linked List",all

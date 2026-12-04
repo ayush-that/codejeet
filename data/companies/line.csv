@@ -1,10 +1,5 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,100.0%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue",3_months
-239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,100.0%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue",6_months
-37,https://leetcode.com/problems/sudoku-solver,Sudoku Solver,Hard,,100.0%,"Array, Hash Table, Backtracking, Matrix",more_than_6m
-403,https://leetcode.com/problems/frog-jump,Frog Jump,Hard,,100.0%,"Array, Dynamic Programming",more_than_6m
-1547,https://leetcode.com/problems/minimum-cost-to-cut-a-stick,Minimum Cost to Cut a Stick,Hard,,100.0%,"Array, Dynamic Programming, Sorting",more_than_6m
-239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,100.0%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue",all
-37,https://leetcode.com/problems/sudoku-solver,Sudoku Solver,Hard,,83.7%,"Array, Hash Table, Backtracking, Matrix",all
-403,https://leetcode.com/problems/frog-jump,Frog Jump,Hard,,83.7%,"Array, Dynamic Programming",all
-1547,https://leetcode.com/problems/minimum-cost-to-cut-a-stick,Minimum Cost to Cut a Stick,Hard,,83.7%,"Array, Dynamic Programming, Sorting",all
+239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,100.0%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",more_than_6m
+1547,https://leetcode.com/problems/minimum-cost-to-cut-a-stick,Minimum Cost to Cut a Stick,Hard,,90.6%,"Array, Dynamic Programming, Sorting",more_than_6m
+239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,100.0%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",all
+1547,https://leetcode.com/problems/minimum-cost-to-cut-a-stick,Minimum Cost to Cut a Stick,Hard,,90.5%,"Array, Dynamic Programming, Sorting",all

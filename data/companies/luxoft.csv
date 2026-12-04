@@ -1,6 +1,3 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,100.0%,"Linked List, Recursion",3_months
-206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,100.0%,"Linked List, Recursion",6_months
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",all
-206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,89.2%,"Linked List, Recursion",all
+206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,100.0%,"Linked List, Recursion",more_than_6m
+206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,100.0%,"Linked List, Recursion",all

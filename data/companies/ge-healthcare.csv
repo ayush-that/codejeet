@@ -1,7 +1,6 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-399,https://leetcode.com/problems/evaluate-division,Evaluate Division,Medium,,100.0%,"Array, String, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Shortest Path",more_than_6m
-1929,https://leetcode.com/problems/concatenation-of-array,Concatenation of Array,Easy,,89.4%,"Array, Simulation",more_than_6m
-4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,89.4%,"Array, Binary Search, Divide and Conquer",more_than_6m
+399,https://leetcode.com/problems/evaluate-division,Evaluate Division,Medium,,100.0%,"Array, String, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Shortest Path, Bellman–Ford Algorithm, Floyd–Warshall Algorithm",more_than_6m
+4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,100.0%,"Array, Binary Search, Divide and Conquer",more_than_6m
 1929,https://leetcode.com/problems/concatenation-of-array,Concatenation of Array,Easy,,100.0%,"Array, Simulation",all
-399,https://leetcode.com/problems/evaluate-division,Evaluate Division,Medium,,75.2%,"Array, String, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Shortest Path",all
-4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,66.8%,"Array, Binary Search, Divide and Conquer",all
+399,https://leetcode.com/problems/evaluate-division,Evaluate Division,Medium,,70.1%,"Array, String, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Shortest Path, Bellman–Ford Algorithm, Floyd–Warshall Algorithm",all
+4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,70.1%,"Array, Binary Search, Divide and Conquer",all

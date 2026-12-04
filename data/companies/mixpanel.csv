@@ -1,5 +1,5 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,100.0%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",more_than_6m
-986,https://leetcode.com/problems/interval-list-intersections,Interval List Intersections,Medium,,95.1%,"Array, Two Pointers, Sweep Line",more_than_6m
+986,https://leetcode.com/problems/interval-list-intersections,Interval List Intersections,Medium,,93.5%,"Array, Two Pointers, Sweep Line",more_than_6m
+986,https://leetcode.com/problems/interval-list-intersections,Interval List Intersections,Medium,,100.0%,"Array, Two Pointers, Sweep Line",all
 341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,100.0%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",all
-986,https://leetcode.com/problems/interval-list-intersections,Interval List Intersections,Medium,,95.1%,"Array, Two Pointers, Sweep Line",all
