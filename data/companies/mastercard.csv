@@ -1,16 +1,30 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",3_months
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",6_months
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,89.6%,"Array, Dynamic Programming",6_months
+664,https://leetcode.com/problems/strange-printer,Strange Printer,Hard,,100.0%,"String, Dynamic Programming",3_months
+749,https://leetcode.com/problems/contain-virus,Contain Virus,Hard,,88.7%,"Array, Depth-First Search, Breadth-First Search, Matrix, Simulation",3_months
+518,https://leetcode.com/problems/coin-change-ii,Coin Change II,Medium,,79.7%,"Array, Dynamic Programming, Knapsack Problem, Complete Knapsack",3_months
+664,https://leetcode.com/problems/strange-printer,Strange Printer,Hard,,100.0%,"String, Dynamic Programming",6_months
+749,https://leetcode.com/problems/contain-virus,Contain Virus,Hard,,88.3%,"Array, Depth-First Search, Breadth-First Search, Matrix, Simulation",6_months
+518,https://leetcode.com/problems/coin-change-ii,Coin Change II,Medium,,79.0%,"Array, Dynamic Programming, Knapsack Problem, Complete Knapsack",6_months
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",more_than_6m
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,94.1%,"Array, Dynamic Programming",more_than_6m
+51,https://leetcode.com/problems/n-queens,N-Queens,Hard,,94.1%,"Array, Backtracking, Algorithm X",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,86.5%,"String, Stack, Bracket Sequences",more_than_6m
+322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,86.5%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",more_than_6m
+412,https://leetcode.com/problems/fizz-buzz,Fizz Buzz,Easy,,86.5%,"Math, String, Simulation",more_than_6m
+134,https://leetcode.com/problems/gas-station,Gas Station,Medium,,75.8%,"Array, Greedy",more_than_6m
+79,https://leetcode.com/problems/word-search,Word Search,Medium,,75.8%,"Array, String, Backtracking, Depth-First Search, Matrix",more_than_6m
+518,https://leetcode.com/problems/coin-change-ii,Coin Change II,Medium,,75.8%,"Array, Dynamic Programming, Knapsack Problem, Complete Knapsack",more_than_6m
 1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,94.1%,"String, Stack",all
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,86.5%,"Hash Table, String, Sorting",all
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,86.5%,"Array, Dynamic Programming",all
-78,https://leetcode.com/problems/subsets,Subsets,Medium,,75.8%,"Array, Backtracking, Bit Manipulation",all
-412,https://leetcode.com/problems/fizz-buzz,Fizz Buzz,Easy,,75.8%,"Math, String, Simulation",all
-11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,75.8%,"Array, Two Pointers, Greedy",all
-48,https://leetcode.com/problems/rotate-image,Rotate Image,Medium,,75.8%,"Array, Math, Matrix",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,75.8%,"Two Pointers, String, Dynamic Programming",all
-135,https://leetcode.com/problems/candy,Candy,Hard,,75.8%,"Array, Greedy",all
-134,https://leetcode.com/problems/gas-station,Gas Station,Medium,,75.8%,"Array, Greedy",all
-322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,75.8%,"Array, Dynamic Programming, Breadth-First Search",all
+664,https://leetcode.com/problems/strange-printer,Strange Printer,Hard,,100.0%,"String, Dynamic Programming",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,93.9%,"Array, Dynamic Programming",all
+518,https://leetcode.com/problems/coin-change-ii,Coin Change II,Medium,,93.9%,"Array, Dynamic Programming, Knapsack Problem, Complete Knapsack",all
+51,https://leetcode.com/problems/n-queens,N-Queens,Hard,,93.9%,"Array, Backtracking, Algorithm X",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,86.0%,"String, Stack, Bracket Sequences",all
+322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,86.0%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",all
+412,https://leetcode.com/problems/fizz-buzz,Fizz Buzz,Easy,,86.0%,"Math, String, Simulation",all
+749,https://leetcode.com/problems/contain-virus,Contain Virus,Hard,,86.0%,"Array, Depth-First Search, Breadth-First Search, Matrix, Simulation",all
+134,https://leetcode.com/problems/gas-station,Gas Station,Medium,,74.9%,"Array, Greedy",all
+79,https://leetcode.com/problems/word-search,Word Search,Medium,,74.9%,"Array, String, Backtracking, Depth-First Search, Matrix",all
+48,https://leetcode.com/problems/rotate-image,Rotate Image,Medium,,74.9%,"Array, Math, Matrix",all
+53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,74.9%,"Array, Divide and Conquer, Dynamic Programming",all
+55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,74.9%,"Array, Dynamic Programming, Greedy",all

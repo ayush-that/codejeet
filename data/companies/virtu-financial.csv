@@ -1,13 +1,21 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-1243,https://leetcode.com/problems/array-transformation,Array Transformation,Easy,,100.0%,"Array, Simulation",3_months
-1243,https://leetcode.com/problems/array-transformation,Array Transformation,Easy,,100.0%,"Array, Simulation",6_months
+465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,100.0%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",30_days
+465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,100.0%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",3_months
+465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,100.0%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",6_months
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,88.4%,"String, Stack, Bracket Sequences",6_months
+1243,https://leetcode.com/problems/array-transformation,Array Transformation,Easy,,79.2%,"Array, Simulation",6_months
+780,https://leetcode.com/problems/reaching-points,Reaching Points,Hard,,79.2%,"Math, Euclidean Algorithm, Greatest Common Divisor",6_months
 1243,https://leetcode.com/problems/array-transformation,Array Transformation,Easy,,100.0%,"Array, Simulation",more_than_6m
 1196,https://leetcode.com/problems/how-many-apples-can-you-put-into-the-basket,How Many Apples Can You Put into the Basket,Easy,,100.0%,"Array, Greedy, Sorting",more_than_6m
-1180,https://leetcode.com/problems/count-substrings-with-only-one-distinct-letter,Count Substrings with Only One Distinct Letter,Easy,,91.2%,"Math, String",more_than_6m
-1271,https://leetcode.com/problems/hexspeak,Hexspeak,Easy,,91.2%,"Math, String",more_than_6m
-1759,https://leetcode.com/problems/count-number-of-homogenous-substrings,Count Number of Homogenous Substrings,Medium,,87.3%,"Math, String",more_than_6m
+1180,https://leetcode.com/problems/count-substrings-with-only-one-distinct-letter,Count Substrings with Only One Distinct Letter,Easy,,87.6%,"Math, String",more_than_6m
+1271,https://leetcode.com/problems/hexspeak,Hexspeak,Easy,,87.6%,"Math, String",more_than_6m
+1759,https://leetcode.com/problems/count-number-of-homogenous-substrings,Count Number of Homogenous Substrings,Medium,,81.2%,"Math, String",more_than_6m
 1243,https://leetcode.com/problems/array-transformation,Array Transformation,Easy,,100.0%,"Array, Simulation",all
-1196,https://leetcode.com/problems/how-many-apples-can-you-put-into-the-basket,How Many Apples Can You Put into the Basket,Easy,,97.8%,"Array, Greedy, Sorting",all
-1180,https://leetcode.com/problems/count-substrings-with-only-one-distinct-letter,Count Substrings with Only One Distinct Letter,Easy,,93.9%,"Math, String",all
-1271,https://leetcode.com/problems/hexspeak,Hexspeak,Easy,,93.9%,"Math, String",all
-1759,https://leetcode.com/problems/count-number-of-homogenous-substrings,Count Number of Homogenous Substrings,Medium,,92.4%,"Math, String",all
+1196,https://leetcode.com/problems/how-many-apples-can-you-put-into-the-basket,How Many Apples Can You Put into the Basket,Easy,,97.4%,"Array, Greedy, Sorting",all
+1180,https://leetcode.com/problems/count-substrings-with-only-one-distinct-letter,Count Substrings with Only One Distinct Letter,Easy,,92.8%,"Math, String",all
+1271,https://leetcode.com/problems/hexspeak,Hexspeak,Easy,,92.8%,"Math, String",all
+1759,https://leetcode.com/problems/count-number-of-homogenous-substrings,Count Number of Homogenous Substrings,Medium,,91.0%,"Math, String",all
+465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,74.8%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,64.2%,"String, Stack, Bracket Sequences",all
+392,https://leetcode.com/problems/is-subsequence,Is Subsequence,Easy,,55.9%,"Two Pointers, String, Dynamic Programming",all
+780,https://leetcode.com/problems/reaching-points,Reaching Points,Hard,,55.9%,"Math, Euclidean Algorithm, Greatest Common Divisor",all

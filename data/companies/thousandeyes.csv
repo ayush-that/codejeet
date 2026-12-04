@@ -1,7 +1,5 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
 42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,100.0%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
 238,https://leetcode.com/problems/product-of-array-except-self,Product of Array Except Self,Medium,,100.0%,"Array, Prefix Sum",more_than_6m
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",all
 42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,100.0%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
 238,https://leetcode.com/problems/product-of-array-except-self,Product of Array Except Self,Medium,,100.0%,"Array, Prefix Sum",all

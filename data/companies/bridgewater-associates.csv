@@ -1,5 +1,4 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 935,https://leetcode.com/problems/knight-dialer,Knight Dialer,Medium,,100.0%,Dynamic Programming,more_than_6m
-2393,https://leetcode.com/problems/count-strictly-increasing-subarrays,Count Strictly Increasing Subarrays,Medium,,84.3%,"Array, Math, Dynamic Programming",more_than_6m
 2393,https://leetcode.com/problems/count-strictly-increasing-subarrays,Count Strictly Increasing Subarrays,Medium,,100.0%,"Array, Math, Dynamic Programming",all
-935,https://leetcode.com/problems/knight-dialer,Knight Dialer,Medium,,86.2%,Dynamic Programming,all
+935,https://leetcode.com/problems/knight-dialer,Knight Dialer,Medium,,90.4%,Dynamic Programming,all

@@ -1,12 +1,16 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,100.0%,"String, Stack, Recursion",6_months
 3161,https://leetcode.com/problems/block-placement-queries,Block Placement Queries,Hard,,100.0%,"Array, Binary Search, Binary Indexed Tree, Segment Tree, Ordered Set",more_than_6m
-2264,https://leetcode.com/problems/largest-3-same-digit-number-in-string,Largest 3-Same-Digit Number in String,Easy,,88.4%,String,more_than_6m
 6,https://leetcode.com/problems/zigzag-conversion,Zigzag Conversion,Medium,,88.4%,String,more_than_6m
-1584,https://leetcode.com/problems/min-cost-to-connect-all-points,Min Cost to Connect All Points,Medium,,88.4%,"Array, Union-Find, Graph Theory, Minimum Spanning Tree",more_than_6m
+1584,https://leetcode.com/problems/min-cost-to-connect-all-points,Min Cost to Connect All Points,Medium,,88.4%,"Array, Union-Find, Graph Theory, Minimum Spanning Tree, Prim's Algorithm, Kruskal's Algorithm, Borůvka's Algorithm",more_than_6m
 2300,https://leetcode.com/problems/successful-pairs-of-spells-and-potions,Successful Pairs of Spells and Potions,Medium,,88.4%,"Array, Two Pointers, Binary Search, Sorting",more_than_6m
 2264,https://leetcode.com/problems/largest-3-same-digit-number-in-string,Largest 3-Same-Digit Number in String,Easy,,100.0%,String,all
-3161,https://leetcode.com/problems/block-placement-queries,Block Placement Queries,Hard,,73.3%,"Array, Binary Search, Binary Indexed Tree, Segment Tree, Ordered Set",all
-6,https://leetcode.com/problems/zigzag-conversion,Zigzag Conversion,Medium,,64.4%,String,all
-2300,https://leetcode.com/problems/successful-pairs-of-spells-and-potions,Successful Pairs of Spells and Potions,Medium,,64.4%,"Array, Two Pointers, Binary Search, Sorting",all
-1584,https://leetcode.com/problems/min-cost-to-connect-all-points,Min Cost to Connect All Points,Medium,,64.4%,"Array, Union-Find, Graph Theory, Minimum Spanning Tree",all
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,64.4%,"Array, Dynamic Programming",all
+3161,https://leetcode.com/problems/block-placement-queries,Block Placement Queries,Hard,,77.0%,"Array, Binary Search, Binary Indexed Tree, Segment Tree, Ordered Set",all
+6,https://leetcode.com/problems/zigzag-conversion,Zigzag Conversion,Medium,,67.5%,String,all
+2300,https://leetcode.com/problems/successful-pairs-of-spells-and-potions,Successful Pairs of Spells and Potions,Medium,,67.5%,"Array, Two Pointers, Binary Search, Sorting",all
+1584,https://leetcode.com/problems/min-cost-to-connect-all-points,Min Cost to Connect All Points,Medium,,67.5%,"Array, Union-Find, Graph Theory, Minimum Spanning Tree, Prim's Algorithm, Kruskal's Algorithm, Borůvka's Algorithm",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,67.5%,"Array, Dynamic Programming",all
+852,https://leetcode.com/problems/peak-index-in-a-mountain-array,Peak Index in a Mountain Array,Medium,,67.5%,"Array, Binary Search, Ternary Search",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,67.5%,"Array, Hash Table",all
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,67.5%,"String, Stack, Recursion",all
+33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,67.5%,"Array, Binary Search",all

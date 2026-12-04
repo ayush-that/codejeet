@@ -1,6 +1,13 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-,https://leetcode.com/problems/count-good-subarrays,Count Good Subarrays,Hard,,100.0%,"Array, Stack, Bit Manipulation, Monotonic Stack",6_months
-76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,100.0%,"Hash Table, String, Sliding Window",more_than_6m
-41,https://leetcode.com/problems/first-missing-positive,First Missing Positive,Hard,,100.0%,"Array, Hash Table",more_than_6m
+741,https://leetcode.com/problems/cherry-pickup,Cherry Pickup,Hard,,100.0%,"Array, Dynamic Programming, Matrix",30_days
+741,https://leetcode.com/problems/cherry-pickup,Cherry Pickup,Hard,,100.0%,"Array, Dynamic Programming, Matrix",3_months
+741,https://leetcode.com/problems/cherry-pickup,Cherry Pickup,Hard,,100.0%,"Array, Dynamic Programming, Matrix",6_months
 16,https://leetcode.com/problems/3sum-closest,3Sum Closest,Medium,,100.0%,"Array, Two Pointers, Sorting",more_than_6m
-71,https://leetcode.com/problems/simplify-path,Simplify Path,Medium,,100.0%,"String, Stack",all
+76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,89.1%,"Hash Table, String, Sliding Window",more_than_6m
+,https://leetcode.com/problems/count-good-subarrays,Count Good Subarrays,Hard,,89.1%,"Array, Stack, Bit Manipulation, Monotonic Stack",more_than_6m
+16,https://leetcode.com/problems/3sum-closest,3Sum Closest,Medium,,100.0%,"Array, Two Pointers, Sorting",all
+76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,88.8%,"Hash Table, String, Sliding Window",all
+,https://leetcode.com/problems/count-good-subarrays,Count Good Subarrays,Hard,,88.8%,"Array, Stack, Bit Manipulation, Monotonic Stack",all
+395,https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters,Longest Substring with At Least K Repeating Characters,Medium,,88.8%,"Hash Table, String, Divide and Conquer, Sliding Window",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,88.8%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+741,https://leetcode.com/problems/cherry-pickup,Cherry Pickup,Hard,,88.8%,"Array, Dynamic Programming, Matrix",all

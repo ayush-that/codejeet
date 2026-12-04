@@ -1,16 +1,23 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-2751,https://leetcode.com/problems/robot-collisions,Robot Collisions,Hard,,100.0%,"Array, Stack, Sorting, Simulation",6_months
+468,https://leetcode.com/problems/validate-ip-address,Validate IP Address,Medium,,100.0%,String,30_days
+468,https://leetcode.com/problems/validate-ip-address,Validate IP Address,Medium,,100.0%,String,3_months
+468,https://leetcode.com/problems/validate-ip-address,Validate IP Address,Medium,,100.0%,String,6_months
+206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,89.4%,"Linked List, Recursion",6_months
 2144,https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount,Minimum Cost of Buying Candies With Discount,Easy,,100.0%,"Array, Greedy, Sorting",more_than_6m
 242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,100.0%,"Hash Table, String, Sorting",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack",more_than_6m
-1250,https://leetcode.com/problems/check-if-it-is-a-good-array,Check If It Is a Good Array,Hard,,88.2%,"Array, Math, Number Theory",more_than_6m
-204,https://leetcode.com/problems/count-primes,Count Primes,Medium,,88.2%,"Array, Math, Enumeration, Number Theory",more_than_6m
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,88.2%,"Array, String, Trie",more_than_6m
+1250,https://leetcode.com/problems/check-if-it-is-a-good-array,Check If It Is a Good Array,Hard,,88.0%,"Array, Math, Number Theory, Bézout's Lemma, Euclidean Algorithm, Greatest Common Divisor, Extended Euclidean Algorithm",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,88.0%,"String, Stack, Bracket Sequences",more_than_6m
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,88.0%,"Array, String, Trie",more_than_6m
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,88.0%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,88.0%,"Array, Binary Search",more_than_6m
+2144,https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount,Minimum Cost of Buying Candies With Discount,Easy,,100.0%,"Array, Greedy, Sorting",all
 242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,100.0%,"Hash Table, String, Sorting",all
-2144,https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount,Minimum Cost of Buying Candies With Discount,Easy,,91.9%,"Array, Greedy, Sorting",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,91.9%,"String, Stack",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,80.4%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-1250,https://leetcode.com/problems/check-if-it-is-a-good-array,Check If It Is a Good Array,Hard,,80.4%,"Array, Math, Number Theory",all
-204,https://leetcode.com/problems/count-primes,Count Primes,Medium,,80.4%,"Array, Math, Enumeration, Number Theory",all
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,80.4%,"Array, String, Trie",all
-2751,https://leetcode.com/problems/robot-collisions,Robot Collisions,Hard,,80.4%,"Array, Stack, Sorting, Simulation",all
+468,https://leetcode.com/problems/validate-ip-address,Validate IP Address,Medium,,100.0%,String,all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,87.4%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+1250,https://leetcode.com/problems/check-if-it-is-a-good-array,Check If It Is a Good Array,Hard,,87.4%,"Array, Math, Number Theory, Bézout's Lemma, Euclidean Algorithm, Greatest Common Divisor, Extended Euclidean Algorithm",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,87.4%,"Array, String, Trie",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,87.4%,"String, Stack, Bracket Sequences",all
+2751,https://leetcode.com/problems/robot-collisions,Robot Collisions,Hard,,87.4%,"Array, Stack, Sorting, Simulation",all
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,87.4%,"Array, Binary Search",all
+206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,87.4%,"Linked List, Recursion",all
+412,https://leetcode.com/problems/fizz-buzz,Fizz Buzz,Easy,,87.4%,"Math, String, Simulation",all

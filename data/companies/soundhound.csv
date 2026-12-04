@@ -1,7 +1,3 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-1367,https://leetcode.com/problems/linked-list-in-binary-tree,Linked List in Binary Tree,Medium,,100.0%,"Linked List, Tree, Depth-First Search, Binary Tree",more_than_6m
-1752,https://leetcode.com/problems/check-if-array-is-sorted-and-rotated,Check if Array Is Sorted and Rotated,Easy,,100.0%,Array,more_than_6m
-41,https://leetcode.com/problems/first-missing-positive,First Missing Positive,Hard,,100.0%,"Array, Hash Table",more_than_6m
 1367,https://leetcode.com/problems/linked-list-in-binary-tree,Linked List in Binary Tree,Medium,,100.0%,"Linked List, Tree, Depth-First Search, Binary Tree",all
 1752,https://leetcode.com/problems/check-if-array-is-sorted-and-rotated,Check if Array Is Sorted and Rotated,Easy,,100.0%,Array,all
-41,https://leetcode.com/problems/first-missing-positive,First Missing Positive,Hard,,67.1%,"Array, Hash Table",all

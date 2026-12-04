@@ -1,8 +1,10 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-316,https://leetcode.com/problems/remove-duplicate-letters,Remove Duplicate Letters,Medium,,100.0%,"String, Stack, Greedy, Monotonic Stack",more_than_6m
-1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,88.0%,"String, Stack",more_than_6m
-1081,https://leetcode.com/problems/smallest-subsequence-of-distinct-characters,Smallest Subsequence of Distinct Characters,Medium,,88.0%,"String, Stack, Greedy, Monotonic Stack",more_than_6m
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,100.0%,"Array, Hash Table, String, Sorting",more_than_6m
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",more_than_6m
+1010,https://leetcode.com/problems/pairs-of-songs-with-total-durations-divisible-by-60,Pairs of Songs With Total Durations Divisible by 60,Medium,,100.0%,"Array, Hash Table, Counting",more_than_6m
 316,https://leetcode.com/problems/remove-duplicate-letters,Remove Duplicate Letters,Medium,,100.0%,"String, Stack, Greedy, Monotonic Stack",all
-1081,https://leetcode.com/problems/smallest-subsequence-of-distinct-characters,Smallest Subsequence of Distinct Characters,Medium,,97.8%,"String, Stack, Greedy, Monotonic Stack",all
-1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,97.8%,"String, Stack",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,61.6%,"Array, Hash Table, String, Sorting",all
+1081,https://leetcode.com/problems/smallest-subsequence-of-distinct-characters,Smallest Subsequence of Distinct Characters,Medium,,97.2%,"String, Stack, Greedy, Monotonic Stack",all
+1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,97.2%,"String, Stack",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,64.8%,"Array, Hash Table, String, Sorting",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,64.8%,"Array, Dynamic Programming",all
+1010,https://leetcode.com/problems/pairs-of-songs-with-total-durations-divisible-by-60,Pairs of Songs With Total Durations Divisible by 60,Medium,,64.8%,"Array, Hash Table, Counting",all

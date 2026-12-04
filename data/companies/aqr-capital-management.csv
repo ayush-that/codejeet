@@ -1,9 +1,7 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-309,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown,Best Time to Buy and Sell Stock with Cooldown,Medium,,100.0%,"Array, Dynamic Programming",6_months
 1696,https://leetcode.com/problems/jump-game-vi,Jump Game VI,Medium,,100.0%,"Array, Dynamic Programming, Queue, Heap (Priority Queue), Monotonic Queue",more_than_6m
-268,https://leetcode.com/problems/missing-number,Missing Number,Easy,,77.6%,"Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting",more_than_6m
-2,https://leetcode.com/problems/add-two-numbers,Add Two Numbers,Medium,,77.6%,"Linked List, Math, Recursion",more_than_6m
+2,https://leetcode.com/problems/add-two-numbers,Add Two Numbers,Medium,,100.0%,"Linked List, Math, Recursion",more_than_6m
+309,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown,Best Time to Buy and Sell Stock with Cooldown,Medium,,100.0%,"Array, Dynamic Programming",more_than_6m
 1696,https://leetcode.com/problems/jump-game-vi,Jump Game VI,Medium,,100.0%,"Array, Dynamic Programming, Queue, Heap (Priority Queue), Monotonic Queue",all
-268,https://leetcode.com/problems/missing-number,Missing Number,Easy,,61.5%,"Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting",all
-309,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown,Best Time to Buy and Sell Stock with Cooldown,Medium,,61.5%,"Array, Dynamic Programming",all
-2,https://leetcode.com/problems/add-two-numbers,Add Two Numbers,Medium,,61.5%,"Linked List, Math, Recursion",all
+309,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown,Best Time to Buy and Sell Stock with Cooldown,Medium,,65.6%,"Array, Dynamic Programming",all
+2,https://leetcode.com/problems/add-two-numbers,Add Two Numbers,Medium,,65.6%,"Linked List, Math, Recursion",all

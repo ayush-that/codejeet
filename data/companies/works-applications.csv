@@ -1,8 +1,4 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-179,https://leetcode.com/problems/largest-number,Largest Number,Medium,,100.0%,"Array, String, Greedy, Sorting",more_than_6m
-629,https://leetcode.com/problems/k-inverse-pairs-array,K Inverse Pairs Array,Hard,,100.0%,Dynamic Programming,more_than_6m
-630,https://leetcode.com/problems/course-schedule-iii,Course Schedule III,Hard,,100.0%,"Array, Greedy, Sorting, Heap (Priority Queue)",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,100.0%,"Array, Two Pointers, Sorting",more_than_6m
 15,https://leetcode.com/problems/3sum,3Sum,Medium,,100.0%,"Array, Two Pointers, Sorting",all
 630,https://leetcode.com/problems/course-schedule-iii,Course Schedule III,Hard,,100.0%,"Array, Greedy, Sorting, Heap (Priority Queue)",all
 629,https://leetcode.com/problems/k-inverse-pairs-array,K Inverse Pairs Array,Hard,,100.0%,Dynamic Programming,all

@@ -1,11 +1,14 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+,https://leetcode.com/problems/maximize-the-total-height-of-unique-towers,Maximize the Total Height of Unique Towers,Medium,,100.0%,"Array, Greedy, Sorting",3_months
+,https://leetcode.com/problems/maximize-the-total-height-of-unique-towers,Maximize the Total Height of Unique Towers,Medium,,100.0%,"Array, Greedy, Sorting",6_months
 2850,https://leetcode.com/problems/minimum-moves-to-spread-stones-over-grid,Minimum Moves to Spread Stones Over Grid,Medium,,100.0%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Matrix, Bitmask",more_than_6m
 2471,https://leetcode.com/problems/minimum-number-of-operations-to-sort-a-binary-tree-by-level,Minimum Number of Operations to Sort a Binary Tree by Level,Medium,,100.0%,"Tree, Breadth-First Search, Binary Tree",more_than_6m
-2745,https://leetcode.com/problems/construct-the-longest-new-string,Construct the Longest New String,Medium,,100.0%,"Math, Dynamic Programming, Greedy, Brainteaser",more_than_6m
 1311,https://leetcode.com/problems/get-watched-videos-by-your-friends,Get Watched Videos by Your Friends,Medium,,89.1%,"Array, Hash Table, Breadth-First Search, Graph Theory, Sorting",more_than_6m
+2745,https://leetcode.com/problems/construct-the-longest-new-string,Construct the Longest New String,Medium,,89.1%,"Math, Dynamic Programming, Greedy, Brainteaser",more_than_6m
 1324,https://leetcode.com/problems/print-words-vertically,Print Words Vertically,Medium,,89.1%,"Array, String, Simulation",more_than_6m
 2850,https://leetcode.com/problems/minimum-moves-to-spread-stones-over-grid,Minimum Moves to Spread Stones Over Grid,Medium,,100.0%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Matrix, Bitmask",all
 2471,https://leetcode.com/problems/minimum-number-of-operations-to-sort-a-binary-tree-by-level,Minimum Number of Operations to Sort a Binary Tree by Level,Medium,,100.0%,"Tree, Breadth-First Search, Binary Tree",all
-2745,https://leetcode.com/problems/construct-the-longest-new-string,Construct the Longest New String,Medium,,100.0%,"Math, Dynamic Programming, Greedy, Brainteaser",all
 1324,https://leetcode.com/problems/print-words-vertically,Print Words Vertically,Medium,,100.0%,"Array, String, Simulation",all
-1311,https://leetcode.com/problems/get-watched-videos-by-your-friends,Get Watched Videos by Your Friends,Medium,,88.9%,"Array, Hash Table, Breadth-First Search, Graph Theory, Sorting",all
+1311,https://leetcode.com/problems/get-watched-videos-by-your-friends,Get Watched Videos by Your Friends,Medium,,88.6%,"Array, Hash Table, Breadth-First Search, Graph Theory, Sorting",all
+2745,https://leetcode.com/problems/construct-the-longest-new-string,Construct the Longest New String,Medium,,88.6%,"Math, Dynamic Programming, Greedy, Brainteaser",all
+,https://leetcode.com/problems/maximize-the-total-height-of-unique-towers,Maximize the Total Height of Unique Towers,Medium,,88.6%,"Array, Greedy, Sorting",all

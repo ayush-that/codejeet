@@ -1,15 +1,12 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,100.0%,"Hash Table, String, Sliding Window",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",more_than_6m
+13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,100.0%,"Hash Table, Math, String",more_than_6m
 14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,100.0%,"Array, String, Trie",more_than_6m
-118,https://leetcode.com/problems/pascals-triangle,Pascal's Triangle,Easy,,88.1%,"Array, Dynamic Programming",more_than_6m
-3039,https://leetcode.com/problems/apply-operations-to-make-string-empty,Apply Operations to Make String Empty,Medium,,88.1%,"Array, Hash Table, Sorting, Counting",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,88.1%,"Array, Hash Table",more_than_6m
-13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,88.1%,"Hash Table, Math, String",more_than_6m
-189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,88.1%,"Array, Math, Two Pointers",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,88.0%,"Hash Table, String, Sliding Window",more_than_6m
+189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,88.0%,"Array, Math, Two Pointers",more_than_6m
 3039,https://leetcode.com/problems/apply-operations-to-make-string-empty,Apply Operations to Make String Empty,Medium,,100.0%,"Array, Hash Table, Sorting, Counting",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,73.2%,"Hash Table, String, Sliding Window",all
-13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,73.2%,"Hash Table, Math, String",all
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,73.2%,"Array, String, Trie",all
-118,https://leetcode.com/problems/pascals-triangle,Pascal's Triangle,Easy,,64.1%,"Array, Dynamic Programming",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,64.1%,"Array, Hash Table",all
-189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,64.1%,"Array, Math, Two Pointers",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,83.6%,"Array, Hash Table",all
+13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,76.8%,"Hash Table, Math, String",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,76.8%,"Array, String, Trie",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,67.3%,"Hash Table, String, Sliding Window",all
+189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,67.3%,"Array, Math, Two Pointers",all

@@ -1,10 +1,15 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+,https://leetcode.com/problems/selling-pieces-of-wood,Selling Pieces of Wood,Hard,,100.0%,"Array, Dynamic Programming, Memoization",3_months
+3067,https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network,Count Pairs of Connectable Servers in a Weighted Tree Network,Medium,,90.6%,"Array, Tree, Depth-First Search",3_months
+1626,https://leetcode.com/problems/best-team-with-no-conflicts,Best Team With No Conflicts,Medium,,90.6%,"Array, Dynamic Programming, Sorting, Longest Increasing Subsequence",3_months
+,https://leetcode.com/problems/selling-pieces-of-wood,Selling Pieces of Wood,Hard,,100.0%,"Array, Dynamic Programming, Memoization",6_months
+3067,https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network,Count Pairs of Connectable Servers in a Weighted Tree Network,Medium,,90.2%,"Array, Tree, Depth-First Search",6_months
+1626,https://leetcode.com/problems/best-team-with-no-conflicts,Best Team With No Conflicts,Medium,,90.2%,"Array, Dynamic Programming, Sorting, Longest Increasing Subsequence",6_months
 2791,https://leetcode.com/problems/count-paths-that-can-form-a-palindrome-in-a-tree,Count Paths That Can Form a Palindrome in a Tree,Hard,,100.0%,"Hash Table, Bit Manipulation, Tree, Depth-First Search",more_than_6m
-76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,87.2%,"Hash Table, String, Sliding Window",more_than_6m
-97,https://leetcode.com/problems/interleaving-string,Interleaving String,Medium,,77.0%,"String, Dynamic Programming",more_than_6m
-3067,https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network,Count Pairs of Connectable Servers in a Weighted Tree Network,Medium,,77.0%,"Array, Tree, Depth-First Search",more_than_6m
+3067,https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network,Count Pairs of Connectable Servers in a Weighted Tree Network,Medium,,77.4%,"Array, Tree, Depth-First Search",more_than_6m
+84,https://leetcode.com/problems/largest-rectangle-in-histogram,Largest Rectangle in Histogram,Hard,,77.4%,"Array, Stack, Monotonic Stack, Range Minimum/Maximum Query",more_than_6m
 2791,https://leetcode.com/problems/count-paths-that-can-form-a-palindrome-in-a-tree,Count Paths That Can Form a Palindrome in a Tree,Hard,,100.0%,"Hash Table, Bit Manipulation, Tree, Depth-First Search",all
-76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,86.9%,"Hash Table, String, Sliding Window",all
-97,https://leetcode.com/problems/interleaving-string,Interleaving String,Medium,,76.5%,"String, Dynamic Programming",all
-3067,https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network,Count Pairs of Connectable Servers in a Weighted Tree Network,Medium,,76.5%,"Array, Tree, Depth-First Search",all
-84,https://leetcode.com/problems/largest-rectangle-in-histogram,Largest Rectangle in Histogram,Hard,,76.5%,"Array, Stack, Monotonic Stack",all
+3067,https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network,Count Pairs of Connectable Servers in a Weighted Tree Network,Medium,,94.3%,"Array, Tree, Depth-First Search",all
+,https://leetcode.com/problems/selling-pieces-of-wood,Selling Pieces of Wood,Hard,,87.0%,"Array, Dynamic Programming, Memoization",all
+84,https://leetcode.com/problems/largest-rectangle-in-histogram,Largest Rectangle in Histogram,Hard,,76.6%,"Array, Stack, Monotonic Stack, Range Minimum/Maximum Query",all
+1626,https://leetcode.com/problems/best-team-with-no-conflicts,Best Team With No Conflicts,Medium,,76.6%,"Array, Dynamic Programming, Sorting, Longest Increasing Subsequence",all

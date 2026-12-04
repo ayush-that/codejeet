@@ -1,6 +1,24 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+857,https://leetcode.com/problems/minimum-cost-to-hire-k-workers,Minimum Cost to Hire K Workers,Hard,,100.0%,"Array, Greedy, Sorting, Heap (Priority Queue)",30_days
+3629,https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation,Minimum Jumps to Reach End via Prime Teleportation,Medium,,98.5%,"Array, Hash Table, Math, Breadth-First Search, Number Theory",30_days
+3082,https://leetcode.com/problems/find-the-sum-of-the-power-of-all-subsequences,Find the Sum of the Power of All Subsequences,Hard,,91.3%,"Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack",30_days
+2528,https://leetcode.com/problems/maximize-the-minimum-powered-city,Maximize the Minimum Powered City,Hard,,100.0%,"Array, Binary Search, Greedy, Queue, Sliding Window, Prefix Sum",3_months
+857,https://leetcode.com/problems/minimum-cost-to-hire-k-workers,Minimum Cost to Hire K Workers,Hard,,100.0%,"Array, Greedy, Sorting, Heap (Priority Queue)",3_months
+3629,https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation,Minimum Jumps to Reach End via Prime Teleportation,Medium,,98.4%,"Array, Hash Table, Math, Breadth-First Search, Number Theory",3_months
+3082,https://leetcode.com/problems/find-the-sum-of-the-power-of-all-subsequences,Find the Sum of the Power of All Subsequences,Hard,,90.7%,"Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack",3_months
+1402,https://leetcode.com/problems/reducing-dishes,Reducing Dishes,Hard,,73.6%,"Array, Dynamic Programming, Greedy, Sorting",3_months
+2528,https://leetcode.com/problems/maximize-the-minimum-powered-city,Maximize the Minimum Powered City,Hard,,100.0%,"Array, Binary Search, Greedy, Queue, Sliding Window, Prefix Sum",6_months
+857,https://leetcode.com/problems/minimum-cost-to-hire-k-workers,Minimum Cost to Hire K Workers,Hard,,100.0%,"Array, Greedy, Sorting, Heap (Priority Queue)",6_months
+3629,https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation,Minimum Jumps to Reach End via Prime Teleportation,Medium,,98.4%,"Array, Hash Table, Math, Breadth-First Search, Number Theory",6_months
+3082,https://leetcode.com/problems/find-the-sum-of-the-power-of-all-subsequences,Find the Sum of the Power of All Subsequences,Hard,,90.7%,"Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack",6_months
+1402,https://leetcode.com/problems/reducing-dishes,Reducing Dishes,Hard,,73.6%,"Array, Dynamic Programming, Greedy, Sorting",6_months
 546,https://leetcode.com/problems/remove-boxes,Remove Boxes,Hard,,100.0%,"Array, Dynamic Programming, Memoization",more_than_6m
-1885,https://leetcode.com/problems/count-pairs-in-two-arrays,Count Pairs in Two Arrays,Medium,,67.9%,"Array, Two Pointers, Binary Search, Sorting",more_than_6m
-546,https://leetcode.com/problems/remove-boxes,Remove Boxes,Hard,,100.0%,"Array, Dynamic Programming, Memoization",all
-3766,https://leetcode.com/problems/minimum-operations-to-make-binary-palindrome,Minimum Operations to Make Binary Palindrome,Medium,,95.3%,"Array, Two Pointers, Binary Search, Bit Manipulation",all
-1885,https://leetcode.com/problems/count-pairs-in-two-arrays,Count Pairs in Two Arrays,Medium,,66.0%,"Array, Two Pointers, Binary Search, Sorting",all
+1885,https://leetcode.com/problems/count-pairs-in-two-arrays,Count Pairs in Two Arrays,Medium,,66.6%,"Array, Two Pointers, Binary Search, Sorting",more_than_6m
+857,https://leetcode.com/problems/minimum-cost-to-hire-k-workers,Minimum Cost to Hire K Workers,Hard,,100.0%,"Array, Greedy, Sorting, Heap (Priority Queue)",all
+2528,https://leetcode.com/problems/maximize-the-minimum-powered-city,Maximize the Minimum Powered City,Hard,,98.5%,"Array, Binary Search, Greedy, Queue, Sliding Window, Prefix Sum",all
+3629,https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation,Minimum Jumps to Reach End via Prime Teleportation,Medium,,96.9%,"Array, Hash Table, Math, Breadth-First Search, Number Theory",all
+546,https://leetcode.com/problems/remove-boxes,Remove Boxes,Hard,,91.2%,"Array, Dynamic Programming, Memoization",all
+3082,https://leetcode.com/problems/find-the-sum-of-the-power-of-all-subsequences,Find the Sum of the Power of All Subsequences,Hard,,88.9%,"Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack",all
+3766,https://leetcode.com/problems/minimum-operations-to-make-binary-palindrome,Minimum Operations to Make Binary Palindrome,Medium,,86.3%,"Array, Two Pointers, Binary Search, Bit Manipulation",all
+1402,https://leetcode.com/problems/reducing-dishes,Reducing Dishes,Hard,,71.2%,"Array, Dynamic Programming, Greedy, Sorting",all
+1885,https://leetcode.com/problems/count-pairs-in-two-arrays,Count Pairs in Two Arrays,Medium,,56.2%,"Array, Two Pointers, Binary Search, Sorting",all

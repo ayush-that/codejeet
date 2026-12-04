@@ -1,7 +1,5 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 781,https://leetcode.com/problems/rabbits-in-forest,Rabbits in Forest,Medium,,100.0%,"Array, Hash Table, Math, Greedy",more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,100.0%,"Array, Sorting",more_than_6m
 198,https://leetcode.com/problems/house-robber,House Robber,Medium,,100.0%,"Array, Dynamic Programming",more_than_6m
 781,https://leetcode.com/problems/rabbits-in-forest,Rabbits in Forest,Medium,,100.0%,"Array, Hash Table, Math, Greedy",all
 198,https://leetcode.com/problems/house-robber,House Robber,Medium,,100.0%,"Array, Dynamic Programming",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,100.0%,"Array, Sorting",all

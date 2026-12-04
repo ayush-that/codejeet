@@ -1,15 +1,13 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
 55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,100.0%,"Array, Dynamic Programming, Greedy",more_than_6m
-1885,https://leetcode.com/problems/count-pairs-in-two-arrays,Count Pairs in Two Arrays,Medium,,88.3%,"Array, Two Pointers, Binary Search, Sorting",more_than_6m
-528,https://leetcode.com/problems/random-pick-with-weight,Random Pick with Weight,Medium,,88.3%,"Array, Math, Binary Search, Prefix Sum, Randomized",more_than_6m
-125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,88.3%,"Two Pointers, String",more_than_6m
-449,https://leetcode.com/problems/serialize-and-deserialize-bst,Serialize and Deserialize BST,Medium,,88.3%,"String, Tree, Depth-First Search, Breadth-First Search, Design, Binary Search Tree, Binary Tree",more_than_6m
+528,https://leetcode.com/problems/random-pick-with-weight,Random Pick with Weight,Medium,,100.0%,"Array, Math, Binary Search, Prefix Sum, Randomized",more_than_6m
+449,https://leetcode.com/problems/serialize-and-deserialize-bst,Serialize and Deserialize BST,Medium,,100.0%,"String, Tree, Depth-First Search, Breadth-First Search, Design, Binary Search Tree, Binary Tree",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,100.0%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
 1885,https://leetcode.com/problems/count-pairs-in-two-arrays,Count Pairs in Two Arrays,Medium,,100.0%,"Array, Two Pointers, Binary Search, Sorting",all
-55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,73.3%,"Array, Dynamic Programming, Greedy",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,73.3%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-528,https://leetcode.com/problems/random-pick-with-weight,Random Pick with Weight,Medium,,64.4%,"Array, Math, Binary Search, Prefix Sum, Randomized",all
-125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,64.4%,"Two Pointers, String",all
-449,https://leetcode.com/problems/serialize-and-deserialize-bst,Serialize and Deserialize BST,Medium,,64.4%,"String, Tree, Depth-First Search, Breadth-First Search, Design, Binary Search Tree, Binary Tree",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,64.4%,"Two Pointers, String, Dynamic Programming",all
-815,https://leetcode.com/problems/bus-routes,Bus Routes,Hard,,64.4%,"Array, Hash Table, Breadth-First Search",all
+528,https://leetcode.com/problems/random-pick-with-weight,Random Pick with Weight,Medium,,77.7%,"Array, Math, Binary Search, Prefix Sum, Randomized",all
+55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,68.5%,"Array, Dynamic Programming, Greedy",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,68.5%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+449,https://leetcode.com/problems/serialize-and-deserialize-bst,Serialize and Deserialize BST,Medium,,68.5%,"String, Tree, Depth-First Search, Breadth-First Search, Design, Binary Search Tree, Binary Tree",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,68.5%,"Two Pointers, String, Dynamic Programming, Manacher",all
+79,https://leetcode.com/problems/word-search,Word Search,Medium,,68.5%,"Array, String, Backtracking, Depth-First Search, Matrix",all

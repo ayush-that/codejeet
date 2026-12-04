@@ -1,60 +1,101 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,100.0%,Database,3_months
-4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,100.0%,"Array, Binary Search, Divide and Conquer",3_months
-9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,100.0%,Math,3_months
-3392,https://leetcode.com/problems/count-subarrays-of-length-three-with-a-condition,Count Subarrays of Length Three With a Condition,Easy,,100.0%,Array,6_months
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,73.7%,"Two Pointers, String, Dynamic Programming",6_months
-26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,64.9%,"Array, Two Pointers",6_months
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,64.9%,"Hash Table, String, Sliding Window",6_months
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,64.9%,"Hash Table, String, Sorting",6_months
-176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,64.9%,Database,6_months
-4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,64.9%,"Array, Binary Search, Divide and Conquer",6_months
-9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,64.9%,Math,6_months
+829,https://leetcode.com/problems/consecutive-numbers-sum,Consecutive Numbers Sum,Hard,,100.0%,"Math, Enumeration",30_days
+829,https://leetcode.com/problems/consecutive-numbers-sum,Consecutive Numbers Sum,Hard,,100.0%,"Math, Enumeration",3_months
+283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,88.6%,"Array, Two Pointers",3_months
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,100.0%,"Hash Table, String, Sliding Window",6_months
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",6_months
+283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,100.0%,"Array, Two Pointers",6_months
+28,https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string,Find the Index of the First Occurrence in a String,Easy,,100.0%,"Two Pointers, String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm, Boyer–Moore String-Search Algorithm",6_months
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,100.0%,"Two Pointers, String, Dynamic Programming, Manacher",6_months
+829,https://leetcode.com/problems/consecutive-numbers-sum,Consecutive Numbers Sum,Hard,,100.0%,"Math, Enumeration",6_months
+178,https://leetcode.com/problems/rank-scores,Rank Scores,Medium,,87.5%,Database,6_months
+584,https://leetcode.com/problems/find-customer-referee,Find Customer Referee,Easy,,87.5%,Database,6_months
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",more_than_6m
 9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,100.0%,Math,more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,83.3%,"Array, Hash Table",more_than_6m
-509,https://leetcode.com/problems/fibonacci-number,Fibonacci Number,Easy,,77.9%,"Math, Dynamic Programming, Recursion, Memoization",more_than_6m
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,71.0%,"String, Trie",more_than_6m
-570,https://leetcode.com/problems/managers-with-at-least-5-direct-reports,Managers with at Least 5 Direct Reports,Medium,,71.0%,Database,more_than_6m
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,71.0%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
-7,https://leetcode.com/problems/reverse-integer,Reverse Integer,Medium,,71.0%,Math,more_than_6m
-2165,https://leetcode.com/problems/smallest-value-of-the-rearranged-number,Smallest Value of the Rearranged Number,Medium,,61.3%,"Math, Sorting",more_than_6m
-1068,https://leetcode.com/problems/product-sales-analysis-i,Product Sales Analysis I,Easy,,61.3%,Database,more_than_6m
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,61.3%,"Array, Two Pointers, Sorting",more_than_6m
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,61.3%,"Hash Table, String, Sorting",more_than_6m
-204,https://leetcode.com/problems/count-primes,Count Primes,Medium,,61.3%,"Array, Math, Enumeration, Number Theory",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,61.3%,"Array, Two Pointers, Sorting",more_than_6m
-202,https://leetcode.com/problems/happy-number,Happy Number,Easy,,61.3%,"Hash Table, Math, Two Pointers",more_than_6m
-283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,61.3%,"Array, Two Pointers",more_than_6m
-704,https://leetcode.com/problems/binary-search,Binary Search,Easy,,61.3%,"Array, Binary Search",more_than_6m
-21,https://leetcode.com/problems/merge-two-sorted-lists,Merge Two Sorted Lists,Easy,,61.3%,"Linked List, Recursion",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,61.3%,"String, Stack",more_than_6m
-2,https://leetcode.com/problems/add-two-numbers,Add Two Numbers,Medium,,61.3%,"Linked List, Math, Recursion",more_than_6m
-9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,100.0%,Math,all
-3392,https://leetcode.com/problems/count-subarrays-of-length-three-with-a-condition,Count Subarrays of Length Three With a Condition,Easy,,95.6%,Array,all
-2165,https://leetcode.com/problems/smallest-value-of-the-rearranged-number,Smallest Value of the Rearranged Number,Medium,,95.6%,"Math, Sorting",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,83.2%,"Array, Hash Table",all
-509,https://leetcode.com/problems/fibonacci-number,Fibonacci Number,Easy,,78.8%,"Math, Dynamic Programming, Recursion, Memoization",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,73.4%,"Two Pointers, String, Dynamic Programming",all
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,73.4%,"Hash Table, String, Sorting",all
-26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,66.5%,"Array, Two Pointers",all
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,66.5%,"Array, Divide and Conquer, Dynamic Programming",all
-1068,https://leetcode.com/problems/product-sales-analysis-i,Product Sales Analysis I,Easy,,66.5%,Database,all
-7,https://leetcode.com/problems/reverse-integer,Reverse Integer,Medium,,66.5%,Math,all
-176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,66.5%,Database,all
-570,https://leetcode.com/problems/managers-with-at-least-5-direct-reports,Managers with at Least 5 Direct Reports,Medium,,66.5%,Database,all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,66.5%,"String, Stack",all
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,66.5%,"String, Trie",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,56.7%,"Hash Table, String, Sliding Window",all
-412,https://leetcode.com/problems/fizz-buzz,Fizz Buzz,Easy,,56.7%,"Math, String, Simulation",all
-197,https://leetcode.com/problems/rising-temperature,Rising Temperature,Easy,,56.7%,Database,all
-4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,56.7%,"Array, Binary Search, Divide and Conquer",all
-2,https://leetcode.com/problems/add-two-numbers,Add Two Numbers,Medium,,56.7%,"Linked List, Math, Recursion",all
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,56.7%,"Array, Two Pointers, Sorting",all
-204,https://leetcode.com/problems/count-primes,Count Primes,Medium,,56.7%,"Array, Math, Enumeration, Number Theory",all
-1280,https://leetcode.com/problems/students-and-examinations,Students and Examinations,Easy,,56.7%,Database,all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,56.7%,"Array, Two Pointers, Sorting",all
-283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,56.7%,"Array, Two Pointers",all
-704,https://leetcode.com/problems/binary-search,Binary Search,Easy,,56.7%,"Array, Binary Search",all
-202,https://leetcode.com/problems/happy-number,Happy Number,Easy,,56.7%,"Hash Table, Math, Two Pointers",all
-21,https://leetcode.com/problems/merge-two-sorted-lists,Merge Two Sorted Lists,Easy,,56.7%,"Linked List, Recursion",all
-35,https://leetcode.com/problems/search-insert-position,Search Insert Position,Easy,,56.7%,"Array, Binary Search",all
+3392,https://leetcode.com/problems/count-subarrays-of-length-three-with-a-condition,Count Subarrays of Length Three With a Condition,Easy,,97.8%,Array,more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,89.8%,"Hash Table, String, Sliding Window",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,86.5%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
+176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,82.6%,Database,more_than_6m
+509,https://leetcode.com/problems/fibonacci-number,Fibonacci Number,Easy,,78.0%,"Math, Dynamic Programming, Recursion, Memoization",more_than_6m
+4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,78.0%,"Array, Binary Search, Divide and Conquer",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,78.0%,"String, Stack, Bracket Sequences",more_than_6m
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,78.0%,"Array, Dynamic Programming",more_than_6m
+242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,72.4%,"Hash Table, String, Sorting",more_than_6m
+560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,72.4%,"Array, Hash Table, Prefix Sum",more_than_6m
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,65.2%,"Array, Two Pointers, Sorting",more_than_6m
+26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,65.2%,"Array, Two Pointers",more_than_6m
+1148,https://leetcode.com/problems/article-views-i,Article Views I,Easy,,65.2%,Database,more_than_6m
+125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,65.2%,"Two Pointers, String",more_than_6m
+41,https://leetcode.com/problems/first-missing-positive,First Missing Positive,Hard,,65.2%,"Array, Hash Table",more_than_6m
+70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,65.2%,"Math, Dynamic Programming, Memoization",more_than_6m
+485,https://leetcode.com/problems/max-consecutive-ones,Max Consecutive Ones,Easy,,65.2%,Array,more_than_6m
+283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,65.2%,"Array, Two Pointers",more_than_6m
+175,https://leetcode.com/problems/combine-two-tables,Combine Two Tables,Easy,,65.2%,Database,more_than_6m
+169,https://leetcode.com/problems/majority-element,Majority Element,Easy,,65.2%,"Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm",more_than_6m
+7,https://leetcode.com/problems/reverse-integer,Reverse Integer,Medium,,55.1%,Math,more_than_6m
+197,https://leetcode.com/problems/rising-temperature,Rising Temperature,Easy,,55.1%,Database,more_than_6m
+181,https://leetcode.com/problems/employees-earning-more-than-their-managers,Employees Earning More Than Their Managers,Easy,,55.1%,Database,more_than_6m
+1732,https://leetcode.com/problems/find-the-highest-altitude,Find the Highest Altitude,Easy,,55.1%,"Array, Prefix Sum",more_than_6m
+1378,https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier,Replace Employee ID With The Unique Identifier,Easy,,55.1%,Database,more_than_6m
+55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,55.1%,"Array, Dynamic Programming, Greedy",more_than_6m
+1200,https://leetcode.com/problems/minimum-absolute-difference,Minimum Absolute Difference,Easy,,55.1%,"Array, Sorting",more_than_6m
+136,https://leetcode.com/problems/single-number,Single Number,Easy,,55.1%,"Array, Bit Manipulation",more_than_6m
+443,https://leetcode.com/problems/string-compression,String Compression,Medium,,55.1%,"Two Pointers, String",more_than_6m
+31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,55.1%,"Array, Two Pointers",more_than_6m
+1164,https://leetcode.com/problems/product-price-at-a-given-date,Product Price at a Given Date,Medium,,55.1%,Database,more_than_6m
+177,https://leetcode.com/problems/nth-highest-salary,Nth Highest Salary,Medium,,55.1%,Database,more_than_6m
+128,https://leetcode.com/problems/longest-consecutive-sequence,Longest Consecutive Sequence,Medium,,55.1%,"Array, Hash Table, Union-Find",more_than_6m
+1741,https://leetcode.com/problems/find-total-time-spent-by-each-employee,Find Total Time Spent by Each Employee,Easy,,55.1%,Database,more_than_6m
+2785,https://leetcode.com/problems/sort-vowels-in-a-string,Sort Vowels in a String,Medium,,55.1%,"String, Sorting",more_than_6m
+141,https://leetcode.com/problems/linked-list-cycle,Linked List Cycle,Easy,,55.1%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",more_than_6m
+3392,https://leetcode.com/problems/count-subarrays-of-length-three-with-a-condition,Count Subarrays of Length Three With a Condition,Easy,,100.0%,Array,all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,94.5%,"Array, Hash Table",all
+9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,89.3%,Math,all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,87.2%,"Hash Table, String, Sliding Window",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,85.0%,"Two Pointers, String, Dynamic Programming, Manacher",all
+2165,https://leetcode.com/problems/smallest-value-of-the-rearranged-number,Smallest Value of the Rearranged Number,Medium,,79.8%,"Math, Sorting",all
+,https://leetcode.com/problems/sort-array-by-absolute-value,Sort Array By Absolute Value,Easy,,79.8%,"Array, Math, Two Pointers, Sorting",all
+176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,76.7%,Database,all
+283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,73.1%,"Array, Two Pointers",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,73.1%,"String, Stack, Bracket Sequences",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,73.1%,"Array, Dynamic Programming",all
+509,https://leetcode.com/problems/fibonacci-number,Fibonacci Number,Easy,,68.8%,"Math, Dynamic Programming, Recursion, Memoization",all
+242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,68.8%,"Hash Table, String, Sorting",all
+4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,68.8%,"Array, Binary Search, Divide and Conquer",all
+125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,63.7%,"Two Pointers, String",all
+560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,63.7%,"Array, Hash Table, Prefix Sum",all
+7,https://leetcode.com/problems/reverse-integer,Reverse Integer,Medium,,57.0%,Math,all
+26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,57.0%,"Array, Two Pointers",all
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,57.0%,"Array, Two Pointers, Sorting",all
+41,https://leetcode.com/problems/first-missing-positive,First Missing Positive,Hard,,57.0%,"Array, Hash Table",all
+1378,https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier,Replace Employee ID With The Unique Identifier,Easy,,57.0%,Database,all
+1148,https://leetcode.com/problems/article-views-i,Article Views I,Easy,,57.0%,Database,all
+136,https://leetcode.com/problems/single-number,Single Number,Easy,,57.0%,"Array, Bit Manipulation",all
+175,https://leetcode.com/problems/combine-two-tables,Combine Two Tables,Easy,,57.0%,Database,all
+70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,57.0%,"Math, Dynamic Programming, Memoization",all
+485,https://leetcode.com/problems/max-consecutive-ones,Max Consecutive Ones,Easy,,57.0%,Array,all
+169,https://leetcode.com/problems/majority-element,Majority Element,Easy,,57.0%,"Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm",all
+28,https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string,Find the Index of the First Occurrence in a String,Easy,,57.0%,"Two Pointers, String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm, Boyer–Moore String-Search Algorithm",all
+829,https://leetcode.com/problems/consecutive-numbers-sum,Consecutive Numbers Sum,Hard,,57.0%,"Math, Enumeration",all
+197,https://leetcode.com/problems/rising-temperature,Rising Temperature,Easy,,47.6%,Database,all
+55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,47.6%,"Array, Dynamic Programming, Greedy",all
+181,https://leetcode.com/problems/employees-earning-more-than-their-managers,Employees Earning More Than Their Managers,Easy,,47.6%,Database,all
+1732,https://leetcode.com/problems/find-the-highest-altitude,Find the Highest Altitude,Easy,,47.6%,"Array, Prefix Sum",all
+443,https://leetcode.com/problems/string-compression,String Compression,Medium,,47.6%,"Two Pointers, String",all
+1200,https://leetcode.com/problems/minimum-absolute-difference,Minimum Absolute Difference,Easy,,47.6%,"Array, Sorting",all
+141,https://leetcode.com/problems/linked-list-cycle,Linked List Cycle,Easy,,47.6%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",all
+31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,47.6%,"Array, Two Pointers",all
+1741,https://leetcode.com/problems/find-total-time-spent-by-each-employee,Find Total Time Spent by Each Employee,Easy,,47.6%,Database,all
+177,https://leetcode.com/problems/nth-highest-salary,Nth Highest Salary,Medium,,47.6%,Database,all
+414,https://leetcode.com/problems/third-maximum-number,Third Maximum Number,Easy,,47.6%,"Array, Sorting",all
+2785,https://leetcode.com/problems/sort-vowels-in-a-string,Sort Vowels in a String,Medium,,47.6%,"String, Sorting",all
+178,https://leetcode.com/problems/rank-scores,Rank Scores,Medium,,47.6%,Database,all
+994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,47.6%,"Array, Breadth-First Search, Matrix",all
+584,https://leetcode.com/problems/find-customer-referee,Find Customer Referee,Easy,,47.6%,Database,all
+647,https://leetcode.com/problems/palindromic-substrings,Palindromic Substrings,Medium,,47.6%,"Two Pointers, String, Dynamic Programming",all
+1164,https://leetcode.com/problems/product-price-at-a-given-date,Product Price at a Given Date,Medium,,47.6%,Database,all
+185,https://leetcode.com/problems/department-top-three-salaries,Department Top Three Salaries,Hard,,47.6%,Database,all
+183,https://leetcode.com/problems/customers-who-never-order,Customers Who Never Order,Easy,,47.6%,Database,all
+15,https://leetcode.com/problems/3sum,3Sum,Medium,,47.6%,"Array, Two Pointers, Sorting",all
+128,https://leetcode.com/problems/longest-consecutive-sequence,Longest Consecutive Sequence,Medium,,47.6%,"Array, Hash Table, Union-Find",all
+881,https://leetcode.com/problems/boats-to-save-people,Boats to Save People,Medium,,47.6%,"Array, Two Pointers, Greedy, Sorting, Timsort",all

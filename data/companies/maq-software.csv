@@ -1,11 +1,10 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,100.0%,"Hash Table, String, Sliding Window",more_than_6m
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,88.7%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
-467,https://leetcode.com/problems/unique-substrings-in-wraparound-string,Unique Substrings in Wraparound String,Medium,,88.7%,"String, Dynamic Programming",more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,88.7%,"Two Pointers, String, Dynamic Programming",more_than_6m
-84,https://leetcode.com/problems/largest-rectangle-in-histogram,Largest Rectangle in Histogram,Hard,,88.7%,"Array, Stack, Monotonic Stack",more_than_6m
+516,https://leetcode.com/problems/longest-palindromic-subsequence,Longest Palindromic Subsequence,Medium,,88.6%,"String, Dynamic Programming",more_than_6m
+32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,88.6%,"String, Dynamic Programming, Stack, Bracket Sequences",more_than_6m
+196,https://leetcode.com/problems/delete-duplicate-emails,Delete Duplicate Emails,Easy,,88.6%,Database,more_than_6m
 467,https://leetcode.com/problems/unique-substrings-in-wraparound-string,Unique Substrings in Wraparound String,Medium,,100.0%,"String, Dynamic Programming",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,74.0%,"Hash Table, String, Sliding Window",all
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,65.3%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
-84,https://leetcode.com/problems/largest-rectangle-in-histogram,Largest Rectangle in Histogram,Hard,,65.3%,"Array, Stack, Monotonic Stack",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,65.3%,"Two Pointers, String, Dynamic Programming",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,77.8%,"Hash Table, String, Sliding Window",all
+516,https://leetcode.com/problems/longest-palindromic-subsequence,Longest Palindromic Subsequence,Medium,,68.6%,"String, Dynamic Programming",all
+196,https://leetcode.com/problems/delete-duplicate-emails,Delete Duplicate Emails,Easy,,68.6%,Database,all
+32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,68.6%,"String, Dynamic Programming, Stack, Bracket Sequences",all

@@ -1,5 +1,2 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-1027,https://leetcode.com/problems/longest-arithmetic-subsequence,Longest Arithmetic Subsequence,Medium,,100.0%,"Array, Hash Table, Binary Search, Dynamic Programming",more_than_6m
-543,https://leetcode.com/problems/diameter-of-binary-tree,Diameter of Binary Tree,Easy,,100.0%,"Tree, Depth-First Search, Binary Tree",more_than_6m
 1027,https://leetcode.com/problems/longest-arithmetic-subsequence,Longest Arithmetic Subsequence,Medium,,100.0%,"Array, Hash Table, Binary Search, Dynamic Programming",all
-543,https://leetcode.com/problems/diameter-of-binary-tree,Diameter of Binary Tree,Easy,,67.8%,"Tree, Depth-First Search, Binary Tree",all

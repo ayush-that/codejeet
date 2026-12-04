@@ -1,1 +1,7 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,100.0%,"Array, String, Trie",more_than_6m
+524,https://leetcode.com/problems/longest-word-in-dictionary-through-deleting,Longest Word in Dictionary through Deleting,Medium,,88.9%,"Array, Two Pointers, String, Sorting",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,80.0%,"String, Stack, Bracket Sequences",more_than_6m
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,100.0%,"Array, String, Trie",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,88.8%,"String, Stack, Bracket Sequences",all
+524,https://leetcode.com/problems/longest-word-in-dictionary-through-deleting,Longest Word in Dictionary through Deleting,Medium,,88.8%,"Array, Two Pointers, String, Sorting",all

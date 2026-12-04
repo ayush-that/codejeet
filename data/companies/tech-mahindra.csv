@@ -1,7 +1,4 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-7,https://leetcode.com/problems/reverse-integer,Reverse Integer,Medium,,100.0%,Math,more_than_6m
 121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",more_than_6m
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,100.0%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
-7,https://leetcode.com/problems/reverse-integer,Reverse Integer,Medium,,100.0%,Math,all
 121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",all
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,100.0%,"Array, Divide and Conquer, Dynamic Programming",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",all

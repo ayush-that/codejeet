@@ -1,9 +1,5 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 407,https://leetcode.com/problems/trapping-rain-water-ii,Trapping Rain Water II,Hard,,100.0%,"Array, Breadth-First Search, Heap (Priority Queue), Matrix",more_than_6m
-139,https://leetcode.com/problems/word-break,Word Break,Medium,,87.8%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization",more_than_6m
-2625,https://leetcode.com/problems/flatten-deeply-nested-array,Flatten Deeply Nested Array,Medium,,78.2%,,more_than_6m
-403,https://leetcode.com/problems/frog-jump,Frog Jump,Hard,,78.2%,"Array, Dynamic Programming",more_than_6m
+2625,https://leetcode.com/problems/flatten-deeply-nested-array,Flatten Deeply Nested Array,Medium,,100.0%,,more_than_6m
 407,https://leetcode.com/problems/trapping-rain-water-ii,Trapping Rain Water II,Hard,,100.0%,"Array, Breadth-First Search, Heap (Priority Queue), Matrix",all
-139,https://leetcode.com/problems/word-break,Word Break,Medium,,87.8%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization",all
-403,https://leetcode.com/problems/frog-jump,Frog Jump,Hard,,78.1%,"Array, Dynamic Programming",all
-2625,https://leetcode.com/problems/flatten-deeply-nested-array,Flatten Deeply Nested Array,Medium,,78.1%,,all
+2625,https://leetcode.com/problems/flatten-deeply-nested-array,Flatten Deeply Nested Array,Medium,,100.0%,,all

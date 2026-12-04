@@ -1,11 +1,16 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,100.0%,"Hash Table, String, Sliding Window",6_months
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,100.0%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,88.7%,"Array, Hash Table, String, Sorting",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,88.7%,"Array, Hash Table",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,88.7%,"String, Stack",more_than_6m
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,100.0%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,88.4%,"Array, Hash Table",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,88.4%,"Array, Hash Table, String, Sorting",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,88.4%,"String, Stack",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,88.4%,"Hash Table, String, Sliding Window",all
+2384,https://leetcode.com/problems/largest-palindromic-number,Largest Palindromic Number,Medium,,100.0%,"Hash Table, String, Greedy, Counting",6_months
+1824,https://leetcode.com/problems/minimum-sideway-jumps,Minimum Sideway Jumps,Medium,,100.0%,"Array, Dynamic Programming, Greedy",more_than_6m
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,88.4%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,88.4%,"Hash Table, String, Sliding Window",more_than_6m
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,88.4%,"Array, String, Trie",more_than_6m
+424,https://leetcode.com/problems/longest-repeating-character-replacement,Longest Repeating Character Replacement,Medium,,88.4%,"Hash Table, String, Sliding Window",more_than_6m
+,https://leetcode.com/problems/sum-of-subsequence-widths,Sum of Subsequence Widths,Hard,,100.0%,"Array, Math, Sorting",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,77.1%,"Array, String, Trie",all
+1824,https://leetcode.com/problems/minimum-sideway-jumps,Minimum Sideway Jumps,Medium,,77.1%,"Array, Dynamic Programming, Greedy",all
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,67.6%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,67.6%,"Hash Table, String, Sliding Window",all
+424,https://leetcode.com/problems/longest-repeating-character-replacement,Longest Repeating Character Replacement,Medium,,67.6%,"Hash Table, String, Sliding Window",all
+11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,67.6%,"Array, Two Pointers, Greedy",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,67.6%,"String, Stack, Bracket Sequences",all
+2384,https://leetcode.com/problems/largest-palindromic-number,Largest Palindromic Number,Medium,,67.6%,"Hash Table, String, Greedy, Counting",all

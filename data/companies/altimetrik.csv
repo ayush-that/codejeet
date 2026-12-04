@@ -1,7 +1,11 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack",6_months
-2341,https://leetcode.com/problems/maximum-number-of-pairs-in-array,Maximum Number of Pairs in Array,Easy,,100.0%,"Array, Hash Table, Counting",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",6_months
+125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,100.0%,"Two Pointers, String",6_months
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",more_than_6m
+24,https://leetcode.com/problems/swap-nodes-in-pairs,Swap Nodes in Pairs,Medium,,89.1%,"Linked List, Recursion",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,89.1%,"String, Stack, Bracket Sequences",more_than_6m
 2341,https://leetcode.com/problems/maximum-number-of-pairs-in-array,Maximum Number of Pairs in Array,Easy,,100.0%,"Array, Hash Table, Counting",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,65.1%,"Array, Hash Table",all
-24,https://leetcode.com/problems/swap-nodes-in-pairs,Swap Nodes in Pairs,Medium,,65.1%,"Linked List, Recursion",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,65.1%,"String, Stack",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,89.4%,"Array, Hash Table",all
+24,https://leetcode.com/problems/swap-nodes-in-pairs,Swap Nodes in Pairs,Medium,,68.6%,"Linked List, Recursion",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,68.6%,"String, Stack, Bracket Sequences",all
+125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,68.6%,"Two Pointers, String",all

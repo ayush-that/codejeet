@@ -1,17 +1,19 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+1206,https://leetcode.com/problems/design-skiplist,Design Skiplist,Hard,,100.0%,"Linked List, Design",30_days
 1206,https://leetcode.com/problems/design-skiplist,Design Skiplist,Hard,,100.0%,"Linked List, Design",3_months
-1360,https://leetcode.com/problems/number-of-days-between-two-dates,Number of Days Between Two Dates,Easy,,90.5%,"Math, String",3_months
 1206,https://leetcode.com/problems/design-skiplist,Design Skiplist,Hard,,100.0%,"Linked List, Design",6_months
-622,https://leetcode.com/problems/design-circular-queue,Design Circular Queue,Medium,,88.0%,"Array, Linked List, Design, Queue",6_months
-1360,https://leetcode.com/problems/number-of-days-between-two-dates,Number of Days Between Two Dates,Easy,,77.6%,"Math, String",6_months
+622,https://leetcode.com/problems/design-circular-queue,Design Circular Queue,Medium,,71.7%,"Array, Linked List, Design, Queue",6_months
+1360,https://leetcode.com/problems/number-of-days-between-two-dates,Number of Days Between Two Dates,Easy,,71.7%,"Math, String",6_months
 622,https://leetcode.com/problems/design-circular-queue,Design Circular Queue,Medium,,100.0%,"Array, Linked List, Design, Queue",more_than_6m
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,84.0%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
-1360,https://leetcode.com/problems/number-of-days-between-two-dates,Number of Days Between Two Dates,Easy,,77.4%,"Math, String",more_than_6m
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,77.4%,"Array, Dynamic Programming",more_than_6m
-622,https://leetcode.com/problems/design-circular-queue,Design Circular Queue,Medium,,100.0%,"Array, Linked List, Design, Queue",all
-1206,https://leetcode.com/problems/design-skiplist,Design Skiplist,Hard,,92.0%,"Linked List, Design",all
-3822,https://leetcode.com/problems/design-order-management-system,Design Order Management System,Medium,,89.5%,"Hash Table, Design",all
-1360,https://leetcode.com/problems/number-of-days-between-two-dates,Number of Days Between Two Dates,Easy,,83.2%,"Math, String",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,74.4%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,68.2%,"Array, Dynamic Programming",all
-122,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,Best Time to Buy and Sell Stock II,Medium,,59.4%,"Array, Dynamic Programming, Greedy",all
+1206,https://leetcode.com/problems/design-skiplist,Design Skiplist,Hard,,91.3%,"Linked List, Design",more_than_6m
+1360,https://leetcode.com/problems/number-of-days-between-two-dates,Number of Days Between Two Dates,Easy,,76.5%,"Math, String",more_than_6m
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,70.3%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,70.3%,"Array, Dynamic Programming",more_than_6m
+122,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,Best Time to Buy and Sell Stock II,Medium,,61.7%,"Array, Dynamic Programming, Greedy",more_than_6m
+1206,https://leetcode.com/problems/design-skiplist,Design Skiplist,Hard,,100.0%,"Linked List, Design",all
+622,https://leetcode.com/problems/design-circular-queue,Design Circular Queue,Medium,,97.2%,"Array, Linked List, Design, Queue",all
+3822,https://leetcode.com/problems/design-order-management-system,Design Order Management System,Medium,,88.0%,"Hash Table, Design",all
+1360,https://leetcode.com/problems/number-of-days-between-two-dates,Number of Days Between Two Dates,Easy,,79.5%,"Math, String",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,71.1%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,71.1%,"Array, Dynamic Programming",all
+122,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,Best Time to Buy and Sell Stock II,Medium,,56.6%,"Array, Dynamic Programming, Greedy",all

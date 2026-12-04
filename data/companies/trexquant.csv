@@ -1,9 +1,7 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,100.0%,"Array, Binary Search",more_than_6m
 1432,https://leetcode.com/problems/max-difference-you-can-get-from-changing-an-integer,Max Difference You Can Get From Changing an Integer,Medium,,100.0%,"Math, Greedy",more_than_6m
-17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,89.3%,"Hash Table, String, Backtracking",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,89.3%,"Array, Two Pointers, Sorting",more_than_6m
-875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,89.3%,"Array, Binary Search",more_than_6m
 1432,https://leetcode.com/problems/max-difference-you-can-get-from-changing-an-integer,Max Difference You Can Get From Changing an Integer,Medium,,100.0%,"Math, Greedy",all
-17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,89.0%,"Hash Table, String, Backtracking",all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,89.0%,"Array, Two Pointers, Sorting",all
-875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,89.0%,"Array, Binary Search",all
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,100.0%,"Array, Binary Search",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",all
+554,https://leetcode.com/problems/brick-wall,Brick Wall,Medium,,100.0%,"Array, Hash Table",all

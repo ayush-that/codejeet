@@ -1,13 +1,18 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,100.0%,"Hash Table, String, Binary Search, Design",3_months
 394,https://leetcode.com/problems/decode-string,Decode String,Medium,,100.0%,"String, Stack, Recursion",3_months
-394,https://leetcode.com/problems/decode-string,Decode String,Medium,,100.0%,"String, Stack, Recursion",6_months
+981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,100.0%,"Hash Table, String, Binary Search, Design",6_months
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,90.8%,"String, Stack, Recursion",6_months
 2739,https://leetcode.com/problems/total-distance-traveled,Total Distance Traveled,Easy,,100.0%,"Math, Simulation",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,89.8%,"Array, Hash Table, String, Sorting",more_than_6m
-1023,https://leetcode.com/problems/camelcase-matching,Camelcase Matching,Medium,,89.8%,"Array, Two Pointers, String, Trie, String Matching",more_than_6m
-572,https://leetcode.com/problems/subtree-of-another-tree,Subtree of Another Tree,Easy,,89.8%,"Tree, Depth-First Search, String Matching, Binary Tree, Hash Function",more_than_6m
-2739,https://leetcode.com/problems/total-distance-traveled,Total Distance Traveled,Easy,,100.0%,"Math, Simulation",all
-1023,https://leetcode.com/problems/camelcase-matching,Camelcase Matching,Medium,,89.4%,"Array, Two Pointers, String, Trie, String Matching",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,89.4%,"Array, Hash Table, String, Sorting",all
-572,https://leetcode.com/problems/subtree-of-another-tree,Subtree of Another Tree,Easy,,89.4%,"Tree, Depth-First Search, String Matching, Binary Tree, Hash Function",all
-981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,89.4%,"Hash Table, String, Binary Search, Design",all
-394,https://leetcode.com/problems/decode-string,Decode String,Medium,,89.4%,"String, Stack, Recursion",all
+981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,100.0%,"Hash Table, String, Binary Search, Design",more_than_6m
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,100.0%,"String, Stack, Recursion",more_than_6m
+1023,https://leetcode.com/problems/camelcase-matching,Camelcase Matching,Medium,,89.1%,"Array, Two Pointers, String, Trie, String Matching",more_than_6m
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,89.1%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",more_than_6m
+332,https://leetcode.com/problems/reconstruct-itinerary,Reconstruct Itinerary,Hard,,89.1%,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph",more_than_6m
+981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,100.0%,"Hash Table, String, Binary Search, Design",all
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,95.7%,"String, Stack, Recursion",all
+2739,https://leetcode.com/problems/total-distance-traveled,Total Distance Traveled,Easy,,83.8%,"Math, Simulation",all
+1023,https://leetcode.com/problems/camelcase-matching,Camelcase Matching,Medium,,74.4%,"Array, Two Pointers, String, Trie, String Matching",all
+332,https://leetcode.com/problems/reconstruct-itinerary,Reconstruct Itinerary,Hard,,74.4%,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph",all
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,74.4%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
+139,https://leetcode.com/problems/word-break,Word Break,Medium,,74.4%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",all

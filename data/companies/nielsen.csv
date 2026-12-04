@@ -1,12 +1,11 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,100.0%,"Two Pointers, String, Dynamic Programming",more_than_6m
-43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,92.5%,"Math, String, Simulation",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,81.9%,"Array, Hash Table, String, Sorting",more_than_6m
-188,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv,Best Time to Buy and Sell Stock IV,Hard,,81.9%,"Array, Dynamic Programming",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,81.9%,"Array, Hash Table",more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,100.0%,"Two Pointers, String, Dynamic Programming",all
-43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,92.3%,"Math, String, Simulation",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,81.6%,"Array, Hash Table, String, Sorting",all
-188,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv,Best Time to Buy and Sell Stock IV,Hard,,81.6%,"Array, Dynamic Programming",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,81.6%,"Array, Hash Table",all
-55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,81.6%,"Array, Dynamic Programming, Greedy",all
+670,https://leetcode.com/problems/maximum-swap,Maximum Swap,Medium,,100.0%,"Math, Greedy",30_days
+670,https://leetcode.com/problems/maximum-swap,Maximum Swap,Medium,,100.0%,"Math, Greedy",3_months
+670,https://leetcode.com/problems/maximum-swap,Maximum Swap,Medium,,100.0%,"Math, Greedy",6_months
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,100.0%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
+43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,100.0%,"Math, String, Simulation",more_than_6m
+55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,88.6%,"Array, Dynamic Programming, Greedy",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,100.0%,"Two Pointers, String, Dynamic Programming, Manacher",all
+43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,100.0%,"Math, String, Simulation",all
+670,https://leetcode.com/problems/maximum-swap,Maximum Swap,Medium,,100.0%,"Math, Greedy",all
+55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,88.4%,"Array, Dynamic Programming, Greedy",all

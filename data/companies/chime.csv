@@ -1,5 +1,9 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-2101,https://leetcode.com/problems/detonate-the-maximum-bombs,Detonate the Maximum Bombs,Medium,,100.0%,"Array, Math, Depth-First Search, Breadth-First Search, Graph, Geometry",more_than_6m
-17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,68.4%,"Hash Table, String, Backtracking",more_than_6m
-2101,https://leetcode.com/problems/detonate-the-maximum-bombs,Detonate the Maximum Bombs,Medium,,100.0%,"Array, Math, Depth-First Search, Breadth-First Search, Graph, Geometry",all
-17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,66.5%,"Hash Table, String, Backtracking",all
+1472,https://leetcode.com/problems/design-browser-history,Design Browser History,Medium,,100.0%,"Array, Linked List, Stack, Design, Doubly-Linked List, Data Stream",3_months
+1472,https://leetcode.com/problems/design-browser-history,Design Browser History,Medium,,100.0%,"Array, Linked List, Stack, Design, Doubly-Linked List, Data Stream",6_months
+739,https://leetcode.com/problems/daily-temperatures,Daily Temperatures,Medium,,82.7%,"Array, Stack, Monotonic Stack",6_months
+1472,https://leetcode.com/problems/design-browser-history,Design Browser History,Medium,,100.0%,"Array, Linked List, Stack, Design, Doubly-Linked List, Data Stream",more_than_6m
+2101,https://leetcode.com/problems/detonate-the-maximum-bombs,Detonate the Maximum Bombs,Medium,,67.5%,"Array, Math, Depth-First Search, Breadth-First Search, Graph Theory, Geometry",more_than_6m
+1472,https://leetcode.com/problems/design-browser-history,Design Browser History,Medium,,100.0%,"Array, Linked List, Stack, Design, Doubly-Linked List, Data Stream",all
+739,https://leetcode.com/problems/daily-temperatures,Daily Temperatures,Medium,,72.5%,"Array, Stack, Monotonic Stack",all
+2101,https://leetcode.com/problems/detonate-the-maximum-bombs,Detonate the Maximum Bombs,Medium,,59.3%,"Array, Math, Depth-First Search, Breadth-First Search, Graph Theory, Geometry",all
