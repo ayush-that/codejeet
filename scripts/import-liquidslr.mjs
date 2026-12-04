@@ -51,6 +51,16 @@ const TIMEFRAME_MAP = {
   "5. All": "all",
 };
 
+const TIMEFRAMES = new Set(Object.values(TIMEFRAME_MAP));
+
+// A row we keep keeps the recency bucket it was already published under, so an
+// empty snapshot cannot drop questions out of the recent-period filters. Anything
+// missing or unrecognised falls back to "all", which is what the loader does too.
+function existingTimeframe(row) {
+  const value = (row.Timeframe ?? row.timeframe ?? "").toString().trim();
+  return TIMEFRAMES.has(value) ? value : "all";
+}
+
 // --- clone / pull liquidslr ------------------------------------------------
 
 function syncLiquidslr() {
@@ -187,7 +197,7 @@ export function importCompanies({ companiesDir, liquidDir }) {
       "", // Acceptance %: sourced from scraped problem JSON at build time
       (r["Frequency %"] ?? "").toString(),
       (r.Topics ?? r.topics ?? "").toString(),
-      "all",
+      existingTimeframe(r),
     ]);
   }
 

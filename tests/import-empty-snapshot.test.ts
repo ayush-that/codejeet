@@ -50,6 +50,91 @@ describe("importCompanies with an empty snapshot company", () => {
     }
   });
 
+  it("keeps the recency bucket of the rows it keeps", async () => {
+    const companiesDir = await mkdtemp(path.join(tmpdir(), "codejeet-companies-"));
+    const liquidDir = await mkdtemp(path.join(tmpdir(), "codejeet-liquid-"));
+    try {
+      const recent =
+        '1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,12.0%,"Math, String",30_days';
+      const older =
+        "2,https://leetcode.com/problems/add-two-numbers,Add Two Numbers,Medium,,8.0%,Linked List,3_months";
+      const bucketless =
+        "3,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,5.0%,Stack,";
+      await writeFile(
+        path.join(companiesDir, "acme.csv"),
+        `${HEADER}\n${recent}\n${older}\n${bucketless}\n`,
+        "utf8"
+      );
+
+      const folder = path.join(liquidDir, "Acme");
+      await mkdir(folder);
+      await writeFile(
+        path.join(folder, "5. All.csv"),
+        "Difficulty,Title,Frequency,Acceptance Rate,Link\n",
+        "utf8"
+      );
+
+      importCompanies({ companiesDir, liquidDir });
+
+      const rows = readRows(await readFile(path.join(companiesDir, "acme.csv"), "utf8"));
+      assert.deepEqual(
+        rows.map((row) => row.Timeframe),
+        ["30_days", "3_months", "all"]
+      );
+    } finally {
+      await rm(companiesDir, { recursive: true, force: true });
+      await rm(liquidDir, { recursive: true, force: true });
+    }
+  });
+
+  it("counts every company and row in the import report", async () => {
+    const companiesDir = await mkdtemp(path.join(tmpdir(), "codejeet-companies-"));
+    const liquidDir = await mkdtemp(path.join(tmpdir(), "codejeet-liquid-"));
+    const logs: string[] = [];
+    const originalLog = console.log;
+    console.log = (...args: unknown[]) => {
+      logs.push(args.map(String).join(" "));
+    };
+    try {
+      // Kept: we have it, the snapshot does not.
+      await writeFile(path.join(companiesDir, "kept.csv"), `${HEADER}\n${ROW}\n`, "utf8");
+      // Kept from an empty snapshot: both sides have it, the snapshot has no rows.
+      await writeFile(path.join(companiesDir, "blank-snapshot.csv"), `${HEADER}\n${ROW}\n`, "utf8");
+      // Empty on both sides.
+      await writeFile(path.join(companiesDir, "blank-both.csv"), `${HEADER}\n`, "utf8");
+      // Refreshed: the snapshot has rows.
+      await writeFile(path.join(companiesDir, "refreshed.csv"), `${HEADER}\n${ROW}\n`, "utf8");
+
+      const emptyHeader = "Difficulty,Title,Frequency,Acceptance Rate,Link\n";
+      for (const folderName of ["Blank Snapshot", "Blank Both"]) {
+        const folder = path.join(liquidDir, folderName);
+        await mkdir(folder);
+        await writeFile(path.join(folder, "5. All.csv"), emptyHeader, "utf8");
+      }
+      const refreshed = path.join(liquidDir, "Refreshed");
+      await mkdir(refreshed);
+      await writeFile(
+        path.join(refreshed, "5. All.csv"),
+        "Difficulty,Title,Frequency,Acceptance Rate,Link,Topics\n" +
+          "MEDIUM,Add Two Numbers,42.0,0.5,https://leetcode.com/problems/add-two-numbers,Linked List\n",
+        "utf8"
+      );
+
+      importCompanies({ companiesDir, liquidDir });
+
+      const report = logs.join("\n");
+      assert.match(
+        report,
+        /Companies: 4 \(refreshed 1, kept 1, new 0, unreadable 0, kept-empty-snapshot 1, empty-both 1\)/
+      );
+      assert.match(report, /Total rows: 3/);
+    } finally {
+      console.log = originalLog;
+      await rm(companiesDir, { recursive: true, force: true });
+      await rm(liquidDir, { recursive: true, force: true });
+    }
+  });
+
   it("leaves an unreadable file unchanged when the snapshot folder is empty", async () => {
     const companiesDir = await mkdtemp(path.join(tmpdir(), "codejeet-companies-"));
     const liquidDir = await mkdtemp(path.join(tmpdir(), "codejeet-liquid-"));
