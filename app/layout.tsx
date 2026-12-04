@@ -112,8 +112,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             disableTransitionOnChange
           >
             <div className="min-h-screen bg-background flex flex-col">
+              {/* Outside the sticky wrapper: the sticky header stays one navbar
+                  tall, which is what the sticky sidebars offset against. */}
+              <SponsorTopBar />
               <div className="sticky top-0 z-50 bg-background">
-                <SponsorTopBar />
                 <Navbar />
               </div>
               <main className="flex-1 overflow-x-clip">{children}</main>

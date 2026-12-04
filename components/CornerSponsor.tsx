@@ -6,6 +6,26 @@ import Link from "next/link";
 import Image from "next/image";
 import { getActiveSponsor } from "@/lib/advertising";
 
+const DISMISSED_KEY = "codejeet-sponsor-dismissed";
+
+// A browser can block site storage outright, and this card renders in the root
+// layout, so a storage error must never reach the page as an uncaught error.
+function isDismissed() {
+  try {
+    return window.sessionStorage.getItem(DISMISSED_KEY) !== null;
+  } catch {
+    return false;
+  }
+}
+
+function rememberDismissed() {
+  try {
+    window.sessionStorage.setItem(DISMISSED_KEY, "1");
+  } catch {
+    // Nothing to remember: the card comes back on the next page load.
+  }
+}
+
 export function CornerSponsor() {
   const pathname = usePathname();
   const [visible, setVisible] = useState(false);
@@ -13,7 +33,7 @@ export function CornerSponsor() {
 
   useEffect(() => {
     if (pathname.startsWith("/advertise")) return;
-    if (window.sessionStorage.getItem("codejeet-sponsor-dismissed")) return;
+    if (isDismissed()) return;
 
     const timer = window.setTimeout(() => setVisible(true), 6000);
     return () => window.clearTimeout(timer);
@@ -30,7 +50,7 @@ export function CornerSponsor() {
         type="button"
         aria-label="Dismiss sponsor message"
         onClick={() => {
-          window.sessionStorage.setItem("codejeet-sponsor-dismissed", "1");
+          rememberDismissed();
           setVisible(false);
         }}
         className="absolute right-2 top-2 px-2 text-lg leading-none text-muted-foreground hover:text-foreground"
