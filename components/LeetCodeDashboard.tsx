@@ -35,6 +35,7 @@ import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { DifficultyBadge } from "@/components/ui/difficulty-badge";
 import TopicDropdown from "@/components/TopicDropdown";
+import { QuestionTableSponsor } from "@/components/AdPlacements";
 import { toDisplayRow, type DashboardIndex } from "@/lib/dashboard/decode";
 import {
   computeStats,
@@ -593,7 +594,7 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
                       </TableRow>
                     </TableHeader>
                     <TableBody>
-                      {currentItems.map((row) => (
+                      {currentItems.flatMap((row, index) => [
                         <TableRow key={row.key}>
                           <TableCell className="w-4">
                             <Checkbox
@@ -645,8 +646,18 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
                           <TableCell className="flex items-center gap-2" aria-hidden="true">
                             <div className="h-9 w-9 opacity-0" />
                           </TableCell>
-                        </TableRow>
-                      ))}
+                        </TableRow>,
+                        index === 4 ? (
+                          <TableRow
+                            key="question-table-sponsor"
+                            className="bg-background hover:bg-background"
+                          >
+                            <TableCell colSpan={8} className="p-2">
+                              <QuestionTableSponsor />
+                            </TableCell>
+                          </TableRow>
+                        ) : null,
+                      ])}
                     </TableBody>
                   </Table>
                   <div className="hidden md:flex flex-col sm:flex-row items-center justify-between py-4 px-2 gap-4">
@@ -714,7 +725,7 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
                 </div>
 
                 <div className="grid gap-4 md:hidden">
-                  {currentItems.map((row) => (
+                  {currentItems.flatMap((row, index) => [
                     <Card key={row.key} className="p-4 bg-background/50 border">
                       <div className="flex items-center justify-between gap-3">
                         <div className="flex items-center gap-2">
@@ -758,8 +769,9 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
                           ))
                         )}
                       </div>
-                    </Card>
-                  ))}
+                    </Card>,
+                    index === 4 ? <QuestionTableSponsor key="question-list-sponsor" /> : null,
+                  ])}
 
                   <div className="flex md:hidden items-center justify-center py-4 px-2 gap-4 w-full">
                     <div className="flex items-center space-x-2">
