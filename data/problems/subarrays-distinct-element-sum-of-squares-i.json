@@ -1,0 +1,25 @@
+{
+  "id": "2913",
+  "title": "Subarrays Distinct Element Sum of Squares I",
+  "slug": "subarrays-distinct-element-sum-of-squares-i",
+  "difficulty": "Easy",
+  "category": "Algorithms",
+  "content_html": "<p>You are given a <strong>0-indexed </strong>integer array <code>nums</code>.</p>\n\n<p>The <strong>distinct count</strong> of a subarray of <code>nums</code> is defined as:</p>\n\n<ul>\n\t<li>Let <code>nums[i..j]</code> be a subarray of <code>nums</code> consisting of all the indices from <code>i</code> to <code>j</code> such that <code>0 &lt;= i &lt;= j &lt; nums.length</code>. Then the number of distinct values in <code>nums[i..j]</code> is called the distinct count of <code>nums[i..j]</code>.</li>\n</ul>\n\n<p>Return <em>the sum of the <strong>squares</strong> of <strong>distinct counts</strong> of all subarrays of </em><code>nums</code>.</p>\n\n<p>A subarray is a contiguous <strong>non-empty</strong> sequence of elements within an array.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,2,1]\n<strong>Output:</strong> 15\n<strong>Explanation:</strong> Six possible subarrays are:\n[1]: 1 distinct value\n[2]: 1 distinct value\n[1]: 1 distinct value\n[1,2]: 2 distinct values\n[2,1]: 2 distinct values\n[1,2,1]: 2 distinct values\nThe sum of the squares of the distinct counts in all subarrays is equal to 1<sup>2</sup> + 1<sup>2</sup> + 1<sup>2</sup> + 2<sup>2</sup> + 2<sup>2</sup> + 2<sup>2</sup> = 15.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,1]\n<strong>Output:</strong> 3\n<strong>Explanation:</strong> Three possible subarrays are:\n[1]: 1 distinct value\n[1]: 1 distinct value\n[1,1]: 1 distinct value\nThe sum of the squares of the distinct counts in all subarrays is equal to 1<sup>2</sup> + 1<sup>2</sup> + 1<sup>2</sup> = 3.</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 100</code></li>\n\t<li><code>1 &lt;= nums[i] &lt;= 100</code></li>\n</ul>\n",
+  "content_markdown": "You are given a **0-indexed** integer array `nums`.\n\nThe **distinct count** of a subarray of `nums` is defined as:\n\n  * Let `nums[i..j]` be a subarray of `nums` consisting of all the indices from `i` to `j` such that `0 <= i <= j < nums.length`. Then the number of distinct values in `nums[i..j]` is called the distinct count of `nums[i..j]`.\n\n\n\nReturn _the sum of the**squares** of **distinct counts** of all subarrays of _`nums`.\n\nA subarray is a contiguous **non-empty** sequence of elements within an array.\n\n \n\n**Example 1:**\n    \n    \n    **Input:** nums = [1,2,1]\n    **Output:** 15\n    **Explanation:** Six possible subarrays are:\n    [1]: 1 distinct value\n    [2]: 1 distinct value\n    [1]: 1 distinct value\n    [1,2]: 2 distinct values\n    [2,1]: 2 distinct values\n    [1,2,1]: 2 distinct values\n    The sum of the squares of the distinct counts in all subarrays is equal to 12 + 12 + 12 + 22 + 22 + 22 = 15.\n    \n\n**Example 2:**\n    \n    \n    **Input:** nums = [1,1]\n    **Output:** 3\n    **Explanation:** Three possible subarrays are:\n    [1]: 1 distinct value\n    [1]: 1 distinct value\n    [1,1]: 1 distinct value\n    The sum of the squares of the distinct counts in all subarrays is equal to 12 + 12 + 12 = 3.\n\n \n\n**Constraints:**\n\n  * `1 <= nums.length <= 100`\n  * `1 <= nums[i] <= 100`",
+  "question": "You are given a **0-indexed** integer array `nums`.\n\nThe **distinct count** of a subarray of `nums` is defined as:\n\n  * Let `nums[i..j]` be a subarray of `nums` consisting of all the indices from `i` to `j` such that `0 <= i <= j < nums.length`. Then the number of distinct values in `nums[i..j]` is called the distinct count of `nums[i..j]`.\n\n\n\nReturn _the sum of the**squares** of **distinct counts** of all subarrays of _`nums`.\n\nA subarray is a contiguous **non-empty** sequence of elements within an array.",
+  "examples": "**Example 1:**\n    \n    \n    **Input:** nums = [1,2,1]\n    **Output:** 15\n    **Explanation:** Six possible subarrays are:\n    [1]: 1 distinct value\n    [2]: 1 distinct value\n    [1]: 1 distinct value\n    [1,2]: 2 distinct values\n    [2,1]: 2 distinct values\n    [1,2,1]: 2 distinct values\n    The sum of the squares of the distinct counts in all subarrays is equal to 12 + 12 + 12 + 22 + 22 + 22 = 15.\n    \n\n**Example 2:**\n    \n    \n    **Input:** nums = [1,1]\n    **Output:** 3\n    **Explanation:** Three possible subarrays are:\n    [1]: 1 distinct value\n    [1]: 1 distinct value\n    [1,1]: 1 distinct value\n    The sum of the squares of the distinct counts in all subarrays is equal to 12 + 12 + 12 = 3.",
+  "constraints": "**Constraints:**\n\n  * `1 <= nums.length <= 100`\n  * `1 <= nums[i] <= 100`",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Binary Indexed Tree",
+    "Segment Tree"
+  ],
+  "total_accepted": 171448,
+  "total_submissions": 194815,
+  "acceptance_rate": "88.0%",
+  "similar_questions": [],
+  "hints": [
+    "Use a set/heap to keep track of distinct element counts."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "3880",
+  "title": "Minimum Absolute Difference Between Two Values",
+  "slug": "minimum-absolute-difference-between-two-values",
+  "difficulty": "Easy",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer array <code>nums</code> consisting only of 0, 1, and 2.</p>\n\n<p>A pair of indices <code>(i, j)</code> is called <strong>valid</strong> if <code>nums[i] == 1</code> and <code>nums[j] == 2</code>.</p>\n\n<p>Return the <strong>minimum</strong> absolute difference between <code>i</code> and <code>j</code> among all valid pairs. If no valid pair exists, return -1.</p>\n\n<p>The absolute difference between indices <code>i</code> and <code>j</code> is defined as <code>abs(i - j)</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,0,0,2,0,1]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">2</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The valid pairs are:</p>\n\n<ul>\n\t<li>(0, 3) which has absolute difference of <code>abs(0 - 3) = 3</code>.</li>\n\t<li>(5, 3) which has absolute difference of <code>abs(5 - 3) = 2</code>.</li>\n</ul>\n\n<p>Thus, the answer is 2.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,0,1,0]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">-1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>There are no valid pairs in the array, thus the answer is -1.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 100</code></li>\n\t<li><code>0 &lt;= nums[i] &lt;= 2</code></li>\n</ul>\n",
+  "content_markdown": "You are given an integer array `nums` consisting only of 0, 1, and 2.\n\nA pair of indices `(i, j)` is called **valid** if `nums[i] == 1` and `nums[j] == 2`.\n\nReturn the **minimum** absolute difference between `i` and `j` among all valid pairs. If no valid pair exists, return -1.\n\nThe absolute difference between indices `i` and `j` is defined as `abs(i - j)`.\n\n \n\n**Example 1:**\n\n**Input:** nums = [1,0,0,2,0,1]\n\n**Output:** 2\n\n**Explanation:**\n\nThe valid pairs are:\n\n  * (0, 3) which has absolute difference of `abs(0 - 3) = 3`.\n  * (5, 3) which has absolute difference of `abs(5 - 3) = 2`.\n\n\n\nThus, the answer is 2.\n\n**Example 2:**\n\n**Input:** nums = [1,0,1,0]\n\n**Output:** -1\n\n**Explanation:**\n\nThere are no valid pairs in the array, thus the answer is -1.\n\n \n\n**Constraints:**\n\n  * `1 <= nums.length <= 100`\n  * `0 <= nums[i] <= 2`",
+  "question": "You are given an integer array `nums` consisting only of 0, 1, and 2.\n\nA pair of indices `(i, j)` is called **valid** if `nums[i] == 1` and `nums[j] == 2`.\n\nReturn the **minimum** absolute difference between `i` and `j` among all valid pairs. If no valid pair exists, return -1.\n\nThe absolute difference between indices `i` and `j` is defined as `abs(i - j)`.",
+  "examples": "**Example 1:**\n\n**Input:** nums = [1,0,0,2,0,1]\n\n**Output:** 2\n\n**Explanation:**\n\nThe valid pairs are:\n\n  * (0, 3) which has absolute difference of `abs(0 - 3) = 3`.\n  * (5, 3) which has absolute difference of `abs(5 - 3) = 2`.\n\n\n\nThus, the answer is 2.\n\n**Example 2:**\n\n**Input:** nums = [1,0,1,0]\n\n**Output:** -1\n\n**Explanation:**\n\nThere are no valid pairs in the array, thus the answer is -1.",
+  "constraints": "**Constraints:**\n\n  * `1 <= nums.length <= 100`\n  * `0 <= nums[i] <= 2`",
+  "topics": [
+    "Array",
+    "Enumeration"
+  ],
+  "total_accepted": 44581,
+  "total_submissions": 66937,
+  "acceptance_rate": "66.6%",
+  "similar_questions": [],
+  "hints": [
+    "Use brute force"
+  ]
+}

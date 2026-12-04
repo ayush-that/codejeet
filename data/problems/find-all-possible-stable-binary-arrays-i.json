@@ -1,0 +1,37 @@
+{
+  "id": "3129",
+  "title": "Find All Possible Stable Binary Arrays I",
+  "slug": "find-all-possible-stable-binary-arrays-i",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "<p>You are given 3 positive integers <code>num_zeros</code>, <code>num_ones</code>, and <code>limit</code>.</p>\n\n<p>A <span data-keyword=\"binary-array\">binary array</span> <code>arr</code> is called <strong>stable</strong> if:</p>\n\n<ul>\n\t<li>The number of occurrences of 0 in <code>arr</code> is <strong>exactly </strong><code>num_zeros</code>.</li>\n\t<li>The number of occurrences of 1 in <code>arr</code> is <strong>exactly</strong> <code>num_ones</code>.</li>\n\t<li>Each <span data-keyword=\"subarray-nonempty\">subarray</span> of <code>arr</code> with a size greater than <code>limit</code> must contain <strong>at least</strong> one occurrence of <strong>both</strong> 0 and 1.</li>\n</ul>\n\n<p>Return an integer denoting the <em>total</em> number of <strong>stable</strong> binary arrays.</p>\n\n<p>Since the answer may be very large, return it <strong>modulo</strong> <code>10<sup>9</sup> + 7</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">zero = 1, one = 1, limit = 2</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">2</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The two possible stable binary arrays are <code>[1,0]</code> and <code>[0,1]</code>, as both arrays have a single 0 and a single 1, and no subarray has a length greater than 2.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">zero = 1, one = 2, limit = 1</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The only possible stable binary array is <code>[1,0,1]</code>.</p>\n\n<p>Note that the binary arrays <code>[1,1,0]</code> and <code>[0,1,1]</code> have subarrays of length 2 with identical elements, hence, they are not stable.</p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">zero = 3, one = 3, limit = 2</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">14</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>All the possible stable binary arrays are <code>[0,0,1,0,1,1]</code>, <code>[0,0,1,1,0,1]</code>, <code>[0,1,0,0,1,1]</code>, <code>[0,1,0,1,0,1]</code>, <code>[0,1,0,1,1,0]</code>, <code>[0,1,1,0,0,1]</code>, <code>[0,1,1,0,1,0]</code>, <code>[1,0,0,1,0,1]</code>, <code>[1,0,0,1,1,0]</code>, <code>[1,0,1,0,0,1]</code>, <code>[1,0,1,0,1,0]</code>, <code>[1,0,1,1,0,0]</code>, <code>[1,1,0,0,1,0]</code>, and <code>[1,1,0,1,0,0]</code>.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= zero, one, limit &lt;= 200</code></li>\n</ul>\n",
+  "content_markdown": "You are given 3 positive integers `num_zeros`, `num_ones`, and `limit`.\n\nA binary array `arr` is called **stable** if:\n\n  * The number of occurrences of 0 in `arr` is **exactly**`num_zeros`.\n  * The number of occurrences of 1 in `arr` is **exactly** `num_ones`.\n  * Each subarray of `arr` with a size greater than `limit` must contain **at least** one occurrence of **both** 0 and 1.\n\n\n\nReturn an integer denoting the _total_ number of **stable** binary arrays.\n\nSince the answer may be very large, return it **modulo** `109 + 7`.\n\n \n\n**Example 1:**\n\n**Input:** zero = 1, one = 1, limit = 2\n\n**Output:** 2\n\n**Explanation:**\n\nThe two possible stable binary arrays are `[1,0]` and `[0,1]`, as both arrays have a single 0 and a single 1, and no subarray has a length greater than 2.\n\n**Example 2:**\n\n**Input:** zero = 1, one = 2, limit = 1\n\n**Output:** 1\n\n**Explanation:**\n\nThe only possible stable binary array is `[1,0,1]`.\n\nNote that the binary arrays `[1,1,0]` and `[0,1,1]` have subarrays of length 2 with identical elements, hence, they are not stable.\n\n**Example 3:**\n\n**Input:** zero = 3, one = 3, limit = 2\n\n**Output:** 14\n\n**Explanation:**\n\nAll the possible stable binary arrays are `[0,0,1,0,1,1]`, `[0,0,1,1,0,1]`, `[0,1,0,0,1,1]`, `[0,1,0,1,0,1]`, `[0,1,0,1,1,0]`, `[0,1,1,0,0,1]`, `[0,1,1,0,1,0]`, `[1,0,0,1,0,1]`, `[1,0,0,1,1,0]`, `[1,0,1,0,0,1]`, `[1,0,1,0,1,0]`, `[1,0,1,1,0,0]`, `[1,1,0,0,1,0]`, and `[1,1,0,1,0,0]`.\n\n \n\n**Constraints:**\n\n  * `1 <= zero, one, limit <= 200`",
+  "question": "You are given 3 positive integers `num_zeros`, `num_ones`, and `limit`.\n\nA binary array `arr` is called **stable** if:\n\n  * The number of occurrences of 0 in `arr` is **exactly**`num_zeros`.\n  * The number of occurrences of 1 in `arr` is **exactly** `num_ones`.\n  * Each subarray of `arr` with a size greater than `limit` must contain **at least** one occurrence of **both** 0 and 1.\n\n\n\nReturn an integer denoting the _total_ number of **stable** binary arrays.\n\nSince the answer may be very large, return it **modulo** `109 + 7`.",
+  "examples": "**Example 1:**\n\n**Input:** zero = 1, one = 1, limit = 2\n\n**Output:** 2\n\n**Explanation:**\n\nThe two possible stable binary arrays are `[1,0]` and `[0,1]`, as both arrays have a single 0 and a single 1, and no subarray has a length greater than 2.\n\n**Example 2:**\n\n**Input:** zero = 1, one = 2, limit = 1\n\n**Output:** 1\n\n**Explanation:**\n\nThe only possible stable binary array is `[1,0,1]`.\n\nNote that the binary arrays `[1,1,0]` and `[0,1,1]` have subarrays of length 2 with identical elements, hence, they are not stable.\n\n**Example 3:**\n\n**Input:** zero = 3, one = 3, limit = 2\n\n**Output:** 14\n\n**Explanation:**\n\nAll the possible stable binary arrays are `[0,0,1,0,1,1]`, `[0,0,1,1,0,1]`, `[0,1,0,0,1,1]`, `[0,1,0,1,0,1]`, `[0,1,0,1,1,0]`, `[0,1,1,0,0,1]`, `[0,1,1,0,1,0]`, `[1,0,0,1,0,1]`, `[1,0,0,1,1,0]`, `[1,0,1,0,0,1]`, `[1,0,1,0,1,0]`, `[1,0,1,1,0,0]`, `[1,1,0,0,1,0]`, and `[1,1,0,1,0,0]`.",
+  "constraints": "**Constraints:**\n\n  * `1 <= zero, one, limit <= 200`",
+  "topics": [
+    "Dynamic Programming",
+    "Prefix Sum"
+  ],
+  "total_accepted": 87963,
+  "total_submissions": 164623,
+  "acceptance_rate": "53.4%",
+  "similar_questions": [
+    {
+      "title": "Contiguous Array",
+      "slug": "contiguous-array",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/contiguous-array/"
+    },
+    {
+      "title": "Binary Subarrays With Sum",
+      "slug": "binary-subarrays-with-sum",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/binary-subarrays-with-sum/"
+    }
+  ],
+  "hints": [
+    "Let <code>dp[a][b][c = 0/1][d]</code> be the number of stable arrays with exactly <code>a</code> 0s, <code>b</code> 1s and consecutive <code>d</code> value of <code>c</code>’s at the end.",
+    "Try each case by appending a 0/1 at last to get the inductions."
+  ]
+}

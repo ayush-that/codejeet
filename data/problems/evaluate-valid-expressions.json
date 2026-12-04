@@ -1,0 +1,31 @@
+{
+  "id": "3749",
+  "title": "Evaluate Valid Expressions",
+  "slug": "evaluate-valid-expressions",
+  "difficulty": "Hard",
+  "category": "Algorithms",
+  "content_html": "",
+  "content_markdown": "",
+  "question": "",
+  "examples": "",
+  "constraints": "",
+  "topics": [
+    "Hash Table",
+    "Math",
+    "String",
+    "Divide and Conquer",
+    "Stack"
+  ],
+  "total_accepted": 773,
+  "total_submissions": 1120,
+  "acceptance_rate": "69.0%",
+  "similar_questions": [
+    {
+      "title": "Basic Calculator II",
+      "slug": "basic-calculator-ii",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/basic-calculator-ii/"
+    }
+  ],
+  "hints": null
+}

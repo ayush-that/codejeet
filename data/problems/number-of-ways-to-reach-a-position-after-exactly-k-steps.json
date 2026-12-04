@@ -1,0 +1,57 @@
+{
+  "id": "2400",
+  "title": "Number of Ways to Reach a Position After Exactly k Steps",
+  "slug": "number-of-ways-to-reach-a-position-after-exactly-k-steps",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "<p>You are given two <strong>positive</strong> integers <code>startPos</code> and <code>endPos</code>. Initially, you are standing at position <code>startPos</code> on an <strong>infinite</strong> number line. With one step, you can move either one position to the left, or one position to the right.</p>\n\n<p>Given a positive integer <code>k</code>, return <em>the number of <strong>different</strong> ways to reach the position </em><code>endPos</code><em> starting from </em><code>startPos</code><em>, such that you perform <strong>exactly</strong> </em><code>k</code><em> steps</em>. Since the answer may be very large, return it <strong>modulo</strong> <code>10<sup>9</sup> + 7</code>.</p>\n\n<p>Two ways are considered different if the order of the steps made is not exactly the same.</p>\n\n<p><strong>Note</strong> that the number line includes negative integers.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> startPos = 1, endPos = 2, k = 3\n<strong>Output:</strong> 3\n<strong>Explanation:</strong> We can reach position 2 from 1 in exactly 3 steps in three ways:\n- 1 -&gt; 2 -&gt; 3 -&gt; 2.\n- 1 -&gt; 2 -&gt; 1 -&gt; 2.\n- 1 -&gt; 0 -&gt; 1 -&gt; 2.\nIt can be proven that no other way is possible, so we return 3.</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> startPos = 2, endPos = 5, k = 10\n<strong>Output:</strong> 0\n<strong>Explanation:</strong> It is impossible to reach position 5 from position 2 in exactly 10 steps.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= startPos, endPos, k &lt;= 1000</code></li>\n</ul>\n",
+  "content_markdown": "You are given two **positive** integers `startPos` and `endPos`. Initially, you are standing at position `startPos` on an **infinite** number line. With one step, you can move either one position to the left, or one position to the right.\n\nGiven a positive integer `k`, return _the number of**different** ways to reach the position _`endPos` _starting from_`startPos` _, such that you perform**exactly** _`k` _steps_. Since the answer may be very large, return it **modulo** `109 + 7`.\n\nTwo ways are considered different if the order of the steps made is not exactly the same.\n\n**Note** that the number line includes negative integers.\n\n \n\n**Example 1:**\n    \n    \n    **Input:** startPos = 1, endPos = 2, k = 3\n    **Output:** 3\n    **Explanation:** We can reach position 2 from 1 in exactly 3 steps in three ways:\n    - 1 -> 2 -> 3 -> 2.\n    - 1 -> 2 -> 1 -> 2.\n    - 1 -> 0 -> 1 -> 2.\n    It can be proven that no other way is possible, so we return 3.\n\n**Example 2:**\n    \n    \n    **Input:** startPos = 2, endPos = 5, k = 10\n    **Output:** 0\n    **Explanation:** It is impossible to reach position 5 from position 2 in exactly 10 steps.\n    \n\n \n\n**Constraints:**\n\n  * `1 <= startPos, endPos, k <= 1000`",
+  "question": "You are given two **positive** integers `startPos` and `endPos`. Initially, you are standing at position `startPos` on an **infinite** number line. With one step, you can move either one position to the left, or one position to the right.\n\nGiven a positive integer `k`, return _the number of**different** ways to reach the position _`endPos` _starting from_`startPos` _, such that you perform**exactly** _`k` _steps_. Since the answer may be very large, return it **modulo** `109 + 7`.\n\nTwo ways are considered different if the order of the steps made is not exactly the same.\n\n**Note** that the number line includes negative integers.",
+  "examples": "**Example 1:**\n    \n    \n    **Input:** startPos = 1, endPos = 2, k = 3\n    **Output:** 3\n    **Explanation:** We can reach position 2 from 1 in exactly 3 steps in three ways:\n    - 1 -> 2 -> 3 -> 2.\n    - 1 -> 2 -> 1 -> 2.\n    - 1 -> 0 -> 1 -> 2.\n    It can be proven that no other way is possible, so we return 3.\n\n**Example 2:**\n    \n    \n    **Input:** startPos = 2, endPos = 5, k = 10\n    **Output:** 0\n    **Explanation:** It is impossible to reach position 5 from position 2 in exactly 10 steps.",
+  "constraints": "**Constraints:**\n\n  * `1 <= startPos, endPos, k <= 1000`",
+  "topics": [
+    "Math",
+    "Dynamic Programming",
+    "Combinatorics"
+  ],
+  "total_accepted": 42310,
+  "total_submissions": 112814,
+  "acceptance_rate": "37.5%",
+  "similar_questions": [
+    {
+      "title": "Unique Paths",
+      "slug": "unique-paths",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/unique-paths/"
+    },
+    {
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/climbing-stairs/"
+    },
+    {
+      "title": "Reach a Number",
+      "slug": "reach-a-number",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/reach-a-number/"
+    },
+    {
+      "title": "Reaching Points",
+      "slug": "reaching-points",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/reaching-points/"
+    },
+    {
+      "title": "Number of Ways to Stay in the Same Place After Some Steps",
+      "slug": "number-of-ways-to-stay-in-the-same-place-after-some-steps",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/number-of-ways-to-stay-in-the-same-place-after-some-steps/"
+    }
+  ],
+  "hints": [
+    "How many steps to the left and to the right do you need to make exactly?",
+    "Does the order of the steps matter?",
+    "Use combinatorics to find the number of ways to order the steps."
+  ]
+}

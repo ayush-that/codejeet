@@ -1,0 +1,41 @@
+{
+  "id": "3116",
+  "title": "Kth Smallest Amount With Single Denomination Combination",
+  "slug": "kth-smallest-amount-with-single-denomination-combination",
+  "difficulty": "Hard",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer array <code>coins</code> representing coins of different denominations and an integer <code>k</code>.</p>\n\n<p>You have an infinite number of coins of each denomination. However, you are <strong>not allowed</strong> to combine coins of different denominations.</p>\n\n<p>Return the <code>k<sup>th</sup></code> <strong>smallest</strong> amount that can be made using these coins.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\" style=\"\n    border-color: var(--border-tertiary);\n    border-left-width: 2px;\n    color: var(--text-secondary);\n    font-size: .875rem;\n    margin-bottom: 1rem;\n    margin-top: 1rem;\n    overflow: visible;\n    padding-left: 1rem;\n\">\n<p><strong>Input:</strong> <span class=\"example-io\" style=\"\n    font-family: Menlo,sans-serif;\n    font-size: 0.85rem;\n\">coins = [3,6,9], k = 3</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\" style=\"\n    font-family: Menlo,sans-serif;\n    font-size: 0.85rem;\n\"> 9</span></p>\n\n<p><strong>Explanation:</strong> The given coins can make the following amounts:<br />\nCoin 3 produces multiples of 3: 3, 6, 9, 12, 15, etc.<br />\nCoin 6 produces multiples of 6: 6, 12, 18, 24, etc.<br />\nCoin 9 produces multiples of 9: 9, 18, 27, 36, etc.<br />\nAll of the coins combined produce: 3, 6, <u><strong>9</strong></u>, 12, 15, etc.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\" style=\"\n    border-color: var(--border-tertiary);\n    border-left-width: 2px;\n    color: var(--text-secondary);\n    font-size: .875rem;\n    margin-bottom: 1rem;\n    margin-top: 1rem;\n    overflow: visible;\n    padding-left: 1rem;\n\">\n<p><strong>Input:</strong><span class=\"example-io\" style=\"\n    font-family: Menlo,sans-serif;\n    font-size: 0.85rem;\n\"> coins = [5,2], k = 7</span></p>\n\n<p><strong>Output:</strong><span class=\"example-io\" style=\"\n    font-family: Menlo,sans-serif;\n    font-size: 0.85rem;\n\"> 12 </span></p>\n\n<p><strong>Explanation:</strong> The given coins can make the following amounts:<br />\nCoin 5 produces multiples of 5: 5, 10, 15, 20, etc.<br />\nCoin 2 produces multiples of 2: 2, 4, 6, 8, 10, 12, etc.<br />\nAll of the coins combined produce: 2, 4, 5, 6, 8, 10, <u><strong>12</strong></u>, 14, 15, etc.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= coins.length &lt;= 15</code></li>\n\t<li><code>1 &lt;= coins[i] &lt;= 25</code></li>\n\t<li><code>1 &lt;= k &lt;= 2 * 10<sup>9</sup></code></li>\n\t<li><code>coins</code> contains pairwise distinct integers.</li>\n</ul>\n",
+  "content_markdown": "You are given an integer array `coins` representing coins of different denominations and an integer `k`.\n\nYou have an infinite number of coins of each denomination. However, you are **not allowed** to combine coins of different denominations.\n\nReturn the `kth` **smallest** amount that can be made using these coins.\n\n \n\n**Example 1:**\n\n**Input:** coins = [3,6,9], k = 3\n\n**Output:** 9\n\n**Explanation:** The given coins can make the following amounts:  \nCoin 3 produces multiples of 3: 3, 6, 9, 12, 15, etc.  \nCoin 6 produces multiples of 6: 6, 12, 18, 24, etc.  \nCoin 9 produces multiples of 9: 9, 18, 27, 36, etc.  \nAll of the coins combined produce: 3, 6, _**9**_ , 12, 15, etc.\n\n**Example 2:**\n\n**Input:** coins = [5,2], k = 7\n\n**Output:** 12 \n\n**Explanation:** The given coins can make the following amounts:  \nCoin 5 produces multiples of 5: 5, 10, 15, 20, etc.  \nCoin 2 produces multiples of 2: 2, 4, 6, 8, 10, 12, etc.  \nAll of the coins combined produce: 2, 4, 5, 6, 8, 10, _**12**_ , 14, 15, etc.\n\n \n\n**Constraints:**\n\n  * `1 <= coins.length <= 15`\n  * `1 <= coins[i] <= 25`\n  * `1 <= k <= 2 * 109`\n  * `coins` contains pairwise distinct integers.",
+  "question": "You are given an integer array `coins` representing coins of different denominations and an integer `k`.\n\nYou have an infinite number of coins of each denomination. However, you are **not allowed** to combine coins of different denominations.\n\nReturn the `kth` **smallest** amount that can be made using these coins.",
+  "examples": "**Example 1:**\n\n**Input:** coins = [3,6,9], k = 3\n\n**Output:** 9\n\n**Explanation:** The given coins can make the following amounts:  \nCoin 3 produces multiples of 3: 3, 6, 9, 12, 15, etc.  \nCoin 6 produces multiples of 6: 6, 12, 18, 24, etc.  \nCoin 9 produces multiples of 9: 9, 18, 27, 36, etc.  \nAll of the coins combined produce: 3, 6, _**9**_ , 12, 15, etc.\n\n**Example 2:**\n\n**Input:** coins = [5,2], k = 7\n\n**Output:** 12 \n\n**Explanation:** The given coins can make the following amounts:  \nCoin 5 produces multiples of 5: 5, 10, 15, 20, etc.  \nCoin 2 produces multiples of 2: 2, 4, 6, 8, 10, 12, etc.  \nAll of the coins combined produce: 2, 4, 5, 6, 8, 10, _**12**_ , 14, 15, etc.",
+  "constraints": "**Constraints:**\n\n  * `1 <= coins.length <= 15`\n  * `1 <= coins[i] <= 25`\n  * `1 <= k <= 2 * 109`\n  * `coins` contains pairwise distinct integers.",
+  "topics": [
+    "Array",
+    "Math",
+    "Binary Search",
+    "Bit Manipulation",
+    "Combinatorics",
+    "Number Theory"
+  ],
+  "total_accepted": 83004,
+  "total_submissions": 163376,
+  "acceptance_rate": "50.8%",
+  "similar_questions": [
+    {
+      "title": "Kth Smallest Number in Multiplication Table",
+      "slug": "kth-smallest-number-in-multiplication-table",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/kth-smallest-number-in-multiplication-table/"
+    },
+    {
+      "title": "Find the Number of Possible Ways for an Event",
+      "slug": "find-the-number-of-possible-ways-for-an-event",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/find-the-number-of-possible-ways-for-an-event/"
+    }
+  ],
+  "hints": [
+    "Binary search the answer <code>x</code>.",
+    "Use the inclusion-exclusion principle to count the number of distinct amounts that can be made up to <code>x</code>."
+  ]
+}

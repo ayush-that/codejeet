@@ -1,0 +1,22 @@
+{
+  "id": "3783",
+  "title": "Mirror Distance of an Integer",
+  "slug": "mirror-distance-of-an-integer",
+  "difficulty": "Easy",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer <code>n</code>.</p>\n\n<p>Define its <strong>mirror distance</strong> as: <code>abs(n - reverse(n))</code>​​​​​​​ where <code>reverse(n)</code> is the integer formed by reversing the digits of <code>n</code>.</p>\n\n<p>Return an integer denoting the mirror distance of <code>n</code>​​​​​​​.</p>\n\n<p><code>abs(x)</code> denotes the absolute value of <code>x</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 25</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">27</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li><code>reverse(25) = 52</code>.</li>\n\t<li>Thus, the answer is <code>abs(25 - 52) = 27</code>.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 10</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">9</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li><code>reverse(10) = 01</code> which is 1.</li>\n\t<li>Thus, the answer is <code>abs(10 - 1) = 9</code>.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 7</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">0</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li><code>reverse(7) = 7</code>.</li>\n\t<li>Thus, the answer is <code>abs(7 - 7) = 0</code>.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 10<sup>9</sup></code></li>\n</ul>\n",
+  "content_markdown": "You are given an integer `n`.\n\nDefine its **mirror distance** as: `abs(n - reverse(n))`​​​​​​​ where `reverse(n)` is the integer formed by reversing the digits of `n`.\n\nReturn an integer denoting the mirror distance of `n`​​​​​​​.\n\n`abs(x)` denotes the absolute value of `x`.\n\n \n\n**Example 1:**\n\n**Input:** n = 25\n\n**Output:** 27\n\n**Explanation:**\n\n  * `reverse(25) = 52`.\n  * Thus, the answer is `abs(25 - 52) = 27`.\n\n\n\n**Example 2:**\n\n**Input:** n = 10\n\n**Output:** 9\n\n**Explanation:**\n\n  * `reverse(10) = 01` which is 1.\n  * Thus, the answer is `abs(10 - 1) = 9`.\n\n\n\n**Example 3:**\n\n**Input:** n = 7\n\n**Output:** 0\n\n**Explanation:**\n\n  * `reverse(7) = 7`.\n  * Thus, the answer is `abs(7 - 7) = 0`.\n\n\n\n \n\n**Constraints:**\n\n  * `1 <= n <= 109`",
+  "question": "You are given an integer `n`.\n\nDefine its **mirror distance** as: `abs(n - reverse(n))`​​​​​​​ where `reverse(n)` is the integer formed by reversing the digits of `n`.\n\nReturn an integer denoting the mirror distance of `n`​​​​​​​.\n\n`abs(x)` denotes the absolute value of `x`.",
+  "examples": "**Example 1:**\n\n**Input:** n = 25\n\n**Output:** 27\n\n**Explanation:**\n\n  * `reverse(25) = 52`.\n  * Thus, the answer is `abs(25 - 52) = 27`.\n\n\n\n**Example 2:**\n\n**Input:** n = 10\n\n**Output:** 9\n\n**Explanation:**\n\n  * `reverse(10) = 01` which is 1.\n  * Thus, the answer is `abs(10 - 1) = 9`.\n\n\n\n**Example 3:**\n\n**Input:** n = 7\n\n**Output:** 0\n\n**Explanation:**\n\n  * `reverse(7) = 7`.\n  * Thus, the answer is `abs(7 - 7) = 0`.",
+  "constraints": "**Constraints:**\n\n  * `1 <= n <= 109`",
+  "topics": [
+    "Math"
+  ],
+  "total_accepted": 196910,
+  "total_submissions": 216414,
+  "acceptance_rate": "91.0%",
+  "similar_questions": [],
+  "hints": [
+    "Simulate as described"
+  ]
+}

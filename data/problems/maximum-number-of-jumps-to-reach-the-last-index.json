@@ -1,0 +1,62 @@
+{
+  "id": "2770",
+  "title": "Maximum Number of Jumps to Reach the Last Index",
+  "slug": "maximum-number-of-jumps-to-reach-the-last-index",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "<p>You are given a <strong>0-indexed</strong> array <code>nums</code> of <code>n</code> integers and an integer <code>target</code>.</p>\n\n<p>You are initially positioned at index <code>0</code>. In one step, you can jump from index <code>i</code> to any index <code>j</code> such that:</p>\n\n<ul>\n\t<li><code>0 &lt;= i &lt; j &lt; n</code></li>\n\t<li><code>-target &lt;= nums[j] - nums[i] &lt;= target</code></li>\n</ul>\n\n<p>Return <em>the <strong>maximum number of jumps</strong> you can make to reach index</em> <code>n - 1</code>.</p>\n\n<p>If there is no way to reach index <code>n - 1</code>, return <code>-1</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,3,6,4,1,2], target = 2\n<strong>Output:</strong> 3\n<strong>Explanation:</strong> To go from index 0 to index n - 1 with the maximum number of jumps, you can perform the following jumping sequence:\n- Jump from index 0 to index 1. \n- Jump from index 1 to index 3.\n- Jump from index 3 to index 5.\nIt can be proven that there is no other jumping sequence that goes from 0 to n - 1 with more than 3 jumps. Hence, the answer is 3. </pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,3,6,4,1,2], target = 3\n<strong>Output:</strong> 5\n<strong>Explanation:</strong> To go from index 0 to index n - 1 with the maximum number of jumps, you can perform the following jumping sequence:\n- Jump from index 0 to index 1.\n- Jump from index 1 to index 2.\n- Jump from index 2 to index 3.\n- Jump from index 3 to index 4.\n- Jump from index 4 to index 5.\nIt can be proven that there is no other jumping sequence that goes from 0 to n - 1 with more than 5 jumps. Hence, the answer is 5. </pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,3,6,4,1,2], target = 0\n<strong>Output:</strong> -1\n<strong>Explanation:</strong> It can be proven that there is no jumping sequence that goes from 0 to n - 1. Hence, the answer is -1. \n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>2 &lt;= nums.length == n &lt;= 1000</code></li>\n\t<li><code>-10<sup>9</sup>&nbsp;&lt;= nums[i]&nbsp;&lt;= 10<sup>9</sup></code></li>\n\t<li><code>0 &lt;= target &lt;= 2 * 10<sup>9</sup></code></li>\n</ul>\n",
+  "content_markdown": "You are given a **0-indexed** array `nums` of `n` integers and an integer `target`.\n\nYou are initially positioned at index `0`. In one step, you can jump from index `i` to any index `j` such that:\n\n  * `0 <= i < j < n`\n  * `-target <= nums[j] - nums[i] <= target`\n\n\n\nReturn _the**maximum number of jumps** you can make to reach index_ `n - 1`.\n\nIf there is no way to reach index `n - 1`, return `-1`.\n\n \n\n**Example 1:**\n    \n    \n    **Input:** nums = [1,3,6,4,1,2], target = 2\n    **Output:** 3\n    **Explanation:** To go from index 0 to index n - 1 with the maximum number of jumps, you can perform the following jumping sequence:\n    - Jump from index 0 to index 1. \n    - Jump from index 1 to index 3.\n    - Jump from index 3 to index 5.\n    It can be proven that there is no other jumping sequence that goes from 0 to n - 1 with more than 3 jumps. Hence, the answer is 3. \n\n**Example 2:**\n    \n    \n    **Input:** nums = [1,3,6,4,1,2], target = 3\n    **Output:** 5\n    **Explanation:** To go from index 0 to index n - 1 with the maximum number of jumps, you can perform the following jumping sequence:\n    - Jump from index 0 to index 1.\n    - Jump from index 1 to index 2.\n    - Jump from index 2 to index 3.\n    - Jump from index 3 to index 4.\n    - Jump from index 4 to index 5.\n    It can be proven that there is no other jumping sequence that goes from 0 to n - 1 with more than 5 jumps. Hence, the answer is 5. \n\n**Example 3:**\n    \n    \n    **Input:** nums = [1,3,6,4,1,2], target = 0\n    **Output:** -1\n    **Explanation:** It can be proven that there is no jumping sequence that goes from 0 to n - 1. Hence, the answer is -1. \n    \n\n \n\n**Constraints:**\n\n  * `2 <= nums.length == n <= 1000`\n  * `-109 <= nums[i] <= 109`\n  * `0 <= target <= 2 * 109`",
+  "question": "You are given a **0-indexed** array `nums` of `n` integers and an integer `target`.\n\nYou are initially positioned at index `0`. In one step, you can jump from index `i` to any index `j` such that:\n\n  * `0 <= i < j < n`\n  * `-target <= nums[j] - nums[i] <= target`\n\n\n\nReturn _the**maximum number of jumps** you can make to reach index_ `n - 1`.\n\nIf there is no way to reach index `n - 1`, return `-1`.",
+  "examples": "**Example 1:**\n    \n    \n    **Input:** nums = [1,3,6,4,1,2], target = 2\n    **Output:** 3\n    **Explanation:** To go from index 0 to index n - 1 with the maximum number of jumps, you can perform the following jumping sequence:\n    - Jump from index 0 to index 1. \n    - Jump from index 1 to index 3.\n    - Jump from index 3 to index 5.\n    It can be proven that there is no other jumping sequence that goes from 0 to n - 1 with more than 3 jumps. Hence, the answer is 3. \n\n**Example 2:**\n    \n    \n    **Input:** nums = [1,3,6,4,1,2], target = 3\n    **Output:** 5\n    **Explanation:** To go from index 0 to index n - 1 with the maximum number of jumps, you can perform the following jumping sequence:\n    - Jump from index 0 to index 1.\n    - Jump from index 1 to index 2.\n    - Jump from index 2 to index 3.\n    - Jump from index 3 to index 4.\n    - Jump from index 4 to index 5.\n    It can be proven that there is no other jumping sequence that goes from 0 to n - 1 with more than 5 jumps. Hence, the answer is 5. \n\n**Example 3:**\n    \n    \n    **Input:** nums = [1,3,6,4,1,2], target = 0\n    **Output:** -1\n    **Explanation:** It can be proven that there is no jumping sequence that goes from 0 to n - 1. Hence, the answer is -1.",
+  "constraints": "**Constraints:**\n\n  * `2 <= nums.length == n <= 1000`\n  * `-109 <= nums[i] <= 109`\n  * `0 <= target <= 2 * 109`",
+  "topics": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "total_accepted": 116224,
+  "total_submissions": 228488,
+  "acceptance_rate": "50.9%",
+  "similar_questions": [
+    {
+      "title": "Jump Game II",
+      "slug": "jump-game-ii",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/jump-game-ii/"
+    },
+    {
+      "title": "Frog Jump",
+      "slug": "frog-jump",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/frog-jump/"
+    },
+    {
+      "title": "Jump Game III",
+      "slug": "jump-game-iii",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/jump-game-iii/"
+    },
+    {
+      "title": "Jump Game IV",
+      "slug": "jump-game-iv",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/jump-game-iv/"
+    },
+    {
+      "title": "Minimum Jumps to Reach Home",
+      "slug": "minimum-jumps-to-reach-home",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/minimum-jumps-to-reach-home/"
+    },
+    {
+      "title": "Jump Game VII",
+      "slug": "jump-game-vii",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/jump-game-vii/"
+    }
+  ],
+  "hints": [
+    "Use a dynamic programming approach.",
+    "Define a dynamic programming array dp of size n, where dp[i] represents the maximum number of jumps from index 0 to index i.",
+    "For each j iterate over all i < j. Set dp[j] = max(dp[j], dp[i] + 1) if -target <= nums[j] - nums[i] <= target."
+  ]
+}

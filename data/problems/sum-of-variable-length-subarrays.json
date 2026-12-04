@@ -1,0 +1,36 @@
+{
+  "id": "3427",
+  "title": "Sum of Variable Length Subarrays",
+  "slug": "sum-of-variable-length-subarrays",
+  "difficulty": "Easy",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer array <code>nums</code> of size <code>n</code>. For <strong>each</strong> index <code>i</code> where <code>0 &lt;= i &lt; n</code>, define a <span data-keyword=\"subarray-nonempty\">subarray</span> <code>nums[start ... i]</code> where <code>start = max(0, i - nums[i])</code>.</p>\n\n<p>Return the total sum of all elements from the subarray defined for each index in the array.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [2,3,1]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">11</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<table style=\"border: 1px solid black;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<th style=\"border: 1px solid black;\">i</th>\n\t\t\t<th style=\"border: 1px solid black;\">Subarray</th>\n\t\t\t<th style=\"border: 1px solid black;\">Sum</th>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"border: 1px solid black;\">0</td>\n\t\t\t<td style=\"border: 1px solid black;\"><code>nums[0] = [2]</code></td>\n\t\t\t<td style=\"border: 1px solid black;\">2</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"border: 1px solid black;\">1</td>\n\t\t\t<td style=\"border: 1px solid black;\"><code>nums[0 ... 1] = [2, 3]</code></td>\n\t\t\t<td style=\"border: 1px solid black;\">5</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"border: 1px solid black;\">2</td>\n\t\t\t<td style=\"border: 1px solid black;\"><code>nums[1 ... 2] = [3, 1]</code></td>\n\t\t\t<td style=\"border: 1px solid black;\">4</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"border: 1px solid black;\"><strong>Total Sum</strong></td>\n\t\t\t<td style=\"border: 1px solid black;\">&nbsp;</td>\n\t\t\t<td style=\"border: 1px solid black;\">11</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<p>The total sum is 11. Hence, 11 is the output.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [3,1,1,2]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">13</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<table style=\"border: 1px solid black;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<th style=\"border: 1px solid black;\">i</th>\n\t\t\t<th style=\"border: 1px solid black;\">Subarray</th>\n\t\t\t<th style=\"border: 1px solid black;\">Sum</th>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"border: 1px solid black;\">0</td>\n\t\t\t<td style=\"border: 1px solid black;\"><code>nums[0] = [3]</code></td>\n\t\t\t<td style=\"border: 1px solid black;\">3</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"border: 1px solid black;\">1</td>\n\t\t\t<td style=\"border: 1px solid black;\"><code>nums[0 ... 1] = [3, 1]</code></td>\n\t\t\t<td style=\"border: 1px solid black;\">4</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"border: 1px solid black;\">2</td>\n\t\t\t<td style=\"border: 1px solid black;\"><code>nums[1 ... 2] = [1, 1]</code></td>\n\t\t\t<td style=\"border: 1px solid black;\">2</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"border: 1px solid black;\">3</td>\n\t\t\t<td style=\"border: 1px solid black;\"><code>nums[1 ... 3] = [1, 1, 2]</code></td>\n\t\t\t<td style=\"border: 1px solid black;\">4</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"border: 1px solid black;\"><strong>Total Sum</strong></td>\n\t\t\t<td style=\"border: 1px solid black;\">&nbsp;</td>\n\t\t\t<td style=\"border: 1px solid black;\">13</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<p>The total sum is 13. Hence, 13 is the output.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n == nums.length &lt;= 100</code></li>\n\t<li><code>1 &lt;= nums[i] &lt;= 1000</code></li>\n</ul>\n",
+  "content_markdown": "You are given an integer array `nums` of size `n`. For **each** index `i` where `0 <= i < n`, define a subarray `nums[start ... i]` where `start = max(0, i - nums[i])`.\n\nReturn the total sum of all elements from the subarray defined for each index in the array.\n\n \n\n**Example 1:**\n\n**Input:** nums = [2,3,1]\n\n**Output:** 11\n\n**Explanation:**\n\ni | Subarray | Sum  \n---|---|---  \n0 | `nums[0] = [2]` | 2  \n1 | `nums[0 ... 1] = [2, 3]` | 5  \n2 | `nums[1 ... 2] = [3, 1]` | 4  \n**Total Sum** |   | 11  \n  \nThe total sum is 11. Hence, 11 is the output.\n\n**Example 2:**\n\n**Input:** nums = [3,1,1,2]\n\n**Output:** 13\n\n**Explanation:**\n\ni | Subarray | Sum  \n---|---|---  \n0 | `nums[0] = [3]` | 3  \n1 | `nums[0 ... 1] = [3, 1]` | 4  \n2 | `nums[1 ... 2] = [1, 1]` | 2  \n3 | `nums[1 ... 3] = [1, 1, 2]` | 4  \n**Total Sum** |   | 13  \n  \nThe total sum is 13. Hence, 13 is the output.\n\n \n\n**Constraints:**\n\n  * `1 <= n == nums.length <= 100`\n  * `1 <= nums[i] <= 1000`",
+  "question": "You are given an integer array `nums` of size `n`. For **each** index `i` where `0 <= i < n`, define a subarray `nums[start ... i]` where `start = max(0, i - nums[i])`.\n\nReturn the total sum of all elements from the subarray defined for each index in the array.",
+  "examples": "**Example 1:**\n\n**Input:** nums = [2,3,1]\n\n**Output:** 11\n\n**Explanation:**\n\ni | Subarray | Sum  \n---|---|---  \n0 | `nums[0] = [2]` | 2  \n1 | `nums[0 ... 1] = [2, 3]` | 5  \n2 | `nums[1 ... 2] = [3, 1]` | 4  \n**Total Sum** |   | 11  \n  \nThe total sum is 11. Hence, 11 is the output.\n\n**Example 2:**\n\n**Input:** nums = [3,1,1,2]\n\n**Output:** 13\n\n**Explanation:**\n\ni | Subarray | Sum  \n---|---|---  \n0 | `nums[0] = [3]` | 3  \n1 | `nums[0 ... 1] = [3, 1]` | 4  \n2 | `nums[1 ... 2] = [1, 1]` | 2  \n3 | `nums[1 ... 3] = [1, 1, 2]` | 4  \n**Total Sum** |   | 13  \n  \nThe total sum is 13. Hence, 13 is the output.",
+  "constraints": "**Constraints:**\n\n  * `1 <= n == nums.length <= 100`\n  * `1 <= nums[i] <= 1000`",
+  "topics": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "total_accepted": 66393,
+  "total_submissions": 77895,
+  "acceptance_rate": "85.2%",
+  "similar_questions": [
+    {
+      "title": "Range Sum Query - Immutable",
+      "slug": "range-sum-query-immutable",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/range-sum-query-immutable/"
+    },
+    {
+      "title": "Maximum Sum of 3 Non-Overlapping Subarrays",
+      "slug": "maximum-sum-of-3-non-overlapping-subarrays",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/maximum-sum-of-3-non-overlapping-subarrays/"
+    }
+  ],
+  "hints": [
+    "The constraints are small, so brute force for each index."
+  ]
+}

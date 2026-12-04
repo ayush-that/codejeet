@@ -1,0 +1,22 @@
+{
+  "id": "3837",
+  "title": "Delayed Count of Equal Elements",
+  "slug": "delayed-count-of-equal-elements",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "",
+  "content_markdown": "",
+  "question": "",
+  "examples": "",
+  "constraints": "",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Counting"
+  ],
+  "total_accepted": 658,
+  "total_submissions": 1322,
+  "acceptance_rate": "49.8%",
+  "similar_questions": [],
+  "hints": null
+}

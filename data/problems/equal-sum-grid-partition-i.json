@@ -1,0 +1,28 @@
+{
+  "id": "3546",
+  "title": "Equal Sum Grid Partition I",
+  "slug": "equal-sum-grid-partition-i",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an <code>m x n</code> matrix <code>grid</code> of positive integers. Your task is to determine if it is possible to make <strong>either one horizontal or one vertical cut</strong> on the grid such that:</p>\n\n<ul>\n\t<li>Each of the two resulting sections formed by the cut is <strong>non-empty</strong>.</li>\n\t<li>The sum of the elements in both sections is <strong>equal</strong>.</li>\n</ul>\n\n<p>Return <code>true</code> if such a partition exists; otherwise return <code>false</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">grid = [[1,4],[2,3]]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">true</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p><img alt=\"\" src=\"https://assets.leetcode.com/uploads/2025/03/30/lc.png\" style=\"width: 200px;\" /><img alt=\"\" src=\"https://assets.leetcode.com/uploads/2025/03/30/lc.jpeg\" style=\"width: 200px; height: 200px;\" /></p>\n\n<p>A horizontal cut between row 0 and row 1 results in two non-empty sections, each with a sum of 5. Thus, the answer is <code>true</code>.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">grid = [[1,3],[2,4]]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">false</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>No horizontal or vertical cut results in two non-empty sections with equal sums. Thus, the answer is <code>false</code>.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= m == grid.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>1 &lt;= n == grid[i].length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>2 &lt;= m * n &lt;= 10<sup>5</sup></code></li>\n\t<li><code>1 &lt;= grid[i][j] &lt;= 10<sup>5</sup></code></li>\n</ul>\n",
+  "content_markdown": "You are given an `m x n` matrix `grid` of positive integers. Your task is to determine if it is possible to make **either one horizontal or one vertical cut** on the grid such that:\n\n  * Each of the two resulting sections formed by the cut is **non-empty**.\n  * The sum of the elements in both sections is **equal**.\n\n\n\nReturn `true` if such a partition exists; otherwise return `false`.\n\n \n\n**Example 1:**\n\n**Input:** grid = [[1,4],[2,3]]\n\n**Output:** true\n\n**Explanation:**\n\n![](https://assets.leetcode.com/uploads/2025/03/30/lc.png)![](https://assets.leetcode.com/uploads/2025/03/30/lc.jpeg)\n\nA horizontal cut between row 0 and row 1 results in two non-empty sections, each with a sum of 5. Thus, the answer is `true`.\n\n**Example 2:**\n\n**Input:** grid = [[1,3],[2,4]]\n\n**Output:** false\n\n**Explanation:**\n\nNo horizontal or vertical cut results in two non-empty sections with equal sums. Thus, the answer is `false`.\n\n \n\n**Constraints:**\n\n  * `1 <= m == grid.length <= 105`\n  * `1 <= n == grid[i].length <= 105`\n  * `2 <= m * n <= 105`\n  * `1 <= grid[i][j] <= 105`",
+  "question": "You are given an `m x n` matrix `grid` of positive integers. Your task is to determine if it is possible to make **either one horizontal or one vertical cut** on the grid such that:\n\n  * Each of the two resulting sections formed by the cut is **non-empty**.\n  * The sum of the elements in both sections is **equal**.\n\n\n\nReturn `true` if such a partition exists; otherwise return `false`.",
+  "examples": "**Example 1:**\n\n**Input:** grid = [[1,4],[2,3]]\n\n**Output:** true\n\n**Explanation:**\n\n![](https://assets.leetcode.com/uploads/2025/03/30/lc.png)![](https://assets.leetcode.com/uploads/2025/03/30/lc.jpeg)\n\nA horizontal cut between row 0 and row 1 results in two non-empty sections, each with a sum of 5. Thus, the answer is `true`.\n\n**Example 2:**\n\n**Input:** grid = [[1,3],[2,4]]\n\n**Output:** false\n\n**Explanation:**\n\nNo horizontal or vertical cut results in two non-empty sections with equal sums. Thus, the answer is `false`.",
+  "constraints": "**Constraints:**\n\n  * `1 <= m == grid.length <= 105`\n  * `1 <= n == grid[i].length <= 105`\n  * `2 <= m * n <= 105`\n  * `1 <= grid[i][j] <= 105`",
+  "topics": [
+    "Array",
+    "Matrix",
+    "Enumeration",
+    "Prefix Sum"
+  ],
+  "total_accepted": 133953,
+  "total_submissions": 253349,
+  "acceptance_rate": "52.9%",
+  "similar_questions": [],
+  "hints": [
+    "There are two types of cuts: a <code>horizontal</code> cut or a <code>vertical</code> cut.",
+    "For a <code>horizontal</code> cut at row <code>r</code> (0 <= r <m - 1), split <code>grid</code> into rows 0...r vs. r+1...m-1 and compare their sums.",
+    "For a <code>vertical</code> cut at column <code>c</code> (0 <= c < n - 1), split <code>grid</code> into columns 0...c vs. c+1...n-1 and compare their sums.",
+    "Brute‑force all possible <code>r</code> and <code>c</code> cuts; if any yields equal section sums, return <code>true</code>."
+  ]
+}

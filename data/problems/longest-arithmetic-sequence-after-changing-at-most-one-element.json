@@ -1,0 +1,26 @@
+{
+  "id": "3872",
+  "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+  "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer array <code>nums</code>.</p>\n\n<p>A <span data-keyword=\"subarray\">subarray</span> is <strong>arithmetic</strong> if the difference between consecutive elements in the subarray is constant.</p>\n\n<p>You can replace <strong>at most one</strong> element in <code>nums</code> with any <strong>integer</strong>. Then, you select an arithmetic subarray from <code>nums</code>.</p>\n\n<p>Return an integer denoting the <strong>maximum</strong> length of the arithmetic subarray you can select.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [9,7,5,10,1]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">5</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>Replace <code>nums[3] = 10</code> with 3. The array becomes <code>[9, 7, 5, 3, 1]</code>.</li>\n\t<li>Select the subarray <code>[<u><strong>9, 7, 5, 3, 1</strong></u>]</code>, which is arithmetic because consecutive elements have a common difference of -2.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,2,6,7]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">3</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>Replace <code>nums[0] = 1</code> with -2. The array becomes <code>[-2, 2, 6, 7]</code>.</li>\n\t<li>Select the subarray <code>[<u><strong>-2, 2, 6</strong></u>, 7]</code>, which is arithmetic because consecutive elements have a common difference of 4.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>4 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>1 &lt;= nums[i] &lt;= 10<sup>5</sup></code></li>\n</ul>\n",
+  "content_markdown": "You are given an integer array `nums`.\n\nA subarray is **arithmetic** if the difference between consecutive elements in the subarray is constant.\n\nYou can replace **at most one** element in `nums` with any **integer**. Then, you select an arithmetic subarray from `nums`.\n\nReturn an integer denoting the **maximum** length of the arithmetic subarray you can select.\n\n \n\n**Example 1:**\n\n**Input:** nums = [9,7,5,10,1]\n\n**Output:** 5\n\n**Explanation:**\n\n  * Replace `nums[3] = 10` with 3. The array becomes `[9, 7, 5, 3, 1]`.\n  * Select the subarray `[_**9, 7, 5, 3, 1**_]`, which is arithmetic because consecutive elements have a common difference of -2.\n\n\n\n**Example 2:**\n\n**Input:** nums = [1,2,6,7]\n\n**Output:** 3\n\n**Explanation:**\n\n  * Replace `nums[0] = 1` with -2. The array becomes `[-2, 2, 6, 7]`.\n  * Select the subarray `[_**-2, 2, 6**_ , 7]`, which is arithmetic because consecutive elements have a common difference of 4.\n\n\n\n \n\n**Constraints:**\n\n  * `4 <= nums.length <= 105`\n  * `1 <= nums[i] <= 105`",
+  "question": "You are given an integer array `nums`.\n\nA subarray is **arithmetic** if the difference between consecutive elements in the subarray is constant.\n\nYou can replace **at most one** element in `nums` with any **integer**. Then, you select an arithmetic subarray from `nums`.\n\nReturn an integer denoting the **maximum** length of the arithmetic subarray you can select.",
+  "examples": "**Example 1:**\n\n**Input:** nums = [9,7,5,10,1]\n\n**Output:** 5\n\n**Explanation:**\n\n  * Replace `nums[3] = 10` with 3. The array becomes `[9, 7, 5, 3, 1]`.\n  * Select the subarray `[_**9, 7, 5, 3, 1**_]`, which is arithmetic because consecutive elements have a common difference of -2.\n\n\n\n**Example 2:**\n\n**Input:** nums = [1,2,6,7]\n\n**Output:** 3\n\n**Explanation:**\n\n  * Replace `nums[0] = 1` with -2. The array becomes `[-2, 2, 6, 7]`.\n  * Select the subarray `[_**-2, 2, 6**_ , 7]`, which is arithmetic because consecutive elements have a common difference of 4.",
+  "constraints": "**Constraints:**\n\n  * `4 <= nums.length <= 105`\n  * `1 <= nums[i] <= 105`",
+  "topics": [
+    "Array",
+    "Enumeration"
+  ],
+  "total_accepted": 12325,
+  "total_submissions": 56290,
+  "acceptance_rate": "21.9%",
+  "similar_questions": [],
+  "hints": [
+    "Precompute <code>L[i]</code> = length of longest arithmetic subarray ending at <code>i</code> using fixed differences.",
+    "Precompute <code>R[i]</code> = length of longest arithmetic subarray starting at <code>i</code>.",
+    "For each index <code>i</code> as the replaced element, check if neighbors allow a common difference <code>d = (nums[i+1] - nums[i-1]) / 2</code> and combine <code>L[i-1]</code> and <code>R[i+1]</code>.",
+    "Also consider extending only left or only right, and take the maximum over all positions."
+  ]
+}

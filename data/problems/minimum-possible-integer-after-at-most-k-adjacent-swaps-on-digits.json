@@ -1,0 +1,26 @@
+{
+  "id": "1505",
+  "title": "Minimum Possible Integer After at Most K Adjacent Swaps On Digits",
+  "slug": "minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits",
+  "difficulty": "Hard",
+  "category": "Algorithms",
+  "content_html": "<p>You are given a string <code>num</code> representing <strong>the digits</strong> of a very large integer and an integer <code>k</code>. You are allowed to swap any two adjacent digits of the integer <strong>at most</strong> <code>k</code> times.</p>\n\n<p>Return <em>the minimum integer you can obtain also as a string</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2020/06/17/q4_1.jpg\" style=\"width: 500px; height: 40px;\" />\n<pre>\n<strong>Input:</strong> num = &quot;4321&quot;, k = 4\n<strong>Output:</strong> &quot;1342&quot;\n<strong>Explanation:</strong> The steps to obtain the minimum integer from 4321 with 4 adjacent swaps are shown.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> num = &quot;100&quot;, k = 1\n<strong>Output:</strong> &quot;010&quot;\n<strong>Explanation:</strong> It&#39;s ok for the output to have leading zeros, but the input is guaranteed not to have any leading zeros.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> num = &quot;36789&quot;, k = 1000\n<strong>Output:</strong> &quot;36789&quot;\n<strong>Explanation:</strong> We can keep the number without any swaps.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= num.length &lt;= 3 * 10<sup>4</sup></code></li>\n\t<li><code>num</code> consists of only <strong>digits</strong> and does not contain <strong>leading zeros</strong>.</li>\n\t<li><code>1 &lt;= k &lt;= 10<sup>9</sup></code></li>\n</ul>\n",
+  "content_markdown": "You are given a string `num` representing **the digits** of a very large integer and an integer `k`. You are allowed to swap any two adjacent digits of the integer **at most** `k` times.\n\nReturn _the minimum integer you can obtain also as a string_.\n\n \n\n**Example 1:**\n\n![](https://assets.leetcode.com/uploads/2020/06/17/q4_1.jpg)\n    \n    \n    **Input:** num = \"4321\", k = 4\n    **Output:** \"1342\"\n    **Explanation:** The steps to obtain the minimum integer from 4321 with 4 adjacent swaps are shown.\n    \n\n**Example 2:**\n    \n    \n    **Input:** num = \"100\", k = 1\n    **Output:** \"010\"\n    **Explanation:** It's ok for the output to have leading zeros, but the input is guaranteed not to have any leading zeros.\n    \n\n**Example 3:**\n    \n    \n    **Input:** num = \"36789\", k = 1000\n    **Output:** \"36789\"\n    **Explanation:** We can keep the number without any swaps.\n    \n\n \n\n**Constraints:**\n\n  * `1 <= num.length <= 3 * 104`\n  * `num` consists of only **digits** and does not contain **leading zeros**.\n  * `1 <= k <= 109`",
+  "question": "You are given a string `num` representing **the digits** of a very large integer and an integer `k`. You are allowed to swap any two adjacent digits of the integer **at most** `k` times.\n\nReturn _the minimum integer you can obtain also as a string_.",
+  "examples": "**Example 1:**\n\n![](https://assets.leetcode.com/uploads/2020/06/17/q4_1.jpg)\n    \n    \n    **Input:** num = \"4321\", k = 4\n    **Output:** \"1342\"\n    **Explanation:** The steps to obtain the minimum integer from 4321 with 4 adjacent swaps are shown.\n    \n\n**Example 2:**\n    \n    \n    **Input:** num = \"100\", k = 1\n    **Output:** \"010\"\n    **Explanation:** It's ok for the output to have leading zeros, but the input is guaranteed not to have any leading zeros.\n    \n\n**Example 3:**\n    \n    \n    **Input:** num = \"36789\", k = 1000\n    **Output:** \"36789\"\n    **Explanation:** We can keep the number without any swaps.",
+  "constraints": "**Constraints:**\n\n  * `1 <= num.length <= 3 * 104`\n  * `num` consists of only **digits** and does not contain **leading zeros**.\n  * `1 <= k <= 109`",
+  "topics": [
+    "String",
+    "Greedy",
+    "Binary Indexed Tree",
+    "Segment Tree"
+  ],
+  "total_accepted": 13872,
+  "total_submissions": 32798,
+  "acceptance_rate": "42.3%",
+  "similar_questions": [],
+  "hints": [
+    "We want to make the smaller digits the most significant digits in the number.",
+    "For each index i, check the smallest digit in a window of size k and append it to the answer. Update the indices of all digits in this range accordingly."
+  ]
+}

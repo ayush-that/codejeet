@@ -1,0 +1,22 @@
+{
+  "id": "3870",
+  "title": "Count Commas in Range",
+  "slug": "count-commas-in-range",
+  "difficulty": "Easy",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer <code>n</code>.</p>\n\n<p>Return the <strong>total</strong> number of commas used when writing all integers from <code>[1, n]</code> (inclusive) in <strong>standard</strong> number formatting.</p>\n\n<p>In <strong>standard</strong> formatting:</p>\n\n<ul>\n\t<li>A comma is inserted after <strong>every three</strong> digits from the right.</li>\n\t<li>Numbers with <strong>fewer</strong> than 4 digits contain no commas.</li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 1002</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">3</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The numbers <code>&quot;1,000&quot;</code>, <code>&quot;1,001&quot;</code>, and <code>&quot;1,002&quot;</code> each contain one comma, giving a total of 3.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 998</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">0</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>All numbers from 1 to 998 have fewer than four digits. Therefore, no commas are used.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 10<sup>5</sup></code></li>\n</ul>\n",
+  "content_markdown": "You are given an integer `n`.\n\nReturn the **total** number of commas used when writing all integers from `[1, n]` (inclusive) in **standard** number formatting.\n\nIn **standard** formatting:\n\n  * A comma is inserted after **every three** digits from the right.\n  * Numbers with **fewer** than 4 digits contain no commas.\n\n\n\n \n\n**Example 1:**\n\n**Input:** n = 1002\n\n**Output:** 3\n\n**Explanation:**\n\nThe numbers `\"1,000\"`, `\"1,001\"`, and `\"1,002\"` each contain one comma, giving a total of 3.\n\n**Example 2:**\n\n**Input:** n = 998\n\n**Output:** 0\n\n**Explanation:**\n\nAll numbers from 1 to 998 have fewer than four digits. Therefore, no commas are used.\n\n \n\n**Constraints:**\n\n  * `1 <= n <= 105`",
+  "question": "You are given an integer `n`.\n\nReturn the **total** number of commas used when writing all integers from `[1, n]` (inclusive) in **standard** number formatting.\n\nIn **standard** formatting:\n\n  * A comma is inserted after **every three** digits from the right.\n  * Numbers with **fewer** than 4 digits contain no commas.",
+  "examples": "**Example 1:**\n\n**Input:** n = 1002\n\n**Output:** 3\n\n**Explanation:**\n\nThe numbers `\"1,000\"`, `\"1,001\"`, and `\"1,002\"` each contain one comma, giving a total of 3.\n\n**Example 2:**\n\n**Input:** n = 998\n\n**Output:** 0\n\n**Explanation:**\n\nAll numbers from 1 to 998 have fewer than four digits. Therefore, no commas are used.",
+  "constraints": "**Constraints:**\n\n  * `1 <= n <= 105`",
+  "topics": [
+    "Math"
+  ],
+  "total_accepted": 250359,
+  "total_submissions": 320342,
+  "acceptance_rate": "78.2%",
+  "similar_questions": [],
+  "hints": [
+    "Numbers in the range <code>[1000, 100000]</code> have one comma."
+  ]
+}

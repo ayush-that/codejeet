@@ -1,0 +1,37 @@
+{
+  "id": "2376",
+  "title": "Count Special Integers",
+  "slug": "count-special-integers",
+  "difficulty": "Hard",
+  "category": "Algorithms",
+  "content_html": "<p>We call a positive integer <strong>special</strong> if all of its digits are <strong>distinct</strong>.</p>\n\n<p>Given a <strong>positive</strong> integer <code>n</code>, return <em>the number of special integers that belong to the interval </em><code>[1, n]</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 20\n<strong>Output:</strong> 19\n<strong>Explanation:</strong> All the integers from 1 to 20, except 11, are special. Thus, there are 19 special integers.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 5\n<strong>Output:</strong> 5\n<strong>Explanation:</strong> All the integers from 1 to 5 are special.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 135\n<strong>Output:</strong> 110\n<strong>Explanation:</strong> There are 110 integers from 1 to 135 that are special.\nSome of the integers that are not special are: 22, 114, and 131.</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 2 * 10<sup>9</sup></code></li>\n</ul>\n",
+  "content_markdown": "We call a positive integer **special** if all of its digits are **distinct**.\n\nGiven a **positive** integer `n`, return _the number of special integers that belong to the interval_`[1, n]`.\n\n \n\n**Example 1:**\n    \n    \n    **Input:** n = 20\n    **Output:** 19\n    **Explanation:** All the integers from 1 to 20, except 11, are special. Thus, there are 19 special integers.\n    \n\n**Example 2:**\n    \n    \n    **Input:** n = 5\n    **Output:** 5\n    **Explanation:** All the integers from 1 to 5 are special.\n    \n\n**Example 3:**\n    \n    \n    **Input:** n = 135\n    **Output:** 110\n    **Explanation:** There are 110 integers from 1 to 135 that are special.\n    Some of the integers that are not special are: 22, 114, and 131.\n\n \n\n**Constraints:**\n\n  * `1 <= n <= 2 * 109`",
+  "question": "We call a positive integer **special** if all of its digits are **distinct**.\n\nGiven a **positive** integer `n`, return _the number of special integers that belong to the interval_`[1, n]`.",
+  "examples": "**Example 1:**\n    \n    \n    **Input:** n = 20\n    **Output:** 19\n    **Explanation:** All the integers from 1 to 20, except 11, are special. Thus, there are 19 special integers.\n    \n\n**Example 2:**\n    \n    \n    **Input:** n = 5\n    **Output:** 5\n    **Explanation:** All the integers from 1 to 5 are special.\n    \n\n**Example 3:**\n    \n    \n    **Input:** n = 135\n    **Output:** 110\n    **Explanation:** There are 110 integers from 1 to 135 that are special.\n    Some of the integers that are not special are: 22, 114, and 131.",
+  "constraints": "**Constraints:**\n\n  * `1 <= n <= 2 * 109`",
+  "topics": [
+    "Math",
+    "Dynamic Programming"
+  ],
+  "total_accepted": 20963,
+  "total_submissions": 46063,
+  "acceptance_rate": "45.5%",
+  "similar_questions": [
+    {
+      "title": "Count Numbers with Unique Digits",
+      "slug": "count-numbers-with-unique-digits",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/count-numbers-with-unique-digits/"
+    },
+    {
+      "title": "K-th Smallest in Lexicographical Order",
+      "slug": "k-th-smallest-in-lexicographical-order",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/k-th-smallest-in-lexicographical-order/"
+    }
+  ],
+  "hints": [
+    "Try to think of dynamic programming.",
+    "Use the idea of digit dynamic programming to build the numbers, in addition to a bitmask that will tell which digits you have used so far on the number that you are building."
+  ]
+}

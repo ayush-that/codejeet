@@ -1,0 +1,24 @@
+{
+  "id": "3535",
+  "title": "Unit Conversion II",
+  "slug": "unit-conversion-ii",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "",
+  "content_markdown": "",
+  "question": "",
+  "examples": "",
+  "constraints": "",
+  "topics": [
+    "Array",
+    "Math",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory"
+  ],
+  "total_accepted": 973,
+  "total_submissions": 1644,
+  "acceptance_rate": "59.2%",
+  "similar_questions": [],
+  "hints": null
+}

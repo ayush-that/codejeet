@@ -1,0 +1,48 @@
+{
+  "id": "2454",
+  "title": "Next Greater Element IV",
+  "slug": "next-greater-element-iv",
+  "difficulty": "Hard",
+  "category": "Algorithms",
+  "content_html": "<p>You are given a <strong>0-indexed</strong> array of non-negative integers <code>nums</code>. For each integer in <code>nums</code>, you must find its respective <strong>second greater</strong> integer.</p>\n\n<p>The <strong>second greater</strong> integer of <code>nums[i]</code> is <code>nums[j]</code> such that:</p>\n\n<ul>\n\t<li><code>j &gt; i</code></li>\n\t<li><code>nums[j] &gt; nums[i]</code></li>\n\t<li>There exists <strong>exactly one</strong> index <code>k</code> such that <code>nums[k] &gt; nums[i]</code> and <code>i &lt; k &lt; j</code>.</li>\n</ul>\n\n<p>If there is no such <code>nums[j]</code>, the second greater integer is considered to be <code>-1</code>.</p>\n\n<ul>\n\t<li>For example, in the array <code>[1, 2, 4, 3]</code>, the second greater integer of <code>1</code> is <code>4</code>, <code>2</code> is <code>3</code>,&nbsp;and that of <code>3</code> and <code>4</code> is <code>-1</code>.</li>\n</ul>\n\n<p>Return<em> an integer array </em><code>answer</code><em>, where </em><code>answer[i]</code><em> is the second greater integer of </em><code>nums[i]</code><em>.</em></p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [2,4,0,9,6]\n<strong>Output:</strong> [9,6,6,-1,-1]\n<strong>Explanation:</strong>\n0th index: 4 is the first integer greater than 2, and 9 is the second integer greater than 2, to the right of 2.\n1st index: 9 is the first, and 6 is the second integer greater than 4, to the right of 4.\n2nd index: 9 is the first, and 6 is the second integer greater than 0, to the right of 0.\n3rd index: There is no integer greater than 9 to its right, so the second greater integer is considered to be -1.\n4th index: There is no integer greater than 6 to its right, so the second greater integer is considered to be -1.\nThus, we return [9,6,6,-1,-1].\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [3,3]\n<strong>Output:</strong> [-1,-1]\n<strong>Explanation:</strong>\nWe return [-1,-1] since neither integer has any integer greater than it.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>0 &lt;= nums[i] &lt;= 10<sup>9</sup></code></li>\n</ul>\n",
+  "content_markdown": "You are given a **0-indexed** array of non-negative integers `nums`. For each integer in `nums`, you must find its respective **second greater** integer.\n\nThe **second greater** integer of `nums[i]` is `nums[j]` such that:\n\n  * `j > i`\n  * `nums[j] > nums[i]`\n  * There exists **exactly one** index `k` such that `nums[k] > nums[i]` and `i < k < j`.\n\n\n\nIf there is no such `nums[j]`, the second greater integer is considered to be `-1`.\n\n  * For example, in the array `[1, 2, 4, 3]`, the second greater integer of `1` is `4`, `2` is `3`, and that of `3` and `4` is `-1`.\n\n\n\nReturn _an integer array_`answer` _, where_`answer[i]`_is the second greater integer of_`nums[i]`_._\n\n \n\n**Example 1:**\n    \n    \n    **Input:** nums = [2,4,0,9,6]\n    **Output:** [9,6,6,-1,-1]\n    **Explanation:**\n    0th index: 4 is the first integer greater than 2, and 9 is the second integer greater than 2, to the right of 2.\n    1st index: 9 is the first, and 6 is the second integer greater than 4, to the right of 4.\n    2nd index: 9 is the first, and 6 is the second integer greater than 0, to the right of 0.\n    3rd index: There is no integer greater than 9 to its right, so the second greater integer is considered to be -1.\n    4th index: There is no integer greater than 6 to its right, so the second greater integer is considered to be -1.\n    Thus, we return [9,6,6,-1,-1].\n    \n\n**Example 2:**\n    \n    \n    **Input:** nums = [3,3]\n    **Output:** [-1,-1]\n    **Explanation:**\n    We return [-1,-1] since neither integer has any integer greater than it.\n    \n\n \n\n**Constraints:**\n\n  * `1 <= nums.length <= 105`\n  * `0 <= nums[i] <= 109`",
+  "question": "You are given a **0-indexed** array of non-negative integers `nums`. For each integer in `nums`, you must find its respective **second greater** integer.\n\nThe **second greater** integer of `nums[i]` is `nums[j]` such that:\n\n  * `j > i`\n  * `nums[j] > nums[i]`\n  * There exists **exactly one** index `k` such that `nums[k] > nums[i]` and `i < k < j`.\n\n\n\nIf there is no such `nums[j]`, the second greater integer is considered to be `-1`.\n\n  * For example, in the array `[1, 2, 4, 3]`, the second greater integer of `1` is `4`, `2` is `3`, and that of `3` and `4` is `-1`.\n\n\n\nReturn _an integer array_`answer` _, where_`answer[i]`_is the second greater integer of_`nums[i]`_._",
+  "examples": "**Example 1:**\n    \n    \n    **Input:** nums = [2,4,0,9,6]\n    **Output:** [9,6,6,-1,-1]\n    **Explanation:**\n    0th index: 4 is the first integer greater than 2, and 9 is the second integer greater than 2, to the right of 2.\n    1st index: 9 is the first, and 6 is the second integer greater than 4, to the right of 4.\n    2nd index: 9 is the first, and 6 is the second integer greater than 0, to the right of 0.\n    3rd index: There is no integer greater than 9 to its right, so the second greater integer is considered to be -1.\n    4th index: There is no integer greater than 6 to its right, so the second greater integer is considered to be -1.\n    Thus, we return [9,6,6,-1,-1].\n    \n\n**Example 2:**\n    \n    \n    **Input:** nums = [3,3]\n    **Output:** [-1,-1]\n    **Explanation:**\n    We return [-1,-1] since neither integer has any integer greater than it.",
+  "constraints": "**Constraints:**\n\n  * `1 <= nums.length <= 105`\n  * `0 <= nums[i] <= 109`",
+  "topics": [
+    "Array",
+    "Binary Search",
+    "Stack",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Monotonic Stack"
+  ],
+  "total_accepted": 22010,
+  "total_submissions": 50699,
+  "acceptance_rate": "43.4%",
+  "similar_questions": [
+    {
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/next-greater-element-i/"
+    },
+    {
+      "title": "Replace Elements with Greatest Element on Right Side",
+      "slug": "replace-elements-with-greatest-element-on-right-side",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/"
+    },
+    {
+      "title": "Apply Operations to Maximize Score",
+      "slug": "apply-operations-to-maximize-score",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/apply-operations-to-maximize-score/"
+    }
+  ],
+  "hints": [
+    "Move forward in nums and store the value in a non-increasing stack for the first greater value.",
+    "Move the value in the stack to an ordered data structure for the second greater value.",
+    "Move value from the ordered data structure for the answer."
+  ]
+}

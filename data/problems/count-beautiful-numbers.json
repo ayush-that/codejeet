@@ -1,0 +1,22 @@
+{
+  "id": "3490",
+  "title": "Count Beautiful Numbers",
+  "slug": "count-beautiful-numbers",
+  "difficulty": "Hard",
+  "category": "Algorithms",
+  "content_html": "<p data-end=\"387\" data-start=\"189\">You are given two positive integers, <code><font face=\"monospace\">l</font></code> and <code><font face=\"monospace\">r</font></code>. A positive integer is called <strong data-end=\"276\" data-start=\"263\">beautiful</strong> if the product of its digits is divisible by the sum of its digits.</p>\n\n<p data-end=\"529\" data-start=\"448\">Return the count of <strong>beautiful</strong> numbers between <code>l</code> and <code>r</code>, inclusive.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">l = 10, r = 20</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">2</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The beautiful numbers in the range are 10 and 20.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">l = 1, r = 15</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">10</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The beautiful numbers in the range are 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= l &lt;= r &lt; 10<sup>9</sup></code></li>\n</ul>\n",
+  "content_markdown": "You are given two positive integers, `l` and `r`. A positive integer is called **beautiful** if the product of its digits is divisible by the sum of its digits.\n\nReturn the count of **beautiful** numbers between `l` and `r`, inclusive.\n\n \n\n**Example 1:**\n\n**Input:** l = 10, r = 20\n\n**Output:** 2\n\n**Explanation:**\n\nThe beautiful numbers in the range are 10 and 20.\n\n**Example 2:**\n\n**Input:** l = 1, r = 15\n\n**Output:** 10\n\n**Explanation:**\n\nThe beautiful numbers in the range are 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10.\n\n \n\n**Constraints:**\n\n  * `1 <= l <= r < 109`",
+  "question": "You are given two positive integers, `l` and `r`. A positive integer is called **beautiful** if the product of its digits is divisible by the sum of its digits.\n\nReturn the count of **beautiful** numbers between `l` and `r`, inclusive.",
+  "examples": "**Example 1:**\n\n**Input:** l = 10, r = 20\n\n**Output:** 2\n\n**Explanation:**\n\nThe beautiful numbers in the range are 10 and 20.\n\n**Example 2:**\n\n**Input:** l = 1, r = 15\n\n**Output:** 10\n\n**Explanation:**\n\nThe beautiful numbers in the range are 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10.",
+  "constraints": "**Constraints:**\n\n  * `1 <= l <= r < 109`",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "total_accepted": 6516,
+  "total_submissions": 26080,
+  "acceptance_rate": "25.0%",
+  "similar_questions": [],
+  "hints": [
+    "Use digit dynamic programming."
+  ]
+}
