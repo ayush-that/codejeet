@@ -6,6 +6,8 @@ import { dark } from "@clerk/themes";
 import { ThemeProvider } from "@/components/theme-provider";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { SponsorTopBar } from "@/components/AdPlacements";
+import { CornerSponsor } from "@/components/CornerSponsor";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { Toaster } from "@/components/ui/toaster";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -111,9 +113,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           >
             <div className="min-h-screen bg-background flex flex-col">
               <div className="sticky top-0 z-50 bg-background">
+                <SponsorTopBar />
                 <Navbar />
               </div>
               <main className="flex-1 overflow-x-clip">{children}</main>
+              <CornerSponsor />
               <Footer />
               <Toaster />
             </div>

@@ -6,6 +6,7 @@ const FOOTER_LINKS = [
   { href: "/contact", label: "Contact" },
   { href: "/privacy", label: "Privacy" },
   { href: "/developers", label: "Developers" },
+  { href: "/advertise", label: "Advertise" },
 ];
 
 const Footer = () => {
