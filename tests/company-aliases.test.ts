@@ -45,6 +45,15 @@ describe("resolveLegacyPath", () => {
     assert.equal(resolveLegacyPath("/company"), null);
     assert.equal(resolveLegacyPath("/compare/a-vs-b-vs-c"), null);
   });
+
+  it("ignores slugs that only exist on Object.prototype", () => {
+    assert.equal(resolveLegacyPath("/company/constructor"), null);
+    assert.equal(resolveLegacyPath("/company/toString"), null);
+    assert.equal(resolveLegacyPath("/company/__proto__"), null);
+    assert.equal(resolveLegacyPath("/company/constructor/opengraph-image"), null);
+    assert.equal(resolveLegacyPath("/compare/constructor-vs-wix"), null);
+    assert.equal(resolveLegacyPath("/compare/snap-vs-toString"), null);
+  });
 });
 
 describe("COMPANY_ALIASES", () => {

@@ -29,13 +29,22 @@ const COMPANY_PATH = /^\/company\/([^/]+)(\/[^/]*)?$/;
 const COMPARE_PATH = /^\/compare\/([^/]+)$/;
 
 /**
+ * Reads an alias without falling through to Object.prototype. A bare lookup
+ * would accept inherited names such as "constructor" or "toString" and build a
+ * redirect out of a function body.
+ */
+function aliasFor(slug: string): string | undefined {
+  return Object.hasOwn(COMPANY_ALIASES, slug) ? COMPANY_ALIASES[slug] : undefined;
+}
+
+/**
  * Returns the path an old company URL should permanently redirect to, or null
  * when the path is already current.
  */
 export function resolveLegacyPath(pathname: string): string | null {
   const company = COMPANY_PATH.exec(pathname);
   if (company) {
-    const canonical = COMPANY_ALIASES[company[1]];
+    const canonical = aliasFor(company[1]);
     if (!canonical) return null;
 
     // The social image keeps its own path. Every other sub-path is a topic,
@@ -51,7 +60,7 @@ export function resolveLegacyPath(pathname: string): string | null {
     const sides = compare[1].split("-vs-");
     if (sides.length !== 2) return null;
 
-    const renamed = sides.map((side) => COMPANY_ALIASES[side]).filter(Boolean);
+    const renamed = sides.map((side) => aliasFor(side)).filter(Boolean);
     if (renamed.length === 0) return null;
 
     // A renamed company has no guaranteed counterpart pair in the comparison
