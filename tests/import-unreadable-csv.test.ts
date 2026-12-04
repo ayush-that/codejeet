@@ -30,7 +30,7 @@ describe("importCompanies", () => {
 
       const raw = await readFile(path.join(companiesDir, "acme.csv"), "utf8");
       assert.equal(raw, BROKEN);
-      assert.match(logs.join("\n"), /Companies: 1 \(refreshed 0, kept 0, new 0, unreadable 1\)/);
+      assert.match(logs.join("\n"), /Companies: 1 \(refreshed 0, kept 0, new 0, unreadable 1,/);
     } finally {
       await rm(companiesDir, { recursive: true, force: true });
       await rm(liquidDir, { recursive: true, force: true });
