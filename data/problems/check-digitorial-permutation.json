@@ -1,0 +1,24 @@
+{
+  "id": "3848",
+  "title": "Check Digitorial Permutation",
+  "slug": "check-digitorial-permutation",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer <code>n</code>.</p>\n\n<p>A number is called <strong>digitorial</strong> if the sum of the <strong>factorials</strong> of its digits is <strong>equal</strong> to the number itself.</p>\n\n<p>Determine whether <strong>any permutation</strong> of <code>n</code> (including the original order) forms a <strong>digitorial</strong> number.</p>\n\n<p>Return <code>true</code> if such a <strong>permutation</strong> exists, otherwise return <code>false</code>.</p>\n\n<p><strong>Note</strong>:</p>\n\n<ul>\n\t<li>The <strong>factorial</strong> of a non-negative integer <code>x</code>, denoted as <code>x!</code>, is the <strong>product</strong> of all positive integers <strong>less than or equal</strong> to <code>x</code>, and <code>0! = 1</code>.</li>\n\t<li>A <strong>permutation</strong> is a rearrangement of all the digits of a number that does <strong>not</strong> start with zero. Any arrangement starting with zero is invalid.</li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 145</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">true</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The number 145 itself is digitorial since <code>1! + 4! + 5! = 1 + 24 + 120 = 145</code>. Thus, the answer is <code>true</code>.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 10</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">false</span></p>\n\n<p><strong>Explanation:</strong>​​​​​​​</p>\n\n<p>10 is not digitorial since <code>1! + 0! = 2</code> is not equal to 10, and the permutation <code>&quot;01&quot;</code> is invalid because it starts with zero.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 10<sup>9</sup></code></li>\n</ul>\n",
+  "content_markdown": "You are given an integer `n`.\n\nA number is called **digitorial** if the sum of the **factorials** of its digits is **equal** to the number itself.\n\nDetermine whether **any permutation** of `n` (including the original order) forms a **digitorial** number.\n\nReturn `true` if such a **permutation** exists, otherwise return `false`.\n\n**Note** :\n\n  * The **factorial** of a non-negative integer `x`, denoted as `x!`, is the **product** of all positive integers **less than or equal** to `x`, and `0! = 1`.\n  * A **permutation** is a rearrangement of all the digits of a number that does **not** start with zero. Any arrangement starting with zero is invalid.\n\n\n\n \n\n**Example 1:**\n\n**Input:** n = 145\n\n**Output:** true\n\n**Explanation:**\n\nThe number 145 itself is digitorial since `1! + 4! + 5! = 1 + 24 + 120 = 145`. Thus, the answer is `true`.\n\n**Example 2:**\n\n**Input:** n = 10\n\n**Output:** false\n\n**Explanation:** ​​​​​​​\n\n10 is not digitorial since `1! + 0! = 2` is not equal to 10, and the permutation `\"01\"` is invalid because it starts with zero.\n\n \n\n**Constraints:**\n\n  * `1 <= n <= 10^9`",
+  "question": "You are given an integer `n`.\n\nA number is called **digitorial** if the sum of the **factorials** of its digits is **equal** to the number itself.\n\nDetermine whether **any permutation** of `n` (including the original order) forms a **digitorial** number.\n\nReturn `true` if such a **permutation** exists, otherwise return `false`.\n\n**Note** :\n\n  * The **factorial** of a non-negative integer `x`, denoted as `x!`, is the **product** of all positive integers **less than or equal** to `x`, and `0! = 1`.\n  * A **permutation** is a rearrangement of all the digits of a number that does **not** start with zero. Any arrangement starting with zero is invalid.",
+  "examples": "**Example 1:**\n\n**Input:** n = 145\n\n**Output:** true\n\n**Explanation:**\n\nThe number 145 itself is digitorial since `1! + 4! + 5! = 1 + 24 + 120 = 145`. Thus, the answer is `true`.\n\n**Example 2:**\n\n**Input:** n = 10\n\n**Output:** false\n\n**Explanation:** ​​​​​​​\n\n10 is not digitorial since `1! + 0! = 2` is not equal to 10, and the permutation `\"01\"` is invalid because it starts with zero.",
+  "constraints": "**Constraints:**\n\n  * `1 <= n <= 10^9`",
+  "topics": [
+    "Math",
+    "Counting"
+  ],
+  "total_accepted": 44805,
+  "total_submissions": 96893,
+  "acceptance_rate": "46.2%",
+  "similar_questions": [],
+  "hints": [
+    "Precompute the factorial of digits <code>0</code> to <code>9</code> and compute the sum of factorials of the digits.",
+    "Check whether the digits of this sum can be formed using exactly the digits of <code>n</code> (no leading zero allowed)."
+  ]
+}

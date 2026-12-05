@@ -1,0 +1,26 @@
+{
+  "id": "1536",
+  "title": "Minimum Swaps to Arrange a Binary Grid",
+  "slug": "minimum-swaps-to-arrange-a-binary-grid",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "<p>Given an <code>n x n</code> binary <code>grid</code>, in one step you can choose two <strong>adjacent rows</strong> of the grid and swap them.</p>\n\n<p>A grid is said to be <strong>valid</strong> if all the cells above the main diagonal are <strong>zeros</strong>.</p>\n\n<p>Return <em>the minimum number of steps</em> needed to make the grid valid, or <strong>-1</strong> if the grid cannot be valid.</p>\n\n<p>The main diagonal of a grid is the diagonal that starts at cell <code>(1, 1)</code> and ends at cell <code>(n, n)</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2020/07/28/fw.jpg\" style=\"width: 750px; height: 141px;\" />\n<pre>\n<strong>Input:</strong> grid = [[0,0,1],[1,1,0],[1,0,0]]\n<strong>Output:</strong> 3\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2020/07/16/e2.jpg\" style=\"width: 270px; height: 270px;\" />\n<pre>\n<strong>Input:</strong> grid = [[0,1,1,0],[0,1,1,0],[0,1,1,0],[0,1,1,0]]\n<strong>Output:</strong> -1\n<strong>Explanation:</strong> All rows are similar, swaps have no effect on the grid.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2020/07/16/e3.jpg\" style=\"width: 200px; height: 200px;\" />\n<pre>\n<strong>Input:</strong> grid = [[1,0,0],[1,1,0],[1,1,1]]\n<strong>Output:</strong> 0\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>n == grid.length</code> <code>== grid[i].length</code></li>\n\t<li><code>1 &lt;= n &lt;= 200</code></li>\n\t<li><code>grid[i][j]</code> is either <code>0</code> or <code>1</code></li>\n</ul>\n",
+  "content_markdown": "Given an `n x n` binary `grid`, in one step you can choose two **adjacent rows** of the grid and swap them.\n\nA grid is said to be **valid** if all the cells above the main diagonal are **zeros**.\n\nReturn _the minimum number of steps_ needed to make the grid valid, or **-1** if the grid cannot be valid.\n\nThe main diagonal of a grid is the diagonal that starts at cell `(1, 1)` and ends at cell `(n, n)`.\n\n \n\n**Example 1:**\n\n![](https://assets.leetcode.com/uploads/2020/07/28/fw.jpg)\n    \n    \n    **Input:** grid = [[0,0,1],[1,1,0],[1,0,0]]\n    **Output:** 3\n    \n\n**Example 2:**\n\n![](https://assets.leetcode.com/uploads/2020/07/16/e2.jpg)\n    \n    \n    **Input:** grid = [[0,1,1,0],[0,1,1,0],[0,1,1,0],[0,1,1,0]]\n    **Output:** -1\n    **Explanation:** All rows are similar, swaps have no effect on the grid.\n    \n\n**Example 3:**\n\n![](https://assets.leetcode.com/uploads/2020/07/16/e3.jpg)\n    \n    \n    **Input:** grid = [[1,0,0],[1,1,0],[1,1,1]]\n    **Output:** 0\n    \n\n \n\n**Constraints:**\n\n  * `n == grid.length` `== grid[i].length`\n  * `1 <= n <= 200`\n  * `grid[i][j]` is either `0` or `1`",
+  "question": "Given an `n x n` binary `grid`, in one step you can choose two **adjacent rows** of the grid and swap them.\n\nA grid is said to be **valid** if all the cells above the main diagonal are **zeros**.\n\nReturn _the minimum number of steps_ needed to make the grid valid, or **-1** if the grid cannot be valid.\n\nThe main diagonal of a grid is the diagonal that starts at cell `(1, 1)` and ends at cell `(n, n)`.",
+  "examples": "**Example 1:**\n\n![](https://assets.leetcode.com/uploads/2020/07/28/fw.jpg)\n    \n    \n    **Input:** grid = [[0,0,1],[1,1,0],[1,0,0]]\n    **Output:** 3\n    \n\n**Example 2:**\n\n![](https://assets.leetcode.com/uploads/2020/07/16/e2.jpg)\n    \n    \n    **Input:** grid = [[0,1,1,0],[0,1,1,0],[0,1,1,0],[0,1,1,0]]\n    **Output:** -1\n    **Explanation:** All rows are similar, swaps have no effect on the grid.\n    \n\n**Example 3:**\n\n![](https://assets.leetcode.com/uploads/2020/07/16/e3.jpg)\n    \n    \n    **Input:** grid = [[1,0,0],[1,1,0],[1,1,1]]\n    **Output:** 0",
+  "constraints": "**Constraints:**\n\n  * `n == grid.length` `== grid[i].length`\n  * `1 <= n <= 200`\n  * `grid[i][j]` is either `0` or `1`",
+  "topics": [
+    "Array",
+    "Greedy",
+    "Matrix"
+  ],
+  "total_accepted": 108175,
+  "total_submissions": 154072,
+  "acceptance_rate": "70.2%",
+  "similar_questions": [],
+  "hints": [
+    "For each row of the grid calculate the most right 1 in the grid in the array maxRight.",
+    "To check if there exist answer, sort maxRight and check if maxRight[i] ≤ i for all possible i's.",
+    "If there exist an answer, simulate the swaps."
+  ]
+}

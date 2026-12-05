@@ -1,0 +1,24 @@
+{
+  "id": "3894",
+  "title": "Traffic Signal Color",
+  "slug": "traffic-signal-color",
+  "difficulty": "Easy",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer <code>timer</code> representing the remaining time (in seconds) on a traffic signal.</p>\n\n<p>The signal follows these rules:</p>\n\n<ul>\n\t<li>If <code>timer == 0</code>, the signal is <code>&quot;Green&quot;</code></li>\n\t<li>If <code>timer == 30</code>, the signal is <code>&quot;Orange&quot;</code></li>\n\t<li>If <code>30 &lt; timer &lt;= 90</code>, the signal is <code>&quot;Red&quot;</code></li>\n</ul>\n\n<p>Return the current state of the signal. If none of the above conditions are met, return <code>&quot;Invalid&quot;</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">timer = 60</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">&quot;Red&quot;</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Since <code>timer = 60</code>, and <code>30 &lt; timer &lt;= 90</code>, the answer is <code>&quot;Red&quot;</code>.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">timer = 5</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">&quot;Invalid&quot;</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Since <code>timer = 5</code>, it does not satisfy any of the given conditions, the answer is <code>&quot;Invalid&quot;</code>.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>0 &lt;= timer &lt;= 1000</code></li>\n</ul>\n",
+  "content_markdown": "You are given an integer `timer` representing the remaining time (in seconds) on a traffic signal.\n\nThe signal follows these rules:\n\n  * If `timer == 0`, the signal is `\"Green\"`\n  * If `timer == 30`, the signal is `\"Orange\"`\n  * If `30 < timer <= 90`, the signal is `\"Red\"`\n\n\n\nReturn the current state of the signal. If none of the above conditions are met, return `\"Invalid\"`.\n\n \n\n**Example 1:**\n\n**Input:** timer = 60\n\n**Output:** \"Red\"\n\n**Explanation:**\n\nSince `timer = 60`, and `30 < timer <= 90`, the answer is `\"Red\"`.\n\n**Example 2:**\n\n**Input:** timer = 5\n\n**Output:** \"Invalid\"\n\n**Explanation:**\n\nSince `timer = 5`, it does not satisfy any of the given conditions, the answer is `\"Invalid\"`.\n\n \n\n**Constraints:**\n\n  * `0 <= timer <= 1000`",
+  "question": "You are given an integer `timer` representing the remaining time (in seconds) on a traffic signal.\n\nThe signal follows these rules:\n\n  * If `timer == 0`, the signal is `\"Green\"`\n  * If `timer == 30`, the signal is `\"Orange\"`\n  * If `30 < timer <= 90`, the signal is `\"Red\"`\n\n\n\nReturn the current state of the signal. If none of the above conditions are met, return `\"Invalid\"`.",
+  "examples": "**Example 1:**\n\n**Input:** timer = 60\n\n**Output:** \"Red\"\n\n**Explanation:**\n\nSince `timer = 60`, and `30 < timer <= 90`, the answer is `\"Red\"`.\n\n**Example 2:**\n\n**Input:** timer = 5\n\n**Output:** \"Invalid\"\n\n**Explanation:**\n\nSince `timer = 5`, it does not satisfy any of the given conditions, the answer is `\"Invalid\"`.",
+  "constraints": "**Constraints:**\n\n  * `0 <= timer <= 1000`",
+  "topics": [
+    "Math",
+    "String",
+    "Simulation"
+  ],
+  "total_accepted": 57698,
+  "total_submissions": 69532,
+  "acceptance_rate": "83.0%",
+  "similar_questions": [],
+  "hints": [
+    "Simulate as described"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "3680",
+  "title": "Generate Schedule",
+  "slug": "generate-schedule",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer <code>n</code> representing <code>n</code> teams. You are asked to generate a schedule such that:</p>\n\n<ul>\n\t<li>Each team plays every other team <strong>exactly twice</strong>: once at home and once away.</li>\n\t<li>There is <strong>exactly one</strong> match per day; the schedule is a list of <strong>consecutive</strong> days and <code>schedule[i]</code> is the match on day <code>i</code>.</li>\n\t<li>No team plays on <strong>consecutive</strong> days.</li>\n</ul>\n\n<p>Return a 2D integer array <code>schedule</code>, where <code>schedule[i][0]</code> represents the home team and <code>schedule[i][1]</code> represents the away team. If multiple schedules meet the conditions, return <strong>any</strong> one of them.</p>\n\n<p>If no schedule exists that meets the conditions, return an empty array.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 3</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">[]</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>​​​​​​​Since each team plays every other team exactly twice, a total of 6 matches need to be played: <code>[0,1],[0,2],[1,2],[1,0],[2,0],[2,1]</code>.</p>\n\n<p>It&#39;s not possible to create a schedule without at least one team playing consecutive days.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 5</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">[[0,1],[2,3],[0,4],[1,2],[3,4],[0,2],[1,3],[2,4],[0,3],[1,4],[2,0],[3,1],[4,0],[2,1],[4,3],[1,0],[3,2],[4,1],[3,0],[4,2]]</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Since each team plays every other team exactly twice, a total of 20 matches need to be played.</p>\n\n<p>The output shows one of the schedules that meet the conditions. No team plays on consecutive days.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>2 &lt;= n &lt;= 50</code>​​​​​​​</li>\n</ul>\n",
+  "content_markdown": "You are given an integer `n` representing `n` teams. You are asked to generate a schedule such that:\n\n  * Each team plays every other team **exactly twice** : once at home and once away.\n  * There is **exactly one** match per day; the schedule is a list of **consecutive** days and `schedule[i]` is the match on day `i`.\n  * No team plays on **consecutive** days.\n\n\n\nReturn a 2D integer array `schedule`, where `schedule[i][0]` represents the home team and `schedule[i][1]` represents the away team. If multiple schedules meet the conditions, return **any** one of them.\n\nIf no schedule exists that meets the conditions, return an empty array.\n\n \n\n**Example 1:**\n\n**Input:** n = 3\n\n**Output:** []\n\n**Explanation:**\n\n​​​​​​​Since each team plays every other team exactly twice, a total of 6 matches need to be played: `[0,1],[0,2],[1,2],[1,0],[2,0],[2,1]`.\n\nIt's not possible to create a schedule without at least one team playing consecutive days.\n\n**Example 2:**\n\n**Input:** n = 5\n\n**Output:** [[0,1],[2,3],[0,4],[1,2],[3,4],[0,2],[1,3],[2,4],[0,3],[1,4],[2,0],[3,1],[4,0],[2,1],[4,3],[1,0],[3,2],[4,1],[3,0],[4,2]]\n\n**Explanation:**\n\nSince each team plays every other team exactly twice, a total of 20 matches need to be played.\n\nThe output shows one of the schedules that meet the conditions. No team plays on consecutive days.\n\n \n\n**Constraints:**\n\n  * `2 <= n <= 50`​​​​​​​",
+  "question": "You are given an integer `n` representing `n` teams. You are asked to generate a schedule such that:\n\n  * Each team plays every other team **exactly twice** : once at home and once away.\n  * There is **exactly one** match per day; the schedule is a list of **consecutive** days and `schedule[i]` is the match on day `i`.\n  * No team plays on **consecutive** days.\n\n\n\nReturn a 2D integer array `schedule`, where `schedule[i][0]` represents the home team and `schedule[i][1]` represents the away team. If multiple schedules meet the conditions, return **any** one of them.\n\nIf no schedule exists that meets the conditions, return an empty array.",
+  "examples": "**Example 1:**\n\n**Input:** n = 3\n\n**Output:** []\n\n**Explanation:**\n\n​​​​​​​Since each team plays every other team exactly twice, a total of 6 matches need to be played: `[0,1],[0,2],[1,2],[1,0],[2,0],[2,1]`.\n\nIt's not possible to create a schedule without at least one team playing consecutive days.\n\n**Example 2:**\n\n**Input:** n = 5\n\n**Output:** [[0,1],[2,3],[0,4],[1,2],[3,4],[0,2],[1,3],[2,4],[0,3],[1,4],[2,0],[3,1],[4,0],[2,1],[4,3],[1,0],[3,2],[4,1],[3,0],[4,2]]\n\n**Explanation:**\n\nSince each team plays every other team exactly twice, a total of 20 matches need to be played.\n\nThe output shows one of the schedules that meet the conditions. No team plays on consecutive days.",
+  "constraints": "**Constraints:**\n\n  * `2 <= n <= 50`​​​​​​​",
+  "topics": [
+    "Array",
+    "Math",
+    "Greedy"
+  ],
+  "total_accepted": 5315,
+  "total_submissions": 20514,
+  "acceptance_rate": "25.9%",
+  "similar_questions": [
+    {
+      "title": "Task Scheduler",
+      "slug": "task-scheduler",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/task-scheduler/"
+    }
+  ],
+  "hints": [
+    "The problem can be solved greedily or using randomization.",
+    "Try pairing teams greedily while ensuring neither team played on the previous day.",
+    "Keep track of how many games each team still has to play.",
+    "Among teams that didn't play the previous day, match a pair whose combined remaining games is highest.",
+    "If a greedy choice leads to a dead end, try a different match order."
+  ]
+}

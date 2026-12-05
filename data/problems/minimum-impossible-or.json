@@ -1,0 +1,25 @@
+{
+  "id": "2568",
+  "title": "Minimum Impossible OR",
+  "slug": "minimum-impossible-or",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "<p>You are given a <strong>0-indexed</strong>&nbsp;integer array <code>nums</code>.</p>\n\n<p>We say that an integer x is <strong>expressible</strong> from <code>nums</code> if there exist some integers <code>0 &lt;= index<sub>1</sub> &lt; index<sub>2</sub> &lt; ... &lt; index<sub>k</sub> &lt; nums.length</code> for which <code>nums[index<sub>1</sub>] | nums[index<sub>2</sub>] | ... | nums[index<sub>k</sub>] = x</code>. In other words, an integer is expressible if it can be written as the bitwise OR of some subsequence of <code>nums</code>.</p>\n\n<p>Return <em>the minimum <strong>positive non-zero integer</strong>&nbsp;that is not </em><em>expressible from </em><code>nums</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [2,1]\n<strong>Output:</strong> 4\n<strong>Explanation:</strong> 1 and 2 are already present in the array. We know that 3 is expressible, since nums[0] | nums[1] = 2 | 1 = 3. Since 4 is not expressible, we return 4.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [5,3,2]\n<strong>Output:</strong> 1\n<strong>Explanation:</strong> We can show that 1 is the smallest number that is not expressible.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>1 &lt;= nums[i] &lt;= 10<sup>9</sup></code></li>\n</ul>\n",
+  "content_markdown": "You are given a **0-indexed**  integer array `nums`.\n\nWe say that an integer x is **expressible** from `nums` if there exist some integers `0 <= index1 < index2 < ... < indexk < nums.length` for which `nums[index1] | nums[index2] | ... | nums[indexk] = x`. In other words, an integer is expressible if it can be written as the bitwise OR of some subsequence of `nums`.\n\nReturn _the minimum**positive non-zero integer**  that is not __expressible from_`nums`.\n\n \n\n**Example 1:**\n    \n    \n    **Input:** nums = [2,1]\n    **Output:** 4\n    **Explanation:** 1 and 2 are already present in the array. We know that 3 is expressible, since nums[0] | nums[1] = 2 | 1 = 3. Since 4 is not expressible, we return 4.\n    \n\n**Example 2:**\n    \n    \n    **Input:** nums = [5,3,2]\n    **Output:** 1\n    **Explanation:** We can show that 1 is the smallest number that is not expressible.\n    \n\n \n\n**Constraints:**\n\n  * `1 <= nums.length <= 10^5`\n  * `1 <= nums[i] <= 10^9`",
+  "question": "You are given a **0-indexed**  integer array `nums`.\n\nWe say that an integer x is **expressible** from `nums` if there exist some integers `0 <= index1 < index2 < ... < indexk < nums.length` for which `nums[index1] | nums[index2] | ... | nums[indexk] = x`. In other words, an integer is expressible if it can be written as the bitwise OR of some subsequence of `nums`.\n\nReturn _the minimum**positive non-zero integer**  that is not __expressible from_`nums`.",
+  "examples": "**Example 1:**\n    \n    \n    **Input:** nums = [2,1]\n    **Output:** 4\n    **Explanation:** 1 and 2 are already present in the array. We know that 3 is expressible, since nums[0] | nums[1] = 2 | 1 = 3. Since 4 is not expressible, we return 4.\n    \n\n**Example 2:**\n    \n    \n    **Input:** nums = [5,3,2]\n    **Output:** 1\n    **Explanation:** We can show that 1 is the smallest number that is not expressible.",
+  "constraints": "**Constraints:**\n\n  * `1 <= nums.length <= 10^5`\n  * `1 <= nums[i] <= 10^9`",
+  "topics": [
+    "Array",
+    "Bit Manipulation",
+    "Brainteaser"
+  ],
+  "total_accepted": 21878,
+  "total_submissions": 36618,
+  "acceptance_rate": "59.7%",
+  "similar_questions": [],
+  "hints": [
+    "Think about forming numbers in the powers of 2 using their bit representation.",
+    "The minimum power of 2 not present in the array will be the first number that could not be expressed using the given operation."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "3754",
+  "title": "Concatenate Non-Zero Digits and Multiply by Sum I",
+  "slug": "concatenate-non-zero-digits-and-multiply-by-sum-i",
+  "difficulty": "Easy",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer <code>n</code>.</p>\n\n<p>Form a new integer <code>x</code> by concatenating all the <strong>non-zero digits</strong> of <code>n</code> in their original order. If there are no <strong>non-zero</strong> digits, <code>x = 0</code>.</p>\n\n<p>Let <code>sum</code> be the <strong>sum of digits</strong> in <code>x</code>.</p>\n\n<p>Return an integer representing the value of <code>x * sum</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 10203004</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">12340</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>The non-zero digits are 1, 2, 3, and 4. Thus, <code>x = 1234</code>.</li>\n\t<li>The sum of digits is <code>sum = 1 + 2 + 3 + 4 = 10</code>.</li>\n\t<li>Therefore, the answer is <code>x * sum = 1234 * 10 = 12340</code>.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 1000</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>The non-zero digit is 1, so <code>x = 1</code> and <code>sum = 1</code>.</li>\n\t<li>Therefore, the answer is <code>x * sum = 1 * 1 = 1</code>.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>0 &lt;= n &lt;= 10<sup>9</sup></code></li>\n</ul>\n",
+  "content_markdown": "You are given an integer `n`.\n\nForm a new integer `x` by concatenating all the **non-zero digits** of `n` in their original order. If there are no **non-zero** digits, `x = 0`.\n\nLet `sum` be the **sum of digits** in `x`.\n\nReturn an integer representing the value of `x * sum`.\n\n \n\n**Example 1:**\n\n**Input:** n = 10203004\n\n**Output:** 12340\n\n**Explanation:**\n\n  * The non-zero digits are 1, 2, 3, and 4. Thus, `x = 1234`.\n  * The sum of digits is `sum = 1 + 2 + 3 + 4 = 10`.\n  * Therefore, the answer is `x * sum = 1234 * 10 = 12340`.\n\n\n\n**Example 2:**\n\n**Input:** n = 1000\n\n**Output:** 1\n\n**Explanation:**\n\n  * The non-zero digit is 1, so `x = 1` and `sum = 1`.\n  * Therefore, the answer is `x * sum = 1 * 1 = 1`.\n\n\n\n \n\n**Constraints:**\n\n  * `0 <= n <= 10^9`",
+  "question": "You are given an integer `n`.\n\nForm a new integer `x` by concatenating all the **non-zero digits** of `n` in their original order. If there are no **non-zero** digits, `x = 0`.\n\nLet `sum` be the **sum of digits** in `x`.\n\nReturn an integer representing the value of `x * sum`.",
+  "examples": "**Example 1:**\n\n**Input:** n = 10203004\n\n**Output:** 12340\n\n**Explanation:**\n\n  * The non-zero digits are 1, 2, 3, and 4. Thus, `x = 1234`.\n  * The sum of digits is `sum = 1 + 2 + 3 + 4 = 10`.\n  * Therefore, the answer is `x * sum = 1234 * 10 = 12340`.\n\n\n\n**Example 2:**\n\n**Input:** n = 1000\n\n**Output:** 1\n\n**Explanation:**\n\n  * The non-zero digit is 1, so `x = 1` and `sum = 1`.\n  * Therefore, the answer is `x * sum = 1 * 1 = 1`.",
+  "constraints": "**Constraints:**\n\n  * `0 <= n <= 10^9`",
+  "topics": [
+    "Math"
+  ],
+  "total_accepted": 201620,
+  "total_submissions": 306019,
+  "acceptance_rate": "65.9%",
+  "similar_questions": [],
+  "hints": [
+    "Simulate as described"
+  ]
+}

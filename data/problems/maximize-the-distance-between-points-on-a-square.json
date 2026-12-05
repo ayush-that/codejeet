@@ -1,0 +1,43 @@
+{
+  "id": "3464",
+  "title": "Maximize the Distance Between Points on a Square",
+  "slug": "maximize-the-distance-between-points-on-a-square",
+  "difficulty": "Hard",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer <code><font face=\"monospace\">side</font></code>, representing the edge length of a square with corners at <code>(0, 0)</code>, <code>(0, side)</code>, <code>(side, 0)</code>, and <code>(side, side)</code> on a Cartesian plane.</p>\n\n<p>You are also given a <strong>positive</strong> integer <code>k</code> and a 2D integer array <code>points</code>, where <code>points[i] = [x<sub>i</sub>, y<sub>i</sub>]</code> represents the coordinate of a point lying on the <strong>boundary</strong> of the square.</p>\n\n<p>You need to select <code>k</code> elements among <code>points</code> such that the <strong>minimum</strong> Manhattan distance between any two points is <strong>maximized</strong>.</p>\n\n<p>Return the <strong>maximum</strong> possible <strong>minimum</strong> Manhattan distance between the selected <code>k</code> points.</p>\n\n<p>The Manhattan Distance between two cells <code>(x<sub>i</sub>, y<sub>i</sub>)</code> and <code>(x<sub>j</sub>, y<sub>j</sub>)</code> is <code>|x<sub>i</sub> - x<sub>j</sub>| + |y<sub>i</sub> - y<sub>j</sub>|</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">side = 2, points = [[0,2],[2,0],[2,2],[0,0]], k = 4</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">2</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p><img alt=\"\" src=\"https://assets.leetcode.com/uploads/2025/01/28/4080_example0_revised.png\" style=\"width: 200px; height: 200px;\" /></p>\n\n<p>Select all four points.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">side = 2, points = [[0,0],[1,2],[2,0],[2,2],[2,1]], k = 4</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p><img alt=\"\" src=\"https://assets.leetcode.com/uploads/2025/01/28/4080_example1_revised.png\" style=\"width: 211px; height: 200px;\" /></p>\n\n<p>Select the points <code>(0, 0)</code>, <code>(2, 0)</code>, <code>(2, 2)</code>, and <code>(2, 1)</code>.</p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">side = 2, points = [[0,0],[0,1],[0,2],[1,2],[2,0],[2,2],[2,1]], k = 5</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p><img alt=\"\" src=\"https://assets.leetcode.com/uploads/2025/01/28/4080_example2_revised.png\" style=\"width: 200px; height: 200px;\" /></p>\n\n<p>Select the points <code>(0, 0)</code>, <code>(0, 1)</code>, <code>(0, 2)</code>, <code>(1, 2)</code>, and <code>(2, 2)</code>.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= side &lt;= 10<sup>9</sup></code></li>\n\t<li><code>4 &lt;= points.length &lt;= min(4 * side, 15 * 10<sup>3</sup>)</code></li>\n\t<li><code>points[i] == [x<sub>i</sub>, y<sub>i</sub>]</code></li>\n\t<li>The input is generated such that:\n\t<ul>\n\t\t<li><code>points[i]</code> lies on the boundary of the square.</li>\n\t\t<li>All <code>points[i]</code> are <strong>unique</strong>.</li>\n\t</ul>\n\t</li>\n\t<li><code>4 &lt;= k &lt;= min(25, points.length)</code></li>\n</ul>\n",
+  "content_markdown": "You are given an integer `side`, representing the edge length of a square with corners at `(0, 0)`, `(0, side)`, `(side, 0)`, and `(side, side)` on a Cartesian plane.\n\nYou are also given a **positive** integer `k` and a 2D integer array `points`, where `points[i] = [xi, yi]` represents the coordinate of a point lying on the **boundary** of the square.\n\nYou need to select `k` elements among `points` such that the **minimum** Manhattan distance between any two points is **maximized**.\n\nReturn the **maximum** possible **minimum** Manhattan distance between the selected `k` points.\n\nThe Manhattan Distance between two cells `(xi, yi)` and `(xj, yj)` is `|xi - xj| + |yi - yj|`.\n\n \n\n**Example 1:**\n\n**Input:** side = 2, points = [[0,2],[2,0],[2,2],[0,0]], k = 4\n\n**Output:** 2\n\n**Explanation:**\n\n![](https://assets.leetcode.com/uploads/2025/01/28/4080_example0_revised.png)\n\nSelect all four points.\n\n**Example 2:**\n\n**Input:** side = 2, points = [[0,0],[1,2],[2,0],[2,2],[2,1]], k = 4\n\n**Output:** 1\n\n**Explanation:**\n\n![](https://assets.leetcode.com/uploads/2025/01/28/4080_example1_revised.png)\n\nSelect the points `(0, 0)`, `(2, 0)`, `(2, 2)`, and `(2, 1)`.\n\n**Example 3:**\n\n**Input:** side = 2, points = [[0,0],[0,1],[0,2],[1,2],[2,0],[2,2],[2,1]], k = 5\n\n**Output:** 1\n\n**Explanation:**\n\n![](https://assets.leetcode.com/uploads/2025/01/28/4080_example2_revised.png)\n\nSelect the points `(0, 0)`, `(0, 1)`, `(0, 2)`, `(1, 2)`, and `(2, 2)`.\n\n \n\n**Constraints:**\n\n  * `1 <= side <= 10^9`\n  * `4 <= points.length <= min(4 * side, 15 * 10^3)`\n  * `points[i] == [xi, yi]`\n  * The input is generated such that: \n    * `points[i]` lies on the boundary of the square.\n    * All `points[i]` are **unique**.\n  * `4 <= k <= min(25, points.length)`",
+  "question": "You are given an integer `side`, representing the edge length of a square with corners at `(0, 0)`, `(0, side)`, `(side, 0)`, and `(side, side)` on a Cartesian plane.\n\nYou are also given a **positive** integer `k` and a 2D integer array `points`, where `points[i] = [xi, yi]` represents the coordinate of a point lying on the **boundary** of the square.\n\nYou need to select `k` elements among `points` such that the **minimum** Manhattan distance between any two points is **maximized**.\n\nReturn the **maximum** possible **minimum** Manhattan distance between the selected `k` points.\n\nThe Manhattan Distance between two cells `(xi, yi)` and `(xj, yj)` is `|xi - xj| + |yi - yj|`.",
+  "examples": "**Example 1:**\n\n**Input:** side = 2, points = [[0,2],[2,0],[2,2],[0,0]], k = 4\n\n**Output:** 2\n\n**Explanation:**\n\n![](https://assets.leetcode.com/uploads/2025/01/28/4080_example0_revised.png)\n\nSelect all four points.\n\n**Example 2:**\n\n**Input:** side = 2, points = [[0,0],[1,2],[2,0],[2,2],[2,1]], k = 4\n\n**Output:** 1\n\n**Explanation:**\n\n![](https://assets.leetcode.com/uploads/2025/01/28/4080_example1_revised.png)\n\nSelect the points `(0, 0)`, `(2, 0)`, `(2, 2)`, and `(2, 1)`.\n\n**Example 3:**\n\n**Input:** side = 2, points = [[0,0],[0,1],[0,2],[1,2],[2,0],[2,2],[2,1]], k = 5\n\n**Output:** 1\n\n**Explanation:**\n\n![](https://assets.leetcode.com/uploads/2025/01/28/4080_example2_revised.png)\n\nSelect the points `(0, 0)`, `(0, 1)`, `(0, 2)`, `(1, 2)`, and `(2, 2)`.",
+  "constraints": "**Constraints:**\n\n  * `1 <= side <= 10^9`\n  * `4 <= points.length <= min(4 * side, 15 * 10^3)`\n  * `points[i] == [xi, yi]`\n  * The input is generated such that: \n    * `points[i]` lies on the boundary of the square.\n    * All `points[i]` are **unique**.\n  * `4 <= k <= min(25, points.length)`",
+  "topics": [
+    "Array",
+    "Math",
+    "Binary Search",
+    "Geometry",
+    "Sorting"
+  ],
+  "total_accepted": 56953,
+  "total_submissions": 111655,
+  "acceptance_rate": "51.0%",
+  "similar_questions": [
+    {
+      "title": "Maximum Number of Integers to Choose From a Range II",
+      "slug": "maximum-number-of-integers-to-choose-from-a-range-ii",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-ii/"
+    },
+    {
+      "title": "Maximum Points Inside the Square",
+      "slug": "maximum-points-inside-the-square",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-points-inside-the-square/"
+    }
+  ],
+  "hints": [
+    "Can we use binary search for this problem?",
+    "Think of the coordinates on a straight line in clockwise order.",
+    "Binary search on the minimum Manhattan distance <code>x</code>.",
+    "During the binary search, for each coordinate, find the immediate next coordinate with distance >= <code>x</code>.",
+    "Greedily select up to <code>k</code> coordinates."
+  ]
+}

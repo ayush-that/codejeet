@@ -1,0 +1,38 @@
+{
+  "id": "3962",
+  "title": "Maximum Subarray Sum After at Most K Swaps",
+  "slug": "maximum-subarray-sum-after-at-most-k-swaps",
+  "difficulty": "Hard",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer array <code>nums</code> and an integer <code>k</code>.</p>\n\n<p>You are allowed to perform <strong>at most</strong> <code>k</code> swap operations on the array.</p>\n\n<p>In one swap operation, you may choose any two indices <code>i</code> and <code>j</code> and swap <code>nums[i]</code> and <code>nums[j]</code>.</p>\n\n<p>Return an integer denoting the <strong>maximum possible <span data-keyword=\"subarray-nonempty\">subarray</span> sum</strong> after performing the swaps.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,-1,0,2], k = 1</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">3</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>We can swap on indices 1 and 3, resulting in the array <code>[1, 2, 0, -1]</code>.</li>\n\t<li>The subarray <code>[1, 2]</code> has a sum of 3, which is the maximum possible subarray sum after at most <code>k = 1</code>​​​​​​​ swap.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [4,3,2,4], k = 2</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">13</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The maximum possible subarray sum after at most <code>k = 2</code> swaps is the sum of the entire array, which is 13.</p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [-1,-2], k = 0</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">-1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li><code>k = 0</code> swaps are allowed.</li>\n\t<li>The possible subarrays are <code>[-1]</code>, <code>[-2]</code>, and <code>[-1, -2]</code>, with sums -1, -2, and -3 respectively.</li>\n\t<li>Among these sums, the maximum is -1.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 1500</code></li>\n\t<li><code>-10<sup>5</sup> &lt;= nums[i] &lt;= 10<sup>5</sup></code></li>\n\t<li><code>0 &lt;= k &lt;= nums.length</code></li>\n</ul>\n",
+  "content_markdown": "You are given an integer array `nums` and an integer `k`.\n\nYou are allowed to perform **at most** `k` swap operations on the array.\n\nIn one swap operation, you may choose any two indices `i` and `j` and swap `nums[i]` and `nums[j]`.\n\nReturn an integer denoting the **maximum possible subarray sum** after performing the swaps.\n\n \n\n**Example 1:**\n\n**Input:** nums = [1,-1,0,2], k = 1\n\n**Output:** 3\n\n**Explanation:**\n\n  * We can swap on indices 1 and 3, resulting in the array `[1, 2, 0, -1]`.\n  * The subarray `[1, 2]` has a sum of 3, which is the maximum possible subarray sum after at most `k = 1`​​​​​​​ swap.\n\n\n\n**Example 2:**\n\n**Input:** nums = [4,3,2,4], k = 2\n\n**Output:** 13\n\n**Explanation:**\n\nThe maximum possible subarray sum after at most `k = 2` swaps is the sum of the entire array, which is 13.\n\n**Example 3:**\n\n**Input:** nums = [-1,-2], k = 0\n\n**Output:** -1\n\n**Explanation:**\n\n  * `k = 0` swaps are allowed.\n  * The possible subarrays are `[-1]`, `[-2]`, and `[-1, -2]`, with sums -1, -2, and -3 respectively.\n  * Among these sums, the maximum is -1.\n\n\n\n \n\n**Constraints:**\n\n  * `1 <= nums.length <= 1500`\n  * `-10^5 <= nums[i] <= 10^5`\n  * `0 <= k <= nums.length`",
+  "question": "You are given an integer array `nums` and an integer `k`.\n\nYou are allowed to perform **at most** `k` swap operations on the array.\n\nIn one swap operation, you may choose any two indices `i` and `j` and swap `nums[i]` and `nums[j]`.\n\nReturn an integer denoting the **maximum possible subarray sum** after performing the swaps.",
+  "examples": "**Example 1:**\n\n**Input:** nums = [1,-1,0,2], k = 1\n\n**Output:** 3\n\n**Explanation:**\n\n  * We can swap on indices 1 and 3, resulting in the array `[1, 2, 0, -1]`.\n  * The subarray `[1, 2]` has a sum of 3, which is the maximum possible subarray sum after at most `k = 1`​​​​​​​ swap.\n\n\n\n**Example 2:**\n\n**Input:** nums = [4,3,2,4], k = 2\n\n**Output:** 13\n\n**Explanation:**\n\nThe maximum possible subarray sum after at most `k = 2` swaps is the sum of the entire array, which is 13.\n\n**Example 3:**\n\n**Input:** nums = [-1,-2], k = 0\n\n**Output:** -1\n\n**Explanation:**\n\n  * `k = 0` swaps are allowed.\n  * The possible subarrays are `[-1]`, `[-2]`, and `[-1, -2]`, with sums -1, -2, and -3 respectively.\n  * Among these sums, the maximum is -1.",
+  "constraints": "**Constraints:**\n\n  * `1 <= nums.length <= 1500`\n  * `-10^5 <= nums[i] <= 10^5`\n  * `0 <= k <= nums.length`",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Greedy",
+    "Binary Indexed Tree",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Ordered Set"
+  ],
+  "total_accepted": 3942,
+  "total_submissions": 26415,
+  "acceptance_rate": "14.9%",
+  "similar_questions": [
+    {
+      "title": "Maximum Subarray Sum of Fixed Length After at Most K Swaps",
+      "slug": "maximum-subarray-sum-of-fixed-length-after-at-most-k-swaps",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-subarray-sum-of-fixed-length-after-at-most-k-swaps/"
+    }
+  ],
+  "hints": [
+    "Fix a subarray. An optimal swap exchanges one of its smallest elements with one of the largest elements outside it, provided this increases the sum.",
+    "If the elements inside are ordered increasingly and those outside decreasingly, the gain from using <code>t</code> swaps is the sum of the <code>t</code> largest outside elements minus the sum of the <code>t</code> smallest inside elements.",
+    "Enumerate the left endpoint and extend the right endpoint while maintaining the inside and outside elements in order-statistics data structures that support counts, sums, and the sum of the smallest or largest <code>t</code> elements.",
+    "The marginal gains are non-increasing as <code>t</code> grows, so find the largest profitable <code>t <= k</code> and add its gain to the original subarray sum."
+  ]
+}

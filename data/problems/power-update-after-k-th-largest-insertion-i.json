@@ -1,0 +1,32 @@
+{
+  "id": "3935",
+  "title": "Power Update After K-th Largest Insertion I",
+  "slug": "power-update-after-k-th-largest-insertion-i",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "",
+  "content_markdown": "",
+  "question": "",
+  "examples": "",
+  "constraints": "",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Math",
+    "Segment Tree",
+    "Sorting",
+    "Heap (Priority Queue)"
+  ],
+  "total_accepted": 403,
+  "total_submissions": 625,
+  "acceptance_rate": "64.5%",
+  "similar_questions": [
+    {
+      "title": "Power Update After K-th Largest Insertion II",
+      "slug": "power-update-after-k-th-largest-insertion-ii",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/power-update-after-k-th-largest-insertion-ii/"
+    }
+  ],
+  "hints": null
+}

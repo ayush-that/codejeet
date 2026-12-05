@@ -1,0 +1,37 @@
+{
+  "id": "3305",
+  "title": "Count of Substrings Containing Every Vowel and K Consonants I",
+  "slug": "count-of-substrings-containing-every-vowel-and-k-consonants-i",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "<p>You are given a string <code>word</code> and a <strong>non-negative</strong> integer <code>k</code>.</p>\n\n<p>Return the total number of <span data-keyword=\"substring-nonempty\">substrings</span> of <code>word</code> that contain every vowel (<code>&#39;a&#39;</code>, <code>&#39;e&#39;</code>, <code>&#39;i&#39;</code>, <code>&#39;o&#39;</code>, and <code>&#39;u&#39;</code>) <strong>at least</strong> once and <strong>exactly</strong> <code>k</code> consonants.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">word = &quot;aeioqq&quot;, k = 1</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">0</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>There is no substring with every vowel.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">word = &quot;aeiou&quot;, k = 0</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The only substring with every vowel and zero consonants is <code>word[0..4]</code>, which is <code>&quot;aeiou&quot;</code>.</p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">word = &quot;</span>ieaouqqieaouqq<span class=\"example-io\">&quot;, k = 1</span></p>\n\n<p><strong>Output:</strong> 3</p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The substrings with every vowel and one consonant are:</p>\n\n<ul>\n\t<li><code>word[0..5]</code>, which is <code>&quot;ieaouq&quot;</code>.</li>\n\t<li><code>word[6..11]</code>, which is <code>&quot;qieaou&quot;</code>.</li>\n\t<li><code>word[7..12]</code>, which is <code>&quot;ieaouq&quot;</code>.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>5 &lt;= word.length &lt;= 250</code></li>\n\t<li><code>word</code> consists only of lowercase English letters.</li>\n\t<li><code>0 &lt;= k &lt;= word.length - 5</code></li>\n</ul>\n",
+  "content_markdown": "You are given a string `word` and a **non-negative** integer `k`.\n\nReturn the total number of substrings of `word` that contain every vowel (`'a'`, `'e'`, `'i'`, `'o'`, and `'u'`) **at least** once and **exactly** `k` consonants.\n\n \n\n**Example 1:**\n\n**Input:** word = \"aeioqq\", k = 1\n\n**Output:** 0\n\n**Explanation:**\n\nThere is no substring with every vowel.\n\n**Example 2:**\n\n**Input:** word = \"aeiou\", k = 0\n\n**Output:** 1\n\n**Explanation:**\n\nThe only substring with every vowel and zero consonants is `word[0..4]`, which is `\"aeiou\"`.\n\n**Example 3:**\n\n**Input:** word = \"ieaouqqieaouqq\", k = 1\n\n**Output:** 3\n\n**Explanation:**\n\nThe substrings with every vowel and one consonant are:\n\n  * `word[0..5]`, which is `\"ieaouq\"`.\n  * `word[6..11]`, which is `\"qieaou\"`.\n  * `word[7..12]`, which is `\"ieaouq\"`.\n\n\n\n \n\n**Constraints:**\n\n  * `5 <= word.length <= 250`\n  * `word` consists only of lowercase English letters.\n  * `0 <= k <= word.length - 5`",
+  "question": "You are given a string `word` and a **non-negative** integer `k`.\n\nReturn the total number of substrings of `word` that contain every vowel (`'a'`, `'e'`, `'i'`, `'o'`, and `'u'`) **at least** once and **exactly** `k` consonants.",
+  "examples": "**Example 1:**\n\n**Input:** word = \"aeioqq\", k = 1\n\n**Output:** 0\n\n**Explanation:**\n\nThere is no substring with every vowel.\n\n**Example 2:**\n\n**Input:** word = \"aeiou\", k = 0\n\n**Output:** 1\n\n**Explanation:**\n\nThe only substring with every vowel and zero consonants is `word[0..4]`, which is `\"aeiou\"`.\n\n**Example 3:**\n\n**Input:** word = \"ieaouqqieaouqq\", k = 1\n\n**Output:** 3\n\n**Explanation:**\n\nThe substrings with every vowel and one consonant are:\n\n  * `word[0..5]`, which is `\"ieaouq\"`.\n  * `word[6..11]`, which is `\"qieaou\"`.\n  * `word[7..12]`, which is `\"ieaouq\"`.",
+  "constraints": "**Constraints:**\n\n  * `5 <= word.length <= 250`\n  * `word` consists only of lowercase English letters.\n  * `0 <= k <= word.length - 5`",
+  "topics": [
+    "Hash Table",
+    "String",
+    "Sliding Window"
+  ],
+  "total_accepted": 35240,
+  "total_submissions": 83401,
+  "acceptance_rate": "42.3%",
+  "similar_questions": [
+    {
+      "title": "Longest Substring Of All Vowels in Order",
+      "slug": "longest-substring-of-all-vowels-in-order",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/longest-substring-of-all-vowels-in-order/"
+    },
+    {
+      "title": "Count Vowel Substrings of a String",
+      "slug": "count-vowel-substrings-of-a-string",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/count-vowel-substrings-of-a-string/"
+    }
+  ],
+  "hints": [
+    "Use a HashMap and check all the substrings."
+  ]
+}

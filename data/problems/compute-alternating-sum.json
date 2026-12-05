@@ -1,0 +1,30 @@
+{
+  "id": "3701",
+  "title": "Compute Alternating Sum",
+  "slug": "compute-alternating-sum",
+  "difficulty": "Easy",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer array <code>nums</code>.</p>\n\n<p>The <strong>alternating sum</strong> of <code>nums</code> is the value obtained by <strong>adding</strong> elements at even indices and <strong>subtracting</strong> elements at odd indices. That is, <code>nums[0] - nums[1] + nums[2] - nums[3]...</code></p>\n\n<p>Return an integer denoting the alternating sum of <code>nums</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,3,5,7]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">-4</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>Elements at even indices are <code>nums[0] = 1</code> and <code>nums[2] = 5</code> because 0 and 2 are even numbers.</li>\n\t<li>Elements at odd indices are <code>nums[1] = 3</code> and <code>nums[3] = 7</code> because 1 and 3 are odd numbers.</li>\n\t<li>The alternating sum is <code>nums[0] - nums[1] + nums[2] - nums[3] = 1 - 3 + 5 - 7 = -4</code>.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [100]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">100</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>The only element at even indices is <code>nums[0] = 100</code> because 0 is an even number.</li>\n\t<li>There are no elements on odd indices.</li>\n\t<li>The alternating sum is <code>nums[0] = 100</code>.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 100</code></li>\n\t<li><code>1 &lt;= nums[i] &lt;= 100</code></li>\n</ul>\n",
+  "content_markdown": "You are given an integer array `nums`.\n\nThe **alternating sum** of `nums` is the value obtained by **adding** elements at even indices and **subtracting** elements at odd indices. That is, `nums[0] - nums[1] + nums[2] - nums[3]...`\n\nReturn an integer denoting the alternating sum of `nums`.\n\n \n\n**Example 1:**\n\n**Input:** nums = [1,3,5,7]\n\n**Output:** -4\n\n**Explanation:**\n\n  * Elements at even indices are `nums[0] = 1` and `nums[2] = 5` because 0 and 2 are even numbers.\n  * Elements at odd indices are `nums[1] = 3` and `nums[3] = 7` because 1 and 3 are odd numbers.\n  * The alternating sum is `nums[0] - nums[1] + nums[2] - nums[3] = 1 - 3 + 5 - 7 = -4`.\n\n\n\n**Example 2:**\n\n**Input:** nums = [100]\n\n**Output:** 100\n\n**Explanation:**\n\n  * The only element at even indices is `nums[0] = 100` because 0 is an even number.\n  * There are no elements on odd indices.\n  * The alternating sum is `nums[0] = 100`.\n\n\n\n \n\n**Constraints:**\n\n  * `1 <= nums.length <= 100`\n  * `1 <= nums[i] <= 100`",
+  "question": "You are given an integer array `nums`.\n\nThe **alternating sum** of `nums` is the value obtained by **adding** elements at even indices and **subtracting** elements at odd indices. That is, `nums[0] - nums[1] + nums[2] - nums[3]...`\n\nReturn an integer denoting the alternating sum of `nums`.",
+  "examples": "**Example 1:**\n\n**Input:** nums = [1,3,5,7]\n\n**Output:** -4\n\n**Explanation:**\n\n  * Elements at even indices are `nums[0] = 1` and `nums[2] = 5` because 0 and 2 are even numbers.\n  * Elements at odd indices are `nums[1] = 3` and `nums[3] = 7` because 1 and 3 are odd numbers.\n  * The alternating sum is `nums[0] - nums[1] + nums[2] - nums[3] = 1 - 3 + 5 - 7 = -4`.\n\n\n\n**Example 2:**\n\n**Input:** nums = [100]\n\n**Output:** 100\n\n**Explanation:**\n\n  * The only element at even indices is `nums[0] = 100` because 0 is an even number.\n  * There are no elements on odd indices.\n  * The alternating sum is `nums[0] = 100`.",
+  "constraints": "**Constraints:**\n\n  * `1 <= nums.length <= 100`\n  * `1 <= nums[i] <= 100`",
+  "topics": [
+    "Array",
+    "Simulation"
+  ],
+  "total_accepted": 97969,
+  "total_submissions": 109433,
+  "acceptance_rate": "89.5%",
+  "similar_questions": [
+    {
+      "title": "Alternating Digit Sum",
+      "slug": "alternating-digit-sum",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/alternating-digit-sum/"
+    }
+  ],
+  "hints": [
+    "Simulate as described"
+  ]
+}

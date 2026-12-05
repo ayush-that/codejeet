@@ -1,0 +1,38 @@
+{
+  "id": "2718",
+  "title": "Sum of Matrix After Queries",
+  "slug": "sum-of-matrix-after-queries",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer <code>n</code> and a <strong>0-indexed</strong>&nbsp;<strong>2D array</strong> <code>queries</code> where <code>queries[i] = [type<sub>i</sub>, index<sub>i</sub>, val<sub>i</sub>]</code>.</p>\n\n<p>Initially, there is a <strong>0-indexed</strong> <code>n x n</code> matrix filled with <code>0</code>&#39;s. For each query, you must apply one of the following changes:</p>\n\n<ul>\n\t<li>if <code>type<sub>i</sub> == 0</code>, set the values in the row with <code>index<sub>i</sub></code> to <code>val<sub>i</sub></code>, overwriting any previous values.</li>\n\t<li>if <code>type<sub>i</sub> == 1</code>, set the values in the column with <code>index<sub>i</sub></code> to <code>val<sub>i</sub></code>, overwriting any previous values.</li>\n</ul>\n\n<p>Return <em>the sum of integers in the matrix after all queries are applied</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2023/05/11/exm1.png\" style=\"width: 681px; height: 161px;\" />\n<pre>\n<strong>Input:</strong> n = 3, queries = [[0,0,1],[1,2,2],[0,2,3],[1,0,4]]\n<strong>Output:</strong> 23\n<strong>Explanation:</strong> The image above describes the matrix after each query. The sum of the matrix after all queries are applied is 23. \n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2023/05/11/exm2.png\" style=\"width: 681px; height: 331px;\" />\n<pre>\n<strong>Input:</strong> n = 3, queries = [[0,0,4],[0,1,2],[1,0,1],[0,2,3],[1,2,1]]\n<strong>Output:</strong> 17\n<strong>Explanation:</strong> The image above describes the matrix after each query. The sum of the matrix after all queries are applied is 17.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 10<sup>4</sup></code></li>\n\t<li><code>1 &lt;= queries.length &lt;= 5 * 10<sup>4</sup></code></li>\n\t<li><code>queries[i].length == 3</code></li>\n\t<li><code>0 &lt;= type<sub>i</sub> &lt;= 1</code></li>\n\t<li><code>0 &lt;= index<sub>i</sub>&nbsp;&lt; n</code></li>\n\t<li><code>0 &lt;= val<sub>i</sub> &lt;= 10<sup>5</sup></code></li>\n</ul>\n",
+  "content_markdown": "You are given an integer `n` and a **0-indexed**  **2D array** `queries` where `queries[i] = [typei, indexi, vali]`.\n\nInitially, there is a **0-indexed** `n x n` matrix filled with `0`'s. For each query, you must apply one of the following changes:\n\n  * if `typei == 0`, set the values in the row with `indexi` to `vali`, overwriting any previous values.\n  * if `typei == 1`, set the values in the column with `indexi` to `vali`, overwriting any previous values.\n\n\n\nReturn _the sum of integers in the matrix after all queries are applied_.\n\n \n\n**Example 1:**\n\n![](https://assets.leetcode.com/uploads/2023/05/11/exm1.png)\n    \n    \n    **Input:** n = 3, queries = [[0,0,1],[1,2,2],[0,2,3],[1,0,4]]\n    **Output:** 23\n    **Explanation:** The image above describes the matrix after each query. The sum of the matrix after all queries are applied is 23. \n    \n\n**Example 2:**\n\n![](https://assets.leetcode.com/uploads/2023/05/11/exm2.png)\n    \n    \n    **Input:** n = 3, queries = [[0,0,4],[0,1,2],[1,0,1],[0,2,3],[1,2,1]]\n    **Output:** 17\n    **Explanation:** The image above describes the matrix after each query. The sum of the matrix after all queries are applied is 17.\n    \n\n \n\n**Constraints:**\n\n  * `1 <= n <= 10^4`\n  * `1 <= queries.length <= 5 * 10^4`\n  * `queries[i].length == 3`\n  * `0 <= typei <= 1`\n  * `0 <= indexi < n`\n  * `0 <= vali <= 10^5`",
+  "question": "You are given an integer `n` and a **0-indexed**  **2D array** `queries` where `queries[i] = [typei, indexi, vali]`.\n\nInitially, there is a **0-indexed** `n x n` matrix filled with `0`'s. For each query, you must apply one of the following changes:\n\n  * if `typei == 0`, set the values in the row with `indexi` to `vali`, overwriting any previous values.\n  * if `typei == 1`, set the values in the column with `indexi` to `vali`, overwriting any previous values.\n\n\n\nReturn _the sum of integers in the matrix after all queries are applied_.",
+  "examples": "**Example 1:**\n\n![](https://assets.leetcode.com/uploads/2023/05/11/exm1.png)\n    \n    \n    **Input:** n = 3, queries = [[0,0,1],[1,2,2],[0,2,3],[1,0,4]]\n    **Output:** 23\n    **Explanation:** The image above describes the matrix after each query. The sum of the matrix after all queries are applied is 23. \n    \n\n**Example 2:**\n\n![](https://assets.leetcode.com/uploads/2023/05/11/exm2.png)\n    \n    \n    **Input:** n = 3, queries = [[0,0,4],[0,1,2],[1,0,1],[0,2,3],[1,2,1]]\n    **Output:** 17\n    **Explanation:** The image above describes the matrix after each query. The sum of the matrix after all queries are applied is 17.",
+  "constraints": "**Constraints:**\n\n  * `1 <= n <= 10^4`\n  * `1 <= queries.length <= 5 * 10^4`\n  * `queries[i].length == 3`\n  * `0 <= typei <= 1`\n  * `0 <= indexi < n`\n  * `0 <= vali <= 10^5`",
+  "topics": [
+    "Array",
+    "Hash Table"
+  ],
+  "total_accepted": 26665,
+  "total_submissions": 83797,
+  "acceptance_rate": "31.8%",
+  "similar_questions": [
+    {
+      "title": "Range Sum Query 2D - Mutable",
+      "slug": "range-sum-query-2d-mutable",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/range-sum-query-2d-mutable/"
+    },
+    {
+      "title": "Range Addition II",
+      "slug": "range-addition-ii",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/range-addition-ii/"
+    }
+  ],
+  "hints": [
+    "Process queries in reversed order, as the latest queries represent the most recent changes in the matrix.",
+    "Once you encounter an operation on some row/column, no further operations will affect the values in this row/column. Keep track of seen rows and columns with a set.",
+    "When operating on an unseen row/column, the number of affected cells is the number of columns/rows you haven’t previously seen."
+  ]
+}

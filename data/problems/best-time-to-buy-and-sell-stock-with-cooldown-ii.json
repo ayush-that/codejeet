@@ -1,0 +1,28 @@
+{
+  "id": "4069",
+  "title": "Best Time to Buy and Sell Stock with Cooldown II",
+  "slug": "best-time-to-buy-and-sell-stock-with-cooldown-ii",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "",
+  "content_markdown": "",
+  "question": "",
+  "examples": "",
+  "constraints": "",
+  "topics": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "total_accepted": 327,
+  "total_submissions": 557,
+  "acceptance_rate": "58.7%",
+  "similar_questions": [
+    {
+      "title": "Best Time to Buy and Sell Stock with Cooldown",
+      "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/"
+    }
+  ],
+  "hints": null
+}
