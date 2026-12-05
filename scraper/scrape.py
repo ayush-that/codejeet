@@ -15,6 +15,7 @@ import csv
 import glob
 import json
 import random
+import re
 import time
 from pathlib import Path
 
@@ -134,6 +135,29 @@ def fetch_problem(driver: uc.Chrome, slug: str) -> dict | None:
         return None
 
 
+SUP_TAG = re.compile(r"<sup[^>]*>(.*?)</sup>", re.IGNORECASE | re.DOTALL)
+PLAIN_EXPONENT = re.compile(r"[A-Za-z0-9]+")
+
+
+def preserve_powers(html_content: str) -> str:
+    """Rewrite <sup> exponents as ^ before html2text flattens them.
+
+    html2text keeps the text of a <sup> but drops the tag, so `x<sup>k</sup>`
+    becomes `xk` and `10<sup>9</sup>` becomes `109` in every markdown field
+    (question, examples, constraints), which is what the page previews and the
+    structured data show.
+    """
+
+    def replace(match: re.Match[str]) -> str:
+        inner = match.group(1).strip()
+        if not inner:
+            return ""
+        # A bare exponent reads fine as ^k; an expression needs parentheses.
+        return f"^{inner}" if PLAIN_EXPONENT.fullmatch(inner) else f"^({inner})"
+
+    return SUP_TAG.sub(replace, html_content)
+
+
 def html_to_markdown(html_content: str) -> str:
     """Convert LeetCode HTML content to clean markdown."""
     h = html2text.HTML2Text()
@@ -143,7 +167,7 @@ def html_to_markdown(html_content: str) -> str:
     h.protect_links = True
     h.images_as_html = False
     h.unicode_snob = True
-    return h.handle(html_content).strip()
+    return h.handle(preserve_powers(html_content)).strip()
 
 
 def parse_problem(raw: dict) -> dict:
