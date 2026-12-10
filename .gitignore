@@ -55,9 +55,6 @@ scraper/.venv/
 scraper/output/
 __pycache__/
 
-# audiobook
-audiobook/
-
 # wrangler
 .wrangler/
 
