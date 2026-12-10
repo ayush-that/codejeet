@@ -19,6 +19,7 @@ overrides:
   undici: ^7.29.1
   # oxfmt 0.36.0 pins tinypool 2.1.0.
   tinypool: ^2.1.2
+  glob: ^14.0.6
 
 onlyBuiltDependencies:
   - "@clerk/shared"
