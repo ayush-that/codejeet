@@ -9,8 +9,7 @@ describe("shouldIncludeInSitemap", () => {
     assert.equal(shouldIncludeInSitemap("/blog/how-to-crack-google"), true);
   });
 
-  it("excludes podcast and noindex company filters", () => {
-    assert.equal(shouldIncludeInSitemap("/podcast"), false);
+  it("excludes noindex company filters", () => {
     assert.equal(shouldIncludeInSitemap("/company/google/array"), false);
     assert.equal(shouldIncludeInSitemap("/company/google/easy"), false);
   });

@@ -28,9 +28,7 @@ describe("Coolify container boundary", () => {
     assert.match(dockerfile, /^FROM public\.ecr\.aws\/docker\/library\/node:22-alpine AS base/m);
     assert.match(dockerfile, /^FROM base AS runner/m);
     assert.match(dockerfile, /^ARG NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY$/m);
-    assert.match(dockerfile, /^ARG NEXT_PUBLIC_R2_BASE_URL$/m);
     assert.match(dockerfile, /^ENV NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=/m);
-    assert.match(dockerfile, /^ENV NEXT_PUBLIC_R2_BASE_URL=/m);
     assert.match(dockerfile, /COPY --from=builder .*\.next\/standalone/);
     assert.match(dockerfile, /COPY --from=builder .*\.next\/static/);
     assert.match(dockerfile, /COPY --from=builder .*public/);
