@@ -15,7 +15,6 @@ Browse 17,000+ company-wise LeetCode interview questions from 660+ companies. Fi
 - **Company comparison** — side-by-side comparison of question sets between two companies
 - **System design** — 16 chapters covering scaling, rate limiting, consistent hashing, URL shortener, chat systems, and more
 - **Blog** — 2,700+ articles on DSA and interview prep
-- **Audiobook** — built-in player for "The Accidental CTO"
 
 ### Tech Stack
 
