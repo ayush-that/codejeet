@@ -74,7 +74,7 @@
     "wrangler": "4.129.0"
   },
   "overrides": {
-    "dompurify": "^3.4.13",
+    "dompurify": "^3.5.0",
     "fast-uri": "^3.1.4",
     "js-yaml": "^3.15.1",
     "nanoid": "^3.3.18",
