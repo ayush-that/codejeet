@@ -11,7 +11,6 @@ export interface SystemDesignChapter {
   heading?: string;
   /** YouTube URL from frontmatter. */
   video?: string;
-  /** Spotify URL from frontmatter. */
   /** Markdown body (frontmatter stripped). */
   content: string;
 }

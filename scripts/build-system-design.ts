@@ -94,7 +94,6 @@ async function main() {
     "  heading?: string;\n" +
     "  /** YouTube URL from frontmatter. */\n" +
     "  video?: string;\n" +
-    "  /** Spotify URL from frontmatter. */\n" +
     "  /** Markdown body (frontmatter stripped). */\n" +
     "  content: string;\n" +
     "}\n\n";
