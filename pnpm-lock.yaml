@@ -20,6 +20,7 @@ overrides:
   glob: ^14.0.6
   katex: ^0.18.2
   postcss-selector-parser@6: ^6.1.5
+  terser: ^5.51.3
 
 importers:
 
@@ -4152,8 +4153,8 @@ packages:
     engines: {node: '>=14.0.0'}
     hasBin: true
 
-  terser@5.16.9:
-    resolution: {integrity: sha512-HPa/FdTB9XGI2H1/keLFZHxl6WNvAI4YalHGtDQTlMnJcoqSab1UwL4l1hGEhs6/GmLHBZIg/YgB++jcbzoOEg==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -5477,7 +5478,7 @@ snapshots:
   '@node-minify/terser@8.0.6':
     dependencies:
       '@node-minify/utils': 8.0.6
-      terser: 5.16.9
+      terser: 5.51.4
 
   '@node-minify/utils@8.0.6':
     dependencies:
@@ -8807,7 +8808,7 @@ snapshots:
       - tsx
       - yaml
 
-  terser@5.16.9:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.18.0
