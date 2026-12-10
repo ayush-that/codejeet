@@ -19,7 +19,6 @@ interface SystemDesignChapter {
   title?: string;
   heading?: string;
   video?: string;
-  podcast?: string;
   content: string;
 }
 
@@ -67,11 +66,10 @@ async function main() {
       if (!slug) continue;
       const title = (parsed.data?.title as string | undefined)?.trim() || undefined;
       const video = (parsed.data?.video as string | undefined)?.trim() || undefined;
-      const podcast = (parsed.data?.podcast as string | undefined)?.trim() || undefined;
       const content = parsed.content;
       const heading = extractHeading(content);
       const order = computeOrder(folder, heading, title);
-      chapters.push({ order, folder, slug, title, heading, video, podcast, content });
+      chapters.push({ order, folder, slug, title, heading, video, content });
     } catch (err) {
       console.warn(`Skipping system-design folder ${folder}: ${(err as Error).message}`);
     }
@@ -96,8 +94,6 @@ async function main() {
     "  heading?: string;\n" +
     "  /** YouTube URL from frontmatter. */\n" +
     "  video?: string;\n" +
-    "  /** Spotify URL from frontmatter. */\n" +
-    "  podcast?: string;\n" +
     "  /** Markdown body (frontmatter stripped). */\n" +
     "  content: string;\n" +
     "}\n\n";

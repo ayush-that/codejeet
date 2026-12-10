@@ -222,17 +222,6 @@ async function main() {
   );
   console.log(`Copied ${copied} full problem files to ${problemsOutDir}`);
 
-  // Copy podcast manifest to public/data/podcast.json
-  const manifestSrc = path.join(process.cwd(), "data", "podcast-manifest.json");
-  const manifestDest = path.join(outDir, "podcast.json");
-  try {
-    const manifestData = await fs.readFile(manifestSrc, "utf8");
-    await fs.writeFile(manifestDest, manifestData);
-    console.log(`Copied podcast manifest to ${manifestDest}`);
-  } catch {
-    console.warn("No audiobook manifest found, skipping podcast.json");
-  }
-
   // === pSEO Data Generation ===
   console.log("\nGenerating pSEO aggregated data...");
 
@@ -355,7 +344,6 @@ async function main() {
   sitemapUrls.push({ path: "/", priority: 1.0, changeFrequency: "weekly" });
   sitemapUrls.push({ path: "/dashboard", priority: 0.9, changeFrequency: "weekly" });
   sitemapUrls.push({ path: "/companies", priority: 0.9, changeFrequency: "weekly" });
-  sitemapUrls.push({ path: "/podcast", priority: 0.6, changeFrequency: "monthly" });
   sitemapUrls.push({ path: "/about", priority: 0.6, changeFrequency: "monthly" });
   sitemapUrls.push({ path: "/contact", priority: 0.6, changeFrequency: "monthly" });
   sitemapUrls.push({ path: "/privacy", priority: 0.6, changeFrequency: "monthly" });
