@@ -20,6 +20,7 @@ overrides:
   # oxfmt 0.36.0 pins tinypool 2.1.0.
   tinypool: ^2.1.2
   glob: ^14.0.6
+  katex: ^0.18.2
 
 onlyBuiltDependencies:
   - "@clerk/shared"
