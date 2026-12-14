@@ -2,9 +2,9 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { GridRails, HatchDivider } from "@/components/ui/decor";
+import { DsaPreview, SystemDesignPreview } from "@/components/HomePreview";
 
 export default function HomeClient() {
   const [focusLabel, setFocusLabel] = useState<"DSA" | "System Design">("DSA");
@@ -38,19 +38,14 @@ export default function HomeClient() {
                 </Button>
               </Link>
             </div>
-            <Image
-              src={focusLabel === "DSA" ? "/homepage-dsa.png" : "/homepage-system-design.png"}
-              alt={
-                focusLabel === "DSA"
-                  ? "CodeJeet dashboard showing company-wise LeetCode questions filtered by difficulty and topic"
-                  : "CodeJeet system design lesson showing how to scale an app to millions of users"
-              }
-              width={1845}
-              height={1327}
-              priority
-              sizes="(max-width: 768px) 92vw, 1100px"
-              className="mt-6 w-full max-w-[92vw] md:max-w-[1100px] h-auto"
-            />
+            <div className="mt-6 grid w-full max-w-[92vw] md:max-w-[1100px] [&>*]:[grid-area:1/1]">
+              <div className={focusLabel === "DSA" ? undefined : "invisible"}>
+                <DsaPreview />
+              </div>
+              <div className={focusLabel === "DSA" ? "invisible" : undefined}>
+                <SystemDesignPreview />
+              </div>
+            </div>
           </div>
         </div>
         <HatchDivider />
