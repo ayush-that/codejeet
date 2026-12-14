@@ -1,81 +1,114 @@
-export type AdPlacement = "question-row" | "top-bar" | "corner-card";
+const AD_PLACEMENTS = ["question-row", "top-bar", "corner-card", "content-card"] as const;
+export type AdPlacement = (typeof AD_PLACEMENTS)[number];
+export type AdPackageId = AdPlacement | "bundle";
 
-export type SponsorCampaign = {
+export type Sponsor = {
   advertiser: string;
   headline: string;
   description: string;
   href: string;
   logoPath?: string;
-  startsAt: string;
-  endsAt: string;
 };
 
-// To run a campaign, add its copy, destination, and UTC dates below. Put an
-// optional logo in public/sponsors and set logoPath to its /sponsors/... path.
-// Example: "top-bar": { advertiser: "Acme", headline: "Build with Acme",
-// description: "A short, useful line.", href: "https://example.com",
-// logoPath: "/sponsors/acme.svg", startsAt: "2026-10-07T00:00:00Z",
-// endsAt: "2026-11-06T00:00:00Z" }
-// Remove a campaign to return its slot to the CodeJeet house ad.
-const CHADROUTER: SponsorCampaign = {
+export type LiveSponsors = Partial<Record<AdPlacement, Sponsor>>;
+
+export const AD_DAYS = 30;
+
+// Shown in every slot that has no paid campaign running.
+export const FALLBACK_SPONSOR: Sponsor = {
   advertiser: "ChadRouter",
   headline: "Uncensored LLMs through one OpenAI-compatible API.",
   description:
     "GLM, DeepSeek, Kimi and MiniMax. Pay per token with prepaid credit, no subscription.",
   href: "https://chadrouter.com/?utm_source=codejeet",
   logoPath: "/sponsors/chadrouter.svg",
-  startsAt: "2026-12-14T00:00:00Z",
-  endsAt: "2027-12-14T00:00:00Z",
 };
 
-const ACTIVE_SPONSORS: Partial<Record<AdPlacement, SponsorCampaign>> = {
-  "question-row": CHADROUTER,
-  "top-bar": CHADROUTER,
-  "corner-card": CHADROUTER,
-};
-
-// A campaign is live from startsAt (inclusive) to endsAt (exclusive). An
-// unparseable date never goes live, so a typo cannot publish an ad indefinitely.
-export function isCampaignActive(campaign: SponsorCampaign | undefined, now = new Date()) {
-  if (!campaign) return null;
-
-  const startsAt = Date.parse(campaign.startsAt);
-  const endsAt = Date.parse(campaign.endsAt);
-  if (!Number.isFinite(startsAt) || !Number.isFinite(endsAt)) return null;
-  return now.getTime() >= startsAt && now.getTime() < endsAt ? campaign : null;
-}
-
-export function getActiveSponsor(placement: AdPlacement, now = new Date()) {
-  return isCampaignActive(ACTIVE_SPONSORS[placement], now);
-}
-
-export const AD_PACKAGES = [
+export const AD_PACKAGES: {
+  id: AdPackageId;
+  name: string;
+  price: string;
+  description: string;
+}[] = [
   {
-    placement: "question-row" as const,
+    id: "question-row",
     name: "DSA question row",
     price: "$15",
-    checkoutUrl: "https://buy.polar.sh/polar_cl_sWdYbUNyH56HHRrh6lMl9i49HVasua6UOHBiM0bheui",
     description: "One labelled sponsor row in the interview question table.",
   },
   {
-    placement: "top-bar" as const,
+    id: "content-card",
+    name: "Blog and system design",
+    price: "$25",
+    description:
+      "Sponsor cards on the blog index, every blog post, and every system design lesson.",
+  },
+  {
+    id: "top-bar",
     name: "Top bar",
     price: "$25",
-    checkoutUrl: "https://buy.polar.sh/polar_cl_cFr5ki0BWOGU3Wz7LGgrwygCxmtrABjjydD2y0nBM3M",
     description: "A compact sponsor message above the site navigation.",
   },
   {
-    placement: "corner-card" as const,
+    id: "corner-card",
     name: "Corner card",
     price: "$25",
-    checkoutUrl: "https://buy.polar.sh/polar_cl_fUuhqKDkROMxIiNQLwAOWbq0GAKsetqCVR5Yr2oFywa",
     description: "A dismissible lower-right card on tablet and desktop.",
   },
   {
-    placement: "bundle" as const,
+    id: "bundle",
     name: "All placements",
-    price: "$49",
-    checkoutUrl: "https://buy.polar.sh/polar_cl_B8BHkUOYXAXIpcfzVbwcmmKihSlzzVzE6bohQ29AwIV",
-    description: "All three placements, with one advertiser per slot.",
+    price: "$59",
+    description: "All four placements, 30 days each.",
   },
 ];
+
+export function packagePlacements(id: AdPackageId): AdPlacement[] {
+  return id === "bundle" ? [...AD_PLACEMENTS] : [id];
+}
+
+export type AdOrderInput = Sponsor & { packageId: AdPackageId; email: string };
+
+const LIMITS = { advertiser: 40, headline: 80, description: 140, href: 300, email: 254 };
+
+function text(value: unknown, max: number) {
+  if (typeof value !== "string") return null;
+  const clean = value.replace(/\s+/g, " ").trim();
+  return clean.length > 0 && clean.length <= max ? clean : null;
+}
+
+// Paid ads go live without review, so every field is bounded plain text and the
+// destination must be a public https URL.
+export function parseAdOrder(body: unknown): AdOrderInput | string {
+  if (!body || typeof body !== "object") return "Invalid request";
+  const input = body as Record<string, unknown>;
+
+  const packageId = AD_PACKAGES.find((item) => item.id === input.packageId)?.id;
+  if (!packageId) return "Choose a placement";
+  const advertiser = text(input.advertiser, LIMITS.advertiser);
+  if (!advertiser) return `Brand name must be 1-${LIMITS.advertiser} characters`;
+  const headline = text(input.headline, LIMITS.headline);
+  if (!headline) return `Headline must be 1-${LIMITS.headline} characters`;
+  const description = text(input.description, LIMITS.description);
+  if (!description) return `Description must be 1-${LIMITS.description} characters`;
+  const email = text(input.email, LIMITS.email);
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return "Enter a valid email";
+
+  const rawHref = text(input.href, LIMITS.href);
+  let href: URL;
+  try {
+    href = new URL(rawHref ?? "");
+  } catch {
+    return "Enter a valid https:// link";
+  }
+  if (
+    href.protocol !== "https:" ||
+    href.username ||
+    href.password ||
+    !href.hostname.includes(".")
+  ) {
+    return "Enter a valid https:// link";
+  }
+
+  return { packageId, advertiser, headline, description, href: href.toString(), email };
+}

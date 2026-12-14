@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
+import { ContentSponsor } from "@/components/AdPlacements";
 import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
 import rehypeSlug from "rehype-slug";
@@ -63,7 +64,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const blogIndex = await getBlogIndex();
   const related = blogIndex
     .filter((p) => p.slug !== slug && p.category === post.category)
-    .slice(0, 4);
+    .slice(0, 3);
 
   return (
     <div className="container mx-auto px-4 py-8 max-w-3xl">
@@ -112,6 +113,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{post.title}</h1>
           <p className="mt-3 text-lg text-muted-foreground">{post.description}</p>
         </header>
+
+        <ContentSponsor className="mb-8" />
 
         <div className="prose dark:prose-invert max-w-none prose-headings:mt-8 prose-headings:mb-3 prose-p:my-3 prose-ul:my-3 prose-ol:my-3 prose-li:my-1 prose-pre:my-4 prose-table:my-4 prose-a:text-primary">
           <ReactMarkdown
@@ -178,6 +181,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 <p className="mt-1 text-sm text-muted-foreground line-clamp-2">{p.description}</p>
               </Link>
             ))}
+            <ContentSponsor />
           </div>
         </section>
       )}

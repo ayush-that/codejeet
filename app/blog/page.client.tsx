@@ -4,6 +4,7 @@ import { useMemo, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { ContentSponsor } from "@/components/AdPlacements";
 import {
   subscribeToBlog,
   getBlogSnapshot,
@@ -12,7 +13,9 @@ import {
   retryBlog,
 } from "@/lib/blog-store";
 
-const ITEMS_PER_PAGE = 24;
+// Two of every page's 24 cards are sponsor slots, placed after these posts.
+const ITEMS_PER_PAGE = 22;
+const AD_AFTER = new Set([1, 11]);
 
 const CATEGORIES = [
   { label: "All", value: "all" },
@@ -113,7 +116,7 @@ export function BlogClient() {
 
       {paginated.length > 0 ? (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {paginated.map((post) => (
+          {paginated.map((post, index) => [
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
@@ -124,8 +127,9 @@ export function BlogClient() {
               </h3>
               <p className="mt-2 text-sm text-muted-foreground line-clamp-2">{post.description}</p>
               <time className="mt-3 block text-xs text-muted-foreground">{post.date}</time>
-            </Link>
-          ))}
+            </Link>,
+            AD_AFTER.has(index) && <ContentSponsor key={`ad-${index}`} />,
+          ])}
         </div>
       ) : (
         <p className="text-muted-foreground py-12 text-center">{status}</p>

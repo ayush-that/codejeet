@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, Check, Mail } from "lucide-react";
-import { AD_PACKAGES } from "@/lib/advertising";
+import { Check, Mail } from "lucide-react";
+import { AdBookingForm } from "@/components/AdBookingForm";
 import { CONTACT_EMAIL, SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -38,35 +38,12 @@ export default function AdvertisePage() {
               Pick a placement
             </h2>
           </div>
-          <p className="text-sm text-muted-foreground">Payments are handled securely by Polar.</p>
+          <p className="text-sm text-muted-foreground">
+            Payments are handled securely by Dodo Payments.
+          </p>
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2">
-          {AD_PACKAGES.map((item) => (
-            <article
-              key={item.placement}
-              className="flex flex-col border border-border bg-card/60 p-5"
-            >
-              <div className="flex items-start justify-between gap-4">
-                <div>
-                  <h3 className="text-lg">{item.name}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                    {item.description}
-                  </p>
-                </div>
-                <span className="shrink-0 text-xl font-semibold">{item.price}</span>
-              </div>
-              <a
-                href={item.checkoutUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-5 inline-flex min-h-11 items-center justify-center gap-2 border border-foreground bg-foreground px-4 py-2 text-sm font-semibold text-background transition-opacity hover:opacity-85"
-              >
-                Book for 30 days <ArrowUpRight className="h-4 w-4" />
-              </a>
-            </article>
-          ))}
-        </div>
+        <AdBookingForm />
       </section>
 
       <section className="mt-12 grid gap-8 border-y border-border py-8 md:grid-cols-[1.2fr_0.8fr]">
@@ -109,15 +86,16 @@ export default function AdvertisePage() {
         <ol className="mt-4 grid gap-4 text-sm text-muted-foreground sm:grid-cols-3">
           <li className="border border-border p-4">
             <span className="mb-2 block font-mono text-xs text-foreground">01 / Choose</span>
-            Select a slot or bundle and pay once through Polar.
+            Pick a slot or bundle, write your ad, and pay once through Dodo Payments.
           </li>
           <li className="border border-border p-4">
-            <span className="mb-2 block font-mono text-xs text-foreground">02 / Send</span>
-            Email the brand name, short copy, destination URL, and logo after checkout.
+            <span className="mb-2 block font-mono text-xs text-foreground">02 / Go live</span>
+            Your ad goes live as soon as the payment clears. If the slot is booked, it starts when
+            the current ad ends.
           </li>
           <li className="border border-border p-4">
-            <span className="mb-2 block font-mono text-xs text-foreground">03 / Review</span>
-            We approve relevant creative, publish it, and take it down after 30 days.
+            <span className="mb-2 block font-mono text-xs text-foreground">03 / 30 days</span>
+            It runs for 30 days and is removed automatically.
           </li>
         </ol>
         <p className="mt-4 flex items-center gap-2 text-sm text-muted-foreground">
@@ -135,9 +113,8 @@ export default function AdvertisePage() {
           </Link>
         </p>
         <p className="mt-6 text-xs leading-relaxed text-muted-foreground">
-          Sponsorships are reviewed before publication. We may decline ads that are unrelated,
-          misleading, or unsafe. Campaign dates are confirmed by email after checkout. If you need a
-          specific start date, email us to check availability before booking.
+          We may remove ads that are misleading, unsafe, or unrelated to developers. For a specific
+          start date, email us before booking.
         </p>
       </section>
     </div>
