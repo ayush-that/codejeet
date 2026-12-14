@@ -7649,17 +7649,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/airbus",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/airbus-se",
     priority: 0.7,
     changeFrequency: "weekly",
   },
   {
     path: "/company/airtel",
-    priority: 0.7,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/company/airwallex",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -7719,6 +7719,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/apollo-io",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/apolloio",
     priority: 0.7,
     changeFrequency: "weekly",
@@ -7740,6 +7745,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/company/aqr-capital-management",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/aqr-capital-management-llc",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -7805,11 +7815,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/company/baidu",
-    priority: 0.7,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/company/bank-of-america",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -7899,17 +7904,27 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/canonical",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/capgemini",
     priority: 0.7,
     changeFrequency: "weekly",
   },
   {
     path: "/company/capital-one",
-    priority: 0.8,
+    priority: 0.7,
     changeFrequency: "weekly",
   },
   {
     path: "/company/careem",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/cars24",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -7925,11 +7940,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/company/chewy",
-    priority: 0.7,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/company/chime",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -7954,6 +7964,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/citi",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/citigroup",
     priority: 0.7,
     changeFrequency: "weekly",
@@ -7969,7 +7984,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/cleartrip",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/clevertap",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/cloudera",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -7979,8 +8004,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/cme-group",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/cognizant",
-    priority: 0.8,
+    priority: 0.7,
     changeFrequency: "weekly",
   },
   {
@@ -8099,6 +8129,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/deltax",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/deutsche-bank",
     priority: 0.7,
     changeFrequency: "weekly",
@@ -8175,7 +8210,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/company/epam-systems",
-    priority: 0.8,
+    priority: 0.7,
     changeFrequency: "weekly",
   },
   {
@@ -8191,11 +8226,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/company/expedia",
     priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/company/ey",
-    priority: 0.7,
     changeFrequency: "weekly",
   },
   {
@@ -8235,6 +8265,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/company/fractal-analytics",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/freecharge",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -8354,12 +8389,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/company/hive",
+    path: "/company/hilabs",
     priority: 0.7,
     changeFrequency: "weekly",
   },
   {
     path: "/company/honeywell",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/hotstar",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -8449,6 +8489,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/instabase",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/instacart",
     priority: 0.7,
     changeFrequency: "weekly",
@@ -8494,6 +8539,16 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/jump-trading",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/juniper-networks",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/juspay",
     priority: 0.7,
     changeFrequency: "weekly",
@@ -8519,7 +8574,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/company/larsen-toubro",
+    path: "/company/kla-tencor",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -8539,12 +8594,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/line",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/linkedin",
     priority: 0.8,
     changeFrequency: "weekly",
   },
   {
     path: "/company/liveramp",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/lowe",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -8724,6 +8789,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/niantic",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/nielsen",
     priority: 0.7,
     changeFrequency: "weekly",
@@ -8760,11 +8830,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/company/nykaa",
-    priority: 0.7,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/company/odoo",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -8809,6 +8874,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/otter-ai",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/otterai",
     priority: 0.7,
     changeFrequency: "weekly",
@@ -8825,7 +8895,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/company/palo-alto-networks",
-    priority: 0.8,
+    priority: 0.7,
     changeFrequency: "weekly",
   },
   {
@@ -8845,6 +8915,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/company/paytm",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/peloton",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -8909,6 +8984,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/pubmatic",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/pure-storage",
     priority: 0.7,
     changeFrequency: "weekly",
@@ -8945,6 +9025,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/company/razorpay",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/redbus",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -9064,8 +9149,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/snapchat",
+    priority: 0.8,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/snowflake",
     priority: 0.8,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/societe-generale",
+    priority: 0.7,
     changeFrequency: "weekly",
   },
   {
@@ -9075,6 +9170,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/company/sony",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/soundhound",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -9124,6 +9224,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/sumo-logic",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/sumologic",
     priority: 0.7,
     changeFrequency: "weekly",
@@ -9146,6 +9251,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/company/tcs",
     priority: 0.8,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/tech-mahindra",
+    priority: 0.7,
     changeFrequency: "weekly",
   },
   {
@@ -9189,6 +9299,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/thousandeyes",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/tiger-analytics",
     priority: 0.7,
     changeFrequency: "weekly",
@@ -9219,7 +9334,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/company/toptal",
+    path: "/company/tower-research",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -9309,12 +9424,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/company/usaa",
+    path: "/company/valve",
     priority: 0.7,
     changeFrequency: "weekly",
   },
   {
-    path: "/company/valve",
+    path: "/company/veeva",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -9335,6 +9450,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/company/vimeo",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/virtu",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -9414,11 +9534,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/company/wissen-technology",
-    priority: 0.7,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/company/wix",
     priority: 0.8,
     changeFrequency: "weekly",
@@ -9459,6 +9574,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
+    path: "/company/zalando",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
     path: "/company/zenefits",
     priority: 0.7,
     changeFrequency: "weekly",
@@ -9475,6 +9595,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/company/zip",
+    priority: 0.7,
+    changeFrequency: "weekly",
+  },
+  {
+    path: "/company/ziprecruiter",
     priority: 0.7,
     changeFrequency: "weekly",
   },
@@ -9569,18 +9694,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/accenture-vs-barclays",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/accenture-vs-bloomberg",
     priority: 0.75,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/accenture-vs-bytedance",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -9600,7 +9720,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/accenture-vs-citadel",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -9620,7 +9740,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/accenture-vs-de-shaw",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -9670,7 +9790,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/accenture-vs-goldman-sachs",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -9699,8 +9819,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/accenture-vs-intel",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/accenture-vs-intuit",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -9710,12 +9835,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/accenture-vs-jpmorgan",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/accenture-vs-juspay",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -9725,6 +9845,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/accenture-vs-lyft",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/accenture-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -9756,6 +9881,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/accenture-vs-morgan-stanley",
     priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/accenture-vs-myntra",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -9829,23 +9959,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/accenture-vs-rubrik",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/accenture-vs-salesforce",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/accenture-vs-samsung",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/accenture-vs-sap",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -9860,6 +9985,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/accenture-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/accenture-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -9900,12 +10030,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/accenture-vs-tiktok",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/accenture-vs-tinkoff",
-    priority: 0.65,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -9919,13 +10044,8 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/accenture-vs-two-sigma",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/accenture-vs-uber",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -9935,7 +10055,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/accenture-vs-walmart-labs",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -9950,7 +10070,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/accenture-vs-wix",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -9979,13 +10099,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/accenture-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/accenture-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/accenture-vs-zoho",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -10015,7 +10140,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/adobe-vs-anduril",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -10035,11 +10160,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/adobe-vs-autodesk",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/adobe-vs-barclays",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -10075,7 +10195,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/adobe-vs-cognizant",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -10095,7 +10215,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/adobe-vs-deloitte",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -10165,12 +10285,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/adobe-vs-infosys",
-    priority: 0.75,
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/adobe-vs-intel",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/adobe-vs-intuit",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -10184,17 +10309,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/adobe-vs-juspay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/adobe-vs-linkedin",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/adobe-vs-lyft",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/adobe-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -10231,6 +10356,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/adobe-vs-morgan-stanley",
     priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/adobe-vs-myntra",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -10315,12 +10445,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/adobe-vs-samsung",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/adobe-vs-sap",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -10339,13 +10469,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/adobe-vs-snowflake",
+    path: "/compare/adobe-vs-snapchat",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/adobe-vs-sprinklr",
-    priority: 0.65,
+    path: "/compare/adobe-vs-snowflake",
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -10370,17 +10500,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/adobe-vs-tesla",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/adobe-vs-tiktok",
     priority: 0.75,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/adobe-vs-tinkoff",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -10390,11 +10515,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/adobe-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/adobe-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -10454,6 +10574,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/adobe-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/adobe-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -10491,6 +10616,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/agoda-vs-apple",
     priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/agoda-vs-arista-networks",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -10554,6 +10684,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/agoda-vs-deutsche-bank",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/agoda-vs-docusign",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -10594,6 +10729,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/agoda-vs-grammarly",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/agoda-vs-hashedin",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -10605,6 +10745,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/agoda-vs-infosys",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/agoda-vs-intel",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -10629,12 +10774,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/agoda-vs-media-net",
+    path: "/compare/agoda-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/agoda-vs-meesho",
+    path: "/compare/agoda-vs-media-net",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -10654,12 +10799,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/agoda-vs-myntra",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/agoda-vs-nutanix",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/agoda-vs-nvidia",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/agoda-vs-okta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -10684,7 +10839,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/agoda-vs-paytm",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/agoda-vs-phonepe",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/agoda-vs-pinterest",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -10700,7 +10865,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/agoda-vs-salesforce",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -10719,7 +10884,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/agoda-vs-snap",
+    path: "/compare/agoda-vs-siemens",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/agoda-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -10770,7 +10940,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/agoda-vs-uber",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -10780,12 +10950,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/agoda-vs-walmart-labs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/agoda-vs-wells-fargo",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -10809,12 +10974,27 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/agoda-vs-yelp",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/agoda-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/agoda-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/agoda-vs-zoho",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/agoda-vs-zomato",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -10939,17 +11119,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/airbnb-vs-hashedin",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/airbnb-vs-ibm",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/airbnb-vs-infosys",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/airbnb-vs-intel",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -10969,12 +11149,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/airbnb-vs-media-net",
+    path: "/compare/airbnb-vs-lyft",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/airbnb-vs-meesho",
+    path: "/compare/airbnb-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -10995,6 +11175,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/airbnb-vs-netflix",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/airbnb-vs-nutanix",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -11020,6 +11205,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/airbnb-vs-paypal",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/airbnb-vs-paytm",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -11074,7 +11264,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/airbnb-vs-snapchat",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/airbnb-vs-snowflake",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/airbnb-vs-squarepoint-capital",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -11104,12 +11304,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/airbnb-vs-twitter",
+    path: "/compare/airbnb-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/airbnb-vs-two-sigma",
+    path: "/compare/airbnb-vs-twitter",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -11164,18 +11364,28 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/airbnb-vs-zeta",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/airbnb-vs-zoho",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/airbnb-vs-zomato",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/amazon-vs-american-express",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/amazon-vs-anduril",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -11190,17 +11400,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/amazon-vs-atlassian",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/amazon-vs-autodesk",
     priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/amazon-vs-barclays",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -11285,7 +11490,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/amazon-vs-epam-systems",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -11315,7 +11520,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/amazon-vs-hashedin",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -11329,8 +11534,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/amazon-vs-intuit",
+    path: "/compare/amazon-vs-intel",
     priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/amazon-vs-intuit",
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -11344,17 +11554,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/amazon-vs-juspay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/amazon-vs-linkedin",
     priority: 0.75,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/amazon-vs-lyft",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/amazon-vs-makemytrip",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -11370,7 +11580,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/amazon-vs-meesho",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -11394,6 +11604,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/amazon-vs-myntra",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/amazon-vs-netflix",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -11410,7 +11625,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/amazon-vs-okta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -11454,11 +11669,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/amazon-vs-quora",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/amazon-vs-rippling",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -11480,7 +11690,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/amazon-vs-samsung",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -11500,6 +11710,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/amazon-vs-snap",
+    priority: 0.75,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/amazon-vs-snapchat",
     priority: 0.75,
     changeFrequency: "monthly",
   },
@@ -11544,22 +11759,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/amazon-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/amazon-vs-turing",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/amazon-vs-twitter",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/amazon-vs-two-sigma",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -11585,12 +11790,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/amazon-vs-wells-fargo",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/amazon-vs-wix",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -11619,6 +11824,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/amazon-vs-zepto",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/amazon-vs-zeta",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -11634,17 +11844,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/american-express-vs-anduril",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/american-express-vs-apple",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/american-express-vs-arista-networks",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -11654,7 +11854,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/american-express-vs-barclays",
+    path: "/compare/american-express-vs-autodesk",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -11674,11 +11874,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/american-express-vs-capital-one",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/american-express-vs-cisco",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -11694,11 +11889,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/american-express-vs-coupang",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/american-express-vs-de-shaw",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -11709,12 +11899,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/american-express-vs-doordash",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/american-express-vs-dropbox",
+    path: "/compare/american-express-vs-deutsche-bank",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -11764,6 +11949,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/american-express-vs-intel",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/american-express-vs-intuit",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -11789,17 +11979,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/american-express-vs-mongodb",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/american-express-vs-morgan-stanley",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/american-express-vs-netflix",
+    path: "/compare/american-express-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -11839,17 +12024,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/american-express-vs-phonepe",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/american-express-vs-qualcomm",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/american-express-vs-rippling",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -11880,26 +12055,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/american-express-vs-siemens",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/american-express-vs-snap",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/american-express-vs-snowflake",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/american-express-vs-sprinklr",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/american-express-vs-swiggy",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -11939,22 +12094,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/american-express-vs-yahoo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/american-express-vs-yandex",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/american-express-vs-yelp",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/american-express-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -11989,17 +12134,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/anduril-vs-barclays",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/anduril-vs-bloomberg",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/anduril-vs-bytedance",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/anduril-vs-capgemini",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -12094,17 +12239,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/anduril-vs-hashedin",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/anduril-vs-ibm",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/anduril-vs-infosys",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/anduril-vs-intel",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -12124,11 +12269,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/anduril-vs-juspay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/anduril-vs-linkedin",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -12140,6 +12280,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/anduril-vs-medianet",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/anduril-vs-meesho",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -12235,7 +12380,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/anduril-vs-salesforce",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -12264,12 +12409,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/anduril-vs-snowflake",
+    path: "/compare/anduril-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/anduril-vs-sprinklr",
+    path: "/compare/anduril-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -12304,22 +12449,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/anduril-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/anduril-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/anduril-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/anduril-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -12374,6 +12509,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/anduril-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/anduril-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -12404,11 +12544,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/apple-vs-barclays",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/apple-vs-bloomberg",
     priority: 0.75,
     changeFrequency: "monthly",
@@ -12420,7 +12555,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/apple-vs-capgemini",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -12430,12 +12565,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/apple-vs-cisco",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/apple-vs-citadel",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -12470,7 +12605,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/apple-vs-docusign",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -12500,7 +12635,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/apple-vs-flipkart",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -12525,12 +12660,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/apple-vs-ibm",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/apple-vs-infosys",
     priority: 0.75,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/apple-vs-intel",
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -12549,11 +12689,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/apple-vs-juspay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/apple-vs-linkedin",
     priority: 0.75,
     changeFrequency: "monthly",
@@ -12564,8 +12699,8 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/apple-vs-mathworks",
-    priority: 0.65,
+    path: "/compare/apple-vs-makemytrip",
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -12599,8 +12734,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/apple-vs-netflix",
+    path: "/compare/apple-vs-myntra",
     priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/apple-vs-netflix",
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -12659,11 +12799,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/apple-vs-quora",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/apple-vs-rippling",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -12709,6 +12844,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/apple-vs-snapchat",
+    priority: 0.75,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/apple-vs-snowflake",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -12749,11 +12889,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/apple-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/apple-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -12761,11 +12896,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/apple-vs-twitter",
     priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/apple-vs-two-sigma",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -12800,7 +12930,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/apple-vs-x",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -12820,6 +12950,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/apple-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/apple-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -12870,6 +13005,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/arista-networks-vs-citadel",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/arista-networks-vs-cognizant",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -12929,11 +13069,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/arista-networks-vs-hashedin",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/arista-networks-vs-ibm",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -12944,7 +13079,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/arista-networks-vs-intel",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/arista-networks-vs-intuit",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/arista-networks-vs-josh-technology",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -12955,6 +13100,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/arista-networks-vs-linkedin",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/arista-networks-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -13039,11 +13189,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/arista-networks-vs-roblox",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/arista-networks-vs-salesforce",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -13064,7 +13209,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/arista-networks-vs-siemens",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/arista-networks-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/arista-networks-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -13099,7 +13254,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/arista-networks-vs-tinkoff",
+    path: "/compare/arista-networks-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -13145,6 +13300,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/arista-networks-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/arista-networks-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -13224,12 +13384,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/atlassian-vs-deutsche-bank",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/atlassian-vs-docusign",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/atlassian-vs-doordash",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/atlassian-vs-dropbox",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -13260,7 +13430,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/atlassian-vs-google",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -13284,6 +13454,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/atlassian-vs-intel",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/atlassian-vs-intuit",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -13300,6 +13475,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/atlassian-vs-lyft",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/atlassian-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -13330,6 +13510,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/atlassian-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/atlassian-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -13434,6 +13619,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/atlassian-vs-snapchat",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/atlassian-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -13469,22 +13659,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/atlassian-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/atlassian-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/atlassian-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/atlassian-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -13539,6 +13719,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/atlassian-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/atlassian-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -13554,22 +13739,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/autodesk-vs-barclays",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/autodesk-vs-bloomberg",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/autodesk-vs-bytedance",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/autodesk-vs-capgemini",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -13675,7 +13850,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/autodesk-vs-infosys",
-    priority: 0.7,
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/autodesk-vs-intel",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -13694,22 +13874,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/autodesk-vs-juspay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/autodesk-vs-linkedin",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/autodesk-vs-medianet",
+    path: "/compare/autodesk-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/autodesk-vs-meesho",
+    path: "/compare/autodesk-vs-medianet",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -13784,11 +13959,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/autodesk-vs-pinterest",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/autodesk-vs-qualcomm",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -13834,12 +14004,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/autodesk-vs-snowflake",
+    path: "/compare/autodesk-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/autodesk-vs-sprinklr",
+    path: "/compare/autodesk-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -13859,22 +14029,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/autodesk-vs-tekion",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/autodesk-vs-tesla",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/autodesk-vs-tiktok",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/autodesk-vs-tinkoff",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -13895,17 +14055,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/autodesk-vs-visa",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/autodesk-vs-walmart-labs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/autodesk-vs-waymo",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -13944,6 +14099,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/autodesk-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/autodesk-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -13955,266 +14115,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/autodesk-vs-zomato",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-bloomberg",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-bytedance",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-capgemini",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-capital-one",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-cisco",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-citadel",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-cognizant",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-de-shaw",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-deloitte",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-doordash",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-ebay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-epam-systems",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-expedia",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-flipkart",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-goldman-sachs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-google",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-hashedin",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-ibm",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-infosys",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-intuit",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-jpmorgan",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-linkedin",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-meta",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-microsoft",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-morgan-stanley",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-nutanix",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-nvidia",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-oracle",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-palo-alto-networks",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-paypal",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-phonepe",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-qualcomm",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-roblox",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-salesforce",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-samsung",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-sap",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-servicenow",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-siemens",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-snap",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-tcs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-tesla",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-tiktok",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-turing",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-uber",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-visa",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-walmart-labs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-wells-fargo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-wix",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-yahoo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-yandex",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-yelp",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/barclays-vs-zoho",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -14255,7 +14155,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bloomberg-vs-databricks",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -14280,7 +14180,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bloomberg-vs-doordash",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -14295,7 +14195,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bloomberg-vs-epam-systems",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -14325,7 +14225,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bloomberg-vs-hashedin",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -14339,8 +14239,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/bloomberg-vs-intuit",
+    path: "/compare/bloomberg-vs-intel",
     priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/bloomberg-vs-intuit",
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -14354,17 +14259,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/bloomberg-vs-juspay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/bloomberg-vs-linkedin",
     priority: 0.75,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/bloomberg-vs-lyft",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/bloomberg-vs-makemytrip",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -14380,7 +14285,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bloomberg-vs-meesho",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -14395,12 +14300,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bloomberg-vs-mongodb",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/bloomberg-vs-morgan-stanley",
     priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/bloomberg-vs-myntra",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -14420,7 +14330,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bloomberg-vs-okta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -14445,7 +14355,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bloomberg-vs-paytm",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -14460,17 +14370,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bloomberg-vs-qualcomm",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/bloomberg-vs-quora",
-    priority: 0.65,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/bloomberg-vs-rippling",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -14510,6 +14415,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bloomberg-vs-snap",
+    priority: 0.75,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/bloomberg-vs-snapchat",
     priority: 0.75,
     changeFrequency: "monthly",
   },
@@ -14554,23 +14464,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/bloomberg-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/bloomberg-vs-turing",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/bloomberg-vs-twitter",
     priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/bloomberg-vs-two-sigma",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -14629,6 +14529,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/bloomberg-vs-zepto",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/bloomberg-vs-zeta",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -14655,7 +14560,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bytedance-vs-cisco",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -14749,7 +14654,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/bytedance-vs-intel",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/bytedance-vs-intuit",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/bytedance-vs-josh-technology",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -14759,12 +14674,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/bytedance-vs-juspay",
+    path: "/compare/bytedance-vs-linkedin",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/bytedance-vs-lyft",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/bytedance-vs-linkedin",
+    path: "/compare/bytedance-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -14774,18 +14694,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/bytedance-vs-meesho",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/bytedance-vs-meta",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/bytedance-vs-microsoft",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -14795,6 +14710,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bytedance-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/bytedance-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -14890,7 +14810,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bytedance-vs-servicenow",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -14900,6 +14820,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bytedance-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/bytedance-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -14940,12 +14865,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bytedance-vs-tiktok",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/bytedance-vs-tinkoff",
-    priority: 0.65,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -14955,11 +14875,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/bytedance-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/bytedance-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15019,6 +14934,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/bytedance-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/bytedance-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -15054,11 +14974,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capgemini-vs-coupang",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/capgemini-vs-de-shaw",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -15074,17 +14989,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capgemini-vs-docusign",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/capgemini-vs-doordash",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/capgemini-vs-ebay",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15114,27 +15019,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capgemini-vs-hashedin",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/capgemini-vs-ibm",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/capgemini-vs-infosys",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/capgemini-vs-intuit",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capgemini-vs-josh-technology",
+    path: "/compare/capgemini-vs-intel",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/capgemini-vs-intuit",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15149,22 +15049,27 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capgemini-vs-media-net",
+    path: "/compare/capgemini-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/capgemini-vs-meta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/capgemini-vs-microsoft",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/capgemini-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/capgemini-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15179,18 +15084,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capgemini-vs-okta",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/capgemini-vs-ola-cabs",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/capgemini-vs-oracle",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -15215,11 +15115,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/capgemini-vs-qualcomm",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/capgemini-vs-rippling",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15254,17 +15149,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capgemini-vs-snap",
+    path: "/compare/capgemini-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/capgemini-vs-snowflake",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/capgemini-vs-sprinklr",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15280,7 +15170,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/capgemini-vs-tcs",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -15295,11 +15185,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/capgemini-vs-tiktok",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/capgemini-vs-tinkoff",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15344,13 +15229,23 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/capgemini-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/capgemini-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/capgemini-vs-zoho",
-    priority: 0.7,
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/capgemini-vs-zomato",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -15365,11 +15260,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/capital-one-vs-cognizant",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/capital-one-vs-coupang",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15389,22 +15279,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capital-one-vs-deutsche-bank",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/capital-one-vs-docusign",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/capital-one-vs-doordash",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/capital-one-vs-dropbox",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15439,7 +15319,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capital-one-vs-hashedin",
+    path: "/compare/capital-one-vs-grammarly",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15450,6 +15330,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/capital-one-vs-infosys",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/capital-one-vs-intel",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15469,12 +15354,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capital-one-vs-juspay",
+    path: "/compare/capital-one-vs-linkedin",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capital-one-vs-linkedin",
+    path: "/compare/capital-one-vs-makemytrip",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/capital-one-vs-media-net",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15539,11 +15429,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capital-one-vs-paytm",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/capital-one-vs-phonepe",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -15559,22 +15444,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capital-one-vs-quora",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/capital-one-vs-rippling",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/capital-one-vs-roblox",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/capital-one-vs-rubrik",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15609,12 +15484,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capital-one-vs-snowflake",
+    path: "/compare/capital-one-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capital-one-vs-sprinklr",
+    path: "/compare/capital-one-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15624,17 +15499,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capital-one-vs-swiggy",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/capital-one-vs-tcs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/capital-one-vs-tekion",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15646,11 +15511,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/capital-one-vs-tiktok",
     priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/capital-one-vs-tinkoff",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -15709,17 +15569,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/capital-one-vs-yelp",
+    path: "/compare/capital-one-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/capital-one-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/capital-one-vs-zoho",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/capital-one-vs-zomato",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15775,7 +15635,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/cisco-vs-ebay",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -15790,12 +15650,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/cisco-vs-flipkart",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/cisco-vs-goldman-sachs",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -15824,6 +15684,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/cisco-vs-intel",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/cisco-vs-intuit",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -15839,17 +15704,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/cisco-vs-juspay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/cisco-vs-linkedin",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/cisco-vs-lyft",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/cisco-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15865,12 +15730,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/cisco-vs-meta",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/cisco-vs-microsoft",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -15880,6 +15745,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/cisco-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/cisco-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -15940,7 +15810,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/cisco-vs-qualcomm",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -15960,7 +15830,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/cisco-vs-samsung",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -15970,7 +15840,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/cisco-vs-servicenow",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -15980,6 +15850,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/cisco-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/cisco-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -16024,22 +15899,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/cisco-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/cisco-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/cisco-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/cisco-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -16099,6 +15964,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/cisco-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/cisco-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -16145,6 +16015,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/citadel-vs-doordash",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/citadel-vs-dropbox",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -16165,12 +16040,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/citadel-vs-flipkart",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/citadel-vs-goldman-sachs",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -16190,17 +16065,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/citadel-vs-ibm",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/citadel-vs-infosys",
-    priority: 0.7,
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/citadel-vs-intel",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/citadel-vs-intuit",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -16214,17 +16094,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/citadel-vs-juspay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/citadel-vs-linkedin",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/citadel-vs-lyft",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/citadel-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -16240,12 +16120,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/citadel-vs-meta",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/citadel-vs-microsoft",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -16255,6 +16135,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/citadel-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/citadel-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -16285,7 +16170,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/citadel-vs-oracle",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -16305,7 +16190,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/citadel-vs-phonepe",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -16360,12 +16245,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/citadel-vs-snap",
-    priority: 0.65,
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/citadel-vs-snapchat",
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/citadel-vs-snowflake",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -16400,12 +16290,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/citadel-vs-tiktok",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/citadel-vs-tinkoff",
-    priority: 0.65,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -16419,13 +16304,8 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/citadel-vs-two-sigma",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/citadel-vs-uber",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -16479,13 +16359,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/citadel-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/citadel-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/citadel-vs-zoho",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -16530,7 +16415,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/cognizant-vs-goldman-sachs",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -16539,27 +16424,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/cognizant-vs-hashedin",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/cognizant-vs-ibm",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/cognizant-vs-infosys",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/cognizant-vs-intuit",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/cognizant-vs-josh-technology",
+    path: "/compare/cognizant-vs-intel",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/cognizant-vs-intuit",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -16574,28 +16454,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/cognizant-vs-lyft",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/cognizant-vs-media-net",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/cognizant-vs-meesho",
+    path: "/compare/cognizant-vs-meta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/cognizant-vs-meta",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/cognizant-vs-microsoft",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -16604,13 +16474,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/cognizant-vs-nutanix",
+    path: "/compare/cognizant-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/cognizant-vs-nvidia",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -16620,7 +16490,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/cognizant-vs-oracle",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -16639,12 +16509,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/cognizant-vs-phonepe",
+    path: "/compare/cognizant-vs-qualcomm",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/cognizant-vs-qualcomm",
+    path: "/compare/cognizant-vs-rippling",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -16709,11 +16579,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/cognizant-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/cognizant-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -16730,7 +16595,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/cognizant-vs-walmart-labs",
-    priority: 0.7,
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/cognizant-vs-wells-fargo",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -16754,22 +16624,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/cognizant-vs-zenefits",
+    path: "/compare/cognizant-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/cognizant-vs-zoho",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/cognizant-vs-zomato",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/coupang-vs-databricks",
+    path: "/compare/cognizant-vs-zomato",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -16829,11 +16694,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/coupang-vs-hashedin",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/coupang-vs-ibm",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -16844,12 +16704,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/coupang-vs-intuit",
+    path: "/compare/coupang-vs-intel",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/coupang-vs-josh-technology",
+    path: "/compare/coupang-vs-intuit",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -16859,28 +16719,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/coupang-vs-juspay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/coupang-vs-linkedin",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/coupang-vs-mathworks",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/coupang-vs-meesho",
+    path: "/compare/coupang-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/coupang-vs-meta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -16964,13 +16814,8 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/coupang-vs-rubrik",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/coupang-vs-salesforce",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -16995,6 +16840,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/coupang-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/coupang-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17024,11 +16874,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/coupang-vs-tekion",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/coupang-vs-tesla",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -17039,22 +16884,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/coupang-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/coupang-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/coupang-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/coupang-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17071,11 +16906,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/coupang-vs-walmart-labs",
     priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/coupang-vs-waymo",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -17110,6 +16940,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/coupang-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/coupang-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17189,13 +17024,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/databricks-vs-jpmorgan",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/databricks-vs-linkedin",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/databricks-vs-meta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -17205,6 +17045,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/databricks-vs-mongodb",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/databricks-vs-morgan-stanley",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17239,7 +17084,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/databricks-vs-pinterest",
+    path: "/compare/databricks-vs-qualcomm",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17269,12 +17114,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/databricks-vs-snapchat",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/databricks-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/databricks-vs-tcs",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/databricks-vs-tesla",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17304,7 +17159,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/databricks-vs-wix",
+    path: "/compare/databricks-vs-yahoo",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17355,7 +17210,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/de-shaw-vs-flipkart",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -17380,12 +17235,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/de-shaw-vs-ibm",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/de-shaw-vs-infosys",
-    priority: 0.7,
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/de-shaw-vs-intel",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -17399,17 +17259,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/de-shaw-vs-juspay",
+    path: "/compare/de-shaw-vs-linkedin",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/de-shaw-vs-linkedin",
-    priority: 0.7,
+    path: "/compare/de-shaw-vs-lyft",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/de-shaw-vs-lyft",
+    path: "/compare/de-shaw-vs-makemytrip",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/de-shaw-vs-mathworks",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17425,12 +17290,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/de-shaw-vs-meta",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/de-shaw-vs-microsoft",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -17440,6 +17305,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/de-shaw-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/de-shaw-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17514,6 +17384,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/de-shaw-vs-rubrik",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/de-shaw-vs-salesforce",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -17540,6 +17415,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/de-shaw-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/de-shaw-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17584,22 +17464,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/de-shaw-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/de-shaw-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/de-shaw-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/de-shaw-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17659,6 +17529,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/de-shaw-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/de-shaw-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -17670,6 +17545,16 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/de-shaw-vs-zomato",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/deloitte-vs-deutsche-bank",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/deloitte-vs-docusign",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17720,12 +17605,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/deloitte-vs-ibm",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/deloitte-vs-infosys",
     priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/deloitte-vs-intel",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -17744,12 +17634,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/deloitte-vs-juspay",
+    path: "/compare/deloitte-vs-linkedin",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/deloitte-vs-linkedin",
+    path: "/compare/deloitte-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17774,12 +17664,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/deloitte-vs-mongodb",
+    path: "/compare/deloitte-vs-morgan-stanley",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/deloitte-vs-morgan-stanley",
+    path: "/compare/deloitte-vs-myntra",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/deloitte-vs-netflix",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17790,7 +17685,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/deloitte-vs-nvidia",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -17825,11 +17720,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/deloitte-vs-phonepe",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/deloitte-vs-pinterest",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17879,12 +17769,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/deloitte-vs-snowflake",
+    path: "/compare/deloitte-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/deloitte-vs-sprinklr",
+    path: "/compare/deloitte-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -17916,11 +17806,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/deloitte-vs-tiktok",
     priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/deloitte-vs-tinkoff",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -17979,6 +17864,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/deloitte-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/deloitte-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -18015,6 +17905,16 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/deutsche-bank-vs-infosys",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/deutsche-bank-vs-intel",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/deutsche-bank-vs-intuit",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18064,12 +17964,37 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/deutsche-bank-vs-samsung",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/deutsche-bank-vs-sap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/deutsche-bank-vs-servicenow",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/deutsche-bank-vs-snowflake",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/deutsche-bank-vs-tcs",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/deutsche-bank-vs-tiktok",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/deutsche-bank-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18090,6 +18015,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/deutsche-bank-vs-yandex",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/deutsche-bank-vs-yelp",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18125,7 +18055,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/docusign-vs-goldman-sachs",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -18154,7 +18084,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/docusign-vs-intel",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/docusign-vs-intuit",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/docusign-vs-josh-technology",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18174,13 +18114,28 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/docusign-vs-makemytrip",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/docusign-vs-media-net",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/docusign-vs-meta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/docusign-vs-microsoft",
-    priority: 0.7,
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/docusign-vs-mongodb",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -18229,11 +18184,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/docusign-vs-paytm",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/docusign-vs-phonepe",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -18255,6 +18205,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/docusign-vs-roblox",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/docusign-vs-rubrik",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18289,12 +18244,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/docusign-vs-snowflake",
+    path: "/compare/docusign-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/docusign-vs-sprinklr",
+    path: "/compare/docusign-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18329,18 +18284,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/docusign-vs-turing",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/docusign-vs-twitter",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/docusign-vs-two-sigma",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/docusign-vs-uber",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -18390,6 +18345,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/docusign-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/docusign-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18460,7 +18420,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/doordash-vs-infosys",
-    priority: 0.7,
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/doordash-vs-intel",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -18479,12 +18444,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/doordash-vs-juspay",
+    path: "/compare/doordash-vs-linkedin",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/doordash-vs-linkedin",
+    path: "/compare/doordash-vs-lyft",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/doordash-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18500,12 +18470,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/doordash-vs-meta",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/doordash-vs-microsoft",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -18515,6 +18485,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/doordash-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/doordash-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18530,7 +18505,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/doordash-vs-nvidia",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -18584,6 +18559,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/doordash-vs-rubrik",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/doordash-vs-salesforce",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -18610,12 +18590,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/doordash-vs-snap",
-    priority: 0.65,
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/doordash-vs-snapchat",
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/doordash-vs-snowflake",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -18639,11 +18624,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/doordash-vs-tekion",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/doordash-vs-tesla",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -18654,22 +18634,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/doordash-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/doordash-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/doordash-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/doordash-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18685,7 +18655,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/doordash-vs-walmart-labs",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -18729,6 +18699,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/doordash-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/doordash-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -18744,7 +18719,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/dropbox-vs-ebay",
+    path: "/compare/dropbox-vs-epam-systems",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/dropbox-vs-expedia",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18770,11 +18750,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/dropbox-vs-infosys",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/dropbox-vs-intuit",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18824,12 +18799,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/dropbox-vs-palo-alto-networks",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/dropbox-vs-paypal",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/dropbox-vs-phonepe",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/dropbox-vs-qualcomm",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18869,6 +18854,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/dropbox-vs-snapchat",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/dropbox-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -18885,6 +18875,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/dropbox-vs-tiktok",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/dropbox-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18950,12 +18945,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ebay-vs-ibm",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/ebay-vs-infosys",
-    priority: 0.7,
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/ebay-vs-intel",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -18964,17 +18964,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/ebay-vs-josh-technology",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/ebay-vs-jpmorgan",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/ebay-vs-juspay",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -18989,18 +18979,23 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/ebay-vs-meesho",
+    path: "/compare/ebay-vs-makemytrip",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/ebay-vs-media-net",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/ebay-vs-meta",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/ebay-vs-microsoft",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -19010,6 +19005,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ebay-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/ebay-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19100,7 +19100,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ebay-vs-servicenow",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -19114,12 +19114,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/ebay-vs-snowflake",
+    path: "/compare/ebay-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/ebay-vs-sprinklr",
+    path: "/compare/ebay-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19154,22 +19154,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/ebay-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/ebay-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/ebay-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/ebay-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19215,7 +19205,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ebay-vs-yandex",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -19225,6 +19215,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ebay-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/ebay-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19260,7 +19255,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/epam-systems-vs-google",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -19284,6 +19279,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/epam-systems-vs-intel",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/epam-systems-vs-intuit",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -19300,11 +19300,16 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/epam-systems-vs-linkedin",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/epam-systems-vs-lyft",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/epam-systems-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19320,7 +19325,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/epam-systems-vs-microsoft",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -19330,6 +19335,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/epam-systems-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/epam-systems-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19370,7 +19380,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/epam-systems-vs-paypal",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -19390,7 +19400,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/epam-systems-vs-qualcomm",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -19420,7 +19430,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/epam-systems-vs-servicenow",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -19434,12 +19444,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/epam-systems-vs-snowflake",
+    path: "/compare/epam-systems-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/epam-systems-vs-sprinklr",
+    path: "/compare/epam-systems-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19471,11 +19481,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/epam-systems-vs-tiktok",
     priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/epam-systems-vs-tinkoff",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -19539,6 +19544,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/epam-systems-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/epam-systems-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -19585,7 +19595,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/expedia-vs-infosys",
-    priority: 0.7,
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/expedia-vs-intel",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -19594,12 +19609,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/expedia-vs-jpmorgan",
+    path: "/compare/expedia-vs-josh-technology",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/expedia-vs-juspay",
+    path: "/compare/expedia-vs-jpmorgan",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19614,7 +19629,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/expedia-vs-meesho",
+    path: "/compare/expedia-vs-makemytrip",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/expedia-vs-medianet",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19625,7 +19645,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/expedia-vs-microsoft",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -19635,6 +19655,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/expedia-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/expedia-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19675,7 +19700,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/expedia-vs-paypal",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -19725,7 +19750,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/expedia-vs-servicenow",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -19739,12 +19764,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/expedia-vs-snowflake",
+    path: "/compare/expedia-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/expedia-vs-sprinklr",
+    path: "/compare/expedia-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19779,22 +19804,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/expedia-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/expedia-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/expedia-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/expedia-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19811,11 +19826,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/expedia-vs-walmart-labs",
     priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/expedia-vs-waymo",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -19850,6 +19860,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/expedia-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/expedia-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19899,8 +19914,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/flipkart-vs-intuit",
+    path: "/compare/flipkart-vs-intel",
     priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/flipkart-vs-intuit",
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -19914,17 +19934,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/flipkart-vs-juspay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/flipkart-vs-linkedin",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/flipkart-vs-lyft",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/flipkart-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19940,12 +19960,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/flipkart-vs-meta",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/flipkart-vs-microsoft",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -19955,6 +19975,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/flipkart-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/flipkart-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -19985,7 +20010,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/flipkart-vs-oracle",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -20015,7 +20040,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/flipkart-vs-qualcomm",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -20040,7 +20065,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/flipkart-vs-samsung",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -20061,6 +20086,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/flipkart-vs-snap",
     priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/flipkart-vs-snapchat",
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -20104,11 +20134,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/flipkart-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/flipkart-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -20119,13 +20144,8 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/flipkart-vs-two-sigma",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/flipkart-vs-uber",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -20179,6 +20199,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/flipkart-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/flipkart-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -20210,12 +20235,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/goldman-sachs-vs-ibm",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/goldman-sachs-vs-infosys",
     priority: 0.75,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/goldman-sachs-vs-intel",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -20234,17 +20264,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/goldman-sachs-vs-juspay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/goldman-sachs-vs-linkedin",
     priority: 0.75,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/goldman-sachs-vs-lyft",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/goldman-sachs-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -20284,6 +20314,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/goldman-sachs-vs-myntra",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/goldman-sachs-vs-netflix",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -20305,7 +20340,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/goldman-sachs-vs-ola-cabs",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -20335,7 +20370,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/goldman-sachs-vs-pinterest",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -20389,6 +20424,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/goldman-sachs-vs-snapchat",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/goldman-sachs-vs-snowflake",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -20405,7 +20445,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/goldman-sachs-vs-swiggy",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -20429,22 +20469,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/goldman-sachs-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/goldman-sachs-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/goldman-sachs-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/goldman-sachs-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -20485,7 +20515,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/goldman-sachs-vs-yahoo",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -20500,6 +20530,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/goldman-sachs-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/goldman-sachs-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -20525,7 +20560,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/google-vs-hashedin",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -20539,8 +20574,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/google-vs-intuit",
+    path: "/compare/google-vs-intel",
     priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/google-vs-intuit",
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -20554,17 +20594,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/google-vs-juspay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/google-vs-linkedin",
     priority: 0.75,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/google-vs-lyft",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/google-vs-makemytrip",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -20580,7 +20620,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/google-vs-meesho",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -20604,6 +20644,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/google-vs-myntra",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/google-vs-netflix",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -20620,7 +20665,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/google-vs-okta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -20645,7 +20690,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/google-vs-paytm",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -20661,11 +20706,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/google-vs-qualcomm",
     priority: 0.75,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/google-vs-quora",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -20690,7 +20730,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/google-vs-samsung",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -20710,6 +20750,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/google-vs-snap",
+    priority: 0.75,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/google-vs-snapchat",
     priority: 0.75,
     changeFrequency: "monthly",
   },
@@ -20754,22 +20799,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/google-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/google-vs-turing",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/google-vs-twitter",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/google-vs-two-sigma",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -20795,7 +20830,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/google-vs-wells-fargo",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -20829,6 +20864,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/google-vs-zepto",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/google-vs-zeta",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -20854,6 +20894,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/grammarly-vs-intel",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/grammarly-vs-intuit",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -20869,13 +20914,23 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/grammarly-vs-makemytrip",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/grammarly-vs-media-net",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/grammarly-vs-meta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/grammarly-vs-microsoft",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -20934,6 +20989,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/grammarly-vs-phonepe",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/grammarly-vs-qualcomm",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -20969,7 +21029,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/grammarly-vs-snapchat",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/grammarly-vs-snowflake",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/grammarly-vs-squarepoint-capital",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21019,12 +21089,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/grammarly-vs-yahoo",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/grammarly-vs-yandex",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/grammarly-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/grammarly-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21049,12 +21129,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/hashedin-vs-intuit",
+    path: "/compare/hashedin-vs-intel",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/hashedin-vs-josh-technology",
+    path: "/compare/hashedin-vs-intuit",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21064,12 +21144,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/hashedin-vs-juspay",
+    path: "/compare/hashedin-vs-linkedin",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/hashedin-vs-linkedin",
+    path: "/compare/hashedin-vs-makemytrip",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/hashedin-vs-media-net",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21080,16 +21165,21 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/hashedin-vs-meta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/hashedin-vs-microsoft",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/hashedin-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/hashedin-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21119,12 +21209,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/hashedin-vs-palo-alto-networks",
+    path: "/compare/hashedin-vs-paypal",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/hashedin-vs-paypal",
+    path: "/compare/hashedin-vs-paytm",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21135,16 +21225,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/hashedin-vs-qualcomm",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/hashedin-vs-rippling",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/hashedin-vs-roblox",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21179,7 +21259,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/hashedin-vs-snapchat",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/hashedin-vs-snowflake",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/hashedin-vs-sprinklr",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21199,22 +21289,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/hashedin-vs-tekion",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/hashedin-vs-tesla",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/hashedin-vs-tiktok",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/hashedin-vs-tinkoff",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21244,17 +21324,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/hashedin-vs-yahoo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/hashedin-vs-yandex",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/hashedin-vs-yelp",
+    path: "/compare/hashedin-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21264,8 +21339,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/hashedin-vs-zomato",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/ibm-vs-infosys",
-    priority: 0.75,
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/ibm-vs-intel",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -21284,11 +21369,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/ibm-vs-juspay",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/ibm-vs-linkedin",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -21299,7 +21379,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/ibm-vs-mathworks",
+    path: "/compare/ibm-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21309,18 +21389,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/ibm-vs-meesho",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/ibm-vs-meta",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/ibm-vs-microsoft",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -21334,13 +21409,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/ibm-vs-myntra",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/ibm-vs-netflix",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/ibm-vs-nutanix",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -21380,7 +21460,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ibm-vs-phonepe",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -21390,7 +21470,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ibm-vs-qualcomm",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -21410,7 +21490,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ibm-vs-salesforce",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -21420,12 +21500,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ibm-vs-sap",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/ibm-vs-servicenow",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -21439,12 +21519,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/ibm-vs-snowflake",
+    path: "/compare/ibm-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/ibm-vs-sprinklr",
+    path: "/compare/ibm-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21460,7 +21540,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ibm-vs-tcs",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -21475,12 +21555,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ibm-vs-tiktok",
-    priority: 0.75,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/ibm-vs-tinkoff",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -21494,13 +21569,8 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/ibm-vs-two-sigma",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/ibm-vs-uber",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -21510,12 +21580,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ibm-vs-walmart-labs",
-    priority: 0.75,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/ibm-vs-waymo",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -21554,17 +21619,27 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/ibm-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/ibm-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/ibm-vs-zoho",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/ibm-vs-zomato",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/infosys-vs-intel",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21580,11 +21655,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/infosys-vs-jpmorgan",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/infosys-vs-juspay",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21599,7 +21669,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/infosys-vs-mathworks",
+    path: "/compare/infosys-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21630,7 +21700,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/infosys-vs-morgan-stanley",
-    priority: 0.7,
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/infosys-vs-myntra",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -21640,12 +21715,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/infosys-vs-nutanix",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/infosys-vs-nvidia",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -21665,7 +21740,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/infosys-vs-palo-alto-networks",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -21680,7 +21755,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/infosys-vs-phonepe",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -21704,13 +21779,8 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/infosys-vs-rubrik",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/infosys-vs-salesforce",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -21735,12 +21805,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/infosys-vs-snap",
-    priority: 0.7,
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/infosys-vs-snapchat",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/infosys-vs-snowflake",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -21755,7 +21830,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/infosys-vs-swiggy",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -21770,17 +21845,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/infosys-vs-tesla",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/infosys-vs-tiktok",
     priority: 0.75,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/infosys-vs-tinkoff",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -21794,28 +21864,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/infosys-vs-two-sigma",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/infosys-vs-uber",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/infosys-vs-visa",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/infosys-vs-walmart-labs",
-    priority: 0.75,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/infosys-vs-waymo",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -21825,7 +21885,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/infosys-vs-wix",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -21840,7 +21900,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/infosys-vs-yandex",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -21850,6 +21910,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/infosys-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/infosys-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21869,6 +21934,251 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/intel-vs-intuit",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-jpmorgan",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-linkedin",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-medianet",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-meta",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-microsoft",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-myntra",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-nutanix",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-nvidia",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-okta",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-ola-cabs",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-oracle",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-palo-alto-networks",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-paypal",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-paytm",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-phonepe",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-qualcomm",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-rippling",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-roblox",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-salesforce",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-samsung",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-sap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-servicenow",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-siemens",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-snapchat",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-snowflake",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-squarepoint-capital",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-swiggy",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-tcs",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-tekion",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-tesla",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-tiktok",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-turing",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-twitter",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-uber",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-visa",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-walmart-labs",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-wells-fargo",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-wix",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-x",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-yahoo",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-yandex",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-yelp",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-zeta",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-zoho",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intel-vs-zomato",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/intuit-vs-josh-technology",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -21880,11 +22190,26 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/intuit-vs-linkedin",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intuit-vs-lyft",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intuit-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/intuit-vs-medianet",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intuit-vs-meesho",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -21909,6 +22234,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/intuit-vs-myntra",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/intuit-vs-netflix",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -21920,7 +22250,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/intuit-vs-nvidia",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -21945,7 +22275,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/intuit-vs-paypal",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -21979,6 +22309,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/intuit-vs-rubrik",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/intuit-vs-salesforce",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -21995,7 +22330,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/intuit-vs-servicenow",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -22005,6 +22340,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/intuit-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/intuit-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -22030,7 +22370,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/intuit-vs-tcs",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -22065,7 +22405,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/intuit-vs-visa",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -22095,7 +22435,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/intuit-vs-yandex",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -22109,13 +22449,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/intuit-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/intuit-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/intuit-vs-zoho",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -22134,6 +22479,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/j-p-morgan-vs-meesho",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/josh-technology-vs-jpmorgan",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -22144,13 +22494,23 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/josh-technology-vs-media-net",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/josh-technology-vs-meta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/josh-technology-vs-microsoft",
-    priority: 0.7,
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/josh-technology-vs-mongodb",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -22165,16 +22525,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/josh-technology-vs-nvidia",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/josh-technology-vs-okta",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/josh-technology-vs-ola-cabs",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -22209,6 +22559,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/josh-technology-vs-samsung",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/josh-technology-vs-sap",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -22224,7 +22579,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/josh-technology-vs-swiggy",
+    path: "/compare/josh-technology-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -22264,12 +22619,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/josh-technology-vs-zoho",
+    path: "/compare/josh-technology-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/jpmorgan-vs-juspay",
+    path: "/compare/josh-technology-vs-zoho",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -22284,12 +22639,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/jpmorgan-vs-medianet",
+    path: "/compare/jpmorgan-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/jpmorgan-vs-meesho",
+    path: "/compare/jpmorgan-vs-medianet",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -22300,7 +22655,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/jpmorgan-vs-microsoft",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -22310,6 +22665,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/jpmorgan-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/jpmorgan-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -22400,7 +22760,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/jpmorgan-vs-servicenow",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -22414,12 +22774,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/jpmorgan-vs-snowflake",
+    path: "/compare/jpmorgan-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/jpmorgan-vs-sprinklr",
+    path: "/compare/jpmorgan-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -22454,22 +22814,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/jpmorgan-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/jpmorgan-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/jpmorgan-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/jpmorgan-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -22524,6 +22874,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/jpmorgan-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/jpmorgan-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -22539,152 +22894,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/juspay-vs-linkedin",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-meta",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-microsoft",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-morgan-stanley",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-nutanix",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-nvidia",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-oracle",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-paypal",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-phonepe",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-qualcomm",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-salesforce",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-samsung",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-sap",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-servicenow",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-siemens",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-sprinklr",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-swiggy",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-tcs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-tesla",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-tiktok",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-uber",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-visa",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-walmart-labs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-wix",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-yandex",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/juspay-vs-zoho",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/linkedin-vs-lyft",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/linkedin-vs-mathworks",
+    path: "/compare/linkedin-vs-makemytrip",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/linkedin-vs-media-net",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/linkedin-vs-meesho",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -22705,6 +22925,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/linkedin-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/linkedin-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -22769,11 +22994,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/linkedin-vs-quora",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/linkedin-vs-rippling",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -22819,8 +23039,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/linkedin-vs-snowflake",
+    path: "/compare/linkedin-vs-snapchat",
     priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/linkedin-vs-snowflake",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -22840,7 +23065,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/linkedin-vs-tcs",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -22859,22 +23084,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/linkedin-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/linkedin-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/linkedin-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/linkedin-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -22934,6 +23149,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/linkedin-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/linkedin-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -22949,17 +23169,32 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/lyft-vs-makemytrip",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/lyft-vs-meta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/lyft-vs-microsoft",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/lyft-vs-mongodb",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/lyft-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/lyft-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23024,12 +23259,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/lyft-vs-sap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/lyft-vs-servicenow",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/lyft-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/lyft-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23064,7 +23309,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/lyft-vs-tinkoff",
+    path: "/compare/lyft-vs-twitter",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23094,12 +23339,252 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/lyft-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/lyft-vs-zoho",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/mathworks-vs-meta",
+    path: "/compare/makemytrip-vs-media-net",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-meta",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-microsoft",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-mongodb",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-morgan-stanley",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-myntra",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-netflix",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-nutanix",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-nvidia",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-okta",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-ola-cabs",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-oracle",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-palo-alto-networks",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-paypal",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-paytm",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-phonepe",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-qualcomm",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-rippling",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-roblox",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-salesforce",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-samsung",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-sap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-servicenow",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-siemens",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-snapchat",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-snowflake",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-sprinklr",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-swiggy",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-tcs",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-tekion",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-tesla",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-tiktok",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-turing",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-twitter",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-uber",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-visa",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-walmart-labs",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-wix",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-x",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-yandex",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-yelp",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-zeta",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-zoho",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/makemytrip-vs-zomato",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/mathworks-vs-meesho",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23119,32 +23604,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/mathworks-vs-paypal",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/mathworks-vs-phonepe",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/mathworks-vs-qualcomm",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/mathworks-vs-salesforce",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/mathworks-vs-tcs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/mathworks-vs-tiktok",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23159,13 +23624,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/mathworks-vs-walmart-labs",
+    path: "/compare/mathworks-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/media-net-vs-medianet",
-    priority: 0.7,
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/media-net-vs-mongodb",
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23184,7 +23654,27 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/media-net-vs-paytm",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/media-net-vs-rippling",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/media-net-vs-sap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/media-net-vs-siemens",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/media-net-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23195,11 +23685,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/media-net-vs-swiggy",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/media-net-vs-tekion",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23219,12 +23704,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/media-net-vs-zeta",
+    path: "/compare/media-net-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/media-net-vs-zomato",
+    path: "/compare/media-net-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23255,11 +23740,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/medianet-vs-paypal",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/medianet-vs-paytm",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23300,11 +23780,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/medianet-vs-snowflake",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/medianet-vs-sprinklr",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23360,26 +23835,16 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/meesho-vs-meta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/meesho-vs-microsoft",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/meesho-vs-morgan-stanley",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/meesho-vs-nutanix",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/meesho-vs-nvidia",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23389,12 +23854,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/meesho-vs-paypal",
+    path: "/compare/meesho-vs-palo-alto-networks",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/meesho-vs-phonepe",
+    path: "/compare/meesho-vs-paypal",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23404,17 +23869,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/meesho-vs-samsung",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/meesho-vs-servicenow",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/meesho-vs-snap",
+    path: "/compare/meesho-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23429,27 +23884,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/meesho-vs-swiggy",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/meesho-vs-tcs",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/meesho-vs-tesla",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/meesho-vs-tiktok",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/meesho-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23469,43 +23909,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/meesho-vs-waymo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/meesho-vs-wells-fargo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/meesho-vs-wix",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/meesho-vs-yandex",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/meesho-vs-zoho",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/meesho-vs-zomato",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/meta-vs-microsoft",
     priority: 0.75,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/meta-vs-mongodb",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23514,13 +23924,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/meta-vs-myntra",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/meta-vs-netflix",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/meta-vs-nutanix",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -23530,7 +23945,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/meta-vs-okta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23550,32 +23965,27 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/meta-vs-paypal",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/meta-vs-paytm",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/meta-vs-phonepe",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/meta-vs-pinterest",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/meta-vs-qualcomm",
     priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/meta-vs-quora",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23585,7 +23995,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/meta-vs-roblox",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23610,27 +24020,32 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/meta-vs-servicenow",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/meta-vs-siemens",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/meta-vs-snap",
-    priority: 0.75,
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/meta-vs-snapchat",
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/meta-vs-snowflake",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/meta-vs-sprinklr",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23640,7 +24055,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/meta-vs-swiggy",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23650,7 +24065,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/meta-vs-tekion",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23664,22 +24079,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/meta-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/meta-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/meta-vs-twitter",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/meta-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23700,7 +24105,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/meta-vs-waymo",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23715,7 +24120,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/meta-vs-x",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23730,7 +24135,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/meta-vs-yelp",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23739,8 +24144,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/meta-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/meta-vs-zeta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23750,27 +24160,32 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/meta-vs-zomato",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/microsoft-vs-mongodb",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/microsoft-vs-morgan-stanley",
-    priority: 0.75,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/microsoft-vs-netflix",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/microsoft-vs-myntra",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/microsoft-vs-netflix",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/microsoft-vs-nutanix",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -23785,7 +24200,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/microsoft-vs-ola-cabs",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23800,22 +24215,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/microsoft-vs-paypal",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/microsoft-vs-paytm",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/microsoft-vs-phonepe",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/microsoft-vs-pinterest",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23824,18 +24239,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/microsoft-vs-quora",
+    path: "/compare/microsoft-vs-rippling",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/microsoft-vs-rippling",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/microsoft-vs-roblox",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23860,32 +24270,37 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/microsoft-vs-servicenow",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/microsoft-vs-siemens",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/microsoft-vs-snap",
-    priority: 0.75,
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/microsoft-vs-snapchat",
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/microsoft-vs-snowflake",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/microsoft-vs-sprinklr",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/microsoft-vs-squarepoint-capital",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23900,7 +24315,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/microsoft-vs-tekion",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23914,22 +24329,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/microsoft-vs-tinkoff",
+    path: "/compare/microsoft-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/microsoft-vs-turing",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/microsoft-vs-twitter",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/microsoft-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -23950,7 +24355,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/microsoft-vs-waymo",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23965,7 +24370,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/microsoft-vs-x",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23980,7 +24385,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/microsoft-vs-yelp",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -23989,8 +24394,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/microsoft-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/microsoft-vs-zeta",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -24000,11 +24410,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/microsoft-vs-zomato",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/mongodb-vs-morgan-stanley",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -24099,27 +24504,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/mongodb-vs-snapchat",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/mongodb-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/mongodb-vs-sprinklr",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/mongodb-vs-swiggy",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/mongodb-vs-tcs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/mongodb-vs-tesla",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -24169,12 +24564,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/mongodb-vs-yelp",
+    path: "/compare/mongodb-vs-zenefits",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/mongodb-vs-zenefits",
+    path: "/compare/mongodb-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -24189,7 +24584,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/mongodb-vs-zomato",
+    path: "/compare/morgan-stanley-vs-myntra",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -24230,7 +24625,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/morgan-stanley-vs-paypal",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -24240,6 +24635,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/morgan-stanley-vs-phonepe",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/morgan-stanley-vs-pinterest",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -24275,7 +24675,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/morgan-stanley-vs-servicenow",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -24289,12 +24689,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/morgan-stanley-vs-snowflake",
+    path: "/compare/morgan-stanley-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/morgan-stanley-vs-sprinklr",
+    path: "/compare/morgan-stanley-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -24326,11 +24726,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/morgan-stanley-vs-tiktok",
     priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/morgan-stanley-vs-tinkoff",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -24370,7 +24765,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/morgan-stanley-vs-yandex",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -24380,6 +24775,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/morgan-stanley-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/morgan-stanley-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -24399,17 +24799,152 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/myntra-vs-nutanix",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-nvidia",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-ola-cabs",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-oracle",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-paypal",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-paytm",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-phonepe",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-qualcomm",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-roblox",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-salesforce",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-samsung",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-sap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-servicenow",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-siemens",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-snowflake",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-swiggy",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-tcs",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-tesla",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-tiktok",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-turing",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-uber",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-visa",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-walmart-labs",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-wix",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-yandex",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-zoho",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/myntra-vs-zomato",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/netflix-vs-nutanix",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/netflix-vs-nvidia",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/netflix-vs-okta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -24484,6 +25019,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/netflix-vs-snapchat",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/netflix-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -24539,6 +25079,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/netflix-vs-wix",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/netflix-vs-yahoo",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -24550,6 +25095,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/netflix-vs-yelp",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/netflix-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -24664,12 +25214,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/nutanix-vs-snowflake",
+    path: "/compare/nutanix-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/nutanix-vs-sprinklr",
+    path: "/compare/nutanix-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -24704,11 +25254,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/nutanix-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/nutanix-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -24725,7 +25270,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/nutanix-vs-visa",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -24770,6 +25315,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/nutanix-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/nutanix-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -24834,11 +25384,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/nvidia-vs-quora",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/nvidia-vs-rippling",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -24860,7 +25405,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/nvidia-vs-samsung",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -24881,6 +25426,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/nvidia-vs-snap",
     priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/nvidia-vs-snapchat",
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -24924,22 +25474,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/nvidia-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/nvidia-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/nvidia-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/nvidia-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -24955,7 +25495,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/nvidia-vs-walmart-labs",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -24970,7 +25510,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/nvidia-vs-wix",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -24995,6 +25535,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/nvidia-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/nvidia-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -25039,11 +25584,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/okta-vs-pinterest",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/okta-vs-qualcomm",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -25055,6 +25595,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/okta-vs-roblox",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/okta-vs-rubrik",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -25089,12 +25634,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/okta-vs-snapchat",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/okta-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/okta-vs-sprinklr",
+    path: "/compare/okta-vs-squarepoint-capital",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -25124,6 +25674,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/okta-vs-turing",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/okta-vs-twitter",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -25144,17 +25699,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/okta-vs-wells-fargo",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/okta-vs-wix",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/okta-vs-x",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/okta-vs-yahoo",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -25169,12 +25724,27 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/okta-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/okta-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/okta-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/okta-vs-zoho",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/okta-vs-zomato",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -25244,6 +25814,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/ola-cabs-vs-snapchat",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/ola-cabs-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -25260,7 +25835,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ola-cabs-vs-tcs",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -25275,11 +25850,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/ola-cabs-vs-tiktok",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/ola-cabs-vs-tinkoff",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -25329,6 +25899,16 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/ola-cabs-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/ola-cabs-vs-zeta",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/ola-cabs-vs-zoho",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -25360,17 +25940,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/oracle-vs-pinterest",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/oracle-vs-qualcomm",
     priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/oracle-vs-quora",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -25405,7 +25980,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/oracle-vs-servicenow",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -25415,6 +25990,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/oracle-vs-snap",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/oracle-vs-snapchat",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -25435,7 +26015,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/oracle-vs-swiggy",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -25459,23 +26039,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/oracle-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/oracle-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/oracle-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/oracle-vs-two-sigma",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -25534,6 +26104,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/oracle-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/oracle-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -25570,11 +26145,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/palo-alto-networks-vs-qualcomm",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/palo-alto-networks-vs-quora",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -25619,12 +26189,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/palo-alto-networks-vs-snowflake",
+    path: "/compare/palo-alto-networks-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/palo-alto-networks-vs-sprinklr",
+    path: "/compare/palo-alto-networks-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -25651,11 +26221,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/palo-alto-networks-vs-tiktok",
     priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/palo-alto-networks-vs-tinkoff",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -25719,6 +26284,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/palo-alto-networks-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/palo-alto-networks-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -25729,18 +26299,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/palo-alto-networks-vs-zomato",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/paypal-vs-paytm",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/paypal-vs-phonepe",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -25750,7 +26315,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/paypal-vs-qualcomm",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -25775,7 +26340,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/paypal-vs-samsung",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -25796,6 +26361,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/paypal-vs-snap",
     priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/paypal-vs-snapchat",
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -25839,22 +26409,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/paypal-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/paypal-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/paypal-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/paypal-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -25914,6 +26474,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/paypal-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/paypal-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -25964,17 +26529,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/paytm-vs-siemens",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/paytm-vs-snap",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/paytm-vs-snowflake",
+    path: "/compare/paytm-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/paytm-vs-squarepoint-capital",
+    path: "/compare/paytm-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -25989,17 +26559,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/paytm-vs-tekion",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/paytm-vs-tesla",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/paytm-vs-tiktok",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/paytm-vs-tinkoff",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26029,6 +26599,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/paytm-vs-wix",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/paytm-vs-x",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -26050,6 +26625,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/paytm-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/paytm-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26079,11 +26659,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/phonepe-vs-rubrik",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/phonepe-vs-salesforce",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -26100,7 +26675,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/phonepe-vs-servicenow",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -26110,6 +26685,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/phonepe-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/phonepe-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26154,22 +26734,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/phonepe-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/phonepe-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/phonepe-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/phonepe-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26229,6 +26799,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/phonepe-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/phonepe-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -26240,11 +26815,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/phonepe-vs-zomato",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/pinterest-vs-qualcomm",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26279,6 +26849,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/pinterest-vs-snapchat",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/pinterest-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -26300,22 +26875,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/pinterest-vs-tiktok",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/pinterest-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/pinterest-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/pinterest-vs-two-sigma",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -26334,22 +26894,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/pinterest-vs-waymo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/pinterest-vs-wells-fargo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/pinterest-vs-wix",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/pinterest-vs-x",
+    path: "/compare/pinterest-vs-yahoo",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26414,12 +26964,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/qualcomm-vs-snowflake",
+    path: "/compare/qualcomm-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/qualcomm-vs-sprinklr",
+    path: "/compare/qualcomm-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26454,11 +27004,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/qualcomm-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/qualcomm-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -26469,18 +27014,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/qualcomm-vs-two-sigma",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/qualcomm-vs-uber",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/qualcomm-vs-visa",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -26524,6 +27064,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/qualcomm-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/qualcomm-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -26535,41 +27080,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/qualcomm-vs-zomato",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/quora-vs-roblox",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/quora-vs-tcs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/quora-vs-tiktok",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/quora-vs-uber",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/quora-vs-visa",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/quora-vs-walmart-labs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/quora-vs-yahoo",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26604,12 +27114,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/rippling-vs-snowflake",
+    path: "/compare/rippling-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/rippling-vs-sprinklr",
+    path: "/compare/rippling-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26664,11 +27174,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/rippling-vs-waymo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/rippling-vs-wells-fargo",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -26695,11 +27200,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/rippling-vs-yelp",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/rippling-vs-zenefits",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26744,17 +27244,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/roblox-vs-siemens",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/roblox-vs-snap",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/roblox-vs-snowflake",
+    path: "/compare/roblox-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/roblox-vs-sprinklr",
+    path: "/compare/roblox-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26784,22 +27289,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/roblox-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/roblox-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/roblox-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/roblox-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26859,6 +27354,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/roblox-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/roblox-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -26874,12 +27374,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/rubrik-vs-salesforce",
+    path: "/compare/rubrik-vs-servicenow",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/rubrik-vs-samsung",
+    path: "/compare/rubrik-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/rubrik-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26904,6 +27409,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/rubrik-vs-twitter",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/rubrik-vs-uber",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -26914,7 +27424,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/rubrik-vs-walmart-labs",
+    path: "/compare/rubrik-vs-yandex",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -26925,7 +27435,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/salesforce-vs-sap",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -26940,6 +27450,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/salesforce-vs-snap",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/salesforce-vs-snapchat",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -26975,17 +27490,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/salesforce-vs-tesla",
-    priority: 0.7,
+    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/salesforce-vs-tiktok",
     priority: 0.75,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/salesforce-vs-tinkoff",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -26995,11 +27505,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/salesforce-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/salesforce-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -27030,7 +27535,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/salesforce-vs-wix",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -27059,13 +27564,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/salesforce-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/salesforce-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/salesforce-vs-zoho",
-    priority: 0.75,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -27094,12 +27604,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/samsung-vs-snowflake",
+    path: "/compare/samsung-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/samsung-vs-sprinklr",
+    path: "/compare/samsung-vs-snowflake",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -27134,11 +27644,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/samsung-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/samsung-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -27155,7 +27660,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/samsung-vs-visa",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -27185,11 +27690,21 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/samsung-vs-yandex",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/samsung-vs-yelp",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/samsung-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/samsung-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -27200,7 +27715,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/samsung-vs-zoho",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -27220,6 +27735,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/sap-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/sap-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -27255,12 +27775,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/sap-vs-tiktok",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/sap-vs-tinkoff",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -27280,12 +27795,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/sap-vs-visa",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/sap-vs-walmart-labs",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -27310,7 +27825,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/sap-vs-yandex",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -27324,13 +27839,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/sap-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/sap-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/sap-vs-zoho",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -27345,6 +27865,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/servicenow-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/servicenow-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -27386,11 +27911,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/compare/servicenow-vs-tiktok",
     priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/servicenow-vs-tinkoff",
-    priority: 0.65,
     changeFrequency: "monthly",
   },
   {
@@ -27459,6 +27979,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/servicenow-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/servicenow-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -27475,6 +28000,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/siemens-vs-snap",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/siemens-vs-snapchat",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -27579,13 +28109,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/snap-vs-snowflake",
-    priority: 0.7,
+    path: "/compare/snap-vs-snapchat",
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/snap-vs-sprinklr",
-    priority: 0.65,
+    path: "/compare/snap-vs-snowflake",
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -27615,12 +28145,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/snap-vs-tiktok",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/snap-vs-tinkoff",
-    priority: 0.65,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -27630,11 +28155,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/snap-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/snap-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -27694,6 +28214,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/snap-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/snap-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -27705,6 +28230,126 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/snap-vs-zomato",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-snowflake",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-squarepoint-capital",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-swiggy",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-tcs",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-tekion",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-tesla",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-tiktok",
+    priority: 0.75,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-turing",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-twitter",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-uber",
+    priority: 0.75,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-visa",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-walmart-labs",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-waymo",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-wells-fargo",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-wix",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-x",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-yahoo",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-yandex",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-yelp",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-zeta",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-zoho",
+    priority: 0.7,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/snapchat-vs-zomato",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -27740,12 +28385,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/snowflake-vs-tiktok",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/snowflake-vs-tinkoff",
-    priority: 0.65,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -27759,18 +28399,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/snowflake-vs-two-sigma",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/snowflake-vs-uber",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/snowflake-vs-visa",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -27819,6 +28454,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/snowflake-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/snowflake-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -27834,11 +28474,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/sprinklr-vs-squarepoint-capital",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/sprinklr-vs-swiggy",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -27849,27 +28484,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/sprinklr-vs-tekion",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/sprinklr-vs-tesla",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/sprinklr-vs-tiktok",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/sprinklr-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/sprinklr-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -27889,27 +28504,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/sprinklr-vs-wix",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/sprinklr-vs-x",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/sprinklr-vs-yahoo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/sprinklr-vs-yandex",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/sprinklr-vs-zenefits",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -27920,11 +28515,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/sprinklr-vs-zoho",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/sprinklr-vs-zomato",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -27999,11 +28589,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/squarepoint-capital-vs-zomato",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/swiggy-vs-tcs",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -28049,11 +28634,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/swiggy-vs-wells-fargo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/swiggy-vs-wix",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -28064,17 +28644,22 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/swiggy-vs-yahoo",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/swiggy-vs-yandex",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/swiggy-vs-yelp",
+    path: "/compare/swiggy-vs-zenefits",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/swiggy-vs-zenefits",
+    path: "/compare/swiggy-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -28109,22 +28694,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/tcs-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/tcs-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/tcs-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/tcs-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -28184,6 +28759,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/tcs-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/tcs-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -28209,11 +28789,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/tekion-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/tekion-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -28230,11 +28805,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/tekion-vs-walmart-labs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/tekion-vs-wells-fargo",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -28269,11 +28839,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/tesla-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/tesla-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -28284,18 +28849,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/tesla-vs-two-sigma",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/tesla-vs-uber",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/tesla-vs-visa",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -28344,6 +28904,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/tesla-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/tesla-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -28359,23 +28924,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/tiktok-vs-tinkoff",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/tiktok-vs-turing",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/tiktok-vs-twitter",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/tiktok-vs-two-sigma",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -28415,7 +28970,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/tiktok-vs-yahoo",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -28434,6 +28989,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/tiktok-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/tiktok-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -28445,51 +29005,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/tiktok-vs-zomato",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/tinkoff-vs-turing",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/tinkoff-vs-uber",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/tinkoff-vs-visa",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/tinkoff-vs-walmart-labs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/tinkoff-vs-wix",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/tinkoff-vs-yahoo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/tinkoff-vs-yandex",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/tinkoff-vs-yelp",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/tinkoff-vs-zoho",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -28529,12 +29044,27 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/turing-vs-yahoo",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/turing-vs-yandex",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/turing-vs-yelp",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/turing-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/turing-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -28550,11 +29080,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/turing-vs-zomato",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/twitter-vs-two-sigma",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -28614,62 +29139,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/twitter-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/twitter-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/twitter-vs-zoho",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/twitter-vs-zomato",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/two-sigma-vs-uber",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/two-sigma-vs-visa",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/two-sigma-vs-walmart-labs",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/two-sigma-vs-waymo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/two-sigma-vs-wells-fargo",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/two-sigma-vs-wix",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/two-sigma-vs-x",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/two-sigma-vs-yandex",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/compare/two-sigma-vs-zoho",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -28705,7 +29185,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/uber-vs-yahoo",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -28720,6 +29200,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/uber-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/uber-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -28784,13 +29269,18 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/visa-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/visa-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
     path: "/compare/visa-vs-zoho",
-    priority: 0.7,
+    priority: 0.75,
     changeFrequency: "monthly",
   },
   {
@@ -28810,7 +29300,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/walmart-labs-vs-wix",
-    priority: 0.65,
+    priority: 0.7,
     changeFrequency: "monthly",
   },
   {
@@ -28835,6 +29325,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/walmart-labs-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/walmart-labs-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -28869,11 +29364,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/waymo-vs-zenefits",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/waymo-vs-zoho",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -28895,6 +29385,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/wells-fargo-vs-yandex",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/wells-fargo-vs-yelp",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -28929,12 +29424,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/wix-vs-yelp",
+    path: "/compare/wix-vs-zenefits",
     priority: 0.65,
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/wix-vs-zenefits",
+    path: "/compare/wix-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -28984,11 +29479,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/x-vs-zomato",
-    priority: 0.65,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/compare/yahoo-vs-yandex",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -29000,6 +29490,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/yahoo-vs-zenefits",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/yahoo-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -29019,6 +29514,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
+    path: "/compare/yandex-vs-zepto",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
     path: "/compare/yandex-vs-zeta",
     priority: 0.65,
     changeFrequency: "monthly",
@@ -29030,6 +29530,11 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/compare/yandex-vs-zomato",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/yelp-vs-zepto",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -29059,7 +29564,17 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/compare/zenefits-vs-zomato",
+    path: "/compare/zepto-vs-zeta",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/zepto-vs-zoho",
+    priority: 0.65,
+    changeFrequency: "monthly",
+  },
+  {
+    path: "/compare/zepto-vs-zomato",
     priority: 0.65,
     changeFrequency: "monthly",
   },
@@ -29260,11 +29775,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/advantage-shuffle",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/aggregate-two-time-series",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -29924,11 +30434,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/building-boxes",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/building-h2o",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -30130,21 +30635,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/check-completeness-of-a-binary-tree",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/check-digitorial-permutation",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/check-distances-between-same-letters",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/check-divisibility-by-digit-sum-and-product",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -30564,22 +31054,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/compute-alternating-sum",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/compute-decimal-representation",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/concatenate-array-with-reverse",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/concatenate-non-zero-digits-and-multiply-by-sum-i",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -30715,16 +31190,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/construct-the-rectangle",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/construct-uniform-parity-array-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/construct-uniform-parity-array-ii",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -30874,11 +31339,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/count-beautiful-numbers",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/count-beautiful-splits-in-an-array",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -30920,16 +31380,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/count-collisions-on-a-road",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/count-commas-in-range",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/count-commas-in-range-ii",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -31014,11 +31464,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/count-good-subarrays",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/count-good-triplets",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -31069,11 +31514,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/count-k-th-roots-in-a-range",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/count-largest-group",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -31110,16 +31550,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/count-nodes-with-the-highest-score",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/count-non-adjacent-subsets-in-a-rooted-tree",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/count-non-decreasing-arrays-with-given-digit-sums",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -31234,17 +31664,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/count-of-substrings-containing-every-vowel-and-k-consonants-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/count-of-substrings-containing-every-vowel-and-k-consonants-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/count-of-unfinished-tasks-after-each-shift",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -31359,22 +31779,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/count-sequences-to-k",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/count-servers-that-communicate",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/problem/count-sorted-vowel-strings",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/count-special-integers",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -31424,27 +31834,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/count-subarrays-with-distant-sums",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/count-subarrays-with-fixed-bounds",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/count-subarrays-with-k-distinct-integers",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/count-subarrays-with-majority-element-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/count-subarrays-with-majority-element-ii",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -31470,11 +31860,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/count-submatrices-with-top-left-element-and-sum-less-than-k",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/count-substrings-divisible-by-last-digit",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -31660,11 +32045,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/count-valid-paths-in-a-tree",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/count-valid-sequences",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -31864,21 +32244,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/cyclically-rotating-a-grid",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/cyclically-shift-rows-and-columns",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/daily-leads-and-partners",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/daily-temperatures",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -31925,11 +32290,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/decode-ways-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/decode-xored-array",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -32134,11 +32494,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/design-event-manager",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/design-exam-scores-tracker",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -32339,11 +32694,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/digit-frequency-score",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/digit-operations-to-make-two-integers-equal",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -32499,11 +32849,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/divisible-game",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/divisor-game",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -32550,16 +32895,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/duplicate-zeros",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/earliest-finish-time-for-land-and-water-rides-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/earliest-finish-time-for-land-and-water-rides-ii",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -32629,11 +32964,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/employees-with-missing-information",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/encode-and-decode-tinyurl",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -32655,16 +32985,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/equal-sum-arrays-with-minimum-number-of-operations",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/equal-sum-grid-partition-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/equal-sum-grid-partition-ii",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -32824,11 +33144,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/filter-occupied-intervals",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/filter-restaurants-by-vegan-friendly-price-and-distance",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -32840,11 +33155,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/final-array-state-after-k-multiplication-operations-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/final-element-after-subarray-deletions",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -32919,22 +33229,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/find-all-numbers-disappeared-in-an-array-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/find-all-people-with-secret",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/problem/find-all-possible-recipes-from-given-supplies",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/find-all-possible-stable-binary-arrays-i",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -33349,11 +33649,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/find-product-recommendation-pairs",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/find-products-of-elements-of-big-array",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -33365,11 +33660,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/find-right-interval",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/find-root-of-a-colored-tree",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -33464,11 +33754,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/find-the-degree-of-each-vertex",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/find-the-difference",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -33480,11 +33765,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/find-the-distance-value-between-two-arrays",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/find-the-distinct-difference-array",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -33849,11 +34129,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/find-the-smallest-balanced-index",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/find-the-smallest-divisor-given-a-threshold",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -34104,11 +34379,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/flip-square-submatrix-vertically",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/flip-string-to-monotone-increasing",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -34165,11 +34435,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/frequencies-of-shortest-supersequences",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/frequency-balance-subarray",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -34294,11 +34559,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/generate-schedule",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/generate-tag-for-video-caption",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -34345,11 +34605,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/goat-latin",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/good-subsequence-queries",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -34844,11 +35099,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/k-items-with-the-maximum-sum",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/k-radius-subarray-averages",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -34945,11 +35195,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/kth-missing-positive-number",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/kth-smallest-amount-with-single-denomination-combination",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -35244,16 +35489,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/lexicographically-largest-power-array",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/lexicographically-maximum-mex-array",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/lexicographically-minimum-string-after-removing-stars",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -35280,11 +35515,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/lexicographically-smallest-palindrome",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/lexicographically-smallest-palindromic-permutation-greater-than-target",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -35329,11 +35559,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/limit-occurrences-in-sorted-array",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/linked-list-components",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -35374,11 +35599,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/longest-arithmetic-sequence-after-changing-at-most-one-element",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/longest-arithmetic-subsequence",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -35395,11 +35615,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/longest-balanced-subarray-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/longest-balanced-substring-after-one-swap",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -35559,11 +35774,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/longest-palindromic-path-in-graph",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/longest-palindromic-subsequence",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -35609,11 +35819,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/longest-subarray-divisible-by-k-with-at-most-one-negation-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/longest-subarray-of-1s-after-deleting-one-element",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -35635,11 +35840,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/longest-subsequence-with-limited-sum",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/longest-subsequence-with-non-zero-bitwise-xor",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -36019,11 +36219,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/maximize-active-section-with-trade-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/maximize-alternating-sum-using-swaps",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -36044,22 +36239,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/maximize-count-of-distinct-primes-after-split",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/maximize-cyclic-partition-score",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/problem/maximize-distance-to-closest-person",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximize-fixed-points-after-deletions",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -36075,11 +36260,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/maximize-happiness-of-selected-children",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximize-meeting-earnings-with-idle-gaps",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -36114,11 +36294,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/maximize-spanning-tree-stability-with-upgrades",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/maximize-subarray-gcd-score",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -36139,27 +36314,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/maximize-sum-of-device-ratings",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximize-sum-of-squares-of-digits",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/maximize-sum-of-weights-after-edge-removals",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/problem/maximize-the-confusion-of-an-exam",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximize-the-distance-between-points-on-a-square",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -36199,11 +36359,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/maximize-the-total-height-of-unique-towers",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/maximize-total-cost-of-alternating-subarrays",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -36239,11 +36394,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/maximum-alternating-sum-of-squares",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/maximum-amount-of-money-robot-can-earn",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -36265,11 +36415,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/maximum-area-of-longest-diagonal-rectangle",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximum-area-of-two-non-overlapping-square-submatrices",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -36339,11 +36484,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/maximum-bitwise-xor-after-rearrangement",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/maximum-building-height",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -36375,11 +36515,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/maximum-consecutive-floors-without-special-floors",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximum-consistent-columns-in-a-grid",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -36479,11 +36614,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/maximum-equal-adjacent-pairs-after-at-most-one-replacement",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/maximum-equal-frequency",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -36520,11 +36650,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/maximum-gap",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximum-gap-between-stations",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -36709,16 +36834,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/maximum-number-of-items-from-sale-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximum-number-of-jumps-to-reach-the-last-index",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/maximum-number-of-k-divisible-components",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -36869,11 +36984,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/maximum-path-score-in-a-grid",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/maximum-performance-of-a-team",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -36940,11 +37050,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/maximum-product-of-splitted-binary-tree",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -37069,11 +37174,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/maximum-score-with-co-prime-element",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/maximum-score-words-formed-by-letters",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -37144,16 +37244,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/maximum-subarray-sum-after-at-most-k-swaps",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximum-subarray-sum-after-multiplier",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/maximum-subarray-sum-with-length-divisible-by-k",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -37179,11 +37269,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/maximum-substrings-with-distinct-start",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/maximum-sum-bst-in-binary-tree",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -37205,11 +37290,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/maximum-sum-of-almost-unique-subarray",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximum-sum-of-alternating-subsequence-with-distance-at-least-k",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -37290,26 +37370,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/maximum-total-reward-using-operations-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximum-total-subarray-value-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximum-total-subarray-value-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximum-total-value",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/maximum-total-value-of-covered-indices",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -37439,11 +37499,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/merge-close-characters",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/merge-in-between-linked-lists",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -37549,11 +37604,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimize-array-sum-using-divisible-replacements",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimize-deviation-in-array",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -37639,11 +37689,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimize-the-maximum-waiting-time-at-synchronized-traffic-lights",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimize-xor",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -37664,27 +37709,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-absolute-difference-between-two-values",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-absolute-difference-in-bst",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-absolute-difference-in-sliding-submatrix",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-absolute-difference-queries",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-absolute-distance-between-mirror-pairs",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -37784,11 +37814,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-bitwise-or-from-grid",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-changes-to-make-alternating-binary-string",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -37800,11 +37825,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/minimum-consecutive-cards-to-pick-up",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-cost-for-cutting-cake-ii",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -37834,27 +37854,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-cost-path-with-alternating-directions-iii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-cost-path-with-at-most-k-turns",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-cost-path-with-edge-reversals",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/problem/minimum-cost-path-with-teleportations",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-cost-to-buy-apples-ii",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -37879,22 +37884,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-cost-to-convert-string-iii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-cost-to-cut-a-stick",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/problem/minimum-cost-to-equalize-array",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-cost-to-equalize-arrays-using-swaps",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -37934,17 +37929,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-cost-to-move-between-indices",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-cost-to-move-chips-to-the-same-position",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-cost-to-partition-a-binary-string",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -37960,11 +37945,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/minimum-cost-to-split-an-array",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-cost-to-split-into-ones",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -38049,16 +38029,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-distance-between-three-equal-elements-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-distance-between-three-equal-elements-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-distance-to-the-target-element",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -38089,11 +38059,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-element-after-replacement-with-digit-sum",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-elements-to-add-to-form-a-given-sum",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -38115,11 +38080,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/minimum-flips-to-make-a-or-b-equal-to-c",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-flips-to-make-binary-string-coherent",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -38149,17 +38109,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-impossible-or",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-incompatibility",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-increase-to-maximize-special-indices",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -38629,11 +38579,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-operations-to-make-a-rotated-palindrome-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-operations-to-make-a-subsequence",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -38665,11 +38610,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/minimum-operations-to-make-array-equal-to-target",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-operations-to-make-array-non-decreasing",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -38709,11 +38649,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-operations-to-make-every-element-palindromic",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-operations-to-make-median-of-array-equal-to-k",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -38749,21 +38684,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-operations-to-sort-a-permutation",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-operations-to-sort-a-string",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-operations-to-transform-array-into-alternating-prime",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-operations-to-write-the-letter-y-on-a-grid",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -38795,16 +38715,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/minimum-positive-sum-subarray",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-possible-maximum-waiting-time",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -38924,11 +38834,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-subarray-length-with-distinct-sum-at-least-k",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-subsequence-in-non-increasing-order",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -38940,11 +38845,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/minimum-suffix-flips",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-sum-after-divisible-sum-deletions",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -38965,11 +38865,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/minimum-sum-of-values-by-dividing-array",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-swaps-to-arrange-a-binary-grid",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -39074,11 +38969,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-time-to-transport-all-individuals",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-time-to-type-word-using-special-typewriter",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -39095,11 +38985,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/minimum-total-cost-to-make-arrays-unequal",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/minimum-total-cost-to-process-all-elements",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -39134,17 +39019,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/minimum-xor-path-in-a-grid",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/minimum-xor-sum-of-two-arrays",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/mirror-distance-of-an-integer",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -39354,11 +39229,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/network-recovery-pathways",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/new-21-game",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -39375,11 +39245,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/next-greater-element-iii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/next-greater-element-iv",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -39884,16 +39749,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/number-of-ways-to-assign-edge-weights-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/number-of-ways-to-assign-edge-weights-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/number-of-ways-to-buy-pens-and-pencils",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -39915,11 +39770,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/number-of-ways-to-paint-n-3-grid",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/number-of-ways-to-reach-a-position-after-exactly-k-steps",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -39975,16 +39825,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/number-of-zero-filled-subarrays",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/number-of-zigzag-arrays-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/number-of-zigzag-arrays-ii",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -40464,11 +40304,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/powerful-integers",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/powx-n",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -40610,11 +40445,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/promise-time-limit",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/properties-graph",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -41254,11 +41084,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/restore-finishing-order",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/restore-ip-addresses",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -41355,11 +41180,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/reverse-string-prefix",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/reverse-subarray-to-maximize-array-value",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -41754,11 +41574,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/shortest-distance-after-road-addition-queries-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/shortest-distance-to-a-character",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -41989,11 +41804,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/smallest-missing-multiple-of-k",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/smallest-missing-non-negative-integer-after-operations",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -42009,17 +41819,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/smallest-pair-with-different-frequencies",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/smallest-palindromic-rearrangement-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/smallest-palindromic-rearrangement-ii",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -42035,21 +41835,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/smallest-range-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/smallest-rotation-with-highest-score",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/smallest-stable-index-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/smallest-stable-index-ii",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -42165,11 +41950,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/sort-even-and-odd-indices-independently",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/sort-integers-by-binary-reflection",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -42514,11 +42294,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/strong-password-checker-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/student-attendance-record-i",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -42554,11 +42329,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/subarrays-distinct-element-sum-of-squares-i",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/subarrays-distinct-element-sum-of-squares-ii",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -42575,11 +42345,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/subrectangle-queries",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/subsequence-after-one-replacement",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -42654,11 +42419,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/sum-multiples",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/sum-of-absolute-differences-in-a-sorted-array",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -42685,11 +42445,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/sum-of-beauty-of-all-substrings",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/sum-of-decoded-numbers",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -42724,11 +42479,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/sum-of-gcd-of-formed-pairs",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/sum-of-good-numbers",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -42755,11 +42505,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/sum-of-left-leaves",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/sum-of-matrix-after-queries",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -42799,11 +42544,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/sum-of-sortable-integers",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/sum-of-square-numbers",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -42824,11 +42564,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/sum-of-subsequence-widths",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/sum-of-total-strength-of-wizards",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -42845,11 +42580,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/sum-of-values-at-indices-with-k-set-bits",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/sum-of-variable-length-subarrays",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -43164,11 +42894,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/toggle-light-bulbs",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/top-k-frequent-elements",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -43224,27 +42949,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/total-waviness-of-numbers-in-range-ii",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/traffic-signal-color",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/transform-array-by-parity",
     priority: 0.7,
     changeFrequency: "monthly",
   },
   {
     path: "/problem/transform-array-to-all-equal-elements",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/transform-binary-string-using-subsequence-sort",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -43439,11 +43149,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/unique-middle-element",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/unique-morse-code-words",
     priority: 0.7,
     changeFrequency: "monthly",
@@ -43555,11 +43260,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/problem/valid-square",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/valid-subarrays-with-matching-sum-digits-i",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -43699,22 +43399,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/problem/weighted-sum-of-a-tree",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/weighted-word-mapping",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
     path: "/problem/where-will-the-ball-fall",
-    priority: 0.7,
-    changeFrequency: "monthly",
-  },
-  {
-    path: "/problem/widest-possible-fence",
     priority: 0.7,
     changeFrequency: "monthly",
   },
@@ -43934,37 +43619,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "monthly",
   },
   {
-    path: "/topic/0-1-bfs",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/0-1-knapsack",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/a-search",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/ahocorasick-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/algorithm-x",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/array",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/articulation-point",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -43974,27 +43629,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/bellmanford-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/biconnected-component",
     priority: 0.8,
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/bidirectional-search",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/binary-indexed-tree",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/binary-lifting",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44014,37 +43654,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/bipartite-graph",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/bit-manipulation",
     priority: 0.8,
     changeFrequency: "weekly",
   },
   {
     path: "/topic/bitmask",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/borvkas-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/boyermoore-majority-vote-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/boyermoore-string-search-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/bracket-sequences",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44059,32 +43674,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/bridge-graph",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/brute-force-search",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/bubble-sort",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/bucket-sort",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/bzouts-lemma",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/cartesian-tree",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44094,17 +43684,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/complete-knapsack",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/concurrency",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/convex-hull",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44115,11 +43695,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/topic/counting-sort",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/dancing-links",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44144,21 +43719,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/dijkstras-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/dinics-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/directed-acyclic-graph",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/divide-and-conquer",
     priority: 0.8,
     changeFrequency: "weekly",
@@ -44169,17 +43729,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/dp-on-trees",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/dynamic-programming",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/edmondskarp-algorithm",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44189,57 +43739,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/euclidean-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/eulerian-circuit",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/eulerian-graph",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/eulerian-path",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/eulers-theorem",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/eulers-totient-function",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/extended-euclidean-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/fermats-little-theorem",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/flow-network",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/floyds-cycle-finding-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/floydwarshall-algorithm",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44254,7 +43754,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/graph-coloring",
+    path: "/topic/graph",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44264,17 +43764,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/greatest-common-divisor",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/greedy",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/hamiltonian-path",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44289,32 +43779,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/heap",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/heap-priority-queue",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/heuristic-search",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/hungarian-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/impartial-game",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/inclusion-exclusion-principle",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44329,82 +43794,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/k-d-tree",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/k-shortest-path",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/knapsack-problem",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/knuthmorrispratt-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/kosarajus-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/kruskals-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/least-common-multiple",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/lexicographically-minimal-string-rotation",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/linear-algebra",
+    path: "/topic/line-sweep",
     priority: 0.8,
     changeFrequency: "weekly",
   },
   {
     path: "/topic/linked-list",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/longest-common-subsequence",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/longest-increasing-subsequence",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/lowest-common-ancestor",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/lyndon-factorization",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/manacher",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/matching-graph",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44419,21 +43814,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/maximum-flow",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/maximum-matching",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/meet-in-the-middle",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/memoization",
     priority: 0.8,
     changeFrequency: "weekly",
@@ -44444,32 +43824,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/minimax",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/minimum-cost-flow",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/minimum-cut",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/minimum-enclosing-circle",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/minimum-spanning-tree",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/mixed-knapsack",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44484,31 +43839,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/mpm-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/multiple-knapsack",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/nearest-pair-of-points",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/newtons-method",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/nim-game",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/number-theory",
     priority: 0.8,
     changeFrequency: "weekly",
@@ -44519,62 +43849,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/perfect-matching",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/persistent-data-structure",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/pigeonhole-principle",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/planar-graph",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/polygons",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/prefix-sum",
     priority: 0.8,
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/primality-test",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/prime-factorization",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/prime-number-sieve",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/prims-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/probability-and-statistics",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/push-relabel-algorithm",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44589,22 +43869,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/quicksort",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/radix-sort",
     priority: 0.8,
     changeFrequency: "weekly",
   },
   {
     path: "/topic/randomized",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/range-minimummaximum-query",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44634,22 +43904,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/semi-eulerian-graph",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/shell",
     priority: 0.8,
     changeFrequency: "weekly",
   },
   {
     path: "/topic/shortest-path",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/sieve-theory",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44674,26 +43934,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/sparse-table",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/splay-tree",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/spraguegrundy-theorem",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/sqrt-decomposition",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/stack",
     priority: 0.8,
     changeFrequency: "weekly",
@@ -44714,22 +43954,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/successive-shortest-path-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/suffix-array",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/suffix-automaton",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/suffix-tree",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44739,42 +43964,12 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/tarjans-scc-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/ternary-search",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/timsort",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/topological-sort",
     priority: 0.8,
     changeFrequency: "weekly",
   },
   {
-    path: "/topic/tournament-sort",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/treap",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
     path: "/topic/tree",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/triangulation",
     priority: 0.8,
     changeFrequency: "weekly",
   },
@@ -44790,16 +43985,6 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/topic/union-find",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/z-algorithm",
-    priority: 0.8,
-    changeFrequency: "weekly",
-  },
-  {
-    path: "/topic/zero-sum-game",
     priority: 0.8,
     changeFrequency: "weekly",
   },
