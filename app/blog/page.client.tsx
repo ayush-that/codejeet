@@ -4,7 +4,7 @@ import { useMemo, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { BlogCardSponsor } from "@/components/AdPlacements";
+import { ContentSponsor } from "@/components/AdPlacements";
 import {
   subscribeToBlog,
   getBlogSnapshot,
@@ -128,7 +128,7 @@ export function BlogClient() {
               <p className="mt-2 text-sm text-muted-foreground line-clamp-2">{post.description}</p>
               <time className="mt-3 block text-xs text-muted-foreground">{post.date}</time>
             </Link>,
-            AD_AFTER.has(index) && <BlogCardSponsor key={`ad-${index}`} />,
+            AD_AFTER.has(index) && <ContentSponsor key={`ad-${index}`} />,
           ])}
         </div>
       ) : (

@@ -15,7 +15,7 @@ const PRODUCT_ENV: Record<AdPackageId, string> = {
   "question-row": "DODO_PRODUCT_QUESTION_ROW",
   "top-bar": "DODO_PRODUCT_TOP_BAR",
   "corner-card": "DODO_PRODUCT_CORNER_CARD",
-  "blog-card": "DODO_PRODUCT_BLOG_CARD",
+  "content-card": "DODO_PRODUCT_CONTENT_CARD",
   bundle: "DODO_PRODUCT_BUNDLE",
 };
 

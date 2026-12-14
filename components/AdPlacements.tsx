@@ -64,15 +64,15 @@ export function QuestionTableSponsor() {
   );
 }
 
-export function BlogCardSponsor() {
-  const sponsor = useSponsor("blog-card");
+export function ContentSponsor({ className = "" }: { className?: string }) {
+  const sponsor = useSponsor("content-card");
 
   return (
     <a
       href={sponsor.href}
       target="_blank"
       rel="sponsored noopener noreferrer"
-      className="group flex flex-col rounded-lg border border-dashed bg-card p-5 transition-colors hover:bg-accent"
+      className={`group flex flex-col rounded-lg border bg-card p-5 transition-colors hover:bg-accent ${className}`}
     >
       <span className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
         <SponsorLogo sponsor={sponsor} size={20} />

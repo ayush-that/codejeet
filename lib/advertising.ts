@@ -1,4 +1,4 @@
-const AD_PLACEMENTS = ["question-row", "top-bar", "corner-card", "blog-card"] as const;
+const AD_PLACEMENTS = ["question-row", "top-bar", "corner-card", "content-card"] as const;
 export type AdPlacement = (typeof AD_PLACEMENTS)[number];
 export type AdPackageId = AdPlacement | "bundle";
 
@@ -37,10 +37,11 @@ export const AD_PACKAGES: {
     description: "One labelled sponsor row in the interview question table.",
   },
   {
-    id: "blog-card",
-    name: "Blog card",
-    price: "$15",
-    description: "Two sponsor cards on every page of the blog index.",
+    id: "content-card",
+    name: "Blog and system design",
+    price: "$25",
+    description:
+      "Sponsor cards on the blog index, every blog post, and every system design lesson.",
   },
   {
     id: "top-bar",

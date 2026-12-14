@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
+import { ContentSponsor } from "@/components/AdPlacements";
 import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
 import rehypeSlug from "rehype-slug";
@@ -195,29 +196,30 @@ export default async function SystemDesignDetailPage({
           >
             {content}
           </ReactMarkdown>
+          <ContentSponsor className="mt-10" />
         </div>
         <aside className="hidden lg:block lg:col-span-3 min-w-0">
-          <nav
-            aria-label="Chapters"
-            className="text-sm sticky top-20 max-h-[80vh] overflow-auto pl-2"
-          >
-            <div className="font-medium mb-2 text-muted-foreground">Chapters</div>
-            <ul className="space-y-1">
-              {chapters.map((c) => (
-                <li key={c.slug} className="leading-6">
-                  <Link
-                    href={`/system-design/${encodeURIComponent(c.slug)}`}
-                    className={cn(
-                      "hover:underline",
-                      c.slug === slug ? "text-foreground" : "text-muted-foreground"
-                    )}
-                  >
-                    {c.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
+          <div className="sticky top-20 pl-2">
+            <ContentSponsor className="mb-6 !p-4" />
+            <nav aria-label="Chapters" className="text-sm max-h-[60vh] overflow-auto">
+              <div className="font-medium mb-2 text-muted-foreground">Chapters</div>
+              <ul className="space-y-1">
+                {chapters.map((c) => (
+                  <li key={c.slug} className="leading-6">
+                    <Link
+                      href={`/system-design/${encodeURIComponent(c.slug)}`}
+                      className={cn(
+                        "hover:underline",
+                        c.slug === slug ? "text-foreground" : "text-muted-foreground"
+                      )}
+                    >
+                      {c.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </div>
         </aside>
       </div>
     </div>
