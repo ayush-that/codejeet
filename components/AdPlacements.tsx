@@ -1,84 +1,87 @@
-import Link from "next/link";
+"use client";
+
 import Image from "next/image";
-import { getActiveSponsor } from "@/lib/advertising";
+import type { Sponsor } from "@/lib/advertising";
+import { useSponsor } from "@/lib/use-sponsor";
+
+function SponsorLogo({ sponsor, size }: { sponsor: Sponsor; size: number }) {
+  if (!sponsor.logoPath) return null;
+  return (
+    <Image
+      src={sponsor.logoPath}
+      width={size}
+      height={size}
+      alt=""
+      className="shrink-0 object-contain"
+      style={{ width: size, height: size }}
+    />
+  );
+}
 
 export function SponsorTopBar() {
-  const sponsor = getActiveSponsor("top-bar");
+  const sponsor = useSponsor("top-bar");
 
   return (
     <div className="border-b border-border/70 bg-card/70 px-4 py-2 text-center text-xs sm:text-sm">
-      {sponsor ? (
-        <a
-          href={sponsor.href}
-          target="_blank"
-          rel="sponsored noopener noreferrer"
-          className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-muted-foreground transition-colors hover:text-foreground"
-        >
-          {sponsor.logoPath && (
-            <Image
-              src={sponsor.logoPath}
-              width={20}
-              height={20}
-              alt=""
-              className="h-5 w-5 object-contain"
-            />
-          )}
-          <span className="border border-border px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider">
-            Sponsored
-          </span>
-          <span className="font-medium text-foreground">{sponsor.advertiser}</span>
-          <span>{sponsor.headline}</span>
-        </a>
-      ) : (
-        <Link
-          href="/advertise"
-          className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-muted-foreground transition-colors hover:text-foreground"
-        >
-          <span className="border border-border px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider">
-            Sponsor
-          </span>
-          <span>Reach developers preparing for technical interviews.</span>
-          <span className="font-medium text-foreground underline underline-offset-4">
-            View ad spaces
-          </span>
-        </Link>
-      )}
+      <a
+        href={sponsor.href}
+        target="_blank"
+        rel="sponsored noopener noreferrer"
+        className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-muted-foreground transition-colors hover:text-foreground"
+      >
+        <SponsorLogo sponsor={sponsor} size={20} />
+        <span className="border border-border px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider">
+          Sponsored
+        </span>
+        <span className="font-medium text-foreground">{sponsor.advertiser}</span>
+        <span>{sponsor.headline}</span>
+      </a>
     </div>
   );
 }
 
 export function QuestionTableSponsor() {
-  const sponsor = getActiveSponsor("question-row");
+  const sponsor = useSponsor("question-row");
 
   return (
     <a
-      href={sponsor?.href ?? "/advertise"}
-      target={sponsor ? "_blank" : undefined}
-      rel={sponsor ? "sponsored noopener noreferrer" : undefined}
+      href={sponsor.href}
+      target="_blank"
+      rel="sponsored noopener noreferrer"
       className="block rounded-sm border border-border bg-card/70 px-4 py-3 transition-colors hover:border-foreground/30 hover:bg-card"
     >
       <span className="flex items-start gap-3">
-        {sponsor?.logoPath && (
-          <Image
-            src={sponsor.logoPath}
-            width={36}
-            height={36}
-            alt=""
-            className="h-9 w-9 object-contain"
-          />
-        )}
+        <SponsorLogo sponsor={sponsor} size={36} />
         <span>
           <span className="mb-1 block text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
-            {sponsor ? `Sponsored · ${sponsor.advertiser}` : "Sponsor this row"}
+            Sponsored · {sponsor.advertiser}
           </span>
-          <span className="block font-medium text-foreground">
-            {sponsor?.headline ?? "Put your developer product in the interview prep flow."}
-          </span>
-          <span className="mt-1 block text-xs text-muted-foreground">
-            {sponsor?.description ?? "One clearly labelled placement. See packages and audience."}
-          </span>
+          <span className="block font-medium text-foreground">{sponsor.headline}</span>
+          <span className="mt-1 block text-xs text-muted-foreground">{sponsor.description}</span>
         </span>
       </span>
+    </a>
+  );
+}
+
+export function BlogCardSponsor() {
+  const sponsor = useSponsor("blog-card");
+
+  return (
+    <a
+      href={sponsor.href}
+      target="_blank"
+      rel="sponsored noopener noreferrer"
+      className="group flex flex-col rounded-lg border border-dashed bg-card p-5 transition-colors hover:bg-accent"
+    >
+      <span className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+        <SponsorLogo sponsor={sponsor} size={20} />
+        Sponsored · {sponsor.advertiser}
+      </span>
+      <span className="mt-3 font-semibold text-card-foreground group-hover:text-accent-foreground">
+        {sponsor.headline}
+      </span>
+      <span className="mt-2 text-sm text-muted-foreground line-clamp-2">{sponsor.description}</span>
     </a>
   );
 }
