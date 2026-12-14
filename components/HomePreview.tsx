@@ -131,7 +131,7 @@ export function DsaPreview() {
           ))}
         </div>
 
-        <div className="hidden md:flex gap-4">
+        <div className="hidden lg:flex gap-4">
           <div className={cn(field, "w-[260px] text-muted-foreground")}>Search companies...</div>
           <FakeSelect label="Difficulty" className="min-w-[200px]" />
           <FakeSelect label="Topics" className="min-w-[200px]" />
@@ -330,7 +330,7 @@ export function SystemDesignPreview() {
           height={600}
           loading="eager"
           sizes="(max-width: 1024px) 92vw, 450px"
-          className="rounded-lg border ml-12 max-w-[400px] h-auto"
+          className="rounded-lg border w-full max-w-[400px] sm:ml-12 h-auto"
         />
       </div>
       <ul className="hidden lg:block lg:col-span-3 space-y-1 text-sm">

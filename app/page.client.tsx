@@ -38,8 +38,13 @@ export default function HomeClient() {
                 </Button>
               </Link>
             </div>
-            <div className="mt-6 w-full max-w-[92vw] md:max-w-[1100px]">
-              {focusLabel === "DSA" ? <DsaPreview /> : <SystemDesignPreview />}
+            <div className="mt-6 grid w-full max-w-[92vw] md:max-w-[1100px] [&>*]:[grid-area:1/1]">
+              <div className={focusLabel === "DSA" ? undefined : "invisible"}>
+                <DsaPreview />
+              </div>
+              <div className={focusLabel === "DSA" ? "invisible" : undefined}>
+                <SystemDesignPreview />
+              </div>
             </div>
           </div>
         </div>
