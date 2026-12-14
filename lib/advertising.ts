@@ -17,7 +17,22 @@ export type SponsorCampaign = {
 // logoPath: "/sponsors/acme.svg", startsAt: "2026-10-07T00:00:00Z",
 // endsAt: "2026-11-06T00:00:00Z" }
 // Remove a campaign to return its slot to the CodeJeet house ad.
-const ACTIVE_SPONSORS: Partial<Record<AdPlacement, SponsorCampaign>> = {};
+const CHADROUTER: SponsorCampaign = {
+  advertiser: "ChadRouter",
+  headline: "Uncensored LLMs through one OpenAI-compatible API.",
+  description:
+    "GLM, DeepSeek, Kimi and MiniMax. Pay per token with prepaid credit, no subscription.",
+  href: "https://chadrouter.com/?utm_source=codejeet",
+  logoPath: "/sponsors/chadrouter.svg",
+  startsAt: "2026-12-14T00:00:00Z",
+  endsAt: "2027-12-14T00:00:00Z",
+};
+
+const ACTIVE_SPONSORS: Partial<Record<AdPlacement, SponsorCampaign>> = {
+  "question-row": CHADROUTER,
+  "top-bar": CHADROUTER,
+  "corner-card": CHADROUTER,
+};
 
 // A campaign is live from startsAt (inclusive) to endsAt (exclusive). An
 // unparseable date never goes live, so a typo cannot publish an ad indefinitely.

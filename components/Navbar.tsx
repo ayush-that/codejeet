@@ -6,6 +6,7 @@ import { SignedIn, SignedOut, SignInButton, UserButton } from "@clerk/nextjs";
 import { BrandLockup } from "@/components/BrandWordmark";
 
 const NAV_LINKS = [
+  { href: "/advertise", label: "Ad" },
   { href: "/blog", label: "Blog" },
   { href: "/dashboard", label: "Tracker" },
   { href: "/system-design", label: "System Design" },
