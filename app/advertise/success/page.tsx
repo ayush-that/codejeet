@@ -29,10 +29,12 @@ export default async function AdvertisingSuccessPage({
   const { order: orderId } = await searchParams;
   const order =
     typeof orderId === "string" && orderId.length <= 64
-      ? await refreshAdOrder(getDatabasePool(), orderId).catch((error) => {
-          console.error("Could not load ad order", error);
-          return null;
-        })
+      ? await Promise.resolve()
+          .then(() => refreshAdOrder(getDatabasePool(), orderId))
+          .catch((error) => {
+            console.error("Could not load ad order", error);
+            return null;
+          })
       : null;
 
   return (
@@ -50,8 +52,9 @@ export default async function AdvertisingSuccessPage({
                   {AD_PACKAGES.find((item) => item.id === slot.placement)?.name}
                 </span>
                 {": "}
-                {slot.live ? "live now" : `starts ${dateFormat.format(slot.startsAt)} UTC`}, until{" "}
-                {dateFormat.format(slot.endsAt)} UTC
+                {slot.state === "ended"
+                  ? `ended ${dateFormat.format(slot.endsAt)} UTC`
+                  : `${slot.state === "live" ? "live now" : `starts ${dateFormat.format(slot.startsAt)} UTC`}, until ${dateFormat.format(slot.endsAt)} UTC`}
               </li>
             ))}
           </ul>

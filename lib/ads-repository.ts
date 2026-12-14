@@ -12,6 +12,7 @@ const SCHEMA = `
 CREATE TABLE IF NOT EXISTS ad_orders (
   id TEXT PRIMARY KEY,
   package_id TEXT NOT NULL,
+  product_id TEXT NOT NULL,
   advertiser TEXT NOT NULL,
   headline TEXT NOT NULL,
   description TEXT NOT NULL,
@@ -54,20 +55,32 @@ async function withSchema(pool: Pool) {
 export type AdOrder = {
   id: string;
   packageId: AdPackageId;
+  productId: string;
   checkoutSessionId: string | null;
   paidAt: Date | null;
-  slots: { placement: AdPlacement; live: boolean; startsAt: Date; endsAt: Date }[];
+  slots: {
+    placement: AdPlacement;
+    state: "scheduled" | "live" | "ended";
+    startsAt: Date;
+    endsAt: Date;
+  }[];
 };
 
-export async function createAdOrder(pool: Pool, id: string, order: AdOrderInput) {
+export async function createAdOrder(
+  pool: Pool,
+  id: string,
+  order: AdOrderInput,
+  productId: string
+) {
   await (
     await withSchema(pool)
   ).query(
-    `INSERT INTO ad_orders (id, package_id, advertiser, headline, description, href, email)
-     VALUES ($1, $2, $3, $4, $5, $6, $7)`,
+    `INSERT INTO ad_orders (id, package_id, product_id, advertiser, headline, description, href, email)
+     VALUES ($1, $2, $3, $4, $5, $6, $7, $8)`,
     [
       id,
       order.packageId,
+      productId,
       order.advertiser,
       order.headline,
       order.description,
@@ -86,22 +99,25 @@ export async function saveCheckoutSession(pool: Pool, id: string, sessionId: str
 export async function getAdOrder(pool: Pool, id: string): Promise<AdOrder | null> {
   const db = await withSchema(pool);
   const { rows } = await db.query(
-    "SELECT id, package_id, checkout_session_id, paid_at FROM ad_orders WHERE id = $1",
+    "SELECT id, package_id, product_id, checkout_session_id, paid_at FROM ad_orders WHERE id = $1",
     [id]
   );
   if (!rows[0]) return null;
   const slots = await db.query(
-    "SELECT placement, starts_at, ends_at, starts_at <= now() AS live FROM ad_slots WHERE order_id = $1 ORDER BY placement",
+    `SELECT placement, starts_at, ends_at,
+       CASE WHEN ends_at <= now() THEN 'ended' WHEN starts_at <= now() THEN 'live' ELSE 'scheduled' END AS state
+     FROM ad_slots WHERE order_id = $1 ORDER BY placement`,
     [id]
   );
   return {
     id: rows[0].id,
     packageId: rows[0].package_id,
+    productId: rows[0].product_id,
     checkoutSessionId: rows[0].checkout_session_id,
     paidAt: rows[0].paid_at,
     slots: slots.rows.map((row) => ({
       placement: row.placement,
-      live: row.live,
+      state: row.state,
       startsAt: row.starts_at,
       endsAt: row.ends_at,
     })),

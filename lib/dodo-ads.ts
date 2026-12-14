@@ -41,7 +41,7 @@ export async function startAdCheckout(pool: Pool, order: AdOrderInput, origin: s
   if (!api || !product) return null;
 
   const id = crypto.randomUUID();
-  await createAdOrder(pool, id, order);
+  await createAdOrder(pool, id, order, product);
   const session = await api.checkoutSessions.create({
     product_cart: [{ product_id: product, quantity: 1 }],
     customer: { email: order.email, name: order.advertiser },
@@ -72,7 +72,7 @@ async function settle(pool: Pool, api: DodoPayments, paymentId: string) {
     !order.checkoutSessionId ||
     payment.checkout_session_id !== order.checkoutSessionId ||
     cart.length !== 1 ||
-    cart[0].product_id !== productId(order.packageId) ||
+    cart[0].product_id !== order.productId ||
     cart[0].quantity !== 1
   ) {
     return false;
