@@ -71,7 +71,7 @@
     "postcss": "^8.5.18",
     "tailwindcss": "^3.4.18",
     "tsx": "^4.20.6",
-    "typescript": "^5.9.3",
+    "typescript": "^7.1.2",
     "wrangler": "4.129.0"
   },
   "overrides": {
