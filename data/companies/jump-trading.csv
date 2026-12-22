@@ -1,5 +1,5 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 202,https://leetcode.com/problems/happy-number,Happy Number,Easy,,100.0%,"Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm",more_than_6m
-60,https://leetcode.com/problems/permutation-sequence,Permutation Sequence,Hard,,93.4%,"Math, Recursion",more_than_6m
+60,https://leetcode.com/problems/permutation-sequence,Permutation Sequence,Hard,,70.4%,"Math, Recursion",more_than_6m
 202,https://leetcode.com/problems/happy-number,Happy Number,Easy,,100.0%,"Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm",all
-60,https://leetcode.com/problems/permutation-sequence,Permutation Sequence,Hard,,100.0%,"Math, Recursion",all
+60,https://leetcode.com/problems/permutation-sequence,Permutation Sequence,Hard,,90.4%,"Math, Recursion",all

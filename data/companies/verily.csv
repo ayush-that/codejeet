@@ -1,12 +1,13 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,100.0%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",3_months
 239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,100.0%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",6_months
-939,https://leetcode.com/problems/minimum-area-rectangle,Minimum Area Rectangle,Medium,,100.0%,"Array, Hash Table, Math, Geometry, Sorting",more_than_6m
 359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,100.0%,"Hash Table, Design, Data Stream",more_than_6m
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,89.5%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
-354,https://leetcode.com/problems/russian-doll-envelopes,Russian Doll Envelopes,Hard,,89.5%,"Array, Binary Search, Dynamic Programming, Sorting, Longest Increasing Subsequence",more_than_6m
-359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,100.0%,"Hash Table, Design, Data Stream",all
-939,https://leetcode.com/problems/minimum-area-rectangle,Minimum Area Rectangle,Medium,,92.7%,"Array, Hash Table, Math, Geometry, Sorting",all
-354,https://leetcode.com/problems/russian-doll-envelopes,Russian Doll Envelopes,Hard,,92.7%,"Array, Binary Search, Dynamic Programming, Sorting, Longest Increasing Subsequence",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,82.5%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,82.5%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,97.7%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
+354,https://leetcode.com/problems/russian-doll-envelopes,Russian Doll Envelopes,Hard,,97.1%,"Array, Binary Search, Dynamic Programming, Sorting, Longest Increasing Subsequence",more_than_6m
+939,https://leetcode.com/problems/minimum-area-rectangle,Minimum Area Rectangle,Medium,,95.2%,"Array, Hash Table, Math, Geometry, Sorting",more_than_6m
+354,https://leetcode.com/problems/russian-doll-envelopes,Russian Doll Envelopes,Hard,,100.0%,"Array, Binary Search, Dynamic Programming, Sorting, Longest Increasing Subsequence",all
+329,https://leetcode.com/problems/longest-increasing-path-in-a-matrix,Longest Increasing Path in a Matrix,Hard,,94.3%,"Array, Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Memoization, Matrix, Directed Acyclic Graph",all
+359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,86.4%,"Hash Table, Design, Data Stream",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,84.3%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+939,https://leetcode.com/problems/minimum-area-rectangle,Minimum Area Rectangle,Medium,,82.0%,"Array, Hash Table, Math, Geometry, Sorting",all
+239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,74.2%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",all

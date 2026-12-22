@@ -1,17 +1,17 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 2731,https://leetcode.com/problems/movement-of-robots,Movement of Robots,Medium,,100.0%,"Array, Brainteaser, Sorting, Prefix Sum",6_months
-875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,100.0%,"Array, Binary Search",more_than_6m
-23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,88.3%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",more_than_6m
-138,https://leetcode.com/problems/copy-list-with-random-pointer,Copy List with Random Pointer,Medium,,88.3%,"Hash Table, Linked List",more_than_6m
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,88.3%,"Array, String, Trie",more_than_6m
-1642,https://leetcode.com/problems/furthest-building-you-can-reach,Furthest Building You Can Reach,Medium,,88.3%,"Array, Greedy, Heap (Priority Queue)",more_than_6m
-337,https://leetcode.com/problems/house-robber-iii,House Robber III,Medium,,88.3%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",more_than_6m
-283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,88.3%,"Array, Two Pointers",more_than_6m
-875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,100.0%,"Array, Binary Search",all
-138,https://leetcode.com/problems/copy-list-with-random-pointer,Copy List with Random Pointer,Medium,,87.9%,"Hash Table, Linked List",all
-1642,https://leetcode.com/problems/furthest-building-you-can-reach,Furthest Building You Can Reach,Medium,,87.9%,"Array, Greedy, Heap (Priority Queue)",all
-337,https://leetcode.com/problems/house-robber-iii,House Robber III,Medium,,87.9%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",all
-23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,87.9%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",all
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,87.9%,"Array, String, Trie",all
-2731,https://leetcode.com/problems/movement-of-robots,Movement of Robots,Medium,,87.9%,"Array, Brainteaser, Sorting, Prefix Sum",all
-283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,87.9%,"Array, Two Pointers",all
+283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,100.0%,"Array, Two Pointers",more_than_6m
+2731,https://leetcode.com/problems/movement-of-robots,Movement of Robots,Medium,,87.1%,"Array, Brainteaser, Sorting, Prefix Sum",more_than_6m
+1642,https://leetcode.com/problems/furthest-building-you-can-reach,Furthest Building You Can Reach,Medium,,86.6%,"Array, Greedy, Heap (Priority Queue)",more_than_6m
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,80.9%,"Array, Binary Search",more_than_6m
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,74.2%,"Array, String, Trie",more_than_6m
+337,https://leetcode.com/problems/house-robber-iii,House Robber III,Medium,,65.3%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",more_than_6m
+138,https://leetcode.com/problems/copy-list-with-random-pointer,Copy List with Random Pointer,Medium,,58.4%,"Hash Table, Linked List",more_than_6m
+968,https://leetcode.com/problems/binary-tree-cameras,Binary Tree Cameras,Hard,,100.0%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",all
+283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,88.5%,"Array, Two Pointers",all
+2731,https://leetcode.com/problems/movement-of-robots,Movement of Robots,Medium,,75.8%,"Array, Brainteaser, Sorting, Prefix Sum",all
+1642,https://leetcode.com/problems/furthest-building-you-can-reach,Furthest Building You Can Reach,Medium,,75.3%,"Array, Greedy, Heap (Priority Queue)",all
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,69.7%,"Array, Binary Search",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,63.2%,"Array, String, Trie",all
+337,https://leetcode.com/problems/house-robber-iii,House Robber III,Medium,,54.4%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",all
+138,https://leetcode.com/problems/copy-list-with-random-pointer,Copy List with Random Pointer,Medium,,47.8%,"Hash Table, Linked List",all

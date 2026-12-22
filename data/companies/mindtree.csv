@@ -1,6 +1,6 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-1661,https://leetcode.com/problems/average-time-of-process-per-machine,Average Time of Process per Machine,Easy,,100.0%,Database,more_than_6m
 9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,100.0%,Math,more_than_6m
+1661,https://leetcode.com/problems/average-time-of-process-per-machine,Average Time of Process per Machine,Easy,,91.5%,Database,more_than_6m
 2180,https://leetcode.com/problems/count-integers-with-even-digit-sum,Count Integers With Even Digit Sum,Easy,,100.0%,"Math, Simulation",all
-1661,https://leetcode.com/problems/average-time-of-process-per-machine,Average Time of Process per Machine,Easy,,70.8%,Database,all
-9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,70.8%,Math,all
+9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,38.5%,Math,all
+1661,https://leetcode.com/problems/average-time-of-process-per-machine,Average Time of Process per Machine,Easy,,34.4%,Database,all

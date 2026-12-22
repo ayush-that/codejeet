@@ -2,4 +2,4 @@ ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,100.0%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
 3315,https://leetcode.com/problems/construct-the-minimum-bitwise-array-ii,Construct the Minimum Bitwise Array II,Medium,,100.0%,"Array, Bit Manipulation",all
 3314,https://leetcode.com/problems/construct-the-minimum-bitwise-array-i,Construct the Minimum Bitwise Array I,Easy,,100.0%,"Array, Bit Manipulation",all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,71.4%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,40.0%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all

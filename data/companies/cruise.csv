@@ -1,4 +1,4 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,100.0%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",more_than_6m
 1258,https://leetcode.com/problems/synonymous-sentences,Synonymous Sentences,Medium,,100.0%,"Array, Hash Table, String, Backtracking, Sort, Union-Find",all
-207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,72.0%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",all
+207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,47.8%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",all

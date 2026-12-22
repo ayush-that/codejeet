@@ -1,19 +1,19 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
-1610,https://leetcode.com/problems/maximum-number-of-visible-points,Maximum Number of Visible Points,Hard,,83.3%,"Array, Math, Geometry, Sliding Window, Sorting",more_than_6m
-239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,78.5%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",more_than_6m
-210,https://leetcode.com/problems/course-schedule-ii,Course Schedule II,Medium,,72.4%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort",more_than_6m
-694,https://leetcode.com/problems/number-of-distinct-islands,Number of Distinct Islands,Medium,,63.8%,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Sorting, Matrix, Hash Function",more_than_6m
-212,https://leetcode.com/problems/word-search-ii,Word Search II,Hard,,63.8%,"Array, String, Backtracking, Trie, Matrix",more_than_6m
-341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,63.8%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",more_than_6m
-488,https://leetcode.com/problems/zuma-game,Zuma Game,Hard,,63.8%,"String, Dynamic Programming, Stack, Breadth-First Search, Memoization",more_than_6m
+1610,https://leetcode.com/problems/maximum-number-of-visible-points,Maximum Number of Visible Points,Hard,,84.3%,"Array, Math, Geometry, Sliding Window, Sorting",more_than_6m
+239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,77.0%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",more_than_6m
+1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,73.8%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",more_than_6m
+210,https://leetcode.com/problems/course-schedule-ii,Course Schedule II,Medium,,73.4%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort",more_than_6m
+1344,https://leetcode.com/problems/angle-between-hands-of-a-clock,Angle Between Hands of a Clock,Medium,,68.6%,Math,more_than_6m
+212,https://leetcode.com/problems/word-search-ii,Word Search II,Hard,,56.8%,"Array, String, Backtracking, Trie, Matrix",more_than_6m
+341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,45.9%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",more_than_6m
+488,https://leetcode.com/problems/zuma-game,Zuma Game,Hard,,5.0%,"String, Dynamic Programming, Stack, Breadth-First Search, Memoization",more_than_6m
 146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-1610,https://leetcode.com/problems/maximum-number-of-visible-points,Maximum Number of Visible Points,Hard,,81.5%,"Array, Math, Geometry, Sliding Window, Sorting",all
-239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,76.8%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",all
-210,https://leetcode.com/problems/course-schedule-ii,Course Schedule II,Medium,,76.8%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort",all
-694,https://leetcode.com/problems/number-of-distinct-islands,Number of Distinct Islands,Medium,,62.2%,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Sorting, Matrix, Hash Function",all
-212,https://leetcode.com/problems/word-search-ii,Word Search II,Hard,,62.2%,"Array, String, Backtracking, Trie, Matrix",all
-488,https://leetcode.com/problems/zuma-game,Zuma Game,Hard,,62.2%,"String, Dynamic Programming, Stack, Breadth-First Search, Memoization",all
-341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,62.2%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",all
-1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,62.2%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",all
-1344,https://leetcode.com/problems/angle-between-hands-of-a-clock,Angle Between Hands of a Clock,Medium,,62.2%,Math,all
+1610,https://leetcode.com/problems/maximum-number-of-visible-points,Maximum Number of Visible Points,Hard,,84.3%,"Array, Math, Geometry, Sliding Window, Sorting",all
+239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,77.0%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",all
+1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,73.8%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",all
+210,https://leetcode.com/problems/course-schedule-ii,Course Schedule II,Medium,,73.4%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort",all
+1344,https://leetcode.com/problems/angle-between-hands-of-a-clock,Angle Between Hands of a Clock,Medium,,68.6%,Math,all
+212,https://leetcode.com/problems/word-search-ii,Word Search II,Hard,,56.8%,"Array, String, Backtracking, Trie, Matrix",all
+341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,45.9%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",all
+488,https://leetcode.com/problems/zuma-game,Zuma Game,Hard,,5.0%,"String, Dynamic Programming, Stack, Breadth-First Search, Memoization",all

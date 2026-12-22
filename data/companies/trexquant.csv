@@ -1,7 +1,8 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,100.0%,"Array, Binary Search",more_than_6m
 1432,https://leetcode.com/problems/max-difference-you-can-get-from-changing-an-integer,Max Difference You Can Get From Changing an Integer,Medium,,100.0%,"Math, Greedy",more_than_6m
-1432,https://leetcode.com/problems/max-difference-you-can-get-from-changing-an-integer,Max Difference You Can Get From Changing an Integer,Medium,,100.0%,"Math, Greedy",all
-875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,100.0%,"Array, Binary Search",all
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",all
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,91.8%,"Array, Binary Search",more_than_6m
 554,https://leetcode.com/problems/brick-wall,Brick Wall,Medium,,100.0%,"Array, Hash Table",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,82.4%,"Array, Dynamic Programming",all
+11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,79.6%,"Array, Two Pointers, Greedy",all
+1432,https://leetcode.com/problems/max-difference-you-can-get-from-changing-an-integer,Max Difference You Can Get From Changing an Integer,Medium,,77.4%,"Math, Greedy",all
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,70.6%,"Array, Binary Search",all

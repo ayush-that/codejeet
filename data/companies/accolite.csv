@@ -1,33 +1,29 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",6_months
 1234,https://leetcode.com/problems/replace-the-substring-for-balanced-string,Replace the Substring for Balanced String,Medium,,100.0%,"String, Sliding Window",more_than_6m
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,88.5%,"Hash Table, String, Sliding Window",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,83.1%,"Array, Hash Table",more_than_6m
-134,https://leetcode.com/problems/gas-station,Gas Station,Medium,,83.1%,"Array, Greedy",more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,76.0%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
-735,https://leetcode.com/problems/asteroid-collision,Asteroid Collision,Medium,,76.0%,"Array, Stack, Simulation",more_than_6m
-11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,76.0%,"Array, Two Pointers, Greedy",more_than_6m
-322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,76.0%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",more_than_6m
-80,https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii,Remove Duplicates from Sorted Array II,Medium,,66.1%,"Array, Two Pointers",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,66.1%,"Array, Hash Table, String, Sorting",more_than_6m
-1654,https://leetcode.com/problems/minimum-jumps-to-reach-home,Minimum Jumps to Reach Home,Medium,,66.1%,"Array, Hash Table, Breadth-First Search",more_than_6m
-321,https://leetcode.com/problems/create-maximum-number,Create Maximum Number,Hard,,66.1%,"Array, Two Pointers, Stack, Greedy, Monotonic Stack",more_than_6m
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,66.1%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
-70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,66.1%,"Math, Dynamic Programming, Memoization",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,98.8%,"Hash Table, String, Sliding Window",more_than_6m
+322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,91.8%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",more_than_6m
+70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,78.7%,"Math, Dynamic Programming, Memoization",more_than_6m
+321,https://leetcode.com/problems/create-maximum-number,Create Maximum Number,Hard,,76.0%,"Array, Two Pointers, Stack, Greedy, Monotonic Stack",more_than_6m
+134,https://leetcode.com/problems/gas-station,Gas Station,Medium,,75.4%,"Array, Greedy",more_than_6m
+53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,70.2%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,68.9%,"Array, Hash Table, String, Sorting",more_than_6m
+735,https://leetcode.com/problems/asteroid-collision,Asteroid Collision,Medium,,62.9%,"Array, Stack, Simulation",more_than_6m
+11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,60.6%,"Array, Two Pointers, Greedy",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,59.9%,"Array, Hash Table",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,29.5%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
 1234,https://leetcode.com/problems/replace-the-substring-for-balanced-string,Replace the Substring for Balanced String,Medium,,100.0%,"String, Sliding Window",all
-3819,https://leetcode.com/problems/rotate-non-negative-elements,Rotate Non Negative Elements,Medium,,87.6%,"Array, Simulation",all
-2422,https://leetcode.com/problems/merge-operations-to-turn-array-into-a-palindrome,Merge Operations to Turn Array Into a Palindrome,Medium,,85.0%,"Array, Two Pointers, Greedy",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,78.8%,"Hash Table, String, Sliding Window",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,70.0%,"Array, Hash Table",all
-134,https://leetcode.com/problems/gas-station,Gas Station,Medium,,70.0%,"Array, Greedy",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,63.8%,"Two Pointers, String, Dynamic Programming, Manacher",all
-70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,63.8%,"Math, Dynamic Programming, Memoization",all
-11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,63.8%,"Array, Two Pointers, Greedy",all
-735,https://leetcode.com/problems/asteroid-collision,Asteroid Collision,Medium,,63.8%,"Array, Stack, Simulation",all
-321,https://leetcode.com/problems/create-maximum-number,Create Maximum Number,Hard,,63.8%,"Array, Two Pointers, Stack, Greedy, Monotonic Stack",all
-322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,63.8%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,63.8%,"String, Stack, Bracket Sequences",all
-80,https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii,Remove Duplicates from Sorted Array II,Medium,,55.1%,"Array, Two Pointers",all
-1654,https://leetcode.com/problems/minimum-jumps-to-reach-home,Minimum Jumps to Reach Home,Medium,,55.1%,"Array, Hash Table, Breadth-First Search",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,55.1%,"Array, Hash Table, String, Sorting",all
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,55.1%,"Array, Divide and Conquer, Dynamic Programming",all
+3819,https://leetcode.com/problems/rotate-non-negative-elements,Rotate Non Negative Elements,Medium,,96.3%,"Array, Simulation",all
+2422,https://leetcode.com/problems/merge-operations-to-turn-array-into-a-palindrome,Merge Operations to Turn Array Into a Palindrome,Medium,,95.1%,"Array, Two Pointers, Greedy",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,64.4%,"Hash Table, String, Sliding Window",all
+322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,59.2%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",all
+70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,49.7%,"Math, Dynamic Programming, Memoization",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,49.5%,"String, Stack, Bracket Sequences",all
+321,https://leetcode.com/problems/create-maximum-number,Create Maximum Number,Hard,,47.7%,"Array, Two Pointers, Stack, Greedy, Monotonic Stack",all
+134,https://leetcode.com/problems/gas-station,Gas Station,Medium,,47.3%,"Array, Greedy",all
+53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,43.5%,"Array, Divide and Conquer, Dynamic Programming",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,42.6%,"Array, Hash Table, String, Sorting",all
+735,https://leetcode.com/problems/asteroid-collision,Asteroid Collision,Medium,,38.2%,"Array, Stack, Simulation",all
+11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,36.6%,"Array, Two Pointers, Greedy",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,36.1%,"Array, Hash Table",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,15.1%,"Two Pointers, String, Dynamic Programming, Manacher",all

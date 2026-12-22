@@ -1,96 +1,88 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-332,https://leetcode.com/problems/reconstruct-itinerary,Reconstruct Itinerary,Hard,,100.0%,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph",3_months
-465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,100.0%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",3_months
-1055,https://leetcode.com/problems/shortest-way-to-form-string,Shortest Way to Form String,Medium,,100.0%,"Two Pointers, String, Binary Search, Greedy",3_months
-282,https://leetcode.com/problems/expression-add-operators,Expression Add Operators,Hard,,89.3%,"Math, String, Backtracking",3_months
-815,https://leetcode.com/problems/bus-routes,Bus Routes,Hard,,77.6%,"Array, Hash Table, Breadth-First Search",3_months
-410,https://leetcode.com/problems/split-array-largest-sum,Split Array Largest Sum,Hard,,77.6%,"Array, Binary Search, Dynamic Programming, Greedy, Prefix Sum",3_months
-494,https://leetcode.com/problems/target-sum,Target Sum,Medium,,77.6%,"Array, Dynamic Programming, Backtracking, Knapsack Problem, 0-1 Knapsack",3_months
-43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,68.3%,"Math, String, Simulation",3_months
+1055,https://leetcode.com/problems/shortest-way-to-form-string,Shortest Way to Form String,Medium,,100.0%,"Two Pointers, String, Binary Search, Greedy",30_days
+322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,100.0%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",3_months
+815,https://leetcode.com/problems/bus-routes,Bus Routes,Hard,,99.8%,"Array, Hash Table, Breadth-First Search",3_months
+1055,https://leetcode.com/problems/shortest-way-to-form-string,Shortest Way to Form String,Medium,,99.8%,"Two Pointers, String, Binary Search, Greedy",3_months
+465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,80.7%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",3_months
+332,https://leetcode.com/problems/reconstruct-itinerary,Reconstruct Itinerary,Hard,,79.1%,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph",3_months
 332,https://leetcode.com/problems/reconstruct-itinerary,Reconstruct Itinerary,Hard,,100.0%,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph",6_months
-465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,96.7%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",6_months
-1055,https://leetcode.com/problems/shortest-way-to-form-string,Shortest Way to Form String,Medium,,94.8%,"Two Pointers, String, Binary Search, Greedy",6_months
-282,https://leetcode.com/problems/expression-add-operators,Expression Add Operators,Hard,,92.7%,"Math, String, Backtracking",6_months
-815,https://leetcode.com/problems/bus-routes,Bus Routes,Hard,,85.0%,"Array, Hash Table, Breadth-First Search",6_months
-410,https://leetcode.com/problems/split-array-largest-sum,Split Array Largest Sum,Hard,,72.9%,"Array, Binary Search, Dynamic Programming, Greedy, Prefix Sum",6_months
-494,https://leetcode.com/problems/target-sum,Target Sum,Medium,,72.9%,"Array, Dynamic Programming, Backtracking, Knapsack Problem, 0-1 Knapsack",6_months
-43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,66.6%,"Math, String, Simulation",6_months
-642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,57.9%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",6_months
-1564,https://leetcode.com/problems/put-boxes-into-the-warehouse-i,Put Boxes Into the Warehouse I,Medium,,57.9%,"Array, Greedy, Sorting",6_months
-445,https://leetcode.com/problems/add-two-numbers-ii,Add Two Numbers II,Medium,,57.9%,"Linked List, Math, Stack",6_months
-443,https://leetcode.com/problems/string-compression,String Compression,Medium,,57.9%,"Two Pointers, String",6_months
+1055,https://leetcode.com/problems/shortest-way-to-form-string,Shortest Way to Form String,Medium,,98.8%,"Two Pointers, String, Binary Search, Greedy",6_months
+465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,98.2%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",6_months
+815,https://leetcode.com/problems/bus-routes,Bus Routes,Hard,,90.8%,"Array, Hash Table, Breadth-First Search",6_months
+282,https://leetcode.com/problems/expression-add-operators,Expression Add Operators,Hard,,81.9%,"Math, String, Backtracking",6_months
+410,https://leetcode.com/problems/split-array-largest-sum,Split Array Largest Sum,Hard,,77.9%,"Array, Binary Search, Dynamic Programming, Greedy, Prefix Sum",6_months
+322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,72.6%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",6_months
+494,https://leetcode.com/problems/target-sum,Target Sum,Medium,,70.0%,"Array, Dynamic Programming, Backtracking, Knapsack Problem, 0-1 Knapsack",6_months
+311,https://leetcode.com/problems/sparse-matrix-multiplication,Sparse Matrix Multiplication,Medium,,62.2%,"Array, Hash Table, Matrix, Linear Algebra",6_months
+17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,61.6%,"Hash Table, String, Backtracking",6_months
+642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,59.8%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",6_months
+43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,39.4%,"Math, String, Simulation",6_months
 332,https://leetcode.com/problems/reconstruct-itinerary,Reconstruct Itinerary,Hard,,100.0%,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph",more_than_6m
-465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,97.6%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",more_than_6m
-815,https://leetcode.com/problems/bus-routes,Bus Routes,Hard,,97.6%,"Array, Hash Table, Breadth-First Search",more_than_6m
-282,https://leetcode.com/problems/expression-add-operators,Expression Add Operators,Hard,,86.9%,"Math, String, Backtracking",more_than_6m
-322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,79.4%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",more_than_6m
-1055,https://leetcode.com/problems/shortest-way-to-form-string,Shortest Way to Form String,Medium,,75.0%,"Two Pointers, String, Binary Search, Greedy",more_than_6m
-2302,https://leetcode.com/problems/count-subarrays-with-score-less-than-k,Count Subarrays With Score Less Than K,Hard,,75.0%,"Array, Binary Search, Sliding Window, Prefix Sum",more_than_6m
-642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,69.4%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",more_than_6m
-494,https://leetcode.com/problems/target-sum,Target Sum,Medium,,67.1%,"Array, Dynamic Programming, Backtracking, Knapsack Problem, 0-1 Knapsack",more_than_6m
-410,https://leetcode.com/problems/split-array-largest-sum,Split Array Largest Sum,Hard,,67.1%,"Array, Binary Search, Dynamic Programming, Greedy, Prefix Sum",more_than_6m
-1293,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,Shortest Path in a Grid with Obstacles Elimination,Hard,,61.5%,"Array, Breadth-First Search, Matrix",more_than_6m
-2402,https://leetcode.com/problems/meeting-rooms-iii,Meeting Rooms III,Hard,,61.5%,"Array, Hash Table, Sorting, Heap (Priority Queue), Simulation",more_than_6m
-1723,https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs,Find Minimum Time to Finish All Jobs,Hard,,61.5%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",more_than_6m
-1110,https://leetcode.com/problems/delete-nodes-and-return-forest,Delete Nodes And Return Forest,Medium,,61.5%,"Array, Hash Table, Tree, Depth-First Search, Binary Tree",more_than_6m
-1580,https://leetcode.com/problems/put-boxes-into-the-warehouse-ii,Put Boxes Into the Warehouse II,Medium,,57.9%,"Array, Greedy, Sorting",more_than_6m
-1244,https://leetcode.com/problems/design-a-leaderboard,Design A Leaderboard,Medium,,57.9%,"Hash Table, Design, Sorting",more_than_6m
-295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,53.6%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",more_than_6m
-311,https://leetcode.com/problems/sparse-matrix-multiplication,Sparse Matrix Multiplication,Medium,,53.6%,"Array, Hash Table, Matrix, Linear Algebra",more_than_6m
-1564,https://leetcode.com/problems/put-boxes-into-the-warehouse-i,Put Boxes Into the Warehouse I,Medium,,53.6%,"Array, Greedy, Sorting",more_than_6m
-38,https://leetcode.com/problems/count-and-say,Count and Say,Medium,,48.0%,String,more_than_6m
-1235,https://leetcode.com/problems/maximum-profit-in-job-scheduling,Maximum Profit in Job Scheduling,Hard,,48.0%,"Array, Binary Search, Dynamic Programming, Sorting",more_than_6m
-767,https://leetcode.com/problems/reorganize-string,Reorganize String,Medium,,48.0%,"Hash Table, String, Greedy, Sorting, Heap (Priority Queue), Counting",more_than_6m
-43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,48.0%,"Math, String, Simulation",more_than_6m
-721,https://leetcode.com/problems/accounts-merge,Accounts Merge,Medium,,48.0%,"Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting",more_than_6m
-39,https://leetcode.com/problems/combination-sum,Combination Sum,Medium,,48.0%,"Array, Backtracking",more_than_6m
-68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,48.0%,"Array, String, Simulation",more_than_6m
-253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,40.1%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",more_than_6m
-443,https://leetcode.com/problems/string-compression,String Compression,Medium,,40.1%,"Two Pointers, String",more_than_6m
-723,https://leetcode.com/problems/candy-crush,Candy Crush,Medium,,40.1%,"Array, Two Pointers, Matrix, Simulation",more_than_6m
-17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,40.1%,"Hash Table, String, Backtracking",more_than_6m
-23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,40.1%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",more_than_6m
-547,https://leetcode.com/problems/number-of-provinces,Number of Provinces,Medium,,40.1%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",more_than_6m
-994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,40.1%,"Array, Breadth-First Search, Matrix",more_than_6m
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,40.1%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+815,https://leetcode.com/problems/bus-routes,Bus Routes,Hard,,99.7%,"Array, Hash Table, Breadth-First Search",more_than_6m
+465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,96.5%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",more_than_6m
+282,https://leetcode.com/problems/expression-add-operators,Expression Add Operators,Hard,,88.9%,"Math, String, Backtracking",more_than_6m
+322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,82.8%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",more_than_6m
+1055,https://leetcode.com/problems/shortest-way-to-form-string,Shortest Way to Form String,Medium,,78.9%,"Two Pointers, String, Binary Search, Greedy",more_than_6m
+410,https://leetcode.com/problems/split-array-largest-sum,Split Array Largest Sum,Hard,,70.4%,"Array, Binary Search, Dynamic Programming, Greedy, Prefix Sum",more_than_6m
+2302,https://leetcode.com/problems/count-subarrays-with-score-less-than-k,Count Subarrays With Score Less Than K,Hard,,67.6%,"Array, Binary Search, Sliding Window, Prefix Sum",more_than_6m
+1244,https://leetcode.com/problems/design-a-leaderboard,Design A Leaderboard,Medium,,64.3%,"Hash Table, Design, Sorting",more_than_6m
+642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,62.9%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",more_than_6m
+1110,https://leetcode.com/problems/delete-nodes-and-return-forest,Delete Nodes And Return Forest,Medium,,61.8%,"Array, Hash Table, Tree, Depth-First Search, Binary Tree",more_than_6m
+1564,https://leetcode.com/problems/put-boxes-into-the-warehouse-i,Put Boxes Into the Warehouse I,Medium,,55.0%,"Array, Greedy, Sorting",more_than_6m
+494,https://leetcode.com/problems/target-sum,Target Sum,Medium,,52.8%,"Array, Dynamic Programming, Backtracking, Knapsack Problem, 0-1 Knapsack",more_than_6m
+2402,https://leetcode.com/problems/meeting-rooms-iii,Meeting Rooms III,Hard,,51.6%,"Array, Hash Table, Sorting, Heap (Priority Queue), Simulation",more_than_6m
+1723,https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs,Find Minimum Time to Finish All Jobs,Hard,,49.6%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",more_than_6m
+1580,https://leetcode.com/problems/put-boxes-into-the-warehouse-ii,Put Boxes Into the Warehouse II,Medium,,48.3%,"Array, Greedy, Sorting",more_than_6m
+68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,47.4%,"Array, String, Simulation",more_than_6m
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,43.8%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+1293,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,Shortest Path in a Grid with Obstacles Elimination,Hard,,43.6%,"Array, Breadth-First Search, Matrix",more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,42.5%,"Array, Sorting, Quicksort",more_than_6m
+443,https://leetcode.com/problems/string-compression,String Compression,Medium,,42.4%,"Two Pointers, String",more_than_6m
+721,https://leetcode.com/problems/accounts-merge,Accounts Merge,Medium,,42.3%,"Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting",more_than_6m
+547,https://leetcode.com/problems/number-of-provinces,Number of Provinces,Medium,,39.5%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",more_than_6m
+311,https://leetcode.com/problems/sparse-matrix-multiplication,Sparse Matrix Multiplication,Medium,,39.4%,"Array, Hash Table, Matrix, Linear Algebra",more_than_6m
+39,https://leetcode.com/problems/combination-sum,Combination Sum,Medium,,37.8%,"Array, Backtracking",more_than_6m
+43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,36.9%,"Math, String, Simulation",more_than_6m
+723,https://leetcode.com/problems/candy-crush,Candy Crush,Medium,,34.7%,"Array, Two Pointers, Matrix, Simulation",more_than_6m
+767,https://leetcode.com/problems/reorganize-string,Reorganize String,Medium,,31.8%,"Hash Table, String, Greedy, Sorting, Heap (Priority Queue), Counting",more_than_6m
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,30.7%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",more_than_6m
+994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,30.5%,"Array, Breadth-First Search, Matrix",more_than_6m
+1109,https://leetcode.com/problems/corporate-flight-bookings,Corporate Flight Bookings,Medium,,22.4%,"Array, Prefix Sum",more_than_6m
 332,https://leetcode.com/problems/reconstruct-itinerary,Reconstruct Itinerary,Hard,,100.0%,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph",all
-465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,97.5%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",all
-815,https://leetcode.com/problems/bus-routes,Bus Routes,Hard,,95.5%,"Array, Hash Table, Breadth-First Search",all
-282,https://leetcode.com/problems/expression-add-operators,Expression Add Operators,Hard,,89.0%,"Math, String, Backtracking",all
-1055,https://leetcode.com/problems/shortest-way-to-form-string,Shortest Way to Form String,Medium,,82.7%,"Two Pointers, String, Binary Search, Greedy",all
-322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,75.8%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",all
-2302,https://leetcode.com/problems/count-subarrays-with-score-less-than-k,Count Subarrays With Score Less Than K,Hard,,70.3%,"Array, Binary Search, Sliding Window, Prefix Sum",all
-494,https://leetcode.com/problems/target-sum,Target Sum,Medium,,70.3%,"Array, Dynamic Programming, Backtracking, Knapsack Problem, 0-1 Knapsack",all
-410,https://leetcode.com/problems/split-array-largest-sum,Split Array Largest Sum,Hard,,70.3%,"Array, Binary Search, Dynamic Programming, Greedy, Prefix Sum",all
-642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,68.6%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",all
-392,https://leetcode.com/problems/is-subsequence,Is Subsequence,Easy,,66.8%,"Two Pointers, String, Dynamic Programming",all
-571,https://leetcode.com/problems/find-median-given-frequency-of-numbers,Find Median Given Frequency of Numbers,Hard,,62.5%,Database,all
-720,https://leetcode.com/problems/longest-word-in-dictionary,Longest Word in Dictionary,Medium,,62.5%,"Array, Hash Table, String, Trie, Sorting",all
-1293,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,Shortest Path in a Grid with Obstacles Elimination,Hard,,60.0%,"Array, Breadth-First Search, Matrix",all
-2402,https://leetcode.com/problems/meeting-rooms-iii,Meeting Rooms III,Hard,,60.0%,"Array, Hash Table, Sorting, Heap (Priority Queue), Simulation",all
-1110,https://leetcode.com/problems/delete-nodes-and-return-forest,Delete Nodes And Return Forest,Medium,,60.0%,"Array, Hash Table, Tree, Depth-First Search, Binary Tree",all
-43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,57.1%,"Math, String, Simulation",all
-1723,https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs,Find Minimum Time to Finish All Jobs,Hard,,57.1%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",all
-1580,https://leetcode.com/problems/put-boxes-into-the-warehouse-ii,Put Boxes Into the Warehouse II,Medium,,57.1%,"Array, Greedy, Sorting",all
-1564,https://leetcode.com/problems/put-boxes-into-the-warehouse-i,Put Boxes Into the Warehouse I,Medium,,57.1%,"Array, Greedy, Sorting",all
-1244,https://leetcode.com/problems/design-a-leaderboard,Design A Leaderboard,Medium,,57.1%,"Hash Table, Design, Sorting",all
-311,https://leetcode.com/problems/sparse-matrix-multiplication,Sparse Matrix Multiplication,Medium,,53.6%,"Array, Hash Table, Matrix, Linear Algebra",all
-295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,49.4%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",all
-443,https://leetcode.com/problems/string-compression,String Compression,Medium,,49.4%,"Two Pointers, String",all
-17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,43.9%,"Hash Table, String, Backtracking",all
-38,https://leetcode.com/problems/count-and-say,Count and Say,Medium,,43.9%,String,all
-1235,https://leetcode.com/problems/maximum-profit-in-job-scheduling,Maximum Profit in Job Scheduling,Hard,,43.9%,"Array, Binary Search, Dynamic Programming, Sorting",all
-767,https://leetcode.com/problems/reorganize-string,Reorganize String,Medium,,43.9%,"Hash Table, String, Greedy, Sorting, Heap (Priority Queue), Counting",all
-723,https://leetcode.com/problems/candy-crush,Candy Crush,Medium,,43.9%,"Array, Two Pointers, Matrix, Simulation",all
-721,https://leetcode.com/problems/accounts-merge,Accounts Merge,Medium,,43.9%,"Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting",all
-39,https://leetcode.com/problems/combination-sum,Combination Sum,Medium,,43.9%,"Array, Backtracking",all
-68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,43.9%,"Array, String, Simulation",all
-253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,36.3%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,36.3%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,36.3%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",all
-547,https://leetcode.com/problems/number-of-provinces,Number of Provinces,Medium,,36.3%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",all
-1109,https://leetcode.com/problems/corporate-flight-bookings,Corporate Flight Bookings,Medium,,36.3%,"Array, Prefix Sum",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,36.3%,"Array, Sorting, Quicksort",all
-994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,36.3%,"Array, Breadth-First Search, Matrix",all
-445,https://leetcode.com/problems/add-two-numbers-ii,Add Two Numbers II,Medium,,36.3%,"Linked List, Math, Stack",all
-3034,https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i,Number of Subarrays That Match a Pattern I,Medium,,36.3%,"Array, Rolling Hash, String Matching, Hash Function",all
+465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,97.3%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",all
+815,https://leetcode.com/problems/bus-routes,Bus Routes,Hard,,97.1%,"Array, Hash Table, Breadth-First Search",all
+1055,https://leetcode.com/problems/shortest-way-to-form-string,Shortest Way to Form String,Medium,,89.0%,"Two Pointers, String, Binary Search, Greedy",all
+282,https://leetcode.com/problems/expression-add-operators,Expression Add Operators,Hard,,87.3%,"Math, String, Backtracking",all
+322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,80.7%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",all
+392,https://leetcode.com/problems/is-subsequence,Is Subsequence,Easy,,80.3%,"Two Pointers, String, Dynamic Programming",all
+720,https://leetcode.com/problems/longest-word-in-dictionary,Longest Word in Dictionary,Medium,,80.2%,"Array, Hash Table, String, Trie, Sorting",all
+571,https://leetcode.com/problems/find-median-given-frequency-of-numbers,Find Median Given Frequency of Numbers,Hard,,77.9%,Database,all
+410,https://leetcode.com/problems/split-array-largest-sum,Split Array Largest Sum,Hard,,75.0%,"Array, Binary Search, Dynamic Programming, Greedy, Prefix Sum",all
+642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,63.9%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",all
+494,https://leetcode.com/problems/target-sum,Target Sum,Medium,,63.2%,"Array, Dynamic Programming, Backtracking, Knapsack Problem, 0-1 Knapsack",all
+1244,https://leetcode.com/problems/design-a-leaderboard,Design A Leaderboard,Medium,,60.6%,"Hash Table, Design, Sorting",all
+1110,https://leetcode.com/problems/delete-nodes-and-return-forest,Delete Nodes And Return Forest,Medium,,59.2%,"Array, Hash Table, Tree, Depth-First Search, Binary Tree",all
+2302,https://leetcode.com/problems/count-subarrays-with-score-less-than-k,Count Subarrays With Score Less Than K,Hard,,59.0%,"Array, Binary Search, Sliding Window, Prefix Sum",all
+1564,https://leetcode.com/problems/put-boxes-into-the-warehouse-i,Put Boxes Into the Warehouse I,Medium,,55.2%,"Array, Greedy, Sorting",all
+311,https://leetcode.com/problems/sparse-matrix-multiplication,Sparse Matrix Multiplication,Medium,,53.8%,"Array, Hash Table, Matrix, Linear Algebra",all
+2402,https://leetcode.com/problems/meeting-rooms-iii,Meeting Rooms III,Hard,,51.7%,"Array, Hash Table, Sorting, Heap (Priority Queue), Simulation",all
+1580,https://leetcode.com/problems/put-boxes-into-the-warehouse-ii,Put Boxes Into the Warehouse II,Medium,,51.2%,"Array, Greedy, Sorting",all
+721,https://leetcode.com/problems/accounts-merge,Accounts Merge,Medium,,48.0%,"Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting",all
+1293,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,Shortest Path in a Grid with Obstacles Elimination,Hard,,47.9%,"Array, Breadth-First Search, Matrix",all
+443,https://leetcode.com/problems/string-compression,String Compression,Medium,,47.2%,"Two Pointers, String",all
+17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,44.2%,"Hash Table, String, Backtracking",all
+723,https://leetcode.com/problems/candy-crush,Candy Crush,Medium,,42.6%,"Array, Two Pointers, Matrix, Simulation",all
+323,https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph,Number of Connected Components in an Undirected Graph,Medium,,42.3%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",all
+1723,https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs,Find Minimum Time to Finish All Jobs,Hard,,41.7%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",all
+445,https://leetcode.com/problems/add-two-numbers-ii,Add Two Numbers II,Medium,,41.7%,"Linked List, Math, Stack",all
+43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,41.3%,"Math, String, Simulation",all
+68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,39.7%,"Array, String, Simulation",all
+3034,https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i,Number of Subarrays That Match a Pattern I,Medium,,37.7%,"Array, Rolling Hash, String Matching, Hash Function",all
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,36.2%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,35.0%,"Array, Sorting, Quicksort",all
+547,https://leetcode.com/problems/number-of-provinces,Number of Provinces,Medium,,32.1%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",all
+39,https://leetcode.com/problems/combination-sum,Combination Sum,Medium,,30.5%,"Array, Backtracking",all
+767,https://leetcode.com/problems/reorganize-string,Reorganize String,Medium,,25.0%,"Hash Table, String, Greedy, Sorting, Heap (Priority Queue), Counting",all
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,24.0%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
+994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,23.8%,"Array, Breadth-First Search, Matrix",all
+1109,https://leetcode.com/problems/corporate-flight-bookings,Corporate Flight Bookings,Medium,,16.5%,"Array, Prefix Sum",all

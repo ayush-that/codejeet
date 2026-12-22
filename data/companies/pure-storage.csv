@@ -1,17 +1,17 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 593,https://leetcode.com/problems/valid-square,Valid Square,Medium,,100.0%,"Math, Geometry",6_months
 647,https://leetcode.com/problems/palindromic-substrings,Palindromic Substrings,Medium,,100.0%,"Two Pointers, String, Dynamic Programming",more_than_6m
-593,https://leetcode.com/problems/valid-square,Valid Square,Medium,,80.8%,"Math, Geometry",more_than_6m
-1668,https://leetcode.com/problems/maximum-repeating-substring,Maximum Repeating Substring,Easy,,76.3%,"String, Dynamic Programming, String Matching",more_than_6m
-380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,70.6%,"Array, Hash Table, Math, Design, Randomized",more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,62.4%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
-704,https://leetcode.com/problems/binary-search,Binary Search,Easy,,62.4%,"Array, Binary Search",more_than_6m
-2013,https://leetcode.com/problems/detect-squares,Detect Squares,Medium,,62.4%,"Array, Hash Table, Design, Counting, Data Stream",more_than_6m
+1668,https://leetcode.com/problems/maximum-repeating-substring,Maximum Repeating Substring,Easy,,88.9%,"String, Dynamic Programming, String Matching",more_than_6m
+593,https://leetcode.com/problems/valid-square,Valid Square,Medium,,83.4%,"Math, Geometry",more_than_6m
+380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,62.5%,"Array, Hash Table, Math, Design, Randomized",more_than_6m
+704,https://leetcode.com/problems/binary-search,Binary Search,Easy,,61.4%,"Array, Binary Search",more_than_6m
+2013,https://leetcode.com/problems/detect-squares,Detect Squares,Medium,,57.3%,"Array, Hash Table, Design, Counting, Data Stream",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,39.9%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
 593,https://leetcode.com/problems/valid-square,Valid Square,Medium,,100.0%,"Math, Geometry",all
-647,https://leetcode.com/problems/palindromic-substrings,Palindromic Substrings,Medium,,97.1%,"Two Pointers, String, Dynamic Programming",all
-1206,https://leetcode.com/problems/design-skiplist,Design Skiplist,Hard,,87.1%,"Linked List, Design",all
-1668,https://leetcode.com/problems/maximum-repeating-substring,Maximum Repeating Substring,Easy,,77.5%,"String, Dynamic Programming, String Matching",all
-380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,67.1%,"Array, Hash Table, Math, Design, Randomized",all
-2013,https://leetcode.com/problems/detect-squares,Detect Squares,Medium,,67.1%,"Array, Hash Table, Design, Counting, Data Stream",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,58.8%,"Two Pointers, String, Dynamic Programming, Manacher",all
-704,https://leetcode.com/problems/binary-search,Binary Search,Easy,,58.8%,"Array, Binary Search",all
+1206,https://leetcode.com/problems/design-skiplist,Design Skiplist,Hard,,94.2%,"Linked List, Design",all
+647,https://leetcode.com/problems/palindromic-substrings,Palindromic Substrings,Medium,,79.0%,"Two Pointers, String, Dynamic Programming",all
+1668,https://leetcode.com/problems/maximum-repeating-substring,Maximum Repeating Substring,Easy,,69.3%,"String, Dynamic Programming, String Matching",all
+2013,https://leetcode.com/problems/detect-squares,Detect Squares,Medium,,58.1%,"Array, Hash Table, Design, Counting, Data Stream",all
+380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,46.2%,"Array, Hash Table, Math, Design, Randomized",all
+704,https://leetcode.com/problems/binary-search,Binary Search,Easy,,45.3%,"Array, Binary Search",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,26.8%,"Two Pointers, String, Dynamic Programming, Manacher",all

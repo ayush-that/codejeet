@@ -1,28 +1,26 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 696,https://leetcode.com/problems/count-binary-substrings,Count Binary Substrings,Easy,,100.0%,"Two Pointers, String",more_than_6m
-1328,https://leetcode.com/problems/break-a-palindrome,Break a Palindrome,Medium,,83.0%,"String, Greedy",more_than_6m
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,67.8%,"Hash Table, String, Sliding Window",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,67.8%,"Array, Hash Table",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,67.8%,"Array, Hash Table, String, Sorting",more_than_6m
-1413,https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum,Minimum Value to Get Positive Step by Step Sum,Easy,,67.8%,"Array, Prefix Sum",more_than_6m
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,67.8%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
-196,https://leetcode.com/problems/delete-duplicate-emails,Delete Duplicate Emails,Easy,,58.9%,Database,more_than_6m
-185,https://leetcode.com/problems/department-top-three-salaries,Department Top Three Salaries,Hard,,58.9%,Database,more_than_6m
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,58.9%,"Hash Table, String, Sorting",more_than_6m
-22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,58.9%,"String, Dynamic Programming, Backtracking, Bracket Sequences",more_than_6m
-21,https://leetcode.com/problems/merge-two-sorted-lists,Merge Two Sorted Lists,Easy,,58.9%,"Linked List, Recursion",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,58.9%,"String, Stack, Bracket Sequences",more_than_6m
+1328,https://leetcode.com/problems/break-a-palindrome,Break a Palindrome,Medium,,79.9%,"String, Greedy",more_than_6m
+1413,https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum,Minimum Value to Get Positive Step by Step Sum,Easy,,74.2%,"Array, Prefix Sum",more_than_6m
+53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,65.3%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
+22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,49.9%,"String, Dynamic Programming, Backtracking, Bracket Sequences",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,49.6%,"Hash Table, String, Sliding Window",more_than_6m
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,48.7%,"Array, Hash Table, String, Sorting",more_than_6m
+21,https://leetcode.com/problems/merge-two-sorted-lists,Merge Two Sorted Lists,Easy,,44.5%,"Linked List, Recursion",more_than_6m
+242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,42.1%,"Hash Table, String, Sorting",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,33.8%,"String, Stack, Bracket Sequences",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,31.7%,"Array, Hash Table",more_than_6m
 696,https://leetcode.com/problems/count-binary-substrings,Count Binary Substrings,Easy,,100.0%,"Two Pointers, String",all
-1328,https://leetcode.com/problems/break-a-palindrome,Break a Palindrome,Medium,,81.3%,"String, Greedy",all
-1413,https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum,Minimum Value to Get Positive Step by Step Sum,Easy,,72.3%,"Array, Prefix Sum",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,66.0%,"Hash Table, String, Sliding Window",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,66.0%,"Array, Hash Table, String, Sorting",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,66.0%,"Array, Hash Table",all
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,66.0%,"Array, Divide and Conquer, Dynamic Programming",all
-196,https://leetcode.com/problems/delete-duplicate-emails,Delete Duplicate Emails,Easy,,57.1%,Database,all
-185,https://leetcode.com/problems/department-top-three-salaries,Department Top Three Salaries,Hard,,57.1%,Database,all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,57.1%,"String, Stack, Bracket Sequences",all
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,57.1%,"Hash Table, String, Sorting",all
-22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,57.1%,"String, Dynamic Programming, Backtracking, Bracket Sequences",all
-21,https://leetcode.com/problems/merge-two-sorted-lists,Merge Two Sorted Lists,Easy,,57.1%,"Linked List, Recursion",all
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,57.1%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
+1328,https://leetcode.com/problems/break-a-palindrome,Break a Palindrome,Medium,,79.1%,"String, Greedy",all
+1413,https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum,Minimum Value to Get Positive Step by Step Sum,Easy,,73.2%,"Array, Prefix Sum",all
+53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,64.0%,"Array, Divide and Conquer, Dynamic Programming",all
+387,https://leetcode.com/problems/first-unique-character-in-a-string,First Unique Character in a String,Easy,,63.2%,"Hash Table, String, Queue, Counting",all
+78,https://leetcode.com/problems/subsets,Subsets,Medium,,57.9%,"Array, Backtracking, Bit Manipulation",all
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,53.5%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
+22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,48.0%,"String, Dynamic Programming, Backtracking, Bracket Sequences",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,47.7%,"Hash Table, String, Sliding Window",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,46.7%,"Array, Hash Table, String, Sorting",all
+21,https://leetcode.com/problems/merge-two-sorted-lists,Merge Two Sorted Lists,Easy,,42.5%,"Linked List, Recursion",all
+242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,40.0%,"Hash Table, String, Sorting",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,31.5%,"String, Stack, Bracket Sequences",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,29.4%,"Array, Hash Table",all

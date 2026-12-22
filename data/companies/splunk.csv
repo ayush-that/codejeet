@@ -1,17 +1,16 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,100.0%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",more_than_6m
-34,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array,Find First and Last Position of Element in Sorted Array,Medium,,100.0%,"Array, Binary Search",more_than_6m
-310,https://leetcode.com/problems/minimum-height-trees,Minimum Height Trees,Medium,,100.0%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort",more_than_6m
-438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,100.0%,"Hash Table, String, Sliding Window",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",more_than_6m
-622,https://leetcode.com/problems/design-circular-queue,Design Circular Queue,Medium,,100.0%,"Array, Linked List, Design, Queue",more_than_6m
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,100.0%,"Hash Table, String, Sliding Window",more_than_6m
 200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,100.0%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
-295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,100.0%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",all
-34,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array,Find First and Last Position of Element in Sorted Array,Medium,,100.0%,"Array, Binary Search",all
-310,https://leetcode.com/problems/minimum-height-trees,Minimum Height Trees,Medium,,100.0%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort",all
-438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,100.0%,"Hash Table, String, Sliding Window",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",all
-622,https://leetcode.com/problems/design-circular-queue,Design Circular Queue,Medium,,100.0%,"Array, Linked List, Design, Queue",all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,100.0%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,100.0%,"Hash Table, String, Sliding Window",all
+622,https://leetcode.com/problems/design-circular-queue,Design Circular Queue,Medium,,88.9%,"Array, Linked List, Design, Queue",more_than_6m
+438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,84.1%,"Hash Table, String, Sliding Window",more_than_6m
+310,https://leetcode.com/problems/minimum-height-trees,Minimum Height Trees,Medium,,83.6%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort",more_than_6m
+34,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array,Find First and Last Position of Element in Sorted Array,Medium,,83.5%,"Array, Binary Search",more_than_6m
+295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,79.8%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,78.9%,"Hash Table, String, Sliding Window",more_than_6m
+328,https://leetcode.com/problems/odd-even-linked-list,Odd Even Linked List,Medium,,100.0%,Linked List,all
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,95.1%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+622,https://leetcode.com/problems/design-circular-queue,Design Circular Queue,Medium,,84.1%,"Array, Linked List, Design, Queue",all
+438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,79.3%,"Hash Table, String, Sliding Window",all
+310,https://leetcode.com/problems/minimum-height-trees,Minimum Height Trees,Medium,,78.9%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort",all
+34,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array,Find First and Last Position of Element in Sorted Array,Medium,,78.8%,"Array, Binary Search",all
+295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,75.1%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,74.2%,"Hash Table, String, Sliding Window",all

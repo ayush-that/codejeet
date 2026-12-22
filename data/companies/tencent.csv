@@ -1,5 +1,5 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 394,https://leetcode.com/problems/decode-string,Decode String,Medium,,100.0%,"String, Stack, Recursion",more_than_6m
-394,https://leetcode.com/problems/decode-string,Decode String,Medium,,100.0%,"String, Stack, Recursion",all
-546,https://leetcode.com/problems/remove-boxes,Remove Boxes,Hard,,90.2%,"Array, Dynamic Programming, Memoization",all
-625,https://leetcode.com/problems/minimum-factorization,Minimum Factorization,Medium,,90.2%,"Math, Greedy, Prime Factorization",all
+546,https://leetcode.com/problems/remove-boxes,Remove Boxes,Hard,,100.0%,"Array, Dynamic Programming, Memoization",all
+625,https://leetcode.com/problems/minimum-factorization,Minimum Factorization,Medium,,100.0%,"Math, Greedy, Prime Factorization",all
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,85.2%,"String, Stack, Recursion",all

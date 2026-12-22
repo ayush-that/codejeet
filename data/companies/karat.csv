@@ -1,21 +1,17 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,100.0%,"Array, String, Simulation",more_than_6m
-2133,https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers,Check if Every Row and Column Contains All Numbers,Easy,,97.2%,"Array, Hash Table, Matrix",more_than_6m
-1160,https://leetcode.com/problems/find-words-that-can-be-formed-by-characters,Find Words That Can Be Formed by Characters,Easy,,88.7%,"Array, Hash Table, String, Counting",more_than_6m
-1604,https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period,Alert Using Same Key-Card Three or More Times in a One Hour Period,Medium,,87.1%,"Array, Hash Table, String, Sorting",more_than_6m
-79,https://leetcode.com/problems/word-search,Word Search,Medium,,85.3%,"Array, String, Backtracking, Depth-First Search, Matrix",more_than_6m
-383,https://leetcode.com/problems/ransom-note,Ransom Note,Easy,,76.4%,"Hash Table, String, Counting",more_than_6m
-221,https://leetcode.com/problems/maximal-square,Maximal Square,Medium,,59.5%,"Array, Dynamic Programming, Matrix",more_than_6m
-36,https://leetcode.com/problems/valid-sudoku,Valid Sudoku,Medium,,59.5%,"Array, Hash Table, Matrix",more_than_6m
-55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,51.5%,"Array, Dynamic Programming, Greedy",more_than_6m
-2933,https://leetcode.com/problems/high-access-employees,High-Access Employees,Medium,,51.5%,"Array, Hash Table, String, Sorting",more_than_6m
+2133,https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers,Check if Every Row and Column Contains All Numbers,Easy,,98.2%,"Array, Hash Table, Matrix",more_than_6m
+1160,https://leetcode.com/problems/find-words-that-can-be-formed-by-characters,Find Words That Can Be Formed by Characters,Easy,,89.0%,"Array, Hash Table, String, Counting",more_than_6m
+1604,https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period,Alert Using Same Key-Card Three or More Times in a One Hour Period,Medium,,88.5%,"Array, Hash Table, String, Sorting",more_than_6m
+79,https://leetcode.com/problems/word-search,Word Search,Medium,,78.5%,"Array, String, Backtracking, Depth-First Search, Matrix",more_than_6m
+383,https://leetcode.com/problems/ransom-note,Ransom Note,Easy,,66.8%,"Hash Table, String, Counting",more_than_6m
+36,https://leetcode.com/problems/valid-sudoku,Valid Sudoku,Medium,,62.8%,"Array, Hash Table, Matrix",more_than_6m
+221,https://leetcode.com/problems/maximal-square,Maximal Square,Medium,,57.0%,"Array, Dynamic Programming, Matrix",more_than_6m
 68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,100.0%,"Array, String, Simulation",all
-2133,https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers,Check if Every Row and Column Contains All Numbers,Easy,,96.4%,"Array, Hash Table, Matrix",all
-1160,https://leetcode.com/problems/find-words-that-can-be-formed-by-characters,Find Words That Can Be Formed by Characters,Easy,,87.9%,"Array, Hash Table, String, Counting",all
-1604,https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period,Alert Using Same Key-Card Three or More Times in a One Hour Period,Medium,,87.9%,"Array, Hash Table, String, Sorting",all
-79,https://leetcode.com/problems/word-search,Word Search,Medium,,84.6%,"Array, String, Backtracking, Depth-First Search, Matrix",all
-383,https://leetcode.com/problems/ransom-note,Ransom Note,Easy,,75.6%,"Hash Table, String, Counting",all
-221,https://leetcode.com/problems/maximal-square,Maximal Square,Medium,,64.6%,"Array, Dynamic Programming, Matrix",all
-36,https://leetcode.com/problems/valid-sudoku,Valid Sudoku,Medium,,58.9%,"Array, Hash Table, Matrix",all
-55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,50.9%,"Array, Dynamic Programming, Greedy",all
-2933,https://leetcode.com/problems/high-access-employees,High-Access Employees,Medium,,50.9%,"Array, Hash Table, String, Sorting",all
+2133,https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers,Check if Every Row and Column Contains All Numbers,Easy,,95.1%,"Array, Hash Table, Matrix",all
+1604,https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period,Alert Using Same Key-Card Three or More Times in a One Hour Period,Medium,,90.0%,"Array, Hash Table, String, Sorting",all
+1160,https://leetcode.com/problems/find-words-that-can-be-formed-by-characters,Find Words That Can Be Formed by Characters,Easy,,86.0%,"Array, Hash Table, String, Counting",all
+79,https://leetcode.com/problems/word-search,Word Search,Medium,,75.8%,"Array, String, Backtracking, Depth-First Search, Matrix",all
+221,https://leetcode.com/problems/maximal-square,Maximal Square,Medium,,68.9%,"Array, Dynamic Programming, Matrix",all
+383,https://leetcode.com/problems/ransom-note,Ransom Note,Easy,,64.3%,"Hash Table, String, Counting",all
+36,https://leetcode.com/problems/valid-sudoku,Valid Sudoku,Medium,,60.4%,"Array, Hash Table, Matrix",all

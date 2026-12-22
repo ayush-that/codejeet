@@ -1,9 +1,9 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,100.0%,"Array, Sorting, Quicksort",more_than_6m
-969,https://leetcode.com/problems/pancake-sorting,Pancake Sorting,Medium,,100.0%,"Array, Two Pointers, Greedy, Sorting",more_than_6m
 174,https://leetcode.com/problems/dungeon-game,Dungeon Game,Hard,,100.0%,"Array, Dynamic Programming, Matrix",more_than_6m
-87,https://leetcode.com/problems/scramble-string,Scramble String,Hard,,94.5%,"String, Dynamic Programming",more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,100.0%,"Array, Sorting, Quicksort",all
-969,https://leetcode.com/problems/pancake-sorting,Pancake Sorting,Medium,,100.0%,"Array, Two Pointers, Greedy, Sorting",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,91.3%,"Array, Sorting, Quicksort",more_than_6m
+969,https://leetcode.com/problems/pancake-sorting,Pancake Sorting,Medium,,90.6%,"Array, Two Pointers, Greedy, Sorting",more_than_6m
+87,https://leetcode.com/problems/scramble-string,Scramble String,Hard,,70.3%,"String, Dynamic Programming",more_than_6m
 174,https://leetcode.com/problems/dungeon-game,Dungeon Game,Hard,,100.0%,"Array, Dynamic Programming, Matrix",all
-87,https://leetcode.com/problems/scramble-string,Scramble String,Hard,,94.5%,"String, Dynamic Programming",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,91.3%,"Array, Sorting, Quicksort",all
+969,https://leetcode.com/problems/pancake-sorting,Pancake Sorting,Medium,,90.6%,"Array, Two Pointers, Greedy, Sorting",all
+87,https://leetcode.com/problems/scramble-string,Scramble String,Hard,,70.3%,"String, Dynamic Programming",all

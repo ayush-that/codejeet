@@ -2,10 +2,10 @@ ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 670,https://leetcode.com/problems/maximum-swap,Maximum Swap,Medium,,100.0%,"Math, Greedy",30_days
 670,https://leetcode.com/problems/maximum-swap,Maximum Swap,Medium,,100.0%,"Math, Greedy",3_months
 670,https://leetcode.com/problems/maximum-swap,Maximum Swap,Medium,,100.0%,"Math, Greedy",6_months
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,100.0%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
 43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,100.0%,"Math, String, Simulation",more_than_6m
-55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,88.6%,"Array, Dynamic Programming, Greedy",more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,100.0%,"Two Pointers, String, Dynamic Programming, Manacher",all
-43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,100.0%,"Math, String, Simulation",all
+55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,90.7%,"Array, Dynamic Programming, Greedy",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,75.7%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
 670,https://leetcode.com/problems/maximum-swap,Maximum Swap,Medium,,100.0%,"Math, Greedy",all
-55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,88.4%,"Array, Dynamic Programming, Greedy",all
+43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,74.9%,"Math, String, Simulation",all
+55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,67.2%,"Array, Dynamic Programming, Greedy",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,55.0%,"Two Pointers, String, Dynamic Programming, Manacher",all

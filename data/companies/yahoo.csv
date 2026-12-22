@@ -1,43 +1,41 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,100.0%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",more_than_6m
-39,https://leetcode.com/problems/combination-sum,Combination Sum,Medium,,91.9%,"Array, Backtracking",more_than_6m
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,80.5%,"Array, String, Trie",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,80.5%,"String, Stack, Bracket Sequences",more_than_6m
-54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,80.5%,"Array, Matrix, Simulation",more_than_6m
-98,https://leetcode.com/problems/validate-binary-search-tree,Validate Binary Search Tree,Medium,,80.5%,"Tree, Depth-First Search, Binary Search Tree, Binary Tree",more_than_6m
-560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,80.5%,"Array, Hash Table, Prefix Sum",more_than_6m
-93,https://leetcode.com/problems/restore-ip-addresses,Restore IP Addresses,Medium,,80.5%,"String, Backtracking",more_than_6m
-399,https://leetcode.com/problems/evaluate-division,Evaluate Division,Medium,,80.5%,"Array, String, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Shortest Path, Bellman–Ford Algorithm, Floyd–Warshall Algorithm",more_than_6m
-341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,80.5%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",more_than_6m
-162,https://leetcode.com/problems/find-peak-element,Find Peak Element,Medium,,80.5%,"Array, Binary Search",more_than_6m
-79,https://leetcode.com/problems/word-search,Word Search,Medium,,80.5%,"Array, String, Backtracking, Depth-First Search, Matrix",more_than_6m
+39,https://leetcode.com/problems/combination-sum,Combination Sum,Medium,,72.7%,"Array, Backtracking",more_than_6m
+162,https://leetcode.com/problems/find-peak-element,Find Peak Element,Medium,,72.4%,"Array, Binary Search",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,68.0%,"String, Stack, Bracket Sequences",more_than_6m
+98,https://leetcode.com/problems/validate-binary-search-tree,Validate Binary Search Tree,Medium,,67.8%,"Tree, Depth-First Search, Binary Search Tree, Binary Tree",more_than_6m
+560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,67.8%,"Array, Hash Table, Prefix Sum",more_than_6m
+54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,67.2%,"Array, Matrix, Simulation",more_than_6m
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,66.3%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",more_than_6m
+341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,65.6%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",more_than_6m
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,61.1%,"Array, String, Trie",more_than_6m
+35,https://leetcode.com/problems/search-insert-position,Search Insert Position,Easy,,53.9%,"Array, Binary Search",more_than_6m
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,47.6%,"String, Stack, Recursion",more_than_6m
 1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",all
-104,https://leetcode.com/problems/maximum-depth-of-binary-tree,Maximum Depth of Binary Tree,Easy,,100.0%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,100.0%,"Linked List, Recursion",all
-297,https://leetcode.com/problems/serialize-and-deserialize-binary-tree,Serialize and Deserialize Binary Tree,Hard,,100.0%,"String, Tree, Depth-First Search, Breadth-First Search, Design, Binary Tree",all
-479,https://leetcode.com/problems/largest-palindrome-product,Largest Palindrome Product,Hard,,100.0%,"Math, Enumeration",all
-4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,96.9%,"Array, Binary Search, Divide and Conquer",all
-13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,96.9%,"Hash Table, Math, String",all
-139,https://leetcode.com/problems/word-break,Word Break,Medium,,96.9%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",all
-141,https://leetcode.com/problems/linked-list-cycle,Linked List Cycle,Easy,,96.9%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",all
-217,https://leetcode.com/problems/contains-duplicate,Contains Duplicate,Easy,,96.9%,"Array, Hash Table, Sorting",all
-284,https://leetcode.com/problems/peeking-iterator,Peeking Iterator,Medium,,96.9%,"Array, Design, Iterator",all
-491,https://leetcode.com/problems/non-decreasing-subsequences,Non-decreasing Subsequences,Medium,,96.9%,"Array, Hash Table, Backtracking, Bit Manipulation",all
-624,https://leetcode.com/problems/maximum-distance-in-arrays,Maximum Distance in Arrays,Medium,,96.9%,"Array, Greedy",all
-693,https://leetcode.com/problems/binary-number-with-alternating-bits,Binary Number with Alternating Bits,Easy,,96.9%,Bit Manipulation,all
-1030,https://leetcode.com/problems/matrix-cells-in-distance-order,Matrix Cells in Distance Order,Easy,,96.9%,"Array, Math, Geometry, Sorting, Matrix",all
-347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,84.6%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
-39,https://leetcode.com/problems/combination-sum,Combination Sum,Medium,,71.2%,"Array, Backtracking",all
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,60.6%,"Array, String, Trie",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,60.6%,"String, Stack, Bracket Sequences",all
-54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,60.6%,"Array, Matrix, Simulation",all
-98,https://leetcode.com/problems/validate-binary-search-tree,Validate Binary Search Tree,Medium,,60.6%,"Tree, Depth-First Search, Binary Search Tree, Binary Tree",all
-394,https://leetcode.com/problems/decode-string,Decode String,Medium,,60.6%,"String, Stack, Recursion",all
-560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,60.6%,"Array, Hash Table, Prefix Sum",all
-93,https://leetcode.com/problems/restore-ip-addresses,Restore IP Addresses,Medium,,60.6%,"String, Backtracking",all
-399,https://leetcode.com/problems/evaluate-division,Evaluate Division,Medium,,60.6%,"Array, String, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Shortest Path, Bellman–Ford Algorithm, Floyd–Warshall Algorithm",all
-341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,60.6%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",all
-162,https://leetcode.com/problems/find-peak-element,Find Peak Element,Medium,,60.6%,"Array, Binary Search",all
-79,https://leetcode.com/problems/word-search,Word Search,Medium,,60.6%,"Array, String, Backtracking, Depth-First Search, Matrix",all
-253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,60.6%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
+479,https://leetcode.com/problems/largest-palindrome-product,Largest Palindrome Product,Hard,,98.9%,"Math, Enumeration",all
+297,https://leetcode.com/problems/serialize-and-deserialize-binary-tree,Serialize and Deserialize Binary Tree,Hard,,98.7%,"String, Tree, Depth-First Search, Breadth-First Search, Design, Binary Tree",all
+206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,98.4%,"Linked List, Recursion",all
+4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,97.7%,"Array, Binary Search, Divide and Conquer",all
+13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,97.7%,"Hash Table, Math, String",all
+104,https://leetcode.com/problems/maximum-depth-of-binary-tree,Maximum Depth of Binary Tree,Easy,,97.7%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
+139,https://leetcode.com/problems/word-break,Word Break,Medium,,97.7%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",all
+141,https://leetcode.com/problems/linked-list-cycle,Linked List Cycle,Easy,,97.7%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,97.7%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+217,https://leetcode.com/problems/contains-duplicate,Contains Duplicate,Easy,,97.7%,"Array, Hash Table, Sorting",all
+284,https://leetcode.com/problems/peeking-iterator,Peeking Iterator,Medium,,97.7%,"Array, Design, Iterator",all
+491,https://leetcode.com/problems/non-decreasing-subsequences,Non-decreasing Subsequences,Medium,,97.7%,"Array, Hash Table, Backtracking, Bit Manipulation",all
+624,https://leetcode.com/problems/maximum-distance-in-arrays,Maximum Distance in Arrays,Medium,,97.7%,"Array, Greedy",all
+693,https://leetcode.com/problems/binary-number-with-alternating-bits,Binary Number with Alternating Bits,Easy,,97.7%,Bit Manipulation,all
+1030,https://leetcode.com/problems/matrix-cells-in-distance-order,Matrix Cells in Distance Order,Easy,,97.7%,"Array, Math, Geometry, Sorting, Matrix",all
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,63.8%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
+39,https://leetcode.com/problems/combination-sum,Combination Sum,Medium,,39.7%,"Array, Backtracking",all
+162,https://leetcode.com/problems/find-peak-element,Find Peak Element,Medium,,39.4%,"Array, Binary Search",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,35.6%,"String, Stack, Bracket Sequences",all
+98,https://leetcode.com/problems/validate-binary-search-tree,Validate Binary Search Tree,Medium,,35.5%,"Tree, Depth-First Search, Binary Search Tree, Binary Tree",all
+560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,35.4%,"Array, Hash Table, Prefix Sum",all
+54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,35.0%,"Array, Matrix, Simulation",all
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,34.2%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
+341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,33.6%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,29.8%,"Array, String, Trie",all
+35,https://leetcode.com/problems/search-insert-position,Search Insert Position,Easy,,24.1%,"Array, Binary Search",all
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,19.3%,"String, Stack, Recursion",all

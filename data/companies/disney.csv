@@ -1,15 +1,14 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 1802,https://leetcode.com/problems/maximum-value-at-a-given-index-in-a-bounded-array,Maximum Value at a Given Index in a Bounded Array,Medium,,100.0%,"Math, Binary Search, Greedy",6_months
-347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,100.0%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",more_than_6m
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,88.6%,"Array, String, Trie",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,88.6%,"Array, Hash Table, String, Sorting",more_than_6m
-1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,88.6%,"String, Stack",more_than_6m
+1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,100.0%,"String, Stack",more_than_6m
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,86.0%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",more_than_6m
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,79.9%,"Array, Hash Table, String, Sorting",more_than_6m
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,52.1%,"Array, String, Trie",more_than_6m
 1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,100.0%,"String, Stack",all
-347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,100.0%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,87.9%,"Array, String, Trie",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,87.9%,"Array, Hash Table, String, Sorting",all
-253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,87.9%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
-1802,https://leetcode.com/problems/maximum-value-at-a-given-index-in-a-bounded-array,Maximum Value at a Given Index in a Bounded Array,Medium,,87.9%,"Math, Binary Search, Greedy",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,87.9%,"Two Pointers, String, Dynamic Programming, Manacher",all
-23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,87.9%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",all
-739,https://leetcode.com/problems/daily-temperatures,Daily Temperatures,Medium,,87.9%,"Array, Stack, Monotonic Stack",all
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,97.5%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
+23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,93.3%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",all
+1802,https://leetcode.com/problems/maximum-value-at-a-given-index-in-a-bounded-array,Maximum Value at a Given Index in a Bounded Array,Medium,,89.7%,"Math, Binary Search, Greedy",all
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,84.6%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,77.8%,"Array, Hash Table, String, Sorting",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,68.1%,"Two Pointers, String, Dynamic Programming, Manacher",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,47.6%,"Array, String, Trie",all

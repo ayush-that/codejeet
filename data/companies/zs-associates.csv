@@ -1,10 +1,11 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,100.0%,Database,more_than_6m
-238,https://leetcode.com/problems/product-of-array-except-self,Product of Array Except Self,Medium,,88.7%,"Array, Prefix Sum",more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,88.7%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
-907,https://leetcode.com/problems/sum-of-subarray-minimums,Sum of Subarray Minimums,Medium,,88.7%,"Array, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
-238,https://leetcode.com/problems/product-of-array-except-self,Product of Array Except Self,Medium,,100.0%,"Array, Prefix Sum",all
-176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,100.0%,Database,all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,88.4%,"Two Pointers, String, Dynamic Programming, Manacher",all
-907,https://leetcode.com/problems/sum-of-subarray-minimums,Sum of Subarray Minimums,Medium,,88.4%,"Array, Dynamic Programming, Stack, Monotonic Stack",all
-185,https://leetcode.com/problems/department-top-three-salaries,Department Top Three Salaries,Hard,,88.4%,Database,all
+907,https://leetcode.com/problems/sum-of-subarray-minimums,Sum of Subarray Minimums,Medium,,100.0%,"Array, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,93.2%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
+238,https://leetcode.com/problems/product-of-array-except-self,Product of Array Except Self,Medium,,88.9%,"Array, Prefix Sum",more_than_6m
+176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,79.1%,Database,more_than_6m
+185,https://leetcode.com/problems/department-top-three-salaries,Department Top Three Salaries,Hard,,100.0%,Database,all
+238,https://leetcode.com/problems/product-of-array-except-self,Product of Array Except Self,Medium,,98.0%,"Array, Prefix Sum",all
+907,https://leetcode.com/problems/sum-of-subarray-minimums,Sum of Subarray Minimums,Medium,,84.5%,"Array, Dynamic Programming, Stack, Monotonic Stack",all
+196,https://leetcode.com/problems/delete-duplicate-emails,Delete Duplicate Emails,Easy,,78.8%,Database,all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,78.3%,"Two Pointers, String, Dynamic Programming, Manacher",all
+176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,65.4%,Database,all

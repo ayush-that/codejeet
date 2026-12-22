@@ -1,0 +1,25 @@
+{
+  "id": "2567",
+  "title": "Minimum Score by Changing Two Elements",
+  "slug": "minimum-score-by-changing-two-elements",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "<p>You are given an integer array <code>nums</code>.</p>\n\n<ul>\n\t<li>The <strong>low</strong> score of <code>nums</code> is the <strong>minimum</strong> absolute difference between elements at two different indices in <code>nums</code>.</li>\n\t<li>The <strong>high</strong> score of <code>nums</code> is the <strong>maximum</strong> absolute difference between elements at two different indices in <code>nums</code>.</li>\n\t<li>The <strong>score</strong> of <code>nums</code> is the sum of the <strong>high</strong> and <strong>low</strong> scores.</li>\n</ul>\n\n<p>Return the <strong>minimum score</strong> after <strong>changing two elements</strong> of <code>nums</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,4,7,8,5]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">3</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>Change <code>nums[0]</code> and <code>nums[1]</code> to be 6 so that <code>nums</code> becomes [6,6,7,8,5].</li>\n\t<li>The low score is the minimum absolute difference: |6 - 6| = 0.</li>\n\t<li>The high score is the maximum absolute difference: |8 - 5| = 3.</li>\n\t<li>The sum of high and low score is 3.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,4,3]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">0</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>Change <code>nums[1]</code> and <code>nums[2]</code> to 1 so that <code>nums</code> becomes [1,1,1].</li>\n\t<li>The sum of maximum absolute difference and minimum absolute difference is 0.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>3 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>1 &lt;= nums[i] &lt;= 10<sup>9</sup></code></li>\n</ul>\n",
+  "content_markdown": "You are given an integer array `nums`.\n\n  * The **low** score of `nums` is the **minimum** absolute difference between elements at two different indices in `nums`.\n  * The **high** score of `nums` is the **maximum** absolute difference between elements at two different indices in `nums`.\n  * The **score** of `nums` is the sum of the **high** and **low** scores.\n\n\n\nReturn the **minimum score** after **changing two elements** of `nums`.\n\n \n\n**Example 1:**\n\n**Input:** nums = [1,4,7,8,5]\n\n**Output:** 3\n\n**Explanation:**\n\n  * Change `nums[0]` and `nums[1]` to be 6 so that `nums` becomes [6,6,7,8,5].\n  * The low score is the minimum absolute difference: |6 - 6| = 0.\n  * The high score is the maximum absolute difference: |8 - 5| = 3.\n  * The sum of high and low score is 3.\n\n\n\n**Example 2:**\n\n**Input:** nums = [1,4,3]\n\n**Output:** 0\n\n**Explanation:**\n\n  * Change `nums[1]` and `nums[2]` to 1 so that `nums` becomes [1,1,1].\n  * The sum of maximum absolute difference and minimum absolute difference is 0.\n\n\n\n \n\n**Constraints:**\n\n  * `3 <= nums.length <= 10^5`\n  * `1 <= nums[i] <= 10^9`",
+  "question": "You are given an integer array `nums`.\n\n  * The **low** score of `nums` is the **minimum** absolute difference between elements at two different indices in `nums`.\n  * The **high** score of `nums` is the **maximum** absolute difference between elements at two different indices in `nums`.\n  * The **score** of `nums` is the sum of the **high** and **low** scores.\n\n\n\nReturn the **minimum score** after **changing two elements** of `nums`.",
+  "examples": "**Example 1:**\n\n**Input:** nums = [1,4,7,8,5]\n\n**Output:** 3\n\n**Explanation:**\n\n  * Change `nums[0]` and `nums[1]` to be 6 so that `nums` becomes [6,6,7,8,5].\n  * The low score is the minimum absolute difference: |6 - 6| = 0.\n  * The high score is the maximum absolute difference: |8 - 5| = 3.\n  * The sum of high and low score is 3.\n\n\n\n**Example 2:**\n\n**Input:** nums = [1,4,3]\n\n**Output:** 0\n\n**Explanation:**\n\n  * Change `nums[1]` and `nums[2]` to 1 so that `nums` becomes [1,1,1].\n  * The sum of maximum absolute difference and minimum absolute difference is 0.",
+  "constraints": "**Constraints:**\n\n  * `3 <= nums.length <= 10^5`\n  * `1 <= nums[i] <= 10^9`",
+  "topics": [
+    "Array",
+    "Greedy",
+    "Sorting"
+  ],
+  "total_accepted": 105154,
+  "total_submissions": 156606,
+  "acceptance_rate": "67.1%",
+  "similar_questions": [],
+  "hints": [
+    "Changing the minimum or maximum values will only minimize the score.",
+    "Think about what all possible pairs of minimum and maximum values can be changed to form the minimum score."
+  ]
+}

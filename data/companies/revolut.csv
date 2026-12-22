@@ -1,21 +1,23 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+705,https://leetcode.com/problems/design-hashset,Design HashSet,Easy,,100.0%,"Array, Hash Table, Linked List, Design, Hash Function",3_months
+713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,82.1%,"Array, Binary Search, Sliding Window, Prefix Sum",3_months
 300,https://leetcode.com/problems/longest-increasing-subsequence,Longest Increasing Subsequence,Medium,,100.0%,"Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence",6_months
-713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,90.6%,"Array, Binary Search, Sliding Window, Prefix Sum",6_months
+705,https://leetcode.com/problems/design-hashset,Design HashSet,Easy,,93.7%,"Array, Hash Table, Linked List, Design, Hash Function",6_months
+713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,91.3%,"Array, Binary Search, Sliding Window, Prefix Sum",6_months
 14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,100.0%,"Array, String, Trie",more_than_6m
-279,https://leetcode.com/problems/perfect-squares,Perfect Squares,Medium,,93.5%,"Math, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",more_than_6m
-92,https://leetcode.com/problems/reverse-linked-list-ii,Reverse Linked List II,Medium,,89.4%,Linked List,more_than_6m
-257,https://leetcode.com/problems/binary-tree-paths,Binary Tree Paths,Easy,,89.4%,"String, Backtracking, Tree, Depth-First Search, Binary Tree",more_than_6m
-438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,77.8%,"Hash Table, String, Sliding Window",more_than_6m
-1321,https://leetcode.com/problems/restaurant-growth,Restaurant Growth,Medium,,77.8%,Database,more_than_6m
-268,https://leetcode.com/problems/missing-number,Missing Number,Easy,,68.6%,"Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting",more_than_6m
-2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,68.6%,"Array, Hash Table, Design, Simulation",more_than_6m
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,100.0%,"Array, String, Trie",all
-279,https://leetcode.com/problems/perfect-squares,Perfect Squares,Medium,,93.4%,"Math, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",all
-92,https://leetcode.com/problems/reverse-linked-list-ii,Reverse Linked List II,Medium,,89.2%,Linked List,all
-257,https://leetcode.com/problems/binary-tree-paths,Binary Tree Paths,Easy,,89.2%,"String, Backtracking, Tree, Depth-First Search, Binary Tree",all
-300,https://leetcode.com/problems/longest-increasing-subsequence,Longest Increasing Subsequence,Medium,,84.0%,"Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence",all
-438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,77.4%,"Hash Table, String, Sliding Window",all
-1321,https://leetcode.com/problems/restaurant-growth,Restaurant Growth,Medium,,77.4%,Database,all
-713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,77.4%,"Array, Binary Search, Sliding Window, Prefix Sum",all
-268,https://leetcode.com/problems/missing-number,Missing Number,Easy,,68.0%,"Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting",all
-2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,68.0%,"Array, Hash Table, Design, Simulation",all
+279,https://leetcode.com/problems/perfect-squares,Perfect Squares,Medium,,99.7%,"Math, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",more_than_6m
+92,https://leetcode.com/problems/reverse-linked-list-ii,Reverse Linked List II,Medium,,90.8%,Linked List,more_than_6m
+257,https://leetcode.com/problems/binary-tree-paths,Binary Tree Paths,Easy,,84.3%,"String, Backtracking, Tree, Depth-First Search, Binary Tree",more_than_6m
+438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,80.3%,"Hash Table, String, Sliding Window",more_than_6m
+1321,https://leetcode.com/problems/restaurant-growth,Restaurant Growth,Medium,,74.7%,Database,more_than_6m
+268,https://leetcode.com/problems/missing-number,Missing Number,Easy,,70.2%,"Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting",more_than_6m
+300,https://leetcode.com/problems/longest-increasing-subsequence,Longest Increasing Subsequence,Medium,,100.0%,"Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,93.0%,"Array, String, Trie",all
+279,https://leetcode.com/problems/perfect-squares,Perfect Squares,Medium,,92.7%,"Math, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",all
+705,https://leetcode.com/problems/design-hashset,Design HashSet,Easy,,87.9%,"Array, Hash Table, Linked List, Design, Hash Function",all
+713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,85.4%,"Array, Binary Search, Sliding Window, Prefix Sum",all
+92,https://leetcode.com/problems/reverse-linked-list-ii,Reverse Linked List II,Medium,,83.9%,Linked List,all
+257,https://leetcode.com/problems/binary-tree-paths,Binary Tree Paths,Easy,,77.5%,"String, Backtracking, Tree, Depth-First Search, Binary Tree",all
+438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,73.5%,"Hash Table, String, Sliding Window",all
+1321,https://leetcode.com/problems/restaurant-growth,Restaurant Growth,Medium,,67.9%,Database,all
+268,https://leetcode.com/problems/missing-number,Missing Number,Easy,,63.4%,"Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting",all

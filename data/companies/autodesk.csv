@@ -1,56 +1,50 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,100.0%,"Hash Table, Design, Data Stream",6_months
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",more_than_6m
-33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,93.6%,"Array, Binary Search",more_than_6m
-4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,85.3%,"Array, Binary Search, Divide and Conquer",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,85.3%,"Array, Two Pointers, Sorting",more_than_6m
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,85.3%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
-75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,85.3%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,85.3%,"Array, Hash Table, String, Sorting",more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,85.3%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
-3034,https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i,Number of Subarrays That Match a Pattern I,Medium,,73.7%,"Array, Rolling Hash, String Matching, Hash Function",more_than_6m
-25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,73.7%,"Linked List, Recursion",more_than_6m
-141,https://leetcode.com/problems/linked-list-cycle,Linked List Cycle,Easy,,73.7%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",more_than_6m
-169,https://leetcode.com/problems/majority-element,Majority Element,Easy,,73.7%,"Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm",more_than_6m
-54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,73.7%,"Array, Matrix, Simulation",more_than_6m
-875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,73.7%,"Array, Binary Search",more_than_6m
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,73.7%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
-73,https://leetcode.com/problems/set-matrix-zeroes,Set Matrix Zeroes,Medium,,73.7%,"Array, Hash Table, Matrix",more_than_6m
-390,https://leetcode.com/problems/elimination-game,Elimination Game,Medium,,73.7%,"Math, Recursion",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,73.7%,"Array, Hash Table",more_than_6m
-215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,73.7%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,73.7%,"Array, Sorting, Quicksort",more_than_6m
-139,https://leetcode.com/problems/word-break,Word Break,Medium,,73.7%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",more_than_6m
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,73.7%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,100.0%,"Array, Binary Search",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,97.0%,"String, Stack, Bracket Sequences",more_than_6m
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,96.2%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
+68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,94.4%,"Array, String, Simulation",more_than_6m
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,89.9%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,88.9%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,87.6%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,87.1%,"Array, Hash Table, String, Sorting",more_than_6m
+139,https://leetcode.com/problems/word-break,Word Break,Medium,,78.1%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",more_than_6m
+3034,https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i,Number of Subarrays That Match a Pattern I,Medium,,70.1%,"Array, Rolling Hash, String Matching, Hash Function",more_than_6m
+4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,66.9%,"Array, Binary Search, Divide and Conquer",more_than_6m
+390,https://leetcode.com/problems/elimination-game,Elimination Game,Medium,,65.8%,"Math, Recursion",more_than_6m
+73,https://leetcode.com/problems/set-matrix-zeroes,Set Matrix Zeroes,Medium,,65.6%,"Array, Hash Table, Matrix",more_than_6m
+54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,58.6%,"Array, Matrix, Simulation",more_than_6m
+15,https://leetcode.com/problems/3sum,3Sum,Medium,,57.1%,"Array, Two Pointers, Sorting",more_than_6m
+169,https://leetcode.com/problems/majority-element,Majority Element,Easy,,54.6%,"Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm",more_than_6m
+53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,42.3%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,42.1%,"Array, Sorting, Quicksort",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,41.9%,"Array, Hash Table",more_than_6m
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,34.7%,"Array, Binary Search",more_than_6m
 3034,https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i,Number of Subarrays That Match a Pattern I,Medium,,100.0%,"Array, Rolling Hash, String Matching, Hash Function",all
-3069,https://leetcode.com/problems/distribute-elements-into-two-arrays-i,Distribute Elements Into Two Arrays I,Easy,,97.3%,"Array, Two Pointers, Simulation",all
-3072,https://leetcode.com/problems/distribute-elements-into-two-arrays-ii,Distribute Elements Into Two Arrays II,Hard,,94.3%,"Array, Binary Indexed Tree, Segment Tree, Simulation",all
-3036,https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-ii,Number of Subarrays That Match a Pattern II,Hard,,94.3%,"Array, Rolling Hash, String Matching, Hash Function",all
-3045,https://leetcode.com/problems/count-prefix-and-suffix-pairs-ii,Count Prefix and Suffix Pairs II,Hard,,94.3%,"Array, String, Trie, Rolling Hash, String Matching, Hash Function, Z Algorithm",all
-3042,https://leetcode.com/problems/count-prefix-and-suffix-pairs-i,Count Prefix and Suffix Pairs I,Easy,,94.3%,"Array, String, Trie, Rolling Hash, String Matching, Hash Function",all
-3019,https://leetcode.com/problems/number-of-changing-keys,Number of Changing Keys,Easy,,94.3%,String,all
-33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,82.4%,"Array, Binary Search",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,82.4%,"String, Stack, Bracket Sequences",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,76.7%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,69.4%,"Array, Hash Table, String, Sorting",all
-4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,69.4%,"Array, Binary Search, Divide and Conquer",all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,69.4%,"Array, Two Pointers, Sorting",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,69.4%,"Two Pointers, String, Dynamic Programming, Manacher",all
-75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,69.4%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",all
-25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,59.1%,"Linked List, Recursion",all
-169,https://leetcode.com/problems/majority-element,Majority Element,Easy,,59.1%,"Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm",all
-875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,59.1%,"Array, Binary Search",all
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,59.1%,"Array, Divide and Conquer, Dynamic Programming",all
-73,https://leetcode.com/problems/set-matrix-zeroes,Set Matrix Zeroes,Medium,,59.1%,"Array, Hash Table, Matrix",all
-390,https://leetcode.com/problems/elimination-game,Elimination Game,Medium,,59.1%,"Math, Recursion",all
-141,https://leetcode.com/problems/linked-list-cycle,Linked List Cycle,Easy,,59.1%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",all
-54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,59.1%,"Array, Matrix, Simulation",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,59.1%,"Array, Hash Table",all
-215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,59.1%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,59.1%,"Array, Sorting, Quicksort",all
-139,https://leetcode.com/problems/word-break,Word Break,Medium,,59.1%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,59.1%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,59.1%,"Array, String, Simulation",all
-359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,59.1%,"Hash Table, Design, Data Stream",all
-202,https://leetcode.com/problems/happy-number,Happy Number,Easy,,59.1%,"Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm",all
-70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,59.1%,"Math, Dynamic Programming, Memoization",all
+3069,https://leetcode.com/problems/distribute-elements-into-two-arrays-i,Distribute Elements Into Two Arrays I,Easy,,99.5%,"Array, Two Pointers, Simulation",all
+3072,https://leetcode.com/problems/distribute-elements-into-two-arrays-ii,Distribute Elements Into Two Arrays II,Hard,,98.1%,"Array, Binary Indexed Tree, Segment Tree, Simulation",all
+3036,https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-ii,Number of Subarrays That Match a Pattern II,Hard,,98.1%,"Array, Rolling Hash, String Matching, Hash Function",all
+3045,https://leetcode.com/problems/count-prefix-and-suffix-pairs-ii,Count Prefix and Suffix Pairs II,Hard,,98.1%,"Array, String, Trie, Rolling Hash, String Matching, Hash Function, Z Algorithm",all
+3042,https://leetcode.com/problems/count-prefix-and-suffix-pairs-i,Count Prefix and Suffix Pairs I,Easy,,98.1%,"Array, String, Trie, Rolling Hash, String Matching, Hash Function",all
+3019,https://leetcode.com/problems/number-of-changing-keys,Number of Changing Keys,Easy,,98.1%,String,all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,67.1%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,57.3%,"Array, Binary Search",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,55.2%,"String, Stack, Bracket Sequences",all
+68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,53.5%,"Array, String, Simulation",all
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,50.4%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,49.8%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,48.9%,"Two Pointers, String, Dynamic Programming, Manacher",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,48.5%,"Array, Hash Table, String, Sorting",all
+70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,46.5%,"Math, Dynamic Programming, Memoization",all
+139,https://leetcode.com/problems/word-break,Word Break,Medium,,42.5%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",all
+359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,38.3%,"Hash Table, Design, Data Stream",all
+4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,35.0%,"Array, Binary Search, Divide and Conquer",all
+390,https://leetcode.com/problems/elimination-game,Elimination Game,Medium,,34.2%,"Math, Recursion",all
+73,https://leetcode.com/problems/set-matrix-zeroes,Set Matrix Zeroes,Medium,,34.1%,"Array, Hash Table, Matrix",all
+54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,29.5%,"Array, Matrix, Simulation",all
+15,https://leetcode.com/problems/3sum,3Sum,Medium,,28.6%,"Array, Two Pointers, Sorting",all
+169,https://leetcode.com/problems/majority-element,Majority Element,Easy,,26.9%,"Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm",all
+53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,19.3%,"Array, Divide and Conquer, Dynamic Programming",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,19.1%,"Array, Sorting, Quicksort",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,19.0%,"Array, Hash Table",all
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,14.8%,"Array, Binary Search",all

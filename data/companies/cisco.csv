@@ -1,141 +1,140 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",3_months
 146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",6_months
-1293,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,Shortest Path in a Grid with Obstacles Elimination,Hard,,87.8%,"Array, Breadth-First Search, Matrix",6_months
-525,https://leetcode.com/problems/contiguous-array,Contiguous Array,Medium,,87.8%,"Array, Hash Table, Prefix Sum",6_months
-11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,87.8%,"Array, Two Pointers, Greedy",6_months
+142,https://leetcode.com/problems/linked-list-cycle-ii,Linked List Cycle II,Medium,,97.6%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",6_months
+1293,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,Shortest Path in a Grid with Obstacles Elimination,Hard,,95.2%,"Array, Breadth-First Search, Matrix",6_months
+11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,77.1%,"Array, Two Pointers, Greedy",6_months
 2603,https://leetcode.com/problems/collect-coins-in-a-tree,Collect Coins in a Tree,Hard,,100.0%,"Array, Tree, Graph Theory, Topological Sort",more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,91.4%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
-198,https://leetcode.com/problems/house-robber,House Robber,Medium,,85.6%,"Array, Dynamic Programming",more_than_6m
-212,https://leetcode.com/problems/word-search-ii,Word Search II,Hard,,83.6%,"Array, String, Backtracking, Trie, Matrix",more_than_6m
-3508,https://leetcode.com/problems/implement-router,Implement Router,Medium,,72.6%,"Array, Hash Table, Binary Search, Design, Queue, Ordered Set",more_than_6m
-3607,https://leetcode.com/problems/power-grid-maintenance,Power Grid Maintenance,Medium,,72.6%,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Heap (Priority Queue), Ordered Set",more_than_6m
-48,https://leetcode.com/problems/rotate-image,Rotate Image,Medium,,70.7%,"Array, Math, Matrix",more_than_6m
-1380,https://leetcode.com/problems/lucky-numbers-in-a-matrix,Lucky Numbers in a Matrix,Easy,,70.7%,"Array, Matrix",more_than_6m
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,70.7%,"Hash Table, String, Sliding Window",more_than_6m
-54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,68.5%,"Array, Matrix, Simulation",more_than_6m
-412,https://leetcode.com/problems/fizz-buzz,Fizz Buzz,Easy,,63.5%,"Math, String, Simulation",more_than_6m
-498,https://leetcode.com/problems/diagonal-traverse,Diagonal Traverse,Medium,,63.5%,"Array, Matrix, Simulation",more_than_6m
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,60.4%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,60.4%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
-72,https://leetcode.com/problems/edit-distance,Edit Distance,Medium,,60.4%,"String, Dynamic Programming",more_than_6m
-1443,https://leetcode.com/problems/minimum-time-to-collect-all-apples-in-a-tree,Minimum Time to Collect All Apples in a Tree,Medium,,60.4%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, DP on Trees",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,56.7%,"String, Stack, Bracket Sequences",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,52.3%,"Array, Hash Table",more_than_6m
-141,https://leetcode.com/problems/linked-list-cycle,Linked List Cycle,Easy,,52.3%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",more_than_6m
-149,https://leetcode.com/problems/max-points-on-a-line,Max Points on a Line,Hard,,52.3%,"Array, Hash Table, Math, Geometry, Euclidean Algorithm, Greatest Common Divisor",more_than_6m
-202,https://leetcode.com/problems/happy-number,Happy Number,Easy,,52.3%,"Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm",more_than_6m
-2,https://leetcode.com/problems/add-two-numbers,Add Two Numbers,Medium,,52.3%,"Linked List, Math, Recursion",more_than_6m
-26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,52.3%,"Array, Two Pointers",more_than_6m
-394,https://leetcode.com/problems/decode-string,Decode String,Medium,,52.3%,"String, Stack, Recursion",more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,46.5%,"Array, Sorting, Quicksort",more_than_6m
-2016,https://leetcode.com/problems/maximum-difference-between-increasing-elements,Maximum Difference Between Increasing Elements,Easy,,46.5%,Array,more_than_6m
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,46.5%,"Array, Dynamic Programming",more_than_6m
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,46.5%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,46.5%,"Array, Two Pointers, Sorting",more_than_6m
-206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,46.5%,"Linked List, Recursion",more_than_6m
-125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,46.5%,"Two Pointers, String",more_than_6m
-253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,46.5%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",more_than_6m
-486,https://leetcode.com/problems/predict-the-winner,Predict the Winner,Medium,,46.5%,"Array, Math, Dynamic Programming, Recursion, Minimax, Game Theory, Zero-Sum Game",more_than_6m
-25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,46.5%,"Linked List, Recursion",more_than_6m
-79,https://leetcode.com/problems/word-search,Word Search,Medium,,46.5%,"Array, String, Backtracking, Depth-First Search, Matrix",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,46.5%,"Array, Two Pointers, Sorting",more_than_6m
-283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,38.5%,"Array, Two Pointers",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,38.5%,"Array, Hash Table, String, Sorting",more_than_6m
-17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,38.5%,"Hash Table, String, Backtracking",more_than_6m
-151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,38.5%,"Two Pointers, String",more_than_6m
-128,https://leetcode.com/problems/longest-consecutive-sequence,Longest Consecutive Sequence,Medium,,38.5%,"Array, Hash Table, Union-Find",more_than_6m
-567,https://leetcode.com/problems/permutation-in-string,Permutation in String,Medium,,38.5%,"Hash Table, Two Pointers, String, Sliding Window",more_than_6m
-287,https://leetcode.com/problems/find-the-duplicate-number,Find the Duplicate Number,Medium,,38.5%,"Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm",more_than_6m
-380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,38.5%,"Array, Hash Table, Math, Design, Randomized",more_than_6m
-84,https://leetcode.com/problems/largest-rectangle-in-histogram,Largest Rectangle in Histogram,Hard,,38.5%,"Array, Stack, Monotonic Stack, Range Minimum/Maximum Query",more_than_6m
-1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,38.5%,"String, Stack",more_than_6m
-81,https://leetcode.com/problems/search-in-rotated-sorted-array-ii,Search in Rotated Sorted Array II,Medium,,38.5%,"Array, Binary Search",more_than_6m
-33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,38.5%,"Array, Binary Search",more_than_6m
-75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,38.5%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",more_than_6m
-50,https://leetcode.com/problems/powx-n,"Pow(x, n)",Medium,,38.5%,"Math, Recursion",more_than_6m
-273,https://leetcode.com/problems/integer-to-english-words,Integer to English Words,Hard,,38.5%,"Math, String, Recursion",more_than_6m
-642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,38.5%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",more_than_6m
-236,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,Lowest Common Ancestor of a Binary Tree,Medium,,38.5%,"Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor",more_than_6m
-1143,https://leetcode.com/problems/longest-common-subsequence,Longest Common Subsequence,Medium,,38.5%,"String, Dynamic Programming, Longest Common Subsequence",more_than_6m
-76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,38.5%,"Hash Table, String, Sliding Window",more_than_6m
-312,https://leetcode.com/problems/burst-balloons,Burst Balloons,Hard,,38.5%,"Array, Dynamic Programming",more_than_6m
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,38.5%,"Hash Table, String, Sorting",more_than_6m
-207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,38.5%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",more_than_6m
+212,https://leetcode.com/problems/word-search-ii,Word Search II,Hard,,86.1%,"Array, String, Backtracking, Trie, Matrix",more_than_6m
+198,https://leetcode.com/problems/house-robber,House Robber,Medium,,76.6%,"Array, Dynamic Programming",more_than_6m
+3607,https://leetcode.com/problems/power-grid-maintenance,Power Grid Maintenance,Medium,,71.0%,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Heap (Priority Queue), Ordered Set",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,69.7%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
+3508,https://leetcode.com/problems/implement-router,Implement Router,Medium,,66.1%,"Array, Hash Table, Binary Search, Design, Queue, Ordered Set",more_than_6m
+498,https://leetcode.com/problems/diagonal-traverse,Diagonal Traverse,Medium,,62.4%,"Array, Matrix, Simulation",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,58.9%,"Hash Table, String, Sliding Window",more_than_6m
+72,https://leetcode.com/problems/edit-distance,Edit Distance,Medium,,58.4%,"String, Dynamic Programming",more_than_6m
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,58.3%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
+1443,https://leetcode.com/problems/minimum-time-to-collect-all-apples-in-a-tree,Minimum Time to Collect All Apples in a Tree,Medium,,56.2%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, DP on Trees",more_than_6m
+1380,https://leetcode.com/problems/lucky-numbers-in-a-matrix,Lucky Numbers in a Matrix,Easy,,55.8%,"Array, Matrix",more_than_6m
+54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,54.9%,"Array, Matrix, Simulation",more_than_6m
+48,https://leetcode.com/problems/rotate-image,Rotate Image,Medium,,50.5%,"Array, Math, Matrix",more_than_6m
+412,https://leetcode.com/problems/fizz-buzz,Fizz Buzz,Easy,,49.5%,"Math, String, Simulation",more_than_6m
+202,https://leetcode.com/problems/happy-number,Happy Number,Easy,,48.8%,"Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm",more_than_6m
+236,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,Lowest Common Ancestor of a Binary Tree,Medium,,47.0%,"Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor",more_than_6m
+380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,45.8%,"Array, Hash Table, Math, Design, Randomized",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,44.9%,"String, Stack, Bracket Sequences",more_than_6m
+53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,44.7%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
+2,https://leetcode.com/problems/add-two-numbers,Add Two Numbers,Medium,,44.6%,"Linked List, Math, Recursion",more_than_6m
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,44.4%,"Array, Hash Table, String, Sorting",more_than_6m
+15,https://leetcode.com/problems/3sum,3Sum,Medium,,44.4%,"Array, Two Pointers, Sorting",more_than_6m
+141,https://leetcode.com/problems/linked-list-cycle,Linked List Cycle,Easy,,43.8%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",more_than_6m
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,43.8%,"String, Stack, Recursion",more_than_6m
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,43.4%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+127,https://leetcode.com/problems/word-ladder,Word Ladder,Hard,,42.9%,"Hash Table, String, Breadth-First Search, Bidirectional Search",more_than_6m
+79,https://leetcode.com/problems/word-search,Word Search,Medium,,42.2%,"Array, String, Backtracking, Depth-First Search, Matrix",more_than_6m
+149,https://leetcode.com/problems/max-points-on-a-line,Max Points on a Line,Hard,,41.3%,"Array, Hash Table, Math, Geometry, Euclidean Algorithm, Greatest Common Divisor",more_than_6m
+25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,40.2%,"Linked List, Recursion",more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,39.9%,"Array, Sorting, Quicksort",more_than_6m
+207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,36.6%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",more_than_6m
+486,https://leetcode.com/problems/predict-the-winner,Predict the Winner,Medium,,35.4%,"Array, Math, Dynamic Programming, Recursion, Minimax, Game Theory, Zero-Sum Game",more_than_6m
+273,https://leetcode.com/problems/integer-to-english-words,Integer to English Words,Hard,,34.7%,"Math, String, Recursion",more_than_6m
+312,https://leetcode.com/problems/burst-balloons,Burst Balloons,Hard,,33.6%,"Array, Dynamic Programming",more_than_6m
+151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,33.4%,"Two Pointers, String",more_than_6m
+33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,32.3%,"Array, Binary Search",more_than_6m
+75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,32.3%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",more_than_6m
+642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,32.2%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",more_than_6m
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,32.1%,"Array, Dynamic Programming",more_than_6m
+1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,31.6%,"String, Stack",more_than_6m
+125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,31.4%,"Two Pointers, String",more_than_6m
+239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,30.8%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",more_than_6m
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,29.0%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",more_than_6m
+84,https://leetcode.com/problems/largest-rectangle-in-histogram,Largest Rectangle in Histogram,Hard,,28.4%,"Array, Stack, Monotonic Stack, Range Minimum/Maximum Query",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,27.9%,"Array, Hash Table",more_than_6m
+242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,27.3%,"Hash Table, String, Sorting",more_than_6m
+2016,https://leetcode.com/problems/maximum-difference-between-increasing-elements,Maximum Difference Between Increasing Elements,Easy,,26.0%,Array,more_than_6m
+567,https://leetcode.com/problems/permutation-in-string,Permutation in String,Medium,,25.1%,"Hash Table, Two Pointers, String, Sliding Window",more_than_6m
+287,https://leetcode.com/problems/find-the-duplicate-number,Find the Duplicate Number,Medium,,24.7%,"Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm",more_than_6m
+1143,https://leetcode.com/problems/longest-common-subsequence,Longest Common Subsequence,Medium,,22.8%,"String, Dynamic Programming, Longest Common Subsequence",more_than_6m
+26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,22.1%,"Array, Two Pointers",more_than_6m
+50,https://leetcode.com/problems/powx-n,"Pow(x, n)",Medium,,21.0%,"Math, Recursion",more_than_6m
+76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,19.0%,"Hash Table, String, Sliding Window",more_than_6m
+17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,14.6%,"Hash Table, String, Backtracking",more_than_6m
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,10.5%,"Array, Two Pointers, Sorting",more_than_6m
 2603,https://leetcode.com/problems/collect-coins-in-a-tree,Collect Coins in a Tree,Hard,,100.0%,"Array, Tree, Graph Theory, Topological Sort",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,91.2%,"Two Pointers, String, Dynamic Programming, Manacher",all
-198,https://leetcode.com/problems/house-robber,House Robber,Medium,,85.2%,"Array, Dynamic Programming",all
-212,https://leetcode.com/problems/word-search-ii,Word Search II,Hard,,84.2%,"Array, String, Backtracking, Trie, Matrix",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,71.9%,"Hash Table, String, Sliding Window",all
-3508,https://leetcode.com/problems/implement-router,Implement Router,Medium,,71.9%,"Array, Hash Table, Binary Search, Design, Queue, Ordered Set",all
-3607,https://leetcode.com/problems/power-grid-maintenance,Power Grid Maintenance,Medium,,71.9%,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Heap (Priority Queue), Ordered Set",all
-48,https://leetcode.com/problems/rotate-image,Rotate Image,Medium,,70.0%,"Array, Math, Matrix",all
-1380,https://leetcode.com/problems/lucky-numbers-in-a-matrix,Lucky Numbers in a Matrix,Easy,,70.0%,"Array, Matrix",all
-54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,67.8%,"Array, Matrix, Simulation",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,67.8%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-2081,https://leetcode.com/problems/sum-of-k-mirror-numbers,Sum of k-Mirror Numbers,Hard,,67.8%,"Math, Enumeration",all
-2448,https://leetcode.com/problems/minimum-cost-to-make-array-equal,Minimum Cost to Make Array Equal,Hard,,67.8%,"Array, Binary Search, Greedy, Sorting, Prefix Sum",all
-2047,https://leetcode.com/problems/number-of-valid-words-in-a-sentence,Number of Valid Words in a Sentence,Easy,,65.4%,String,all
-2067,https://leetcode.com/problems/number-of-equal-count-substrings,Number of Equal Count Substrings,Medium,,65.4%,"Hash Table, String, Sliding Window, Counting",all
-3047,https://leetcode.com/problems/find-the-largest-area-of-square-inside-two-rectangles,Find the Largest Area of Square Inside Two Rectangles,Medium,,65.4%,"Array, Math, Geometry",all
-1784,https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones,Check if Binary String Has at Most One Segment of Ones,Easy,,65.4%,String,all
-3648,https://leetcode.com/problems/minimum-sensors-to-cover-grid,Minimum Sensors to Cover Grid,Medium,,65.4%,Math,all
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,62.6%,"Array, Divide and Conquer, Dynamic Programming",all
-412,https://leetcode.com/problems/fizz-buzz,Fizz Buzz,Easy,,62.6%,"Math, String, Simulation",all
-498,https://leetcode.com/problems/diagonal-traverse,Diagonal Traverse,Medium,,62.6%,"Array, Matrix, Simulation",all
-72,https://leetcode.com/problems/edit-distance,Edit Distance,Medium,,59.5%,"String, Dynamic Programming",all
-1443,https://leetcode.com/problems/minimum-time-to-collect-all-apples-in-a-tree,Minimum Time to Collect All Apples in a Tree,Medium,,59.5%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, DP on Trees",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,55.7%,"Array, Hash Table",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,55.7%,"String, Stack, Bracket Sequences",all
-141,https://leetcode.com/problems/linked-list-cycle,Linked List Cycle,Easy,,55.7%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",all
-2,https://leetcode.com/problems/add-two-numbers,Add Two Numbers,Medium,,51.1%,"Linked List, Math, Recursion",all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,51.1%,"Array, Two Pointers, Sorting",all
-149,https://leetcode.com/problems/max-points-on-a-line,Max Points on a Line,Hard,,51.1%,"Array, Hash Table, Math, Geometry, Euclidean Algorithm, Greatest Common Divisor",all
-202,https://leetcode.com/problems/happy-number,Happy Number,Easy,,51.1%,"Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm",all
-394,https://leetcode.com/problems/decode-string,Decode String,Medium,,51.1%,"String, Stack, Recursion",all
-26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,51.1%,"Array, Two Pointers",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,45.3%,"Array, Sorting, Quicksort",all
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,45.3%,"Array, Two Pointers, Sorting",all
-2016,https://leetcode.com/problems/maximum-difference-between-increasing-elements,Maximum Difference Between Increasing Elements,Easy,,45.3%,Array,all
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,45.3%,"Array, Dynamic Programming",all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,45.3%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,45.3%,"Linked List, Recursion",all
-380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,45.3%,"Array, Hash Table, Math, Design, Randomized",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,45.3%,"Array, Hash Table, String, Sorting",all
-125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,45.3%,"Two Pointers, String",all
-253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,45.3%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
-25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,45.3%,"Linked List, Recursion",all
-486,https://leetcode.com/problems/predict-the-winner,Predict the Winner,Medium,,45.3%,"Array, Math, Dynamic Programming, Recursion, Minimax, Game Theory, Zero-Sum Game",all
-236,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,Lowest Common Ancestor of a Binary Tree,Medium,,45.3%,"Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor",all
-79,https://leetcode.com/problems/word-search,Word Search,Medium,,45.3%,"Array, String, Backtracking, Depth-First Search, Matrix",all
-283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,37.1%,"Array, Two Pointers",all
-151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,37.1%,"Two Pointers, String",all
-128,https://leetcode.com/problems/longest-consecutive-sequence,Longest Consecutive Sequence,Medium,,37.1%,"Array, Hash Table, Union-Find",all
-17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,37.1%,"Hash Table, String, Backtracking",all
-567,https://leetcode.com/problems/permutation-in-string,Permutation in String,Medium,,37.1%,"Hash Table, Two Pointers, String, Sliding Window",all
-239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,37.1%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",all
-81,https://leetcode.com/problems/search-in-rotated-sorted-array-ii,Search in Rotated Sorted Array II,Medium,,37.1%,"Array, Binary Search",all
-33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,37.1%,"Array, Binary Search",all
-75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,37.1%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",all
-50,https://leetcode.com/problems/powx-n,"Pow(x, n)",Medium,,37.1%,"Math, Recursion",all
-287,https://leetcode.com/problems/find-the-duplicate-number,Find the Duplicate Number,Medium,,37.1%,"Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm",all
-273,https://leetcode.com/problems/integer-to-english-words,Integer to English Words,Hard,,37.1%,"Math, String, Recursion",all
-642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,37.1%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",all
-76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,37.1%,"Hash Table, String, Sliding Window",all
-1143,https://leetcode.com/problems/longest-common-subsequence,Longest Common Subsequence,Medium,,37.1%,"String, Dynamic Programming, Longest Common Subsequence",all
-84,https://leetcode.com/problems/largest-rectangle-in-histogram,Largest Rectangle in Histogram,Hard,,37.1%,"Array, Stack, Monotonic Stack, Range Minimum/Maximum Query",all
-1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,37.1%,"String, Stack",all
-207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,37.1%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",all
-312,https://leetcode.com/problems/burst-balloons,Burst Balloons,Hard,,37.1%,"Array, Dynamic Programming",all
-1293,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,Shortest Path in a Grid with Obstacles Elimination,Hard,,37.1%,"Array, Breadth-First Search, Matrix",all
-9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,37.1%,Math,all
-525,https://leetcode.com/problems/contiguous-array,Contiguous Array,Medium,,37.1%,"Array, Hash Table, Prefix Sum",all
-981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,37.1%,"Hash Table, String, Binary Search, Design",all
-127,https://leetcode.com/problems/word-ladder,Word Ladder,Hard,,37.1%,"Hash Table, String, Breadth-First Search, Bidirectional Search",all
-540,https://leetcode.com/problems/single-element-in-a-sorted-array,Single Element in a Sorted Array,Medium,,37.1%,"Array, Binary Search",all
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,37.1%,"Hash Table, String, Sorting",all
-646,https://leetcode.com/problems/maximum-length-of-pair-chain,Maximum Length of Pair Chain,Medium,,37.1%,"Array, Dynamic Programming, Greedy, Sorting, Longest Increasing Subsequence",all
-787,https://leetcode.com/problems/cheapest-flights-within-k-stops,Cheapest Flights Within K Stops,Medium,,37.1%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Heap (Priority Queue), Shortest Path",all
-11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,37.1%,"Array, Two Pointers, Greedy",all
+2448,https://leetcode.com/problems/minimum-cost-to-make-array-equal,Minimum Cost to Make Array Equal,Hard,,84.3%,"Array, Binary Search, Greedy, Sorting, Prefix Sum",all
+212,https://leetcode.com/problems/word-search-ii,Word Search II,Hard,,84.1%,"Array, String, Backtracking, Trie, Matrix",all
+2081,https://leetcode.com/problems/sum-of-k-mirror-numbers,Sum of k-Mirror Numbers,Hard,,83.7%,"Math, Enumeration",all
+2047,https://leetcode.com/problems/number-of-valid-words-in-a-sentence,Number of Valid Words in a Sentence,Easy,,83.0%,String,all
+2067,https://leetcode.com/problems/number-of-equal-count-substrings,Number of Equal Count Substrings,Medium,,83.0%,"Hash Table, String, Sliding Window, Counting",all
+3047,https://leetcode.com/problems/find-the-largest-area-of-square-inside-two-rectangles,Find the Largest Area of Square Inside Two Rectangles,Medium,,83.0%,"Array, Math, Geometry",all
+1784,https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones,Check if Binary String Has at Most One Segment of Ones,Easy,,83.0%,String,all
+3648,https://leetcode.com/problems/minimum-sensors-to-cover-grid,Minimum Sensors to Cover Grid,Medium,,83.0%,Math,all
+198,https://leetcode.com/problems/house-robber,House Robber,Medium,,74.2%,"Array, Dynamic Programming",all
+3508,https://leetcode.com/problems/implement-router,Implement Router,Medium,,68.4%,"Array, Hash Table, Binary Search, Design, Queue, Ordered Set",all
+3607,https://leetcode.com/problems/power-grid-maintenance,Power Grid Maintenance,Medium,,68.3%,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Heap (Priority Queue), Ordered Set",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,67.2%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,67.0%,"Two Pointers, String, Dynamic Programming, Manacher",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,62.4%,"Hash Table, String, Sliding Window",all
+498,https://leetcode.com/problems/diagonal-traverse,Diagonal Traverse,Medium,,59.3%,"Array, Matrix, Simulation",all
+54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,57.9%,"Array, Matrix, Simulation",all
+72,https://leetcode.com/problems/edit-distance,Edit Distance,Medium,,55.2%,"String, Dynamic Programming",all
+1443,https://leetcode.com/problems/minimum-time-to-collect-all-apples-in-a-tree,Minimum Time to Collect All Apples in a Tree,Medium,,52.9%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, DP on Trees",all
+1380,https://leetcode.com/problems/lucky-numbers-in-a-matrix,Lucky Numbers in a Matrix,Easy,,52.5%,"Array, Matrix",all
+141,https://leetcode.com/problems/linked-list-cycle,Linked List Cycle,Easy,,49.4%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",all
+48,https://leetcode.com/problems/rotate-image,Rotate Image,Medium,,47.0%,"Array, Math, Matrix",all
+412,https://leetcode.com/problems/fizz-buzz,Fizz Buzz,Easy,,45.9%,"Math, String, Simulation",all
+1797,https://leetcode.com/problems/design-authentication-manager,Design Authentication Manager,Medium,,45.6%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+202,https://leetcode.com/problems/happy-number,Happy Number,Easy,,45.3%,"Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm",all
+142,https://leetcode.com/problems/linked-list-cycle-ii,Linked List Cycle II,Medium,,45.3%,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm",all
+1669,https://leetcode.com/problems/merge-in-between-linked-lists,Merge In Between Linked Lists,Medium,,44.4%,Linked List,all
+206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,43.8%,"Linked List, Recursion",all
+1293,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,Shortest Path in a Grid with Obstacles Elimination,Hard,,43.8%,"Array, Breadth-First Search, Matrix",all
+236,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,Lowest Common Ancestor of a Binary Tree,Medium,,43.4%,"Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor",all
+380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,42.1%,"Array, Hash Table, Math, Design, Randomized",all
+287,https://leetcode.com/problems/find-the-duplicate-number,Find the Duplicate Number,Medium,,42.0%,"Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm",all
+981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,41.3%,"Hash Table, String, Binary Search, Design",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,41.2%,"String, Stack, Bracket Sequences",all
+2,https://leetcode.com/problems/add-two-numbers,Add Two Numbers,Medium,,40.9%,"Linked List, Math, Recursion",all
+53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,40.9%,"Array, Divide and Conquer, Dynamic Programming",all
+15,https://leetcode.com/problems/3sum,3Sum,Medium,,40.7%,"Array, Two Pointers, Sorting",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,40.6%,"Array, Hash Table, String, Sorting",all
+787,https://leetcode.com/problems/cheapest-flights-within-k-stops,Cheapest Flights Within K Stops,Medium,,40.4%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Heap (Priority Queue), Shortest Path",all
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,40.1%,"String, Stack, Recursion",all
+876,https://leetcode.com/problems/middle-of-the-linked-list,Middle of the Linked List,Easy,,40.0%,"Linked List, Two Pointers",all
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,39.6%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+127,https://leetcode.com/problems/word-ladder,Word Ladder,Hard,,39.2%,"Hash Table, String, Breadth-First Search, Bidirectional Search",all
+79,https://leetcode.com/problems/word-search,Word Search,Medium,,38.4%,"Array, String, Backtracking, Depth-First Search, Matrix",all
+149,https://leetcode.com/problems/max-points-on-a-line,Max Points on a Line,Hard,,37.5%,"Array, Hash Table, Math, Geometry, Euclidean Algorithm, Greatest Common Divisor",all
 2622,https://leetcode.com/problems/cache-with-time-limit,Cache With Time Limit,Medium,,37.1%,,all
-743,https://leetcode.com/problems/network-delay-time,Network Delay Time,Medium,,37.1%,"Depth-First Search, Breadth-First Search, Graph Theory, Heap (Priority Queue), Shortest Path, Dijkstra's Algorithm",all
+25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,36.4%,"Linked List, Recursion",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,36.1%,"Array, Sorting, Quicksort",all
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,32.9%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
+207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,32.7%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",all
+11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,31.9%,"Array, Two Pointers, Greedy",all
+486,https://leetcode.com/problems/predict-the-winner,Predict the Winner,Medium,,31.5%,"Array, Math, Dynamic Programming, Recursion, Minimax, Game Theory, Zero-Sum Game",all
+273,https://leetcode.com/problems/integer-to-english-words,Integer to English Words,Hard,,30.7%,"Math, String, Recursion",all
+312,https://leetcode.com/problems/burst-balloons,Burst Balloons,Hard,,29.6%,"Array, Dynamic Programming",all
+151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,29.4%,"Two Pointers, String",all
+33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,28.3%,"Array, Binary Search",all
+75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,28.3%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",all
+642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,28.2%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,28.1%,"Array, Dynamic Programming",all
+359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,27.8%,"Hash Table, Design, Data Stream",all
+1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,27.5%,"String, Stack",all
+125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,27.4%,"Two Pointers, String",all
+525,https://leetcode.com/problems/contiguous-array,Contiguous Array,Medium,,27.2%,"Array, Hash Table, Prefix Sum",all
+239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,26.8%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",all
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,24.9%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
+84,https://leetcode.com/problems/largest-rectangle-in-histogram,Largest Rectangle in Histogram,Hard,,24.3%,"Array, Stack, Monotonic Stack, Range Minimum/Maximum Query",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,23.9%,"Array, Hash Table",all
+242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,23.3%,"Hash Table, String, Sorting",all
+2016,https://leetcode.com/problems/maximum-difference-between-increasing-elements,Maximum Difference Between Increasing Elements,Easy,,22.0%,Array,all
+567,https://leetcode.com/problems/permutation-in-string,Permutation in String,Medium,,21.1%,"Hash Table, Two Pointers, String, Sliding Window",all
+1143,https://leetcode.com/problems/longest-common-subsequence,Longest Common Subsequence,Medium,,18.9%,"String, Dynamic Programming, Longest Common Subsequence",all
+26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,18.2%,"Array, Two Pointers",all
+50,https://leetcode.com/problems/powx-n,"Pow(x, n)",Medium,,17.2%,"Math, Recursion",all
+76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,15.3%,"Hash Table, String, Sliding Window",all
+540,https://leetcode.com/problems/single-element-in-a-sorted-array,Single Element in a Sorted Array,Medium,,12.0%,"Array, Binary Search",all
+17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,11.3%,"Hash Table, String, Backtracking",all
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,7.7%,"Array, Two Pointers, Sorting",all
+646,https://leetcode.com/problems/maximum-length-of-pair-chain,Maximum Length of Pair Chain,Medium,,5.0%,"Array, Dynamic Programming, Greedy, Sorting, Longest Increasing Subsequence",all

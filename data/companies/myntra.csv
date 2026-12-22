@@ -1,34 +1,26 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",more_than_6m
-494,https://leetcode.com/problems/target-sum,Target Sum,Medium,,100.0%,"Array, Dynamic Programming, Backtracking, Knapsack Problem, 0-1 Knapsack",more_than_6m
-1302,https://leetcode.com/problems/deepest-leaves-sum,Deepest Leaves Sum,Medium,,100.0%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",more_than_6m
 724,https://leetcode.com/problems/find-pivot-index,Find Pivot Index,Easy,,100.0%,"Array, Prefix Sum",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,86.8%,"Array, Two Pointers, Sorting",more_than_6m
-41,https://leetcode.com/problems/first-missing-positive,First Missing Positive,Hard,,86.8%,"Array, Hash Table",more_than_6m
-280,https://leetcode.com/problems/wiggle-sort,Wiggle Sort,Medium,,86.8%,"Array, Greedy, Sorting",more_than_6m
-84,https://leetcode.com/problems/largest-rectangle-in-histogram,Largest Rectangle in Histogram,Hard,,86.8%,"Array, Stack, Monotonic Stack, Range Minimum/Maximum Query",more_than_6m
-994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,86.8%,"Array, Breadth-First Search, Matrix",more_than_6m
-26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,86.8%,"Array, Two Pointers",more_than_6m
-462,https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii,Minimum Moves to Equal Array Elements II,Medium,,86.8%,"Array, Math, Sorting",more_than_6m
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,86.8%,"Hash Table, String, Sliding Window",more_than_6m
-11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,86.8%,"Array, Two Pointers, Greedy",more_than_6m
-22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,86.8%,"String, Dynamic Programming, Backtracking, Bracket Sequences",more_than_6m
-128,https://leetcode.com/problems/longest-consecutive-sequence,Longest Consecutive Sequence,Medium,,86.8%,"Array, Hash Table, Union-Find",more_than_6m
-1011,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days,Capacity To Ship Packages Within D Days,Medium,,86.8%,"Array, Binary Search",more_than_6m
+1011,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days,Capacity To Ship Packages Within D Days,Medium,,98.3%,"Array, Binary Search",more_than_6m
+494,https://leetcode.com/problems/target-sum,Target Sum,Medium,,95.1%,"Array, Dynamic Programming, Backtracking, Knapsack Problem, 0-1 Knapsack",more_than_6m
+11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,81.8%,"Array, Two Pointers, Greedy",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,81.3%,"Hash Table, String, Sliding Window",more_than_6m
+128,https://leetcode.com/problems/longest-consecutive-sequence,Longest Consecutive Sequence,Medium,,77.5%,"Array, Hash Table, Union-Find",more_than_6m
+462,https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii,Minimum Moves to Equal Array Elements II,Medium,,76.2%,"Array, Math, Sorting",more_than_6m
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,76.0%,"Array, Dynamic Programming",more_than_6m
+26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,67.2%,"Array, Two Pointers",more_than_6m
+22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,66.3%,"String, Dynamic Programming, Backtracking, Bracket Sequences",more_than_6m
+1302,https://leetcode.com/problems/deepest-leaves-sum,Deepest Leaves Sum,Medium,,55.2%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",more_than_6m
+994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,50.1%,"Array, Breadth-First Search, Matrix",more_than_6m
 2008,https://leetcode.com/problems/maximum-earnings-from-taxi,Maximum Earnings From Taxi,Medium,,100.0%,"Array, Hash Table, Binary Search, Dynamic Programming, Sorting",all
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,73.3%,"Array, Dynamic Programming",all
-84,https://leetcode.com/problems/largest-rectangle-in-histogram,Largest Rectangle in Histogram,Hard,,73.3%,"Array, Stack, Monotonic Stack, Range Minimum/Maximum Query",all
-494,https://leetcode.com/problems/target-sum,Target Sum,Medium,,73.3%,"Array, Dynamic Programming, Backtracking, Knapsack Problem, 0-1 Knapsack",all
-1302,https://leetcode.com/problems/deepest-leaves-sum,Deepest Leaves Sum,Medium,,73.3%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
-724,https://leetcode.com/problems/find-pivot-index,Find Pivot Index,Easy,,73.3%,"Array, Prefix Sum",all
-41,https://leetcode.com/problems/first-missing-positive,First Missing Positive,Hard,,63.5%,"Array, Hash Table",all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,63.5%,"Array, Two Pointers, Sorting",all
-280,https://leetcode.com/problems/wiggle-sort,Wiggle Sort,Medium,,63.5%,"Array, Greedy, Sorting",all
-994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,63.5%,"Array, Breadth-First Search, Matrix",all
-462,https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii,Minimum Moves to Equal Array Elements II,Medium,,63.5%,"Array, Math, Sorting",all
-11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,63.5%,"Array, Two Pointers, Greedy",all
-26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,63.5%,"Array, Two Pointers",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,63.5%,"Hash Table, String, Sliding Window",all
-22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,63.5%,"String, Dynamic Programming, Backtracking, Bracket Sequences",all
-128,https://leetcode.com/problems/longest-consecutive-sequence,Longest Consecutive Sequence,Medium,,63.5%,"Array, Hash Table, Union-Find",all
-1011,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days,Capacity To Ship Packages Within D Days,Medium,,63.5%,"Array, Binary Search",all
+724,https://leetcode.com/problems/find-pivot-index,Find Pivot Index,Easy,,54.7%,"Array, Prefix Sum",all
+1011,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days,Capacity To Ship Packages Within D Days,Medium,,53.8%,"Array, Binary Search",all
+494,https://leetcode.com/problems/target-sum,Target Sum,Medium,,51.9%,"Array, Dynamic Programming, Backtracking, Knapsack Problem, 0-1 Knapsack",all
+11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,44.2%,"Array, Two Pointers, Greedy",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,43.9%,"Hash Table, String, Sliding Window",all
+128,https://leetcode.com/problems/longest-consecutive-sequence,Longest Consecutive Sequence,Medium,,41.7%,"Array, Hash Table, Union-Find",all
+462,https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii,Minimum Moves to Equal Array Elements II,Medium,,41.0%,"Array, Math, Sorting",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,40.8%,"Array, Dynamic Programming",all
+26,https://leetcode.com/problems/remove-duplicates-from-sorted-array,Remove Duplicates from Sorted Array,Easy,,35.7%,"Array, Two Pointers",all
+22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,35.3%,"String, Dynamic Programming, Backtracking, Bracket Sequences",all
+1302,https://leetcode.com/problems/deepest-leaves-sum,Deepest Leaves Sum,Medium,,28.9%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
+994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,26.0%,"Array, Breadth-First Search, Matrix",all

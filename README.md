@@ -8,7 +8,7 @@ Browse 17,000+ company-wise LeetCode interview questions from 660+ companies. Fi
 
 ### Features
 
-- **Company-wise questions** — 663 companies with frequency-sorted questions (Google, Amazon, Meta, Apple, Microsoft, etc.)
+- **Company-wise questions** — 676 companies with frequency-sorted questions (Google, Amazon, Meta, Apple, Microsoft, etc.)
 - **Filtering** — by company, difficulty (Easy/Medium/Hard), topic, premium status, and timeframe
 - **Full-text search** — search across titles, companies, and topics
 - **Progress tracking** — checkbox each question, persisted in localStorage
@@ -26,7 +26,7 @@ Browse 17,000+ company-wise LeetCode interview questions from 660+ companies. Fi
 
 ### How It Works
 
-Question data lives in 663 CSV files (`data/companies/`), one per company. At build time, a prebuild script parses all CSVs into a single `public/data/questions.json`. The dashboard fetches this JSON client-side and caches it in localStorage.
+Question data lives in 700 CSV files (`data/companies/`), one per company. At build time, a prebuild script parses all CSVs into a single `public/data/questions.json`. The dashboard fetches this JSON client-side and caches it in localStorage.
 
 No API routes. No database. No auth. Everything is statically generated.
 
@@ -64,7 +64,7 @@ components/           React components (shadcn/ui + custom)
   ui/                 shadcn primitives
   magic-ui/           animation components
 lib/                  data loading, stores, SEO, utilities
-data/companies/       663 CSV files (one per company)
+data/companies/       700 CSV files (one per company)
 public/system-design/ 16 markdown-based chapters
 content/              blog markdown files
 scripts/              build-data.ts (CSV → JSON prebuild)

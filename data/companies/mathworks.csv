@@ -2,47 +2,45 @@ ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 516,https://leetcode.com/problems/longest-palindromic-subsequence,Longest Palindromic Subsequence,Medium,,100.0%,"String, Dynamic Programming",3_months
 516,https://leetcode.com/problems/longest-palindromic-subsequence,Longest Palindromic Subsequence,Medium,,100.0%,"String, Dynamic Programming",6_months
 1648,https://leetcode.com/problems/sell-diminishing-valued-colored-balls,Sell Diminishing-Valued Colored Balls,Medium,,100.0%,"Array, Math, Binary Search, Greedy, Sorting, Heap (Priority Queue)",more_than_6m
-968,https://leetcode.com/problems/binary-tree-cameras,Binary Tree Cameras,Hard,,95.8%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",more_than_6m
-638,https://leetcode.com/problems/shopping-offers,Shopping Offers,Medium,,95.8%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Memoization, Bitmask, Knapsack Problem, Complete Knapsack",more_than_6m
-2444,https://leetcode.com/problems/count-subarrays-with-fixed-bounds,Count Subarrays With Fixed Bounds,Hard,,74.7%,"Array, Queue, Sliding Window, Monotonic Queue",more_than_6m
-2582,https://leetcode.com/problems/pass-the-pillow,Pass the Pillow,Easy,,74.7%,"Math, Simulation",more_than_6m
-2918,https://leetcode.com/problems/minimum-equal-sum-of-two-arrays-after-replacing-zeros,Minimum Equal Sum of Two Arrays After Replacing Zeros,Medium,,74.7%,"Array, Greedy",more_than_6m
-2861,https://leetcode.com/problems/maximum-number-of-alloys,Maximum Number of Alloys,Medium,,68.1%,"Array, Binary Search",more_than_6m
-2462,https://leetcode.com/problems/total-cost-to-hire-k-workers,Total Cost to Hire K Workers,Medium,,68.1%,"Array, Two Pointers, Heap (Priority Queue), Simulation",more_than_6m
-2858,https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable,Minimum Edge Reversals So Every Node Is Reachable,Hard,,68.1%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory",more_than_6m
-621,https://leetcode.com/problems/task-scheduler,Task Scheduler,Medium,,68.1%,"Array, Hash Table, Greedy, Sorting, Heap (Priority Queue), Counting",more_than_6m
-3035,https://leetcode.com/problems/maximum-palindromes-after-operations,Maximum Palindromes After Operations,Medium,,58.8%,"Array, Hash Table, String, Greedy, Sorting, Counting",more_than_6m
-2964,https://leetcode.com/problems/number-of-divisible-triplet-sums,Number of Divisible Triplet Sums,Medium,,58.8%,"Array, Hash Table",more_than_6m
-25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,58.8%,"Linked List, Recursion",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,58.8%,"String, Stack, Bracket Sequences",more_than_6m
-2559,https://leetcode.com/problems/count-vowel-strings-in-ranges,Count Vowel Strings in Ranges,Medium,,58.8%,"Array, String, Prefix Sum",more_than_6m
-2697,https://leetcode.com/problems/lexicographically-smallest-palindrome,Lexicographically Smallest Palindrome,Easy,,58.8%,"Two Pointers, String, Greedy",more_than_6m
-,https://leetcode.com/problems/count-vowels-permutation,Count Vowels Permutation,Hard,,58.8%,Dynamic Programming,more_than_6m
-3335,https://leetcode.com/problems/total-characters-in-string-after-transformations-i,Total Characters in String After Transformations I,Medium,,58.8%,"Hash Table, Math, String, Dynamic Programming, Counting",more_than_6m
+968,https://leetcode.com/problems/binary-tree-cameras,Binary Tree Cameras,Hard,,93.4%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",more_than_6m
+638,https://leetcode.com/problems/shopping-offers,Shopping Offers,Medium,,93.4%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Memoization, Bitmask, Knapsack Problem, Complete Knapsack",more_than_6m
+2918,https://leetcode.com/problems/minimum-equal-sum-of-two-arrays-after-replacing-zeros,Minimum Equal Sum of Two Arrays After Replacing Zeros,Medium,,81.9%,"Array, Greedy",more_than_6m
+2462,https://leetcode.com/problems/total-cost-to-hire-k-workers,Total Cost to Hire K Workers,Medium,,78.2%,"Array, Two Pointers, Heap (Priority Queue), Simulation",more_than_6m
+621,https://leetcode.com/problems/task-scheduler,Task Scheduler,Medium,,69.7%,"Array, Hash Table, Greedy, Sorting, Heap (Priority Queue), Counting",more_than_6m
+,https://leetcode.com/problems/count-vowels-permutation,Count Vowels Permutation,Hard,,64.8%,Dynamic Programming,more_than_6m
+2861,https://leetcode.com/problems/maximum-number-of-alloys,Maximum Number of Alloys,Medium,,59.7%,"Array, Binary Search",more_than_6m
+3035,https://leetcode.com/problems/maximum-palindromes-after-operations,Maximum Palindromes After Operations,Medium,,59.0%,"Array, Hash Table, String, Greedy, Sorting, Counting",more_than_6m
+3335,https://leetcode.com/problems/total-characters-in-string-after-transformations-i,Total Characters in String After Transformations I,Medium,,56.8%,"Hash Table, Math, String, Dynamic Programming, Counting",more_than_6m
+25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,56.5%,"Linked List, Recursion",more_than_6m
+2582,https://leetcode.com/problems/pass-the-pillow,Pass the Pillow,Easy,,56.1%,"Math, Simulation",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,53.8%,"String, Stack, Bracket Sequences",more_than_6m
+2559,https://leetcode.com/problems/count-vowel-strings-in-ranges,Count Vowel Strings in Ranges,Medium,,51.5%,"Array, String, Prefix Sum",more_than_6m
+2858,https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable,Minimum Edge Reversals So Every Node Is Reachable,Hard,,48.0%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory",more_than_6m
+2444,https://leetcode.com/problems/count-subarrays-with-fixed-bounds,Count Subarrays With Fixed Bounds,Hard,,45.4%,"Array, Queue, Sliding Window, Monotonic Queue",more_than_6m
+2964,https://leetcode.com/problems/number-of-divisible-triplet-sums,Number of Divisible Triplet Sums,Medium,,41.8%,"Array, Hash Table",more_than_6m
 2462,https://leetcode.com/problems/total-cost-to-hire-k-workers,Total Cost to Hire K Workers,Medium,,100.0%,"Array, Two Pointers, Heap (Priority Queue), Simulation",all
-1648,https://leetcode.com/problems/sell-diminishing-valued-colored-balls,Sell Diminishing-Valued Colored Balls,Medium,,100.0%,"Array, Math, Binary Search, Greedy, Sorting, Heap (Priority Queue)",all
-2861,https://leetcode.com/problems/maximum-number-of-alloys,Maximum Number of Alloys,Medium,,97.9%,"Array, Binary Search",all
-3035,https://leetcode.com/problems/maximum-palindromes-after-operations,Maximum Palindromes After Operations,Medium,,95.5%,"Array, Hash Table, String, Greedy, Sorting, Counting",all
-968,https://leetcode.com/problems/binary-tree-cameras,Binary Tree Cameras,Hard,,95.5%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",all
-638,https://leetcode.com/problems/shopping-offers,Shopping Offers,Medium,,95.5%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Memoization, Bitmask, Knapsack Problem, Complete Knapsack",all
-566,https://leetcode.com/problems/reshape-the-matrix,Reshape the Matrix,Easy,,92.9%,"Array, Matrix, Simulation",all
-2514,https://leetcode.com/problems/count-anagrams,Count Anagrams,Hard,,90.0%,"Hash Table, Math, String, Combinatorics, Counting, Fermat's Little Theorem",all
-2038,https://leetcode.com/problems/remove-colored-pieces-if-both-neighbors-are-the-same-color,Remove Colored Pieces if Both Neighbors are the Same Color,Medium,,90.0%,"Math, String, Greedy, Game Theory",all
-1163,https://leetcode.com/problems/last-substring-in-lexicographical-order,Last Substring in Lexicographical Order,Hard,,90.0%,"Two Pointers, String, Lyndon Factorization",all
-1130,https://leetcode.com/problems/minimum-cost-tree-from-leaf-values,Minimum Cost Tree From Leaf Values,Medium,,90.0%,"Array, Dynamic Programming, Stack, Greedy, Monotonic Stack, Cartesian Tree",all
-3049,https://leetcode.com/problems/earliest-second-to-mark-indices-ii,Earliest Second to Mark Indices II,Hard,,90.0%,"Array, Binary Search, Greedy, Heap (Priority Queue)",all
-3048,https://leetcode.com/problems/earliest-second-to-mark-indices-i,Earliest Second to Mark Indices I,Medium,,90.0%,"Array, Binary Search",all
-500,https://leetcode.com/problems/keyboard-row,Keyboard Row,Easy,,90.0%,"Array, Hash Table, String",all
-2444,https://leetcode.com/problems/count-subarrays-with-fixed-bounds,Count Subarrays With Fixed Bounds,Hard,,73.0%,"Array, Queue, Sliding Window, Monotonic Queue",all
-2582,https://leetcode.com/problems/pass-the-pillow,Pass the Pillow,Easy,,73.0%,"Math, Simulation",all
-2918,https://leetcode.com/problems/minimum-equal-sum-of-two-arrays-after-replacing-zeros,Minimum Equal Sum of Two Arrays After Replacing Zeros,Medium,,73.0%,"Array, Greedy",all
-2858,https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable,Minimum Edge Reversals So Every Node Is Reachable,Hard,,65.9%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory",all
-621,https://leetcode.com/problems/task-scheduler,Task Scheduler,Medium,,65.9%,"Array, Hash Table, Greedy, Sorting, Heap (Priority Queue), Counting",all
-25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,56.0%,"Linked List, Recursion",all
-2964,https://leetcode.com/problems/number-of-divisible-triplet-sums,Number of Divisible Triplet Sums,Medium,,56.0%,"Array, Hash Table",all
-2559,https://leetcode.com/problems/count-vowel-strings-in-ranges,Count Vowel Strings in Ranges,Medium,,56.0%,"Array, String, Prefix Sum",all
-2697,https://leetcode.com/problems/lexicographically-smallest-palindrome,Lexicographically Smallest Palindrome,Easy,,56.0%,"Two Pointers, String, Greedy",all
-,https://leetcode.com/problems/count-vowels-permutation,Count Vowels Permutation,Hard,,56.0%,Dynamic Programming,all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,56.0%,"String, Stack, Bracket Sequences",all
-3335,https://leetcode.com/problems/total-characters-in-string-after-transformations-i,Total Characters in String After Transformations I,Medium,,56.0%,"Hash Table, Math, String, Dynamic Programming, Counting",all
-516,https://leetcode.com/problems/longest-palindromic-subsequence,Longest Palindromic Subsequence,Medium,,56.0%,"String, Dynamic Programming",all
+2861,https://leetcode.com/problems/maximum-number-of-alloys,Maximum Number of Alloys,Medium,,97.6%,"Array, Binary Search",all
+3035,https://leetcode.com/problems/maximum-palindromes-after-operations,Maximum Palindromes After Operations,Medium,,97.6%,"Array, Hash Table, String, Greedy, Sorting, Counting",all
+1130,https://leetcode.com/problems/minimum-cost-tree-from-leaf-values,Minimum Cost Tree From Leaf Values,Medium,,96.9%,"Array, Dynamic Programming, Stack, Greedy, Monotonic Stack, Cartesian Tree",all
+566,https://leetcode.com/problems/reshape-the-matrix,Reshape the Matrix,Easy,,96.1%,"Array, Matrix, Simulation",all
+2514,https://leetcode.com/problems/count-anagrams,Count Anagrams,Hard,,95.2%,"Hash Table, Math, String, Combinatorics, Counting, Fermat's Little Theorem",all
+2038,https://leetcode.com/problems/remove-colored-pieces-if-both-neighbors-are-the-same-color,Remove Colored Pieces if Both Neighbors are the Same Color,Medium,,95.2%,"Math, String, Greedy, Game Theory",all
+1163,https://leetcode.com/problems/last-substring-in-lexicographical-order,Last Substring in Lexicographical Order,Hard,,95.2%,"Two Pointers, String, Lyndon Factorization",all
+3049,https://leetcode.com/problems/earliest-second-to-mark-indices-ii,Earliest Second to Mark Indices II,Hard,,95.2%,"Array, Binary Search, Greedy, Heap (Priority Queue)",all
+3048,https://leetcode.com/problems/earliest-second-to-mark-indices-i,Earliest Second to Mark Indices I,Medium,,95.2%,"Array, Binary Search",all
+500,https://leetcode.com/problems/keyboard-row,Keyboard Row,Easy,,95.2%,"Array, Hash Table, String",all
+1648,https://leetcode.com/problems/sell-diminishing-valued-colored-balls,Sell Diminishing-Valued Colored Balls,Medium,,78.7%,"Array, Math, Binary Search, Greedy, Sorting, Heap (Priority Queue)",all
+968,https://leetcode.com/problems/binary-tree-cameras,Binary Tree Cameras,Hard,,72.5%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",all
+638,https://leetcode.com/problems/shopping-offers,Shopping Offers,Medium,,72.5%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Memoization, Bitmask, Knapsack Problem, Complete Knapsack",all
+2918,https://leetcode.com/problems/minimum-equal-sum-of-two-arrays-after-replacing-zeros,Minimum Equal Sum of Two Arrays After Replacing Zeros,Medium,,61.7%,"Array, Greedy",all
+621,https://leetcode.com/problems/task-scheduler,Task Scheduler,Medium,,50.4%,"Array, Hash Table, Greedy, Sorting, Heap (Priority Queue), Counting",all
+,https://leetcode.com/problems/count-vowels-permutation,Count Vowels Permutation,Hard,,45.9%,Dynamic Programming,all
+3335,https://leetcode.com/problems/total-characters-in-string-after-transformations-i,Total Characters in String After Transformations I,Medium,,38.6%,"Hash Table, Math, String, Dynamic Programming, Counting",all
+516,https://leetcode.com/problems/longest-palindromic-subsequence,Longest Palindromic Subsequence,Medium,,38.6%,"String, Dynamic Programming",all
+25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,38.3%,"Linked List, Recursion",all
+2582,https://leetcode.com/problems/pass-the-pillow,Pass the Pillow,Easy,,37.9%,"Math, Simulation",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,35.8%,"String, Stack, Bracket Sequences",all
+2559,https://leetcode.com/problems/count-vowel-strings-in-ranges,Count Vowel Strings in Ranges,Medium,,33.7%,"Array, String, Prefix Sum",all
+2858,https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable,Minimum Edge Reversals So Every Node Is Reachable,Hard,,30.6%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory",all
+2444,https://leetcode.com/problems/count-subarrays-with-fixed-bounds,Count Subarrays With Fixed Bounds,Hard,,28.3%,"Array, Queue, Sliding Window, Monotonic Queue",all
+2964,https://leetcode.com/problems/number-of-divisible-triplet-sums,Number of Divisible Triplet Sums,Medium,,25.2%,"Array, Hash Table",all

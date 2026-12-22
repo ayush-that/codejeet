@@ -1,7 +1,7 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,100.0%,"Two Pointers, String",more_than_6m
 25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,100.0%,"Linked List, Recursion",more_than_6m
-125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,100.0%,"Two Pointers, String",all
+8,https://leetcode.com/problems/string-to-integer-atoi,String to Integer (atoi),Medium,,97.1%,String,more_than_6m
+125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,93.3%,"Two Pointers, String",more_than_6m
 25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,100.0%,"Linked List, Recursion",all
-841,https://leetcode.com/problems/keys-and-rooms,Keys and Rooms,Medium,,100.0%,"Depth-First Search, Breadth-First Search, Graph Theory",all
-8,https://leetcode.com/problems/string-to-integer-atoi,String to Integer (atoi),Medium,,100.0%,String,all
+8,https://leetcode.com/problems/string-to-integer-atoi,String to Integer (atoi),Medium,,97.0%,String,all
+125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,93.0%,"Two Pointers, String",all

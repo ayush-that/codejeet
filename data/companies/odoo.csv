@@ -1,5 +1,8 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+100,https://leetcode.com/problems/same-tree,Same Tree,Easy,,100.0%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",6_months
 20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",all
-155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,89.2%,"Stack, Design",all
-169,https://leetcode.com/problems/majority-element,Majority Element,Easy,,89.2%,"Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm",all
+169,https://leetcode.com/problems/majority-element,Majority Element,Easy,,79.5%,"Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm",more_than_6m
+100,https://leetcode.com/problems/same-tree,Same Tree,Easy,,100.0%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,97.4%,"String, Stack, Bracket Sequences",all
+155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,93.3%,"Stack, Design",all
+169,https://leetcode.com/problems/majority-element,Majority Element,Easy,,76.4%,"Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm",all

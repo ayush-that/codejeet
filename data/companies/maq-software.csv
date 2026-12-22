@@ -1,10 +1,8 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,100.0%,"Hash Table, String, Sliding Window",more_than_6m
-516,https://leetcode.com/problems/longest-palindromic-subsequence,Longest Palindromic Subsequence,Medium,,88.6%,"String, Dynamic Programming",more_than_6m
-32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,88.6%,"String, Dynamic Programming, Stack, Bracket Sequences",more_than_6m
-196,https://leetcode.com/problems/delete-duplicate-emails,Delete Duplicate Emails,Easy,,88.6%,Database,more_than_6m
+32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,100.0%,"String, Dynamic Programming, Stack, Bracket Sequences",more_than_6m
+516,https://leetcode.com/problems/longest-palindromic-subsequence,Longest Palindromic Subsequence,Medium,,96.0%,"String, Dynamic Programming",more_than_6m
+196,https://leetcode.com/problems/delete-duplicate-emails,Delete Duplicate Emails,Easy,,83.2%,Database,more_than_6m
 467,https://leetcode.com/problems/unique-substrings-in-wraparound-string,Unique Substrings in Wraparound String,Medium,,100.0%,"String, Dynamic Programming",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,77.8%,"Hash Table, String, Sliding Window",all
-516,https://leetcode.com/problems/longest-palindromic-subsequence,Longest Palindromic Subsequence,Medium,,68.6%,"String, Dynamic Programming",all
-196,https://leetcode.com/problems/delete-duplicate-emails,Delete Duplicate Emails,Easy,,68.6%,Database,all
-32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,68.6%,"String, Dynamic Programming, Stack, Bracket Sequences",all
+32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,50.8%,"String, Dynamic Programming, Stack, Bracket Sequences",all
+516,https://leetcode.com/problems/longest-palindromic-subsequence,Longest Palindromic Subsequence,Medium,,48.5%,"String, Dynamic Programming",all
+196,https://leetcode.com/problems/delete-duplicate-emails,Delete Duplicate Emails,Easy,,41.3%,Database,all

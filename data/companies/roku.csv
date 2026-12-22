@@ -1,34 +1,31 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 1423,https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards,Maximum Points You Can Obtain from Cards,Medium,,100.0%,"Array, Sliding Window, Prefix Sum",3_months
 1423,https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards,Maximum Points You Can Obtain from Cards,Medium,,100.0%,"Array, Sliding Window, Prefix Sum",6_months
-394,https://leetcode.com/problems/decode-string,Decode String,Medium,,100.0%,"String, Stack, Recursion",more_than_6m
-864,https://leetcode.com/problems/shortest-path-to-get-all-keys,Shortest Path to Get All Keys,Hard,,100.0%,"Array, Bit Manipulation, Breadth-First Search, Matrix",more_than_6m
-347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,100.0%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",more_than_6m
 983,https://leetcode.com/problems/minimum-cost-for-tickets,Minimum Cost For Tickets,Medium,,100.0%,"Array, Dynamic Programming",more_than_6m
-844,https://leetcode.com/problems/backspace-string-compare,Backspace String Compare,Easy,,87.1%,"Two Pointers, String, Stack, Simulation",more_than_6m
-43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,87.1%,"Math, String, Simulation",more_than_6m
-679,https://leetcode.com/problems/24-game,24 Game,Hard,,87.1%,"Array, Math, Backtracking",more_than_6m
-680,https://leetcode.com/problems/valid-palindrome-ii,Valid Palindrome II,Easy,,87.1%,"Two Pointers, String, Greedy",more_than_6m
-678,https://leetcode.com/problems/valid-parenthesis-string,Valid Parenthesis String,Medium,,87.1%,"String, Dynamic Programming, Stack, Greedy, Bracket Sequences",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,87.1%,"Array, Two Pointers, Sorting",more_than_6m
-695,https://leetcode.com/problems/max-area-of-island,Max Area of Island,Medium,,87.1%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
-987,https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree,Vertical Order Traversal of a Binary Tree,Hard,,87.1%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, Sorting, Binary Tree",more_than_6m
-735,https://leetcode.com/problems/asteroid-collision,Asteroid Collision,Medium,,87.1%,"Array, Stack, Simulation",more_than_6m
-394,https://leetcode.com/problems/decode-string,Decode String,Medium,,100.0%,"String, Stack, Recursion",all
-864,https://leetcode.com/problems/shortest-path-to-get-all-keys,Shortest Path to Get All Keys,Hard,,100.0%,"Array, Bit Manipulation, Breadth-First Search, Matrix",all
-347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,100.0%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
-983,https://leetcode.com/problems/minimum-cost-for-tickets,Minimum Cost For Tickets,Medium,,100.0%,"Array, Dynamic Programming",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,86.9%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-844,https://leetcode.com/problems/backspace-string-compare,Backspace String Compare,Easy,,86.9%,"Two Pointers, String, Stack, Simulation",all
-43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,86.9%,"Math, String, Simulation",all
-679,https://leetcode.com/problems/24-game,24 Game,Hard,,86.9%,"Array, Math, Backtracking",all
-680,https://leetcode.com/problems/valid-palindrome-ii,Valid Palindrome II,Easy,,86.9%,"Two Pointers, String, Greedy",all
-678,https://leetcode.com/problems/valid-parenthesis-string,Valid Parenthesis String,Medium,,86.9%,"String, Dynamic Programming, Stack, Greedy, Bracket Sequences",all
-695,https://leetcode.com/problems/max-area-of-island,Max Area of Island,Medium,,86.9%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,86.9%,"Array, Two Pointers, Sorting",all
-987,https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree,Vertical Order Traversal of a Binary Tree,Hard,,86.9%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, Sorting, Binary Tree",all
-735,https://leetcode.com/problems/asteroid-collision,Asteroid Collision,Medium,,86.9%,"Array, Stack, Simulation",all
-32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,86.9%,"String, Dynamic Programming, Stack, Bracket Sequences",all
-927,https://leetcode.com/problems/three-equal-parts,Three Equal Parts,Hard,,86.9%,"Array, Math",all
-716,https://leetcode.com/problems/max-stack,Max Stack,Hard,,86.9%,"Linked List, Stack, Design, Doubly-Linked List, Ordered Set",all
-1423,https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards,Maximum Points You Can Obtain from Cards,Medium,,86.9%,"Array, Sliding Window, Prefix Sum",all
+864,https://leetcode.com/problems/shortest-path-to-get-all-keys,Shortest Path to Get All Keys,Hard,,94.7%,"Array, Bit Manipulation, Breadth-First Search, Matrix",more_than_6m
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,93.2%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",more_than_6m
+927,https://leetcode.com/problems/three-equal-parts,Three Equal Parts,Hard,,92.1%,"Array, Math",more_than_6m
+987,https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree,Vertical Order Traversal of a Binary Tree,Hard,,85.9%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, Sorting, Binary Tree",more_than_6m
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,84.8%,"String, Stack, Recursion",more_than_6m
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,84.6%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
+695,https://leetcode.com/problems/max-area-of-island,Max Area of Island,Medium,,84.1%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,84.0%,"String, Dynamic Programming, Stack, Bracket Sequences",more_than_6m
+735,https://leetcode.com/problems/asteroid-collision,Asteroid Collision,Medium,,70.4%,"Array, Stack, Simulation",more_than_6m
+678,https://leetcode.com/problems/valid-parenthesis-string,Valid Parenthesis String,Medium,,65.4%,"String, Dynamic Programming, Stack, Greedy, Bracket Sequences",more_than_6m
+679,https://leetcode.com/problems/24-game,24 Game,Hard,,45.9%,"Array, Math, Backtracking",more_than_6m
+680,https://leetcode.com/problems/valid-palindrome-ii,Valid Palindrome II,Easy,,44.9%,"Two Pointers, String, Greedy",more_than_6m
+1423,https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards,Maximum Points You Can Obtain from Cards,Medium,,100.0%,"Array, Sliding Window, Prefix Sum",all
+983,https://leetcode.com/problems/minimum-cost-for-tickets,Minimum Cost For Tickets,Medium,,98.8%,"Array, Dynamic Programming",all
+864,https://leetcode.com/problems/shortest-path-to-get-all-keys,Shortest Path to Get All Keys,Hard,,93.4%,"Array, Bit Manipulation, Breadth-First Search, Matrix",all
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,92.0%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
+927,https://leetcode.com/problems/three-equal-parts,Three Equal Parts,Hard,,90.9%,"Array, Math",all
+716,https://leetcode.com/problems/max-stack,Max Stack,Hard,,89.6%,"Linked List, Stack, Design, Doubly-Linked List, Ordered Set",all
+987,https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree,Vertical Order Traversal of a Binary Tree,Hard,,84.5%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, Sorting, Binary Tree",all
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,83.4%,"String, Stack, Recursion",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,83.3%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+695,https://leetcode.com/problems/max-area-of-island,Max Area of Island,Medium,,82.8%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,82.7%,"String, Dynamic Programming, Stack, Bracket Sequences",all
+735,https://leetcode.com/problems/asteroid-collision,Asteroid Collision,Medium,,68.9%,"Array, Stack, Simulation",all
+678,https://leetcode.com/problems/valid-parenthesis-string,Valid Parenthesis String,Medium,,63.9%,"String, Dynamic Programming, Stack, Greedy, Bracket Sequences",all
+679,https://leetcode.com/problems/24-game,24 Game,Hard,,44.3%,"Array, Math, Backtracking",all
+680,https://leetcode.com/problems/valid-palindrome-ii,Valid Palindrome II,Easy,,43.3%,"Two Pointers, String, Greedy",all

@@ -1,57 +1,56 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-3410,https://leetcode.com/problems/maximize-subarray-sum-after-removing-all-occurrences-of-one-element,Maximize Subarray Sum After Removing All Occurrences of One Element,Hard,,100.0%,"Array, Hash Table, Divide and Conquer, Dynamic Programming, Segment Tree, Prefix Sum",more_than_6m
-3426,https://leetcode.com/problems/manhattan-distances-of-all-arrangements-of-pieces,Manhattan Distances of All Arrangements of Pieces,Hard,,100.0%,"Math, Combinatorics",more_than_6m
-3525,https://leetcode.com/problems/find-x-value-of-array-ii,Find X Value of Array II,Hard,,100.0%,"Array, Math, Segment Tree",more_than_6m
-3524,https://leetcode.com/problems/find-x-value-of-array-i,Find X Value of Array I,Medium,,100.0%,"Array, Math, Dynamic Programming",more_than_6m
-2249,https://leetcode.com/problems/count-lattice-points-inside-a-circle,Count Lattice Points Inside a Circle,Medium,,91.2%,"Array, Hash Table, Math, Geometry, Enumeration",more_than_6m
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,82.9%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
-1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,77.3%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",more_than_6m
-2193,https://leetcode.com/problems/minimum-number-of-moves-to-make-palindrome,Minimum Number of Moves to Make Palindrome,Hard,,77.3%,"Two Pointers, String, Greedy, Binary Indexed Tree",more_than_6m
-31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,70.2%,"Array, Two Pointers",more_than_6m
-2132,https://leetcode.com/problems/stamping-the-grid,Stamping the Grid,Hard,,70.2%,"Array, Greedy, Matrix, Prefix Sum",more_than_6m
-1242,https://leetcode.com/problems/web-crawler-multithreaded,Web Crawler Multithreaded,Medium,,70.2%,"Depth-First Search, Breadth-First Search, Concurrency",more_than_6m
-2365,https://leetcode.com/problems/task-scheduler-ii,Task Scheduler II,Medium,,70.2%,"Array, Hash Table, Simulation",more_than_6m
-621,https://leetcode.com/problems/task-scheduler,Task Scheduler,Medium,,60.3%,"Array, Hash Table, Greedy, Sorting, Heap (Priority Queue), Counting",more_than_6m
-3207,https://leetcode.com/problems/maximum-points-after-enemy-battles,Maximum Points After Enemy Battles,Medium,,60.3%,"Array, Greedy",more_than_6m
-301,https://leetcode.com/problems/remove-invalid-parentheses,Remove Invalid Parentheses,Hard,,60.3%,"String, Backtracking, Breadth-First Search",more_than_6m
-1236,https://leetcode.com/problems/web-crawler,Web Crawler,Medium,,60.3%,"String, Depth-First Search, Breadth-First Search, Interactive",more_than_6m
-2502,https://leetcode.com/problems/design-memory-allocator,Design Memory Allocator,Medium,,60.3%,"Array, Hash Table, Design, Simulation",more_than_6m
-622,https://leetcode.com/problems/design-circular-queue,Design Circular Queue,Medium,,60.3%,"Array, Linked List, Design, Queue",more_than_6m
-761,https://leetcode.com/problems/special-binary-string,Special Binary String,Hard,,60.3%,"String, Divide and Conquer, Sorting",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,60.3%,"Array, Two Pointers, Sorting",more_than_6m
-715,https://leetcode.com/problems/range-module,Range Module,Hard,,60.3%,"Design, Segment Tree, Ordered Set",more_than_6m
-2747,https://leetcode.com/problems/count-zero-request-servers,Count Zero Request Servers,Medium,,60.3%,"Array, Hash Table, Sliding Window, Sorting",more_than_6m
-276,https://leetcode.com/problems/paint-fence,Paint Fence,Medium,,60.3%,Dynamic Programming,more_than_6m
-1202,https://leetcode.com/problems/smallest-string-with-swaps,Smallest String With Swaps,Medium,,60.3%,"Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting",more_than_6m
-3410,https://leetcode.com/problems/maximize-subarray-sum-after-removing-all-occurrences-of-one-element,Maximize Subarray Sum After Removing All Occurrences of One Element,Hard,,100.0%,"Array, Hash Table, Divide and Conquer, Dynamic Programming, Segment Tree, Prefix Sum",all
-3426,https://leetcode.com/problems/manhattan-distances-of-all-arrangements-of-pieces,Manhattan Distances of All Arrangements of Pieces,Hard,,100.0%,"Math, Combinatorics",all
-2249,https://leetcode.com/problems/count-lattice-points-inside-a-circle,Count Lattice Points Inside a Circle,Medium,,95.8%,"Array, Hash Table, Math, Geometry, Enumeration",all
-2132,https://leetcode.com/problems/stamping-the-grid,Stamping the Grid,Hard,,88.7%,"Array, Greedy, Matrix, Prefix Sum",all
-3525,https://leetcode.com/problems/find-x-value-of-array-ii,Find X Value of Array II,Hard,,88.7%,"Array, Math, Segment Tree",all
-3524,https://leetcode.com/problems/find-x-value-of-array-i,Find X Value of Array I,Medium,,86.6%,"Array, Math, Dynamic Programming",all
-3021,https://leetcode.com/problems/alice-and-bob-playing-flower-game,Alice and Bob Playing Flower Game,Medium,,84.2%,Math,all
-2928,https://leetcode.com/problems/distribute-candies-among-children-i,Distribute Candies Among Children I,Easy,,81.5%,"Math, Combinatorics, Enumeration",all
-2929,https://leetcode.com/problems/distribute-candies-among-children-ii,Distribute Candies Among Children II,Medium,,81.5%,"Math, Combinatorics, Enumeration",all
-2927,https://leetcode.com/problems/distribute-candies-among-children-iii,Distribute Candies Among Children III,Hard,,81.5%,"Math, Combinatorics",all
-723,https://leetcode.com/problems/candy-crush,Candy Crush,Medium,,81.5%,"Array, Two Pointers, Matrix, Simulation",all
-3098,https://leetcode.com/problems/find-the-sum-of-subsequence-powers,Find the Sum of Subsequence Powers,Hard,,81.5%,"Array, Dynamic Programming, Sorting",all
-3083,https://leetcode.com/problems/existence-of-a-substring-in-a-string-and-its-reverse,Existence of a Substring in a String and Its Reverse,Easy,,81.5%,"Hash Table, String",all
-528,https://leetcode.com/problems/random-pick-with-weight,Random Pick with Weight,Medium,,81.5%,"Array, Math, Binary Search, Prefix Sum, Randomized",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,70.7%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,65.7%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",all
-2193,https://leetcode.com/problems/minimum-number-of-moves-to-make-palindrome,Minimum Number of Moves to Make Palindrome,Hard,,65.7%,"Two Pointers, String, Greedy, Binary Indexed Tree",all
-31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,59.1%,"Array, Two Pointers",all
-1242,https://leetcode.com/problems/web-crawler-multithreaded,Web Crawler Multithreaded,Medium,,59.1%,"Depth-First Search, Breadth-First Search, Concurrency",all
-2365,https://leetcode.com/problems/task-scheduler-ii,Task Scheduler II,Medium,,59.1%,"Array, Hash Table, Simulation",all
-621,https://leetcode.com/problems/task-scheduler,Task Scheduler,Medium,,49.9%,"Array, Hash Table, Greedy, Sorting, Heap (Priority Queue), Counting",all
-3207,https://leetcode.com/problems/maximum-points-after-enemy-battles,Maximum Points After Enemy Battles,Medium,,49.9%,"Array, Greedy",all
-301,https://leetcode.com/problems/remove-invalid-parentheses,Remove Invalid Parentheses,Hard,,49.9%,"String, Backtracking, Breadth-First Search",all
-1236,https://leetcode.com/problems/web-crawler,Web Crawler,Medium,,49.9%,"String, Depth-First Search, Breadth-First Search, Interactive",all
-2502,https://leetcode.com/problems/design-memory-allocator,Design Memory Allocator,Medium,,49.9%,"Array, Hash Table, Design, Simulation",all
-622,https://leetcode.com/problems/design-circular-queue,Design Circular Queue,Medium,,49.9%,"Array, Linked List, Design, Queue",all
-761,https://leetcode.com/problems/special-binary-string,Special Binary String,Hard,,49.9%,"String, Divide and Conquer, Sorting",all
-2747,https://leetcode.com/problems/count-zero-request-servers,Count Zero Request Servers,Medium,,49.9%,"Array, Hash Table, Sliding Window, Sorting",all
-276,https://leetcode.com/problems/paint-fence,Paint Fence,Medium,,49.9%,Dynamic Programming,all
-1202,https://leetcode.com/problems/smallest-string-with-swaps,Smallest String With Swaps,Medium,,49.9%,"Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting",all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,49.9%,"Array, Two Pointers, Sorting",all
-715,https://leetcode.com/problems/range-module,Range Module,Hard,,49.9%,"Design, Segment Tree, Ordered Set",all
+2249,https://leetcode.com/problems/count-lattice-points-inside-a-circle,Count Lattice Points Inside a Circle,Medium,,100.0%,"Array, Hash Table, Math, Geometry, Enumeration",more_than_6m
+3525,https://leetcode.com/problems/find-x-value-of-array-ii,Find X Value of Array II,Hard,,99.7%,"Array, Math, Segment Tree",more_than_6m
+3524,https://leetcode.com/problems/find-x-value-of-array-i,Find X Value of Array I,Medium,,99.7%,"Array, Math, Dynamic Programming",more_than_6m
+3426,https://leetcode.com/problems/manhattan-distances-of-all-arrangements-of-pieces,Manhattan Distances of All Arrangements of Pieces,Hard,,94.2%,"Math, Combinatorics",more_than_6m
+3410,https://leetcode.com/problems/maximize-subarray-sum-after-removing-all-occurrences-of-one-element,Maximize Subarray Sum After Removing All Occurrences of One Element,Hard,,93.9%,"Array, Hash Table, Divide and Conquer, Dynamic Programming, Segment Tree, Prefix Sum",more_than_6m
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,79.1%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
+1242,https://leetcode.com/problems/web-crawler-multithreaded,Web Crawler Multithreaded,Medium,,72.8%,"Depth-First Search, Breadth-First Search, Concurrency",more_than_6m
+2193,https://leetcode.com/problems/minimum-number-of-moves-to-make-palindrome,Minimum Number of Moves to Make Palindrome,Hard,,69.6%,"Two Pointers, String, Greedy, Binary Indexed Tree",more_than_6m
+1202,https://leetcode.com/problems/smallest-string-with-swaps,Smallest String With Swaps,Medium,,68.0%,"Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting",more_than_6m
+2365,https://leetcode.com/problems/task-scheduler-ii,Task Scheduler II,Medium,,67.7%,"Array, Hash Table, Simulation",more_than_6m
+276,https://leetcode.com/problems/paint-fence,Paint Fence,Medium,,67.5%,Dynamic Programming,more_than_6m
+2747,https://leetcode.com/problems/count-zero-request-servers,Count Zero Request Servers,Medium,,64.9%,"Array, Hash Table, Sliding Window, Sorting",more_than_6m
+301,https://leetcode.com/problems/remove-invalid-parentheses,Remove Invalid Parentheses,Hard,,63.9%,"String, Backtracking, Breadth-First Search",more_than_6m
+715,https://leetcode.com/problems/range-module,Range Module,Hard,,63.8%,"Design, Segment Tree, Ordered Set",more_than_6m
+3207,https://leetcode.com/problems/maximum-points-after-enemy-battles,Maximum Points After Enemy Battles,Medium,,57.7%,"Array, Greedy",more_than_6m
+622,https://leetcode.com/problems/design-circular-queue,Design Circular Queue,Medium,,57.7%,"Array, Linked List, Design, Queue",more_than_6m
+31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,53.8%,"Array, Two Pointers",more_than_6m
+621,https://leetcode.com/problems/task-scheduler,Task Scheduler,Medium,,53.4%,"Array, Hash Table, Greedy, Sorting, Heap (Priority Queue), Counting",more_than_6m
+1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,51.8%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",more_than_6m
+1236,https://leetcode.com/problems/web-crawler,Web Crawler,Medium,,35.5%,"String, Depth-First Search, Breadth-First Search, Interactive",more_than_6m
+2502,https://leetcode.com/problems/design-memory-allocator,Design Memory Allocator,Medium,,33.1%,"Array, Hash Table, Design, Simulation",more_than_6m
+761,https://leetcode.com/problems/special-binary-string,Special Binary String,Hard,,31.4%,"String, Divide and Conquer, Sorting",more_than_6m
+2132,https://leetcode.com/problems/stamping-the-grid,Stamping the Grid,Hard,,27.1%,"Array, Greedy, Matrix, Prefix Sum",more_than_6m
+2249,https://leetcode.com/problems/count-lattice-points-inside-a-circle,Count Lattice Points Inside a Circle,Medium,,100.0%,"Array, Hash Table, Math, Geometry, Enumeration",all
+3426,https://leetcode.com/problems/manhattan-distances-of-all-arrangements-of-pieces,Manhattan Distances of All Arrangements of Pieces,Hard,,98.7%,"Math, Combinatorics",all
+3410,https://leetcode.com/problems/maximize-subarray-sum-after-removing-all-occurrences-of-one-element,Maximize Subarray Sum After Removing All Occurrences of One Element,Hard,,98.6%,"Array, Hash Table, Divide and Conquer, Dynamic Programming, Segment Tree, Prefix Sum",all
+3021,https://leetcode.com/problems/alice-and-bob-playing-flower-game,Alice and Bob Playing Flower Game,Medium,,92.7%,Math,all
+2132,https://leetcode.com/problems/stamping-the-grid,Stamping the Grid,Hard,,92.6%,"Array, Greedy, Matrix, Prefix Sum",all
+2928,https://leetcode.com/problems/distribute-candies-among-children-i,Distribute Candies Among Children I,Easy,,91.9%,"Math, Combinatorics, Enumeration",all
+2929,https://leetcode.com/problems/distribute-candies-among-children-ii,Distribute Candies Among Children II,Medium,,91.9%,"Math, Combinatorics, Enumeration",all
+2927,https://leetcode.com/problems/distribute-candies-among-children-iii,Distribute Candies Among Children III,Hard,,91.9%,"Math, Combinatorics",all
+723,https://leetcode.com/problems/candy-crush,Candy Crush,Medium,,91.9%,"Array, Two Pointers, Matrix, Simulation",all
+3098,https://leetcode.com/problems/find-the-sum-of-subsequence-powers,Find the Sum of Subsequence Powers,Hard,,91.9%,"Array, Dynamic Programming, Sorting",all
+3083,https://leetcode.com/problems/existence-of-a-substring-in-a-string-and-its-reverse,Existence of a Substring in a String and Its Reverse,Easy,,91.9%,"Hash Table, String",all
+528,https://leetcode.com/problems/random-pick-with-weight,Random Pick with Weight,Medium,,91.9%,"Array, Math, Binary Search, Prefix Sum, Randomized",all
+3525,https://leetcode.com/problems/find-x-value-of-array-ii,Find X Value of Array II,Hard,,75.2%,"Array, Math, Segment Tree",all
+3524,https://leetcode.com/problems/find-x-value-of-array-i,Find X Value of Array I,Medium,,69.5%,"Array, Math, Dynamic Programming",all
+2747,https://leetcode.com/problems/count-zero-request-servers,Count Zero Request Servers,Medium,,56.8%,"Array, Hash Table, Sliding Window, Sorting",all
+301,https://leetcode.com/problems/remove-invalid-parentheses,Remove Invalid Parentheses,Hard,,56.5%,"String, Backtracking, Breadth-First Search",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,52.4%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+1242,https://leetcode.com/problems/web-crawler-multithreaded,Web Crawler Multithreaded,Medium,,47.2%,"Depth-First Search, Breadth-First Search, Concurrency",all
+2193,https://leetcode.com/problems/minimum-number-of-moves-to-make-palindrome,Minimum Number of Moves to Make Palindrome,Hard,,44.5%,"Two Pointers, String, Greedy, Binary Indexed Tree",all
+1202,https://leetcode.com/problems/smallest-string-with-swaps,Smallest String With Swaps,Medium,,43.2%,"Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting",all
+2365,https://leetcode.com/problems/task-scheduler-ii,Task Scheduler II,Medium,,42.9%,"Array, Hash Table, Simulation",all
+276,https://leetcode.com/problems/paint-fence,Paint Fence,Medium,,42.8%,Dynamic Programming,all
+715,https://leetcode.com/problems/range-module,Range Module,Hard,,39.7%,"Design, Segment Tree, Ordered Set",all
+1117,https://leetcode.com/problems/building-h2o,Building H2O,Medium,,39.4%,Concurrency,all
+3207,https://leetcode.com/problems/maximum-points-after-enemy-battles,Maximum Points After Enemy Battles,Medium,,34.8%,"Array, Greedy",all
+622,https://leetcode.com/problems/design-circular-queue,Design Circular Queue,Medium,,34.8%,"Array, Linked List, Design, Queue",all
+31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,31.7%,"Array, Two Pointers",all
+621,https://leetcode.com/problems/task-scheduler,Task Scheduler,Medium,,31.4%,"Array, Hash Table, Greedy, Sorting, Heap (Priority Queue), Counting",all
+1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,30.1%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",all
+1236,https://leetcode.com/problems/web-crawler,Web Crawler,Medium,,17.8%,"String, Depth-First Search, Breadth-First Search, Interactive",all
+2502,https://leetcode.com/problems/design-memory-allocator,Design Memory Allocator,Medium,,16.1%,"Array, Hash Table, Design, Simulation",all
+761,https://leetcode.com/problems/special-binary-string,Special Binary String,Hard,,15.0%,"String, Divide and Conquer, Sorting",all

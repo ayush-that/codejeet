@@ -1,8 +1,10 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-3167,https://leetcode.com/problems/better-compression-of-string,Better Compression of String,Medium,,100.0%,"Hash Table, String, Sorting, Counting",more_than_6m
-495,https://leetcode.com/problems/teemo-attacking,Teemo Attacking,Easy,,90.0%,"Array, Simulation",more_than_6m
-289,https://leetcode.com/problems/game-of-life,Game of Life,Medium,,90.0%,"Array, Matrix, Simulation",more_than_6m
+36,https://leetcode.com/problems/valid-sudoku,Valid Sudoku,Medium,,100.0%,"Array, Hash Table, Matrix",more_than_6m
+289,https://leetcode.com/problems/game-of-life,Game of Life,Medium,,86.5%,"Array, Matrix, Simulation",more_than_6m
+3167,https://leetcode.com/problems/better-compression-of-string,Better Compression of String,Medium,,63.4%,"Hash Table, String, Sorting, Counting",more_than_6m
+495,https://leetcode.com/problems/teemo-attacking,Teemo Attacking,Easy,,5.0%,"Array, Simulation",more_than_6m
 495,https://leetcode.com/problems/teemo-attacking,Teemo Attacking,Easy,,100.0%,"Array, Simulation",all
-3167,https://leetcode.com/problems/better-compression-of-string,Better Compression of String,Medium,,75.9%,"Hash Table, String, Sorting, Counting",all
-289,https://leetcode.com/problems/game-of-life,Game of Life,Medium,,67.8%,"Array, Matrix, Simulation",all
-36,https://leetcode.com/problems/valid-sudoku,Valid Sudoku,Medium,,67.8%,"Array, Hash Table, Matrix",all
+36,https://leetcode.com/problems/valid-sudoku,Valid Sudoku,Medium,,72.7%,"Array, Hash Table, Matrix",all
+289,https://leetcode.com/problems/game-of-life,Game of Life,Medium,,68.1%,"Array, Matrix, Simulation",all
+37,https://leetcode.com/problems/sudoku-solver,Sudoku Solver,Hard,,61.9%,"Array, Hash Table, Backtracking, Matrix, Algorithm X, Dancing Links",all
+3167,https://leetcode.com/problems/better-compression-of-string,Better Compression of String,Medium,,61.6%,"Hash Table, String, Sorting, Counting",all

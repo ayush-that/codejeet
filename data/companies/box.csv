@@ -1,15 +1,16 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 684,https://leetcode.com/problems/redundant-connection,Redundant Connection,Medium,,100.0%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",6_months
 692,https://leetcode.com/problems/top-k-frequent-words,Top K Frequent Words,Medium,,100.0%,"Array, Hash Table, String, Trie, Sorting, Heap (Priority Queue), Bucket Sort, Counting",more_than_6m
-191,https://leetcode.com/problems/number-of-1-bits,Number of 1 Bits,Easy,,85.8%,"Divide and Conquer, Bit Manipulation",more_than_6m
-189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,85.8%,"Array, Math, Two Pointers",more_than_6m
-127,https://leetcode.com/problems/word-ladder,Word Ladder,Hard,,63.3%,"Hash Table, String, Breadth-First Search, Bidirectional Search",more_than_6m
-684,https://leetcode.com/problems/redundant-connection,Redundant Connection,Medium,,63.3%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",more_than_6m
-965,https://leetcode.com/problems/univalued-binary-tree,Univalued Binary Tree,Easy,,63.3%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",more_than_6m
+189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,87.5%,"Array, Math, Two Pointers",more_than_6m
+684,https://leetcode.com/problems/redundant-connection,Redundant Connection,Medium,,86.6%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",more_than_6m
+191,https://leetcode.com/problems/number-of-1-bits,Number of 1 Bits,Easy,,82.9%,"Divide and Conquer, Bit Manipulation",more_than_6m
+127,https://leetcode.com/problems/word-ladder,Word Ladder,Hard,,74.4%,"Hash Table, String, Breadth-First Search, Bidirectional Search",more_than_6m
+126,https://leetcode.com/problems/word-ladder-ii,Word Ladder II,Hard,,70.1%,"Hash Table, String, Backtracking, Breadth-First Search, Bidirectional Search",more_than_6m
+965,https://leetcode.com/problems/univalued-binary-tree,Univalued Binary Tree,Easy,,61.1%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",more_than_6m
 692,https://leetcode.com/problems/top-k-frequent-words,Top K Frequent Words,Medium,,100.0%,"Array, Hash Table, String, Trie, Sorting, Heap (Priority Queue), Bucket Sort, Counting",all
-191,https://leetcode.com/problems/number-of-1-bits,Number of 1 Bits,Easy,,88.8%,"Divide and Conquer, Bit Manipulation",all
-189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,88.8%,"Array, Math, Two Pointers",all
-684,https://leetcode.com/problems/redundant-connection,Redundant Connection,Medium,,77.1%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",all
-127,https://leetcode.com/problems/word-ladder,Word Ladder,Hard,,71.1%,"Hash Table, String, Breadth-First Search, Bidirectional Search",all
-965,https://leetcode.com/problems/univalued-binary-tree,Univalued Binary Tree,Easy,,62.7%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
-126,https://leetcode.com/problems/word-ladder-ii,Word Ladder II,Hard,,62.7%,"Hash Table, String, Backtracking, Breadth-First Search, Bidirectional Search",all
+189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,87.5%,"Array, Math, Two Pointers",all
+684,https://leetcode.com/problems/redundant-connection,Redundant Connection,Medium,,86.6%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",all
+191,https://leetcode.com/problems/number-of-1-bits,Number of 1 Bits,Easy,,82.9%,"Divide and Conquer, Bit Manipulation",all
+127,https://leetcode.com/problems/word-ladder,Word Ladder,Hard,,74.4%,"Hash Table, String, Breadth-First Search, Bidirectional Search",all
+126,https://leetcode.com/problems/word-ladder-ii,Word Ladder II,Hard,,70.1%,"Hash Table, String, Backtracking, Breadth-First Search, Bidirectional Search",all
+965,https://leetcode.com/problems/univalued-binary-tree,Univalued Binary Tree,Easy,,61.1%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all

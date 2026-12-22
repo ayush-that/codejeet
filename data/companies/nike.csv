@@ -1,12 +1,13 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-202,https://leetcode.com/problems/happy-number,Happy Number,Easy,,100.0%,"Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm",more_than_6m
 32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,100.0%,"String, Dynamic Programming, Stack, Bracket Sequences",more_than_6m
-122,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,Best Time to Buy and Sell Stock II,Medium,,88.9%,"Array, Dynamic Programming, Greedy",more_than_6m
-55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,88.9%,"Array, Dynamic Programming, Greedy",more_than_6m
-287,https://leetcode.com/problems/find-the-duplicate-number,Find the Duplicate Number,Medium,,88.9%,"Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm",more_than_6m
-202,https://leetcode.com/problems/happy-number,Happy Number,Easy,,100.0%,"Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm",all
-32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,100.0%,"String, Dynamic Programming, Stack, Bracket Sequences",all
-122,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,Best Time to Buy and Sell Stock II,Medium,,88.6%,"Array, Dynamic Programming, Greedy",all
-55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,88.6%,"Array, Dynamic Programming, Greedy",all
-287,https://leetcode.com/problems/find-the-duplicate-number,Find the Duplicate Number,Medium,,88.6%,"Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,88.6%,"Array, Hash Table, String, Sorting",all
+202,https://leetcode.com/problems/happy-number,Happy Number,Easy,,99.7%,"Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm",more_than_6m
+287,https://leetcode.com/problems/find-the-duplicate-number,Find the Duplicate Number,Medium,,87.2%,"Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm",more_than_6m
+122,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,Best Time to Buy and Sell Stock II,Medium,,83.4%,"Array, Dynamic Programming, Greedy",more_than_6m
+55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,78.2%,"Array, Dynamic Programming, Greedy",more_than_6m
+268,https://leetcode.com/problems/missing-number,Missing Number,Easy,,100.0%,"Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting",all
+32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,98.5%,"String, Dynamic Programming, Stack, Bracket Sequences",all
+202,https://leetcode.com/problems/happy-number,Happy Number,Easy,,98.2%,"Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm",all
+287,https://leetcode.com/problems/find-the-duplicate-number,Find the Duplicate Number,Medium,,84.7%,"Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm",all
+122,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,Best Time to Buy and Sell Stock II,Medium,,80.5%,"Array, Dynamic Programming, Greedy",all
+55,https://leetcode.com/problems/jump-game,Jump Game,Medium,,74.9%,"Array, Dynamic Programming, Greedy",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,55.4%,"Array, Hash Table, String, Sorting",all

@@ -1,0 +1,30 @@
+{
+  "id": "3360",
+  "title": "Stone Removal Game",
+  "slug": "stone-removal-game",
+  "difficulty": "Easy",
+  "category": "Algorithms",
+  "content_html": "<p>Alice and Bob are playing a game where they take turns removing stones from a pile, with <em>Alice going first</em>.</p>\n\n<ul>\n\t<li>Alice starts by removing <strong>exactly</strong> 10 stones on her first turn.</li>\n\t<li>For each subsequent turn, each player removes <strong>exactly 1 fewer</strong> stone than the previous opponent.</li>\n</ul>\n\n<p>The player who cannot make a move loses the game.</p>\n\n<p>Given a positive integer <code>n</code>, representing the initial total number of stones in the pile, return <code>true</code> if Alice wins the game and <code>false</code> otherwise.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 12</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">true</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>Alice removes 10 stones on her first turn, leaving 2 stones for Bob.</li>\n\t<li>Bob cannot remove 9 stones, so Alice wins.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 1</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">false</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>Alice cannot remove 10 stones, so Alice loses.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 50</code></li>\n</ul>\n",
+  "content_markdown": "Alice and Bob are playing a game where they take turns removing stones from a pile, with _Alice going first_.\n\n  * Alice starts by removing **exactly** 10 stones on her first turn.\n  * For each subsequent turn, each player removes **exactly 1 fewer** stone than the previous opponent.\n\n\n\nThe player who cannot make a move loses the game.\n\nGiven a positive integer `n`, representing the initial total number of stones in the pile, return `true` if Alice wins the game and `false` otherwise.\n\n \n\n**Example 1:**\n\n**Input:** n = 12\n\n**Output:** true\n\n**Explanation:**\n\n  * Alice removes 10 stones on her first turn, leaving 2 stones for Bob.\n  * Bob cannot remove 9 stones, so Alice wins.\n\n\n\n**Example 2:**\n\n**Input:** n = 1\n\n**Output:** false\n\n**Explanation:**\n\n  * Alice cannot remove 10 stones, so Alice loses.\n\n\n\n \n\n**Constraints:**\n\n  * `1 <= n <= 50`",
+  "question": "Alice and Bob are playing a game where they take turns removing stones from a pile, with _Alice going first_.\n\n  * Alice starts by removing **exactly** 10 stones on her first turn.\n  * For each subsequent turn, each player removes **exactly 1 fewer** stone than the previous opponent.\n\n\n\nThe player who cannot make a move loses the game.\n\nGiven a positive integer `n`, representing the initial total number of stones in the pile, return `true` if Alice wins the game and `false` otherwise.",
+  "examples": "**Example 1:**\n\n**Input:** n = 12\n\n**Output:** true\n\n**Explanation:**\n\n  * Alice removes 10 stones on her first turn, leaving 2 stones for Bob.\n  * Bob cannot remove 9 stones, so Alice wins.\n\n\n\n**Example 2:**\n\n**Input:** n = 1\n\n**Output:** false\n\n**Explanation:**\n\n  * Alice cannot remove 10 stones, so Alice loses.",
+  "constraints": "**Constraints:**\n\n  * `1 <= n <= 50`",
+  "topics": [
+    "Math",
+    "Simulation"
+  ],
+  "total_accepted": 136806,
+  "total_submissions": 244187,
+  "acceptance_rate": "56.0%",
+  "similar_questions": [
+    {
+      "title": "Stone Game IV",
+      "slug": "stone-game-iv",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/stone-game-iv/"
+    }
+  ],
+  "hints": [
+    "The constraints are small enough that a brute-force solution is feasible."
+  ]
+}

@@ -1,11 +1,9 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,100.0%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",more_than_6m
-155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,89.1%,"Stack, Design",more_than_6m
-236,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,Lowest Common Ancestor of a Binary Tree,Medium,,89.1%,"Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,90.8%,"String, Stack, Bracket Sequences",more_than_6m
+236,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,Lowest Common Ancestor of a Binary Tree,Medium,,67.5%,"Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor",more_than_6m
 2603,https://leetcode.com/problems/collect-coins-in-a-tree,Collect Coins in a Tree,Hard,,100.0%,"Array, Tree, Graph Theory, Topological Sort",all
 1742,https://leetcode.com/problems/maximum-number-of-balls-in-a-box,Maximum Number of Balls in a Box,Easy,,100.0%,"Hash Table, Math, Counting",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,78.0%,"String, Stack, Bracket Sequences",all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,78.0%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,68.9%,"Stack, Design",all
-236,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,Lowest Common Ancestor of a Binary Tree,Medium,,68.9%,"Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor",all
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,58.7%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,52.1%,"String, Stack, Bracket Sequences",all
+236,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,Lowest Common Ancestor of a Binary Tree,Medium,,35.5%,"Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor",all

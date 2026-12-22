@@ -1,17 +1,17 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,100.0%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",more_than_6m
 49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,100.0%,"Array, Hash Table, String, Sorting",more_than_6m
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,87.2%,"Array, Two Pointers, Sorting",more_than_6m
-907,https://leetcode.com/problems/sum-of-subarray-minimums,Sum of Subarray Minimums,Medium,,87.2%,"Array, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
-22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,77.1%,"String, Dynamic Programming, Backtracking, Bracket Sequences",more_than_6m
-347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,77.1%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",more_than_6m
-104,https://leetcode.com/problems/maximum-depth-of-binary-tree,Maximum Depth of Binary Tree,Easy,,77.1%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",more_than_6m
-238,https://leetcode.com/problems/product-of-array-except-self,Product of Array Except Self,Medium,,77.1%,"Array, Prefix Sum",more_than_6m
+215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,86.9%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",more_than_6m
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,74.5%,"Array, Two Pointers, Sorting",more_than_6m
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,74.0%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",more_than_6m
+104,https://leetcode.com/problems/maximum-depth-of-binary-tree,Maximum Depth of Binary Tree,Easy,,73.9%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",more_than_6m
+238,https://leetcode.com/problems/product-of-array-except-self,Product of Array Except Self,Medium,,71.5%,"Array, Prefix Sum",more_than_6m
+22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,64.9%,"String, Dynamic Programming, Backtracking, Bracket Sequences",more_than_6m
+907,https://leetcode.com/problems/sum-of-subarray-minimums,Sum of Subarray Minimums,Medium,,64.0%,"Array, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
 49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,100.0%,"Array, Hash Table, String, Sorting",all
-215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,95.6%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",all
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,83.3%,"Array, Two Pointers, Sorting",all
-907,https://leetcode.com/problems/sum-of-subarray-minimums,Sum of Subarray Minimums,Medium,,83.3%,"Array, Dynamic Programming, Stack, Monotonic Stack",all
-22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,73.6%,"String, Dynamic Programming, Backtracking, Bracket Sequences",all
-347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,73.6%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
-104,https://leetcode.com/problems/maximum-depth-of-binary-tree,Maximum Depth of Binary Tree,Easy,,73.6%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
-238,https://leetcode.com/problems/product-of-array-except-self,Product of Array Except Self,Medium,,73.6%,"Array, Prefix Sum",all
+215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,80.6%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",all
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,69.0%,"Array, Two Pointers, Sorting",all
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,68.5%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
+104,https://leetcode.com/problems/maximum-depth-of-binary-tree,Maximum Depth of Binary Tree,Easy,,68.4%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
+238,https://leetcode.com/problems/product-of-array-except-self,Product of Array Except Self,Medium,,66.2%,"Array, Prefix Sum",all
+22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,60.1%,"String, Dynamic Programming, Backtracking, Bracket Sequences",all
+907,https://leetcode.com/problems/sum-of-subarray-minimums,Sum of Subarray Minimums,Medium,,59.2%,"Array, Dynamic Programming, Stack, Monotonic Stack",all

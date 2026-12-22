@@ -1,7 +1,7 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 1797,https://leetcode.com/problems/design-authentication-manager,Design Authentication Manager,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",6_months
 1797,https://leetcode.com/problems/design-authentication-manager,Design Authentication Manager,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
-359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,78.8%,"Hash Table, Design, Data Stream",more_than_6m
-1797,https://leetcode.com/problems/design-authentication-manager,Design Authentication Manager,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-2942,https://leetcode.com/problems/find-words-containing-character,Find Words Containing Character,Easy,,92.1%,"Array, String",all
-359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,73.1%,"Hash Table, Design, Data Stream",all
+359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,53.2%,"Hash Table, Design, Data Stream",more_than_6m
+2942,https://leetcode.com/problems/find-words-containing-character,Find Words Containing Character,Easy,,100.0%,"Array, String",all
+1797,https://leetcode.com/problems/design-authentication-manager,Design Authentication Manager,Medium,,98.8%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,45.8%,"Hash Table, Design, Data Stream",all

@@ -1,3 +1,4 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,100.0%,Math,more_than_6m
-9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,100.0%,Math,all
+7,https://leetcode.com/problems/reverse-integer,Reverse Integer,Medium,,100.0%,Math,all
+9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,73.9%,Math,all

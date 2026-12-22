@@ -1,11 +1,16 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+348,https://leetcode.com/problems/design-tic-tac-toe,Design Tic-Tac-Toe,Medium,,100.0%,"Array, Hash Table, Design, Matrix, Simulation",3_months
 460,https://leetcode.com/problems/lfu-cache,LFU Cache,Hard,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",6_months
-63,https://leetcode.com/problems/unique-paths-ii,Unique Paths II,Medium,,80.0%,"Array, Dynamic Programming, Matrix",6_months
+348,https://leetcode.com/problems/design-tic-tac-toe,Design Tic-Tac-Toe,Medium,,83.4%,"Array, Hash Table, Design, Matrix, Simulation",6_months
+768,https://leetcode.com/problems/max-chunks-to-make-sorted-ii,Max Chunks To Make Sorted II,Hard,,82.6%,"Array, Stack, Greedy, Sorting, Monotonic Stack",6_months
+63,https://leetcode.com/problems/unique-paths-ii,Unique Paths II,Medium,,79.2%,"Array, Dynamic Programming, Matrix",6_months
 1889,https://leetcode.com/problems/minimum-space-wasted-from-packaging,Minimum Space Wasted From Packaging,Hard,,100.0%,"Array, Binary Search, Sorting, Prefix Sum",more_than_6m
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,84.1%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
-761,https://leetcode.com/problems/special-binary-string,Special Binary String,Hard,,84.1%,"String, Divide and Conquer, Sorting",more_than_6m
-1889,https://leetcode.com/problems/minimum-space-wasted-from-packaging,Minimum Space Wasted From Packaging,Hard,,100.0%,"Array, Binary Search, Sorting, Prefix Sum",all
-460,https://leetcode.com/problems/lfu-cache,LFU Cache,Hard,,95.6%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-761,https://leetcode.com/problems/special-binary-string,Special Binary String,Hard,,83.4%,"String, Divide and Conquer, Sorting",all
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,83.4%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
-63,https://leetcode.com/problems/unique-paths-ii,Unique Paths II,Medium,,73.7%,"Array, Dynamic Programming, Matrix",all
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,77.6%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
+761,https://leetcode.com/problems/special-binary-string,Special Binary String,Hard,,70.8%,"String, Divide and Conquer, Sorting",more_than_6m
+460,https://leetcode.com/problems/lfu-cache,LFU Cache,Hard,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+348,https://leetcode.com/problems/design-tic-tac-toe,Design Tic-Tac-Toe,Medium,,82.3%,"Array, Hash Table, Design, Matrix, Simulation",all
+768,https://leetcode.com/problems/max-chunks-to-make-sorted-ii,Max Chunks To Make Sorted II,Hard,,81.4%,"Array, Stack, Greedy, Sorting, Monotonic Stack",all
+1889,https://leetcode.com/problems/minimum-space-wasted-from-packaging,Minimum Space Wasted From Packaging,Hard,,80.6%,"Array, Binary Search, Sorting, Prefix Sum",all
+63,https://leetcode.com/problems/unique-paths-ii,Unique Paths II,Medium,,77.8%,"Array, Dynamic Programming, Matrix",all
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,60.1%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
+761,https://leetcode.com/problems/special-binary-string,Special Binary String,Hard,,53.9%,"String, Divide and Conquer, Sorting",all

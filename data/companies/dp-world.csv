@@ -1,22 +1,28 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-1011,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days,Capacity To Ship Packages Within D Days,Medium,,100.0%,"Array, Binary Search",more_than_6m
-757,https://leetcode.com/problems/set-intersection-size-at-least-two,Set Intersection Size At Least Two,Hard,,100.0%,"Array, Greedy, Sorting",more_than_6m
-968,https://leetcode.com/problems/binary-tree-cameras,Binary Tree Cameras,Hard,,87.9%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,87.9%,"Array, Hash Table, String, Sorting",more_than_6m
-287,https://leetcode.com/problems/find-the-duplicate-number,Find the Duplicate Number,Medium,,87.9%,"Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm",more_than_6m
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,87.9%,"Hash Table, String, Sliding Window",more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,87.9%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
-781,https://leetcode.com/problems/rabbits-in-forest,Rabbits in Forest,Medium,,87.9%,"Array, Hash Table, Math, Greedy",more_than_6m
-399,https://leetcode.com/problems/evaluate-division,Evaluate Division,Medium,,87.9%,"Array, String, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Shortest Path, Bellman–Ford Algorithm, Floyd–Warshall Algorithm",more_than_6m
-76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,87.9%,"Hash Table, String, Sliding Window",more_than_6m
-1011,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days,Capacity To Ship Packages Within D Days,Medium,,100.0%,"Array, Binary Search",all
-757,https://leetcode.com/problems/set-intersection-size-at-least-two,Set Intersection Size At Least Two,Hard,,100.0%,"Array, Greedy, Sorting",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,100.0%,"Hash Table, String, Sliding Window",all
-968,https://leetcode.com/problems/binary-tree-cameras,Binary Tree Cameras,Hard,,87.7%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,87.7%,"Array, Hash Table, String, Sorting",all
-287,https://leetcode.com/problems/find-the-duplicate-number,Find the Duplicate Number,Medium,,87.7%,"Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,87.7%,"Two Pointers, String, Dynamic Programming, Manacher",all
-781,https://leetcode.com/problems/rabbits-in-forest,Rabbits in Forest,Medium,,87.7%,"Array, Hash Table, Math, Greedy",all
-399,https://leetcode.com/problems/evaluate-division,Evaluate Division,Medium,,87.7%,"Array, String, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Shortest Path, Bellman–Ford Algorithm, Floyd–Warshall Algorithm",all
-76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,87.7%,"Hash Table, String, Sliding Window",all
-44,https://leetcode.com/problems/wildcard-matching,Wildcard Matching,Hard,,87.7%,"String, Dynamic Programming, Greedy, Recursion",all
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,100.0%,"Array, Two Pointers, Sorting",3_months
+155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,100.0%,"Stack, Design",3_months
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,100.0%,"Array, Two Pointers, Sorting",6_months
+155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,100.0%,"Stack, Design",6_months
+76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,100.0%,"Hash Table, String, Sliding Window",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,95.4%,"Hash Table, String, Sliding Window",more_than_6m
+781,https://leetcode.com/problems/rabbits-in-forest,Rabbits in Forest,Medium,,95.3%,"Array, Hash Table, Math, Greedy",more_than_6m
+287,https://leetcode.com/problems/find-the-duplicate-number,Find the Duplicate Number,Medium,,90.5%,"Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm",more_than_6m
+1011,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days,Capacity To Ship Packages Within D Days,Medium,,86.4%,"Array, Binary Search",more_than_6m
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,86.4%,"Array, Hash Table, String, Sorting",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,81.9%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
+968,https://leetcode.com/problems/binary-tree-cameras,Binary Tree Cameras,Hard,,81.7%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",more_than_6m
+399,https://leetcode.com/problems/evaluate-division,Evaluate Division,Medium,,63.0%,"Array, String, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Shortest Path, Bellman–Ford Algorithm, Floyd–Warshall Algorithm",more_than_6m
+757,https://leetcode.com/problems/set-intersection-size-at-least-two,Set Intersection Size At Least Two,Hard,,49.6%,"Array, Greedy, Sorting",more_than_6m
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,100.0%,"Array, Two Pointers, Sorting",all
+155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,100.0%,"Stack, Design",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,90.3%,"Hash Table, String, Sliding Window",all
+44,https://leetcode.com/problems/wildcard-matching,Wildcard Matching,Hard,,88.9%,"String, Dynamic Programming, Greedy, Recursion",all
+76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,79.0%,"Hash Table, String, Sliding Window",all
+781,https://leetcode.com/problems/rabbits-in-forest,Rabbits in Forest,Medium,,74.9%,"Array, Hash Table, Math, Greedy",all
+287,https://leetcode.com/problems/find-the-duplicate-number,Find the Duplicate Number,Medium,,70.7%,"Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm",all
+1011,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days,Capacity To Ship Packages Within D Days,Medium,,67.2%,"Array, Binary Search",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,67.2%,"Array, Hash Table, String, Sorting",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,63.3%,"Two Pointers, String, Dynamic Programming, Manacher",all
+968,https://leetcode.com/problems/binary-tree-cameras,Binary Tree Cameras,Hard,,63.1%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",all
+399,https://leetcode.com/problems/evaluate-division,Evaluate Division,Medium,,47.1%,"Array, String, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Shortest Path, Bellman–Ford Algorithm, Floyd–Warshall Algorithm",all
+757,https://leetcode.com/problems/set-intersection-size-at-least-two,Set Intersection Size At Least Two,Hard,,35.8%,"Array, Greedy, Sorting",all

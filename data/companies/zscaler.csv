@@ -1,28 +1,26 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,100.0%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",more_than_6m
 2366,https://leetcode.com/problems/minimum-replacements-to-sort-the-array,Minimum Replacements to Sort the Array,Hard,,100.0%,"Array, Math, Greedy",more_than_6m
-945,https://leetcode.com/problems/minimum-increment-to-make-array-unique,Minimum Increment to Make Array Unique,Medium,,86.3%,"Array, Greedy, Sorting, Counting",more_than_6m
-73,https://leetcode.com/problems/set-matrix-zeroes,Set Matrix Zeroes,Medium,,86.3%,"Array, Hash Table, Matrix",more_than_6m
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,86.3%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
-2964,https://leetcode.com/problems/number-of-divisible-triplet-sums,Number of Divisible Triplet Sums,Medium,,75.4%,"Array, Hash Table",more_than_6m
-127,https://leetcode.com/problems/word-ladder,Word Ladder,Hard,,75.4%,"Hash Table, String, Breadth-First Search, Bidirectional Search",more_than_6m
-33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,75.4%,"Array, Binary Search",more_than_6m
-25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,75.4%,"Linked List, Recursion",more_than_6m
-273,https://leetcode.com/problems/integer-to-english-words,Integer to English Words,Hard,,75.4%,"Math, String, Recursion",more_than_6m
-217,https://leetcode.com/problems/contains-duplicate,Contains Duplicate,Easy,,75.4%,"Array, Hash Table, Sorting",more_than_6m
+73,https://leetcode.com/problems/set-matrix-zeroes,Set Matrix Zeroes,Medium,,92.6%,"Array, Hash Table, Matrix",more_than_6m
+25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,80.3%,"Linked List, Recursion",more_than_6m
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,75.0%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
+33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,73.8%,"Array, Binary Search",more_than_6m
+217,https://leetcode.com/problems/contains-duplicate,Contains Duplicate,Easy,,72.2%,"Array, Hash Table, Sorting",more_than_6m
+945,https://leetcode.com/problems/minimum-increment-to-make-array-unique,Minimum Increment to Make Array Unique,Medium,,66.6%,"Array, Greedy, Sorting, Counting",more_than_6m
+127,https://leetcode.com/problems/word-ladder,Word Ladder,Hard,,46.9%,"Hash Table, String, Breadth-First Search, Bidirectional Search",more_than_6m
+2964,https://leetcode.com/problems/number-of-divisible-triplet-sums,Number of Divisible Triplet Sums,Medium,,43.2%,"Array, Hash Table",more_than_6m
+273,https://leetcode.com/problems/integer-to-english-words,Integer to English Words,Hard,,5.0%,"Math, String, Recursion",more_than_6m
 3091,https://leetcode.com/problems/apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k,Apply Operations to Make Sum of Array Greater Than or Equal to k,Medium,,100.0%,"Math, Greedy, Enumeration",all
-2932,https://leetcode.com/problems/maximum-strong-pair-xor-i,Maximum Strong Pair XOR I,Easy,,97.1%,"Array, Hash Table, Bit Manipulation, Trie, Sliding Window",all
-2935,https://leetcode.com/problems/maximum-strong-pair-xor-ii,Maximum Strong Pair XOR II,Hard,,97.1%,"Array, Hash Table, Bit Manipulation, Trie, Sliding Window",all
-1154,https://leetcode.com/problems/day-of-the-year,Day of the Year,Easy,,97.1%,"Math, String",all
-2231,https://leetcode.com/problems/largest-number-after-digit-swaps-by-parity,Largest Number After Digit Swaps by Parity,Easy,,97.1%,"Sorting, Heap (Priority Queue)",all
-465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,85.6%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",all
-2366,https://leetcode.com/problems/minimum-replacements-to-sort-the-array,Minimum Replacements to Sort the Array,Hard,,85.6%,"Array, Math, Greedy",all
-945,https://leetcode.com/problems/minimum-increment-to-make-array-unique,Minimum Increment to Make Array Unique,Medium,,73.1%,"Array, Greedy, Sorting, Counting",all
-73,https://leetcode.com/problems/set-matrix-zeroes,Set Matrix Zeroes,Medium,,73.1%,"Array, Hash Table, Matrix",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,73.1%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-2964,https://leetcode.com/problems/number-of-divisible-triplet-sums,Number of Divisible Triplet Sums,Medium,,63.2%,"Array, Hash Table",all
-127,https://leetcode.com/problems/word-ladder,Word Ladder,Hard,,63.2%,"Hash Table, String, Breadth-First Search, Bidirectional Search",all
-273,https://leetcode.com/problems/integer-to-english-words,Integer to English Words,Hard,,63.2%,"Math, String, Recursion",all
-25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,63.2%,"Linked List, Recursion",all
-33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,63.2%,"Array, Binary Search",all
-217,https://leetcode.com/problems/contains-duplicate,Contains Duplicate,Easy,,63.2%,"Array, Hash Table, Sorting",all
+2932,https://leetcode.com/problems/maximum-strong-pair-xor-i,Maximum Strong Pair XOR I,Easy,,98.9%,"Array, Hash Table, Bit Manipulation, Trie, Sliding Window",all
+2935,https://leetcode.com/problems/maximum-strong-pair-xor-ii,Maximum Strong Pair XOR II,Hard,,98.9%,"Array, Hash Table, Bit Manipulation, Trie, Sliding Window",all
+1154,https://leetcode.com/problems/day-of-the-year,Day of the Year,Easy,,98.9%,"Math, String",all
+2231,https://leetcode.com/problems/largest-number-after-digit-swaps-by-parity,Largest Number After Digit Swaps by Parity,Easy,,98.9%,"Sorting, Heap (Priority Queue)",all
+2366,https://leetcode.com/problems/minimum-replacements-to-sort-the-array,Minimum Replacements to Sort the Array,Hard,,66.6%,"Array, Math, Greedy",all
+73,https://leetcode.com/problems/set-matrix-zeroes,Set Matrix Zeroes,Medium,,60.7%,"Array, Hash Table, Matrix",all
+25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,51.0%,"Linked List, Recursion",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,46.8%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,45.8%,"Array, Binary Search",all
+217,https://leetcode.com/problems/contains-duplicate,Contains Duplicate,Easy,,44.6%,"Array, Hash Table, Sorting",all
+945,https://leetcode.com/problems/minimum-increment-to-make-array-unique,Minimum Increment to Make Array Unique,Medium,,40.2%,"Array, Greedy, Sorting, Counting",all
+127,https://leetcode.com/problems/word-ladder,Word Ladder,Hard,,25.2%,"Hash Table, String, Breadth-First Search, Bidirectional Search",all
+2964,https://leetcode.com/problems/number-of-divisible-triplet-sums,Number of Divisible Triplet Sums,Medium,,22.5%,"Array, Hash Table",all
+273,https://leetcode.com/problems/integer-to-english-words,Integer to English Words,Hard,,5.0%,"Math, String, Recursion",all

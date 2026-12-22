@@ -1,14 +1,14 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 1823,https://leetcode.com/problems/find-the-winner-of-the-circular-game,Find the Winner of the Circular Game,Medium,,100.0%,"Array, Math, Recursion, Queue, Simulation",6_months
-1652,https://leetcode.com/problems/defuse-the-bomb,Defuse the Bomb,Easy,,100.0%,"Array, Sliding Window",6_months
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,100.0%,"Array, String, Trie",6_months
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,81.9%,"Array, String, Trie",6_months
+1652,https://leetcode.com/problems/defuse-the-bomb,Defuse the Bomb,Easy,,70.1%,"Array, Sliding Window",6_months
 20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,100.0%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,100.0%,"Array, String, Trie",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,97.4%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,81.4%,"Array, String, Trie",more_than_6m
 2264,https://leetcode.com/problems/largest-3-same-digit-number-in-string,Largest 3-Same-Digit Number in String,Easy,,100.0%,String,all
 3662,https://leetcode.com/problems/filter-characters-by-frequency,Filter Characters by Frequency,Easy,,100.0%,"Hash Table, String, Counting",all
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,83.7%,"Array, String, Trie",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,67.4%,"String, Stack, Bracket Sequences",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,67.4%,"Two Pointers, String, Dynamic Programming, Manacher",all
-1823,https://leetcode.com/problems/find-the-winner-of-the-circular-game,Find the Winner of the Circular Game,Medium,,67.4%,"Array, Math, Recursion, Queue, Simulation",all
-1652,https://leetcode.com/problems/defuse-the-bomb,Defuse the Bomb,Easy,,67.4%,"Array, Sliding Window",all
+1823,https://leetcode.com/problems/find-the-winner-of-the-circular-game,Find the Winner of the Circular Game,Medium,,63.0%,"Array, Math, Recursion, Queue, Simulation",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,57.5%,"Array, String, Trie",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,44.9%,"String, Stack, Bracket Sequences",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,43.4%,"Two Pointers, String, Dynamic Programming, Manacher",all
+1652,https://leetcode.com/problems/defuse-the-bomb,Defuse the Bomb,Easy,,39.3%,"Array, Sliding Window",all

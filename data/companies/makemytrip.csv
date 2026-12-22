@@ -1,23 +1,22 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-41,https://leetcode.com/problems/first-missing-positive,First Missing Positive,Hard,,100.0%,"Array, Hash Table",more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,100.0%,"Array, Sorting, Quicksort",more_than_6m
-32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,100.0%,"String, Dynamic Programming, Stack, Bracket Sequences",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,100.0%,"Array, Hash Table, String, Sorting",more_than_6m
-43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,100.0%,"Math, String, Simulation",more_than_6m
-918,https://leetcode.com/problems/maximum-sum-circular-subarray,Maximum Sum Circular Subarray,Medium,,100.0%,"Array, Divide and Conquer, Dynamic Programming, Queue, Monotonic Queue",more_than_6m
-198,https://leetcode.com/problems/house-robber,House Robber,Medium,,100.0%,"Array, Dynamic Programming",more_than_6m
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,100.0%,"Hash Table, String, Sliding Window",more_than_6m
 213,https://leetcode.com/problems/house-robber-ii,House Robber II,Medium,,100.0%,"Array, Dynamic Programming",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,99.5%,"Hash Table, String, Sliding Window",more_than_6m
+198,https://leetcode.com/problems/house-robber,House Robber,Medium,,96.2%,"Array, Dynamic Programming",more_than_6m
+918,https://leetcode.com/problems/maximum-sum-circular-subarray,Maximum Sum Circular Subarray,Medium,,92.1%,"Array, Divide and Conquer, Dynamic Programming, Queue, Monotonic Queue",more_than_6m
+41,https://leetcode.com/problems/first-missing-positive,First Missing Positive,Hard,,88.4%,"Array, Hash Table",more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,88.3%,"Array, Sorting, Quicksort",more_than_6m
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,85.3%,"Array, Hash Table, String, Sorting",more_than_6m
+43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,56.2%,"Math, String, Simulation",more_than_6m
 2958,https://leetcode.com/problems/length-of-longest-subarray-with-at-most-k-frequency,Length of Longest Subarray With at Most K Frequency,Medium,,100.0%,"Array, Hash Table, Sliding Window",all
 1714,https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array,Sum Of Special Evenly-Spaced Elements In Array,Hard,,100.0%,"Array, Dynamic Programming, Sqrt Decomposition",all
 2370,https://leetcode.com/problems/longest-ideal-subsequence,Longest Ideal Subsequence,Medium,,100.0%,"Hash Table, String, Dynamic Programming",all
 2368,https://leetcode.com/problems/reachable-nodes-with-restrictions,Reachable Nodes With Restrictions,Medium,,100.0%,"Array, Hash Table, Tree, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",all
-41,https://leetcode.com/problems/first-missing-positive,First Missing Positive,Hard,,64.7%,"Array, Hash Table",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,64.7%,"Array, Sorting, Quicksort",all
-32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,64.7%,"String, Dynamic Programming, Stack, Bracket Sequences",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,64.7%,"Array, Hash Table, String, Sorting",all
-43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,64.7%,"Math, String, Simulation",all
-918,https://leetcode.com/problems/maximum-sum-circular-subarray,Maximum Sum Circular Subarray,Medium,,64.7%,"Array, Divide and Conquer, Dynamic Programming, Queue, Monotonic Queue",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,64.7%,"Hash Table, String, Sliding Window",all
-198,https://leetcode.com/problems/house-robber,House Robber,Medium,,64.7%,"Array, Dynamic Programming",all
-213,https://leetcode.com/problems/house-robber-ii,House Robber II,Medium,,64.7%,"Array, Dynamic Programming",all
+93,https://leetcode.com/problems/restore-ip-addresses,Restore IP Addresses,Medium,,59.9%,"String, Backtracking",all
+213,https://leetcode.com/problems/house-robber-ii,House Robber II,Medium,,48.2%,"Array, Dynamic Programming",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,47.9%,"Hash Table, String, Sliding Window",all
+198,https://leetcode.com/problems/house-robber,House Robber,Medium,,46.1%,"Array, Dynamic Programming",all
+918,https://leetcode.com/problems/maximum-sum-circular-subarray,Maximum Sum Circular Subarray,Medium,,43.7%,"Array, Divide and Conquer, Dynamic Programming, Queue, Monotonic Queue",all
+41,https://leetcode.com/problems/first-missing-positive,First Missing Positive,Hard,,41.6%,"Array, Hash Table",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,41.5%,"Array, Sorting, Quicksort",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,39.8%,"Array, Hash Table, String, Sorting",all
+43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,23.5%,"Math, String, Simulation",all

@@ -1,9 +1,5 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-3372,https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-i,Maximize the Number of Target Nodes After Connecting Trees I,Medium,,100.0%,"Tree, Depth-First Search, Breadth-First Search",more_than_6m
-3373,https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-ii,Maximize the Number of Target Nodes After Connecting Trees II,Hard,,100.0%,"Tree, Depth-First Search, Breadth-First Search",more_than_6m
-206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,65.4%,"Linked List, Recursion",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,65.4%,"Array, Hash Table, String, Sorting",more_than_6m
-3372,https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-i,Maximize the Number of Target Nodes After Connecting Trees I,Medium,,100.0%,"Tree, Depth-First Search, Breadth-First Search",all
-3373,https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-ii,Maximize the Number of Target Nodes After Connecting Trees II,Hard,,100.0%,"Tree, Depth-First Search, Breadth-First Search",all
-206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,65.2%,"Linked List, Recursion",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,65.2%,"Array, Hash Table, String, Sorting",all
+713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,100.0%,"Array, Binary Search, Sliding Window, Prefix Sum",6_months
+206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,100.0%,"Linked List, Recursion",more_than_6m
+713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,100.0%,"Array, Binary Search, Sliding Window, Prefix Sum",all
+206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,77.7%,"Linked List, Recursion",all
