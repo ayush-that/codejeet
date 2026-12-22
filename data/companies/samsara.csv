@@ -1,5 +1,5 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 36,https://leetcode.com/problems/valid-sudoku,Valid Sudoku,Medium,,100.0%,"Array, Hash Table, Matrix",more_than_6m
-36,https://leetcode.com/problems/valid-sudoku,Valid Sudoku,Medium,,100.0%,"Array, Hash Table, Matrix",all
-3206,https://leetcode.com/problems/alternating-groups-i,Alternating Groups I,Easy,,97.5%,"Array, Sliding Window",all
-3208,https://leetcode.com/problems/alternating-groups-ii,Alternating Groups II,Medium,,97.5%,"Array, Sliding Window",all
+3206,https://leetcode.com/problems/alternating-groups-i,Alternating Groups I,Easy,,100.0%,"Array, Sliding Window",all
+3208,https://leetcode.com/problems/alternating-groups-ii,Alternating Groups II,Medium,,100.0%,"Array, Sliding Window",all
+36,https://leetcode.com/problems/valid-sudoku,Valid Sudoku,Medium,,75.7%,"Array, Hash Table, Matrix",all

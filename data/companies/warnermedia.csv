@@ -1,8 +1,9 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,100.0%,"Hash Table, Math, String",more_than_6m
-341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,89.1%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,98.1%,"Array, Hash Table",more_than_6m
+341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,90.4%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",more_than_6m
 2020,https://leetcode.com/problems/number-of-accounts-that-did-not-stream,Number of Accounts That Did Not Stream,Medium,,100.0%,Database,all
-13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,78.4%,"Hash Table, Math, String",all
-341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,69.5%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,69.5%,"Array, Hash Table",all
-12,https://leetcode.com/problems/integer-to-roman,Integer to Roman,Medium,,69.5%,"Hash Table, Math, String",all
+12,https://leetcode.com/problems/integer-to-roman,Integer to Roman,Medium,,45.6%,"Hash Table, Math, String",all
+13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,36.4%,"Hash Table, Math, String",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,35.5%,"Array, Hash Table",all
+341,https://leetcode.com/problems/flatten-nested-list-iterator,Flatten Nested List Iterator,Medium,,32.2%,"Stack, Tree, Depth-First Search, Design, Queue, Iterator",all

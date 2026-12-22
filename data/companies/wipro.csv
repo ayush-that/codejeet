@@ -1,35 +1,36 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",3_months
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",6_months
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,100.0%,"Array, Hash Table, String, Sorting",6_months
 121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,100.0%,"Array, Dynamic Programming",6_months
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,86.2%,"Array, Hash Table",6_months
 1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",more_than_6m
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,91.4%,"Array, String, Trie",more_than_6m
-9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,78.3%,Math,more_than_6m
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,78.3%,"Hash Table, String, Sorting",more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,68.0%,"Array, Sorting, Quicksort",more_than_6m
-67,https://leetcode.com/problems/add-binary,Add Binary,Easy,,68.0%,"Math, String, Bit Manipulation, Simulation",more_than_6m
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,68.0%,"Array, Two Pointers, Sorting",more_than_6m
-766,https://leetcode.com/problems/toeplitz-matrix,Toeplitz Matrix,Easy,,68.0%,"Array, Matrix",more_than_6m
-118,https://leetcode.com/problems/pascals-triangle,Pascal's Triangle,Easy,,68.0%,"Array, Dynamic Programming",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,68.0%,"Array, Hash Table, String, Sorting",more_than_6m
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,68.0%,"Hash Table, String, Sliding Window",more_than_6m
-344,https://leetcode.com/problems/reverse-string,Reverse String,Easy,,68.0%,"Two Pointers, String",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,83.4%,"Hash Table, String, Sliding Window",more_than_6m
+1431,https://leetcode.com/problems/kids-with-the-greatest-number-of-candies,Kids With the Greatest Number of Candies,Easy,,73.3%,Array,more_than_6m
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,72.7%,"Array, Hash Table, String, Sorting",more_than_6m
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,71.1%,"Array, Two Pointers, Sorting",more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,69.9%,"Array, Sorting, Quicksort",more_than_6m
+118,https://leetcode.com/problems/pascals-triangle,Pascal's Triangle,Easy,,66.6%,"Array, Dynamic Programming",more_than_6m
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,66.1%,"Array, String, Trie",more_than_6m
+242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,65.4%,"Hash Table, String, Sorting",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,59.6%,"String, Stack, Bracket Sequences",more_than_6m
+766,https://leetcode.com/problems/toeplitz-matrix,Toeplitz Matrix,Easy,,55.5%,"Array, Matrix",more_than_6m
+67,https://leetcode.com/problems/add-binary,Add Binary,Medium,,52.1%,"Math, String, Bit Manipulation, Simulation",more_than_6m
+9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,51.0%,Math,more_than_6m
+344,https://leetcode.com/problems/reverse-string,Reverse String,Easy,,44.5%,"Two Pointers, String",more_than_6m
 1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",all
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,85.4%,"Array, String, Trie",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,79.9%,"Array, Hash Table, String, Sorting",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,72.7%,"Hash Table, String, Sliding Window",all
-9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,72.7%,Math,all
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,72.7%,"Hash Table, String, Sorting",all
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,72.7%,"Array, Dynamic Programming",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,62.7%,"String, Stack, Bracket Sequences",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,62.7%,"Array, Sorting, Quicksort",all
-67,https://leetcode.com/problems/add-binary,Add Binary,Easy,,62.7%,"Math, String, Bit Manipulation, Simulation",all
-766,https://leetcode.com/problems/toeplitz-matrix,Toeplitz Matrix,Easy,,62.7%,"Array, Matrix",all
-118,https://leetcode.com/problems/pascals-triangle,Pascal's Triangle,Easy,,62.7%,"Array, Dynamic Programming",all
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,62.7%,"Array, Two Pointers, Sorting",all
-1431,https://leetcode.com/problems/kids-with-the-greatest-number-of-candies,Kids With the Greatest Number of Candies,Easy,,62.7%,Array,all
-485,https://leetcode.com/problems/max-consecutive-ones,Max Consecutive Ones,Easy,,62.7%,Array,all
-344,https://leetcode.com/problems/reverse-string,Reverse String,Easy,,62.7%,"Two Pointers, String",all
-415,https://leetcode.com/problems/add-strings,Add Strings,Easy,,62.7%,"Math, String, Simulation",all
-557,https://leetcode.com/problems/reverse-words-in-a-string-iii,Reverse Words in a String III,Easy,,62.7%,"Two Pointers, String",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,84.7%,"Array, Hash Table, String, Sorting",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,81.2%,"Array, Dynamic Programming",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,74.4%,"Hash Table, String, Sliding Window",all
+557,https://leetcode.com/problems/reverse-words-in-a-string-iii,Reverse Words in a String III,Easy,,74.1%,"Two Pointers, String",all
+1431,https://leetcode.com/problems/kids-with-the-greatest-number-of-candies,Kids With the Greatest Number of Candies,Easy,,64.9%,Array,all
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,62.8%,"Array, Two Pointers, Sorting",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,61.7%,"Array, Sorting, Quicksort",all
+415,https://leetcode.com/problems/add-strings,Add Strings,Easy,,61.1%,"Math, String, Simulation",all
+118,https://leetcode.com/problems/pascals-triangle,Pascal's Triangle,Easy,,58.6%,"Array, Dynamic Programming",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,58.1%,"Array, String, Trie",all
+242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,57.4%,"Hash Table, String, Sorting",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,51.9%,"String, Stack, Bracket Sequences",all
+766,https://leetcode.com/problems/toeplitz-matrix,Toeplitz Matrix,Easy,,48.1%,"Array, Matrix",all
+67,https://leetcode.com/problems/add-binary,Add Binary,Medium,,44.9%,"Math, String, Bit Manipulation, Simulation",all
+9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,43.9%,Math,all
+485,https://leetcode.com/problems/max-consecutive-ones,Max Consecutive Ones,Easy,,38.6%,Array,all
+344,https://leetcode.com/problems/reverse-string,Reverse String,Easy,,37.8%,"Two Pointers, String",all

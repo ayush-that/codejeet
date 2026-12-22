@@ -1,0 +1,34 @@
+{
+  "id": "3267",
+  "title": "Count Almost Equal Pairs II",
+  "slug": "count-almost-equal-pairs-ii",
+  "difficulty": "Hard",
+  "category": "Algorithms",
+  "content_html": "<p><strong>Attention</strong>: In this version, the number of operations that can be performed, has been increased to <strong>twice</strong>.<!-- notionvc: 278e7cb2-3b05-42fa-8ae9-65f5fd6f7585 --></p>\n\n<p>You are given an array <code>nums</code> consisting of positive integers.</p>\n\n<p>We call two integers <code>x</code> and <code>y</code> <strong>almost equal</strong> if both integers can become equal after performing the following operation <strong>at most <u>twice</u></strong>:</p>\n\n<ul>\n\t<li>Choose <strong>either</strong> <code>x</code> or <code>y</code> and swap any two digits within the chosen number.</li>\n</ul>\n\n<p>Return the number of indices <code>i</code> and <code>j</code> in <code>nums</code> where <code>i &lt; j</code> such that <code>nums[i]</code> and <code>nums[j]</code> are <strong>almost equal</strong>.</p>\n\n<p><strong>Note</strong> that it is allowed for an integer to have leading zeros after performing an operation.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1023,2310,2130,213]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">4</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The almost equal pairs of elements are:</p>\n\n<ul>\n\t<li>1023 and 2310. By swapping the digits 1 and 2, and then the digits 0 and 3 in 1023, you get 2310.</li>\n\t<li>1023 and 213. By swapping the digits 1 and 0, and then the digits 1 and 2 in 1023, you get 0213, which is 213.</li>\n\t<li>2310 and 213. By swapping the digits 2 and 0, and then the digits 3 and 2 in 2310, you get 0213, which is 213.</li>\n\t<li>2310 and 2130. By swapping the digits 3 and 1 in 2310, you get 2130.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,10,100]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">3</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The almost equal pairs of elements are:</p>\n\n<ul>\n\t<li>1 and 10. By swapping the digits 1 and 0 in 10, you get 01 which is 1.</li>\n\t<li>1 and 100. By swapping the second 0 with the digit 1 in 100, you get 001, which is 1.</li>\n\t<li>10 and 100. By swapping the first 0 with the digit 1 in 100, you get 010, which is 10.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>2 &lt;= nums.length &lt;= 5000</code></li>\n\t<li><code>1 &lt;= nums[i] &lt; 10<sup>7</sup></code></li>\n</ul>\n",
+  "content_markdown": "**Attention** : In this version, the number of operations that can be performed, has been increased to **twice**.\n\nYou are given an array `nums` consisting of positive integers.\n\nWe call two integers `x` and `y` **almost equal** if both integers can become equal after performing the following operation **at most _twice_** :\n\n  * Choose **either** `x` or `y` and swap any two digits within the chosen number.\n\n\n\nReturn the number of indices `i` and `j` in `nums` where `i < j` such that `nums[i]` and `nums[j]` are **almost equal**.\n\n**Note** that it is allowed for an integer to have leading zeros after performing an operation.\n\n \n\n**Example 1:**\n\n**Input:** nums = [1023,2310,2130,213]\n\n**Output:** 4\n\n**Explanation:**\n\nThe almost equal pairs of elements are:\n\n  * 1023 and 2310. By swapping the digits 1 and 2, and then the digits 0 and 3 in 1023, you get 2310.\n  * 1023 and 213. By swapping the digits 1 and 0, and then the digits 1 and 2 in 1023, you get 0213, which is 213.\n  * 2310 and 213. By swapping the digits 2 and 0, and then the digits 3 and 2 in 2310, you get 0213, which is 213.\n  * 2310 and 2130. By swapping the digits 3 and 1 in 2310, you get 2130.\n\n\n\n**Example 2:**\n\n**Input:** nums = [1,10,100]\n\n**Output:** 3\n\n**Explanation:**\n\nThe almost equal pairs of elements are:\n\n  * 1 and 10. By swapping the digits 1 and 0 in 10, you get 01 which is 1.\n  * 1 and 100. By swapping the second 0 with the digit 1 in 100, you get 001, which is 1.\n  * 10 and 100. By swapping the first 0 with the digit 1 in 100, you get 010, which is 10.\n\n\n\n \n\n**Constraints:**\n\n  * `2 <= nums.length <= 5000`\n  * `1 <= nums[i] < 10^7`",
+  "question": "**Attention** : In this version, the number of operations that can be performed, has been increased to **twice**.\n\nYou are given an array `nums` consisting of positive integers.\n\nWe call two integers `x` and `y` **almost equal** if both integers can become equal after performing the following operation **at most _twice_** :\n\n  * Choose **either** `x` or `y` and swap any two digits within the chosen number.\n\n\n\nReturn the number of indices `i` and `j` in `nums` where `i < j` such that `nums[i]` and `nums[j]` are **almost equal**.\n\n**Note** that it is allowed for an integer to have leading zeros after performing an operation.",
+  "examples": "**Example 1:**\n\n**Input:** nums = [1023,2310,2130,213]\n\n**Output:** 4\n\n**Explanation:**\n\nThe almost equal pairs of elements are:\n\n  * 1023 and 2310. By swapping the digits 1 and 2, and then the digits 0 and 3 in 1023, you get 2310.\n  * 1023 and 213. By swapping the digits 1 and 0, and then the digits 1 and 2 in 1023, you get 0213, which is 213.\n  * 2310 and 213. By swapping the digits 2 and 0, and then the digits 3 and 2 in 2310, you get 0213, which is 213.\n  * 2310 and 2130. By swapping the digits 3 and 1 in 2310, you get 2130.\n\n\n\n**Example 2:**\n\n**Input:** nums = [1,10,100]\n\n**Output:** 3\n\n**Explanation:**\n\nThe almost equal pairs of elements are:\n\n  * 1 and 10. By swapping the digits 1 and 0 in 10, you get 01 which is 1.\n  * 1 and 100. By swapping the second 0 with the digit 1 in 100, you get 001, which is 1.\n  * 10 and 100. By swapping the first 0 with the digit 1 in 100, you get 010, which is 10.",
+  "constraints": "**Constraints:**\n\n  * `2 <= nums.length <= 5000`\n  * `1 <= nums[i] < 10^7`",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Sorting",
+    "Counting",
+    "Enumeration"
+  ],
+  "total_accepted": 10056,
+  "total_submissions": 35925,
+  "acceptance_rate": "28.0%",
+  "similar_questions": [
+    {
+      "title": "Find the Occurrence of First Almost Equal Substring",
+      "slug": "find-the-occurrence-of-first-almost-equal-substring",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/find-the-occurrence-of-first-almost-equal-substring/"
+    }
+  ],
+  "hints": [
+    "For each element, find all possible integers we can get by applying the operations.",
+    "Store the frequencies of all the integers in a hashmap."
+  ]
+}

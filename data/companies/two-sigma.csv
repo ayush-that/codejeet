@@ -1,32 +1,25 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,100.0%,"Math, String, Simulation",more_than_6m
-2050,https://leetcode.com/problems/parallel-courses-iii,Parallel Courses III,Hard,,90.6%,"Array, Dynamic Programming, Graph Theory, Topological Sort, Directed Acyclic Graph",more_than_6m
-212,https://leetcode.com/problems/word-search-ii,Word Search II,Hard,,90.6%,"Array, String, Backtracking, Trie, Matrix",more_than_6m
-528,https://leetcode.com/problems/random-pick-with-weight,Random Pick with Weight,Medium,,81.2%,"Array, Math, Binary Search, Prefix Sum, Randomized",more_than_6m
-23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,74.5%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",more_than_6m
-2502,https://leetcode.com/problems/design-memory-allocator,Design Memory Allocator,Medium,,74.5%,"Array, Hash Table, Design, Simulation",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,74.5%,"String, Stack, Bracket Sequences",more_than_6m
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,65.1%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
-253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,65.1%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",more_than_6m
-337,https://leetcode.com/problems/house-robber-iii,House Robber III,Medium,,65.1%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",more_than_6m
-10,https://leetcode.com/problems/regular-expression-matching,Regular Expression Matching,Hard,,65.1%,"String, Dynamic Programming, Recursion",more_than_6m
+2050,https://leetcode.com/problems/parallel-courses-iii,Parallel Courses III,Hard,,84.8%,"Array, Dynamic Programming, Graph Theory, Topological Sort, Directed Acyclic Graph",more_than_6m
+212,https://leetcode.com/problems/word-search-ii,Word Search II,Hard,,77.6%,"Array, String, Backtracking, Trie, Matrix",more_than_6m
+528,https://leetcode.com/problems/random-pick-with-weight,Random Pick with Weight,Medium,,74.6%,"Array, Math, Binary Search, Prefix Sum, Randomized",more_than_6m
+337,https://leetcode.com/problems/house-robber-iii,House Robber III,Medium,,72.1%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",more_than_6m
+1801,https://leetcode.com/problems/number-of-orders-in-the-backlog,Number of Orders in the Backlog,Medium,,70.2%,"Array, Heap (Priority Queue), Simulation",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,68.0%,"String, Stack, Bracket Sequences",more_than_6m
+10,https://leetcode.com/problems/regular-expression-matching,Regular Expression Matching,Hard,,60.1%,"String, Dynamic Programming, Recursion",more_than_6m
 528,https://leetcode.com/problems/random-pick-with-weight,Random Pick with Weight,Medium,,100.0%,"Array, Math, Binary Search, Prefix Sum, Randomized",all
-547,https://leetcode.com/problems/number-of-provinces,Number of Provinces,Medium,,93.2%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",all
-43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,93.2%,"Math, String, Simulation",all
-1186,https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion,Maximum Subarray Sum with One Deletion,Medium,,93.2%,"Array, Dynamic Programming",all
-44,https://leetcode.com/problems/wildcard-matching,Wildcard Matching,Hard,,90.4%,"String, Dynamic Programming, Greedy, Recursion",all
-1048,https://leetcode.com/problems/longest-string-chain,Longest String Chain,Medium,,90.4%,"Array, Hash Table, Two Pointers, String, Dynamic Programming, Sorting",all
-289,https://leetcode.com/problems/game-of-life,Game of Life,Medium,,90.4%,"Array, Matrix, Simulation",all
-342,https://leetcode.com/problems/power-of-four,Power of Four,Easy,,90.4%,"Math, Bit Manipulation, Recursion",all
-349,https://leetcode.com/problems/intersection-of-two-arrays,Intersection of Two Arrays,Easy,,90.4%,"Array, Hash Table, Two Pointers, Binary Search, Sorting",all
-918,https://leetcode.com/problems/maximum-sum-circular-subarray,Maximum Sum Circular Subarray,Medium,,90.4%,"Array, Divide and Conquer, Dynamic Programming, Queue, Monotonic Queue",all
-2050,https://leetcode.com/problems/parallel-courses-iii,Parallel Courses III,Hard,,83.6%,"Array, Dynamic Programming, Graph Theory, Topological Sort, Directed Acyclic Graph",all
-212,https://leetcode.com/problems/word-search-ii,Word Search II,Hard,,83.6%,"Array, String, Backtracking, Trie, Matrix",all
-23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,67.3%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",all
-2502,https://leetcode.com/problems/design-memory-allocator,Design Memory Allocator,Medium,,67.3%,"Array, Hash Table, Design, Simulation",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,67.3%,"String, Stack, Bracket Sequences",all
-253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,57.8%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,57.8%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-337,https://leetcode.com/problems/house-robber-iii,House Robber III,Medium,,57.8%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",all
-1801,https://leetcode.com/problems/number-of-orders-in-the-backlog,Number of Orders in the Backlog,Medium,,57.8%,"Array, Heap (Priority Queue), Simulation",all
-10,https://leetcode.com/problems/regular-expression-matching,Regular Expression Matching,Hard,,57.8%,"String, Dynamic Programming, Recursion",all
+547,https://leetcode.com/problems/number-of-provinces,Number of Provinces,Medium,,95.1%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",all
+44,https://leetcode.com/problems/wildcard-matching,Wildcard Matching,Hard,,94.3%,"String, Dynamic Programming, Greedy, Recursion",all
+1048,https://leetcode.com/problems/longest-string-chain,Longest String Chain,Medium,,94.3%,"Array, Hash Table, Two Pointers, String, Dynamic Programming, Sorting",all
+1186,https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion,Maximum Subarray Sum with One Deletion,Medium,,94.3%,"Array, Dynamic Programming",all
+289,https://leetcode.com/problems/game-of-life,Game of Life,Medium,,94.3%,"Array, Matrix, Simulation",all
+342,https://leetcode.com/problems/power-of-four,Power of Four,Easy,,94.3%,"Math, Bit Manipulation, Recursion",all
+349,https://leetcode.com/problems/intersection-of-two-arrays,Intersection of Two Arrays,Easy,,94.3%,"Array, Hash Table, Two Pointers, Binary Search, Sorting",all
+918,https://leetcode.com/problems/maximum-sum-circular-subarray,Maximum Sum Circular Subarray,Medium,,94.3%,"Array, Divide and Conquer, Dynamic Programming, Queue, Monotonic Queue",all
+43,https://leetcode.com/problems/multiply-strings,Multiply Strings,Medium,,75.5%,"Math, String, Simulation",all
+1801,https://leetcode.com/problems/number-of-orders-in-the-backlog,Number of Orders in the Backlog,Medium,,62.3%,"Array, Heap (Priority Queue), Simulation",all
+2050,https://leetcode.com/problems/parallel-courses-iii,Parallel Courses III,Hard,,61.5%,"Array, Dynamic Programming, Graph Theory, Topological Sort, Directed Acyclic Graph",all
+212,https://leetcode.com/problems/word-search-ii,Word Search II,Hard,,55.0%,"Array, String, Backtracking, Trie, Matrix",all
+337,https://leetcode.com/problems/house-robber-iii,House Robber III,Medium,,50.0%,"Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,46.3%,"String, Stack, Bracket Sequences",all
+10,https://leetcode.com/problems/regular-expression-matching,Regular Expression Matching,Hard,,39.1%,"String, Dynamic Programming, Recursion",all

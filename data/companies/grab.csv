@@ -1,27 +1,31 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,100.0%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",6_months
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",6_months
 721,https://leetcode.com/problems/accounts-merge,Accounts Merge,Medium,,100.0%,"Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting",more_than_6m
-739,https://leetcode.com/problems/daily-temperatures,Daily Temperatures,Medium,,92.1%,"Array, Stack, Monotonic Stack",more_than_6m
-71,https://leetcode.com/problems/simplify-path,Simplify Path,Medium,,92.1%,"String, Stack",more_than_6m
-198,https://leetcode.com/problems/house-robber,House Robber,Medium,,92.1%,"Array, Dynamic Programming",more_than_6m
-459,https://leetcode.com/problems/repeated-substring-pattern,Repeated Substring Pattern,Easy,,92.1%,"String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm",more_than_6m
-1404,https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one,Number of Steps to Reduce a Number in Binary Representation to One,Medium,,81.0%,"String, Bit Manipulation, Simulation",more_than_6m
-560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,81.0%,"Array, Hash Table, Prefix Sum",more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,81.0%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,91.4%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+45,https://leetcode.com/problems/jump-game-ii,Jump Game II,Medium,,90.4%,"Array, Dynamic Programming, Greedy",more_than_6m
+739,https://leetcode.com/problems/daily-temperatures,Daily Temperatures,Medium,,88.4%,"Array, Stack, Monotonic Stack",more_than_6m
+71,https://leetcode.com/problems/simplify-path,Simplify Path,Medium,,80.5%,"String, Stack",more_than_6m
+198,https://leetcode.com/problems/house-robber,House Robber,Medium,,79.8%,"Array, Dynamic Programming",more_than_6m
+1404,https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one,Number of Steps to Reduce a Number in Binary Representation to One,Medium,,77.6%,"String, Bit Manipulation, Simulation",more_than_6m
+459,https://leetcode.com/problems/repeated-substring-pattern,Repeated Substring Pattern,Easy,,75.3%,"String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm",more_than_6m
+560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,74.6%,"Array, Hash Table, Prefix Sum",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,70.3%,"Array, Hash Table",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,61.8%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
 983,https://leetcode.com/problems/minimum-cost-for-tickets,Minimum Cost For Tickets,Medium,,100.0%,"Array, Dynamic Programming",all
 1073,https://leetcode.com/problems/adding-two-negabinary-numbers,Adding Two Negabinary Numbers,Medium,,100.0%,"Array, Math",all
 2086,https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters,Minimum Number of Food Buckets to Feed the Hamsters,Medium,,100.0%,"String, Dynamic Programming, Greedy",all
 1253,https://leetcode.com/problems/reconstruct-a-2-row-binary-matrix,Reconstruct a 2-Row Binary Matrix,Medium,,100.0%,"Array, Greedy, Matrix",all
-721,https://leetcode.com/problems/accounts-merge,Accounts Merge,Medium,,82.8%,"Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting",all
-71,https://leetcode.com/problems/simplify-path,Simplify Path,Medium,,75.7%,"String, Stack",all
-739,https://leetcode.com/problems/daily-temperatures,Daily Temperatures,Medium,,75.7%,"Array, Stack, Monotonic Stack",all
-198,https://leetcode.com/problems/house-robber,House Robber,Medium,,75.7%,"Array, Dynamic Programming",all
-459,https://leetcode.com/problems/repeated-substring-pattern,Repeated Substring Pattern,Easy,,75.7%,"String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,65.7%,"Array, Hash Table",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,65.7%,"String, Stack, Bracket Sequences",all
-1404,https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one,Number of Steps to Reduce a Number in Binary Representation to One,Medium,,65.7%,"String, Bit Manipulation, Simulation",all
-560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,65.7%,"Array, Hash Table, Prefix Sum",all
-45,https://leetcode.com/problems/jump-game-ii,Jump Game II,Medium,,65.7%,"Array, Dynamic Programming, Greedy",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,65.7%,"Two Pointers, String, Dynamic Programming, Manacher",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,65.7%,"Array, Hash Table, String, Sorting",all
-322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,65.7%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,63.7%,"String, Stack, Bracket Sequences",all
+322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,59.9%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",all
+721,https://leetcode.com/problems/accounts-merge,Accounts Merge,Medium,,58.4%,"Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,52.7%,"Array, Hash Table, String, Sorting",all
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,52.3%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+45,https://leetcode.com/problems/jump-game-ii,Jump Game II,Medium,,51.6%,"Array, Dynamic Programming, Greedy",all
+739,https://leetcode.com/problems/daily-temperatures,Daily Temperatures,Medium,,50.2%,"Array, Stack, Monotonic Stack",all
+71,https://leetcode.com/problems/simplify-path,Simplify Path,Medium,,44.6%,"String, Stack",all
+198,https://leetcode.com/problems/house-robber,House Robber,Medium,,44.1%,"Array, Dynamic Programming",all
+1404,https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one,Number of Steps to Reduce a Number in Binary Representation to One,Medium,,42.6%,"String, Bit Manipulation, Simulation",all
+459,https://leetcode.com/problems/repeated-substring-pattern,Repeated Substring Pattern,Easy,,41.0%,"String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm",all
+560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,40.4%,"Array, Hash Table, Prefix Sum",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,37.5%,"Array, Hash Table",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,31.6%,"Two Pointers, String, Dynamic Programming, Manacher",all

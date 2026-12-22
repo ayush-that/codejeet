@@ -1,0 +1,36 @@
+{
+  "id": "4110",
+  "title": "Find the Maximum Length of Valid Subsequence III",
+  "slug": "find-the-maximum-length-of-valid-subsequence-iii",
+  "difficulty": "Medium",
+  "category": "Algorithms",
+  "content_html": "",
+  "content_markdown": "",
+  "question": "",
+  "examples": "",
+  "constraints": "",
+  "topics": [
+    "Array",
+    "Two Pointers",
+    "Dynamic Programming",
+    "Greedy"
+  ],
+  "total_accepted": 364,
+  "total_submissions": 475,
+  "acceptance_rate": "76.6%",
+  "similar_questions": [
+    {
+      "title": "Find the Maximum Length of Valid Subsequence I",
+      "slug": "find-the-maximum-length-of-valid-subsequence-i",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-i/"
+    },
+    {
+      "title": "Find the Maximum Length of Valid Subsequence II",
+      "slug": "find-the-maximum-length-of-valid-subsequence-ii",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-ii/"
+    }
+  ],
+  "hints": null
+}

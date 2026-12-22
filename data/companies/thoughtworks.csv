@@ -1,6 +1,6 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",more_than_6m
 2239,https://leetcode.com/problems/find-closest-number-to-zero,Find Closest Number to Zero,Easy,,100.0%,Array,more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,75.4%,"Array, Hash Table",more_than_6m
 3226,https://leetcode.com/problems/number-of-bit-changes-to-make-two-integers-equal,Number of Bit Changes to Make Two Integers Equal,Easy,,100.0%,Bit Manipulation,all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,70.8%,"Array, Hash Table",all
-2239,https://leetcode.com/problems/find-closest-number-to-zero,Find Closest Number to Zero,Easy,,70.8%,Array,all
+2239,https://leetcode.com/problems/find-closest-number-to-zero,Find Closest Number to Zero,Easy,,55.8%,Array,all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,40.0%,"Array, Hash Table",all

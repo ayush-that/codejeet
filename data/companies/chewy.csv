@@ -1,10 +1,11 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",more_than_6m
-347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,89.6%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,89.6%,"Array, Sorting, Quicksort",more_than_6m
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,89.6%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
+283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,95.1%,"Array, Two Pointers",more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,92.0%,"Array, Sorting, Quicksort",more_than_6m
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,57.0%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",more_than_6m
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,5.0%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
 20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",all
-347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,89.2%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,89.2%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,89.2%,"Array, Sorting, Quicksort",all
-283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,89.2%,"Array, Two Pointers",all
+283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,95.0%,"Array, Two Pointers",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,91.8%,"Array, Sorting, Quicksort",all
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,55.6%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,5.0%,"Hash Table, Linked List, Design, Doubly-Linked List",all

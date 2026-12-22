@@ -1,14 +1,11 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-3334,https://leetcode.com/problems/find-the-maximum-factor-score-of-array,Find the Maximum Factor Score of Array,Medium,,100.0%,"Array, Math, Number Theory, Least Common Multiple",more_than_6m
-3265,https://leetcode.com/problems/count-almost-equal-pairs-i,Count Almost Equal Pairs I,Medium,,95.0%,"Array, Hash Table, Sorting, Counting, Enumeration",more_than_6m
-2032,https://leetcode.com/problems/two-out-of-three,Two Out of Three,Easy,,84.4%,"Array, Hash Table, Bit Manipulation",more_than_6m
-815,https://leetcode.com/problems/bus-routes,Bus Routes,Hard,,72.9%,"Array, Hash Table, Breadth-First Search",more_than_6m
-1476,https://leetcode.com/problems/subrectangle-queries,Subrectangle Queries,Medium,,72.9%,"Array, Design, Matrix",more_than_6m
-75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,63.8%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",more_than_6m
-3334,https://leetcode.com/problems/find-the-maximum-factor-score-of-array,Find the Maximum Factor Score of Array,Medium,,100.0%,"Array, Math, Number Theory, Least Common Multiple",all
-3265,https://leetcode.com/problems/count-almost-equal-pairs-i,Count Almost Equal Pairs I,Medium,,97.6%,"Array, Hash Table, Sorting, Counting, Enumeration",all
-2058,https://leetcode.com/problems/find-the-minimum-and-maximum-number-of-nodes-between-critical-points,Find the Minimum and Maximum Number of Nodes Between Critical Points,Medium,,94.9%,Linked List,all
-2032,https://leetcode.com/problems/two-out-of-three,Two Out of Three,Easy,,84.1%,"Array, Hash Table, Bit Manipulation",all
-815,https://leetcode.com/problems/bus-routes,Bus Routes,Hard,,72.4%,"Array, Hash Table, Breadth-First Search",all
-1476,https://leetcode.com/problems/subrectangle-queries,Subrectangle Queries,Medium,,72.4%,"Array, Design, Matrix",all
-75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,63.1%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",all
+3265,https://leetcode.com/problems/count-almost-equal-pairs-i,Count Almost Equal Pairs I,Medium,,100.0%,"Array, Hash Table, Sorting, Counting, Enumeration",more_than_6m
+2032,https://leetcode.com/problems/two-out-of-three,Two Out of Three,Easy,,82.2%,"Array, Hash Table, Bit Manipulation",more_than_6m
+815,https://leetcode.com/problems/bus-routes,Bus Routes,Hard,,69.0%,"Array, Hash Table, Breadth-First Search",more_than_6m
+1476,https://leetcode.com/problems/subrectangle-queries,Subrectangle Queries,Medium,,69.0%,"Array, Design, Matrix",more_than_6m
+2058,https://leetcode.com/problems/find-the-minimum-and-maximum-number-of-nodes-between-critical-points,Find the Minimum and Maximum Number of Nodes Between Critical Points,Medium,,100.0%,Linked List,all
+3265,https://leetcode.com/problems/count-almost-equal-pairs-i,Count Almost Equal Pairs I,Medium,,76.4%,"Array, Hash Table, Sorting, Counting, Enumeration",all
+2032,https://leetcode.com/problems/two-out-of-three,Two Out of Three,Easy,,61.5%,"Array, Hash Table, Bit Manipulation",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,59.0%,"String, Stack, Bracket Sequences",all
+815,https://leetcode.com/problems/bus-routes,Bus Routes,Hard,,50.4%,"Array, Hash Table, Breadth-First Search",all
+1476,https://leetcode.com/problems/subrectangle-queries,Subrectangle Queries,Medium,,50.4%,"Array, Design, Matrix",all

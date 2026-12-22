@@ -1,11 +1,11 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 3128,https://leetcode.com/problems/right-triangles,Right Triangles,Medium,,100.0%,"Array, Hash Table, Math, Combinatorics, Counting",all
-3131,https://leetcode.com/problems/find-the-integer-added-to-array-i,Find the Integer Added to Array I,Easy,,97.2%,Array,all
-3132,https://leetcode.com/problems/find-the-integer-added-to-array-ii,Find the Integer Added to Array II,Medium,,97.2%,"Array, Two Pointers, Sorting, Enumeration",all
-3144,https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency,Minimum Substring Partition of Equal Character Frequency,Medium,,97.2%,"Hash Table, String, Dynamic Programming, Counting",all
-3213,https://leetcode.com/problems/construct-string-with-minimum-cost,Construct String with Minimum Cost,Hard,,97.2%,"Array, String, Dynamic Programming, Suffix Array",all
-3180,https://leetcode.com/problems/maximum-total-reward-using-operations-i,Maximum Total Reward Using Operations I,Medium,,97.2%,"Array, Dynamic Programming, Bit Manipulation, Sorting",all
-3181,https://leetcode.com/problems/maximum-total-reward-using-operations-ii,Maximum Total Reward Using Operations II,Hard,,97.2%,"Array, Dynamic Programming, Bit Manipulation, Sorting",all
-3097,https://leetcode.com/problems/shortest-subarray-with-or-at-least-k-ii,Shortest Subarray With OR at Least K II,Medium,,97.2%,"Array, Bit Manipulation, Sliding Window",all
-3095,https://leetcode.com/problems/shortest-subarray-with-or-at-least-k-i,Shortest Subarray With OR at Least K I,Easy,,97.2%,"Array, Bit Manipulation, Sliding Window",all
-,https://leetcode.com/problems/delayed-count-of-equal-elements,Delayed Count of Equal Elements,Medium,,97.2%,"Array, Hash Table, Counting",all
+3131,https://leetcode.com/problems/find-the-integer-added-to-array-i,Find the Integer Added to Array I,Easy,,98.8%,Array,all
+3132,https://leetcode.com/problems/find-the-integer-added-to-array-ii,Find the Integer Added to Array II,Medium,,98.8%,"Array, Two Pointers, Sorting, Enumeration",all
+3144,https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency,Minimum Substring Partition of Equal Character Frequency,Medium,,98.8%,"Hash Table, String, Dynamic Programming, Counting",all
+3213,https://leetcode.com/problems/construct-string-with-minimum-cost,Construct String with Minimum Cost,Hard,,98.8%,"Array, String, Dynamic Programming, Suffix Array",all
+3180,https://leetcode.com/problems/maximum-total-reward-using-operations-i,Maximum Total Reward Using Operations I,Medium,,98.8%,"Array, Dynamic Programming, Bit Manipulation, Sorting",all
+3181,https://leetcode.com/problems/maximum-total-reward-using-operations-ii,Maximum Total Reward Using Operations II,Hard,,98.8%,"Array, Dynamic Programming, Bit Manipulation, Sorting",all
+3097,https://leetcode.com/problems/shortest-subarray-with-or-at-least-k-ii,Shortest Subarray With OR at Least K II,Medium,,98.8%,"Array, Bit Manipulation, Sliding Window",all
+3095,https://leetcode.com/problems/shortest-subarray-with-or-at-least-k-i,Shortest Subarray With OR at Least K I,Easy,,98.8%,"Array, Bit Manipulation, Sliding Window",all
+,https://leetcode.com/problems/delayed-count-of-equal-elements,Delayed Count of Equal Elements,Medium,,98.8%,"Array, Hash Table, Counting",all

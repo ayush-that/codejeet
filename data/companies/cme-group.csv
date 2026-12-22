@@ -3,6 +3,6 @@ ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,100.0%,"Array, String, Trie",3_months
 14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,100.0%,"Array, String, Trie",6_months
 134,https://leetcode.com/problems/gas-station,Gas Station,Medium,,100.0%,"Array, Greedy",more_than_6m
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,92.8%,"Array, String, Trie",more_than_6m
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,100.0%,"Array, String, Trie",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,51.1%,"Array, String, Trie",more_than_6m
 134,https://leetcode.com/problems/gas-station,Gas Station,Medium,,100.0%,"Array, Greedy",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,94.6%,"Array, String, Trie",all

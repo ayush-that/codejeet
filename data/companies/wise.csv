@@ -1,11 +1,11 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-348,https://leetcode.com/problems/design-tic-tac-toe,Design Tic-Tac-Toe,Medium,,100.0%,"Array, Hash Table, Design, Matrix, Simulation",6_months
-3649,https://leetcode.com/problems/number-of-perfect-pairs,Number of Perfect Pairs,Medium,,100.0%,"Array, Math, Two Pointers, Sorting",more_than_6m
-221,https://leetcode.com/problems/maximal-square,Maximal Square,Medium,,93.0%,"Array, Dynamic Programming, Matrix",more_than_6m
-348,https://leetcode.com/problems/design-tic-tac-toe,Design Tic-Tac-Toe,Medium,,93.0%,"Array, Hash Table, Design, Matrix, Simulation",more_than_6m
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,100.0%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",6_months
+348,https://leetcode.com/problems/design-tic-tac-toe,Design Tic-Tac-Toe,Medium,,100.0%,"Array, Hash Table, Design, Matrix, Simulation",more_than_6m
+3649,https://leetcode.com/problems/number-of-perfect-pairs,Number of Perfect Pairs,Medium,,97.4%,"Array, Math, Two Pointers, Sorting",more_than_6m
+362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,84.1%,"Array, Binary Search, Design, Queue, Data Stream",more_than_6m
+2451,https://leetcode.com/problems/odd-string-difference,Odd String Difference,Easy,,82.1%,"Array, Hash Table, String",more_than_6m
 348,https://leetcode.com/problems/design-tic-tac-toe,Design Tic-Tac-Toe,Medium,,100.0%,"Array, Hash Table, Design, Matrix, Simulation",all
-3649,https://leetcode.com/problems/number-of-perfect-pairs,Number of Perfect Pairs,Medium,,94.6%,"Array, Math, Two Pointers, Sorting",all
-221,https://leetcode.com/problems/maximal-square,Maximal Square,Medium,,87.7%,"Array, Dynamic Programming, Matrix",all
-2451,https://leetcode.com/problems/odd-string-difference,Odd String Difference,Easy,,78.0%,"Array, Hash Table, String",all
-362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,78.0%,"Array, Binary Search, Design, Queue, Data Stream",all
-253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,78.0%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
+3649,https://leetcode.com/problems/number-of-perfect-pairs,Number of Perfect Pairs,Medium,,97.3%,"Array, Math, Two Pointers, Sorting",all
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,87.8%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
+362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,83.3%,"Array, Binary Search, Design, Queue, Data Stream",all
+2451,https://leetcode.com/problems/odd-string-difference,Odd String Difference,Easy,,81.2%,"Array, Hash Table, String",all

@@ -1,70 +1,64 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 45,https://leetcode.com/problems/jump-game-ii,Jump Game II,Medium,,100.0%,"Array, Dynamic Programming, Greedy",30_days
 45,https://leetcode.com/problems/jump-game-ii,Jump Game II,Medium,,100.0%,"Array, Dynamic Programming, Greedy",3_months
-713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,100.0%,"Array, Binary Search, Sliding Window, Prefix Sum",6_months
 122,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,Best Time to Buy and Sell Stock II,Medium,,100.0%,"Array, Dynamic Programming, Greedy",6_months
-45,https://leetcode.com/problems/jump-game-ii,Jump Game II,Medium,,100.0%,"Array, Dynamic Programming, Greedy",6_months
+45,https://leetcode.com/problems/jump-game-ii,Jump Game II,Medium,,85.6%,"Array, Dynamic Programming, Greedy",6_months
 3514,https://leetcode.com/problems/number-of-unique-xor-triplets-ii,Number of Unique XOR Triplets II,Medium,,100.0%,"Array, Math, Bit Manipulation, Enumeration",more_than_6m
-3513,https://leetcode.com/problems/number-of-unique-xor-triplets-i,Number of Unique XOR Triplets I,Medium,,97.7%,"Array, Math, Bit Manipulation",more_than_6m
-197,https://leetcode.com/problems/rising-temperature,Rising Temperature,Easy,,85.2%,Database,more_than_6m
-2444,https://leetcode.com/problems/count-subarrays-with-fixed-bounds,Count Subarrays With Fixed Bounds,Hard,,80.8%,"Array, Queue, Sliding Window, Monotonic Queue",more_than_6m
-754,https://leetcode.com/problems/reach-a-number,Reach a Number,Medium,,80.8%,"Math, Binary Search",more_than_6m
-1639,https://leetcode.com/problems/number-of-ways-to-form-a-target-string-given-a-dictionary,Number of Ways to Form a Target String Given a Dictionary,Hard,,75.4%,"Array, String, Dynamic Programming",more_than_6m
-626,https://leetcode.com/problems/exchange-seats,Exchange Seats,Medium,,75.4%,Database,more_than_6m
-2858,https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable,Minimum Edge Reversals So Every Node Is Reachable,Hard,,68.4%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory",more_than_6m
-355,https://leetcode.com/problems/design-twitter,Design Twitter,Medium,,68.4%,"Hash Table, Linked List, Design, Heap (Priority Queue)",more_than_6m
-31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,68.4%,"Array, Two Pointers",more_than_6m
-886,https://leetcode.com/problems/possible-bipartition,Possible Bipartition,Medium,,68.4%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Graph Coloring, Bipartite Graph",more_than_6m
-805,https://leetcode.com/problems/split-array-with-same-average,Split Array With Same Average,Hard,,68.4%,"Array, Hash Table, Math, Dynamic Programming, Bit Manipulation, Meet in the Middle, Bitmask",more_than_6m
-1235,https://leetcode.com/problems/maximum-profit-in-job-scheduling,Maximum Profit in Job Scheduling,Hard,,68.4%,"Array, Binary Search, Dynamic Programming, Sorting",more_than_6m
-115,https://leetcode.com/problems/distinct-subsequences,Distinct Subsequences,Hard,,68.4%,"String, Dynamic Programming",more_than_6m
-1326,https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden,Minimum Number of Taps to Open to Water a Garden,Hard,,58.5%,"Array, Dynamic Programming, Greedy",more_than_6m
-180,https://leetcode.com/problems/consecutive-numbers,Consecutive Numbers,Medium,,58.5%,Database,more_than_6m
-2187,https://leetcode.com/problems/minimum-time-to-complete-trips,Minimum Time to Complete Trips,Medium,,58.5%,"Array, Binary Search",more_than_6m
-735,https://leetcode.com/problems/asteroid-collision,Asteroid Collision,Medium,,58.5%,"Array, Stack, Simulation",more_than_6m
-1944,https://leetcode.com/problems/number-of-visible-people-in-a-queue,Number of Visible People in a Queue,Hard,,58.5%,"Array, Stack, Monotonic Stack",more_than_6m
-328,https://leetcode.com/problems/odd-even-linked-list,Odd Even Linked List,Medium,,58.5%,Linked List,more_than_6m
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,58.5%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,58.5%,"Array, Two Pointers, Sorting",more_than_6m
-2603,https://leetcode.com/problems/collect-coins-in-a-tree,Collect Coins in a Tree,Hard,,58.5%,"Array, Tree, Graph Theory, Topological Sort",more_than_6m
-2751,https://leetcode.com/problems/robot-collisions,Robot Collisions,Hard,,58.5%,"Array, Stack, Sorting, Simulation",more_than_6m
-76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,58.5%,"Hash Table, String, Sliding Window",more_than_6m
-587,https://leetcode.com/problems/erect-the-fence,Erect the Fence,Hard,,58.5%,"Array, Math, Geometry, Convex Hull, Polygons",more_than_6m
-149,https://leetcode.com/problems/max-points-on-a-line,Max Points on a Line,Hard,,58.5%,"Array, Hash Table, Math, Geometry, Euclidean Algorithm, Greatest Common Divisor",more_than_6m
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,58.5%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
-3514,https://leetcode.com/problems/number-of-unique-xor-triplets-ii,Number of Unique XOR Triplets II,Medium,,100.0%,"Array, Math, Bit Manipulation, Enumeration",all
-3513,https://leetcode.com/problems/number-of-unique-xor-triplets-i,Number of Unique XOR Triplets I,Medium,,97.6%,"Array, Math, Bit Manipulation",all
-2930,https://leetcode.com/problems/number-of-strings-which-can-be-rearranged-to-contain-substring,Number of Strings Which Can Be Rearranged to Contain Substring,Medium,,92.0%,"Math, Dynamic Programming, Combinatorics",all
-2959,https://leetcode.com/problems/number-of-possible-sets-of-closing-branches,Number of Possible Sets of Closing Branches,Hard,,92.0%,"Bit Manipulation, Graph Theory, Heap (Priority Queue), Enumeration, Shortest Path",all
-2953,https://leetcode.com/problems/count-complete-substrings,Count Complete Substrings,Hard,,92.0%,"Hash Table, String, Sliding Window",all
-,https://leetcode.com/problems/design-exam-scores-tracker,Design Exam Scores Tracker,Medium,,92.0%,"Array, Binary Search, Design, Prefix Sum",all
-3715,https://leetcode.com/problems/sum-of-perfect-square-ancestors,Sum of Perfect Square Ancestors,Hard,,92.0%,"Array, Hash Table, Math, Tree, Depth-First Search, Counting, Number Theory",all
-197,https://leetcode.com/problems/rising-temperature,Rising Temperature,Easy,,84.7%,Database,all
-2444,https://leetcode.com/problems/count-subarrays-with-fixed-bounds,Count Subarrays With Fixed Bounds,Hard,,80.1%,"Array, Queue, Sliding Window, Monotonic Queue",all
-754,https://leetcode.com/problems/reach-a-number,Reach a Number,Medium,,80.1%,"Math, Binary Search",all
-1639,https://leetcode.com/problems/number-of-ways-to-form-a-target-string-given-a-dictionary,Number of Ways to Form a Target String Given a Dictionary,Hard,,74.5%,"Array, String, Dynamic Programming",all
-626,https://leetcode.com/problems/exchange-seats,Exchange Seats,Medium,,74.5%,Database,all
-2858,https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable,Minimum Edge Reversals So Every Node Is Reachable,Hard,,67.2%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory",all
-355,https://leetcode.com/problems/design-twitter,Design Twitter,Medium,,67.2%,"Hash Table, Linked List, Design, Heap (Priority Queue)",all
-31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,67.2%,"Array, Two Pointers",all
-328,https://leetcode.com/problems/odd-even-linked-list,Odd Even Linked List,Medium,,67.2%,Linked List,all
-886,https://leetcode.com/problems/possible-bipartition,Possible Bipartition,Medium,,67.2%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Graph Coloring, Bipartite Graph",all
-805,https://leetcode.com/problems/split-array-with-same-average,Split Array With Same Average,Hard,,67.2%,"Array, Hash Table, Math, Dynamic Programming, Bit Manipulation, Meet in the Middle, Bitmask",all
-115,https://leetcode.com/problems/distinct-subsequences,Distinct Subsequences,Hard,,67.2%,"String, Dynamic Programming",all
-1235,https://leetcode.com/problems/maximum-profit-in-job-scheduling,Maximum Profit in Job Scheduling,Hard,,67.2%,"Array, Binary Search, Dynamic Programming, Sorting",all
-1326,https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden,Minimum Number of Taps to Open to Water a Garden,Hard,,57.0%,"Array, Dynamic Programming, Greedy",all
-180,https://leetcode.com/problems/consecutive-numbers,Consecutive Numbers,Medium,,57.0%,Database,all
-2187,https://leetcode.com/problems/minimum-time-to-complete-trips,Minimum Time to Complete Trips,Medium,,57.0%,"Array, Binary Search",all
-735,https://leetcode.com/problems/asteroid-collision,Asteroid Collision,Medium,,57.0%,"Array, Stack, Simulation",all
-1944,https://leetcode.com/problems/number-of-visible-people-in-a-queue,Number of Visible People in a Queue,Hard,,57.0%,"Array, Stack, Monotonic Stack",all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,57.0%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,57.0%,"Array, Two Pointers, Sorting",all
-2603,https://leetcode.com/problems/collect-coins-in-a-tree,Collect Coins in a Tree,Hard,,57.0%,"Array, Tree, Graph Theory, Topological Sort",all
-2751,https://leetcode.com/problems/robot-collisions,Robot Collisions,Hard,,57.0%,"Array, Stack, Sorting, Simulation",all
-76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,57.0%,"Hash Table, String, Sliding Window",all
-587,https://leetcode.com/problems/erect-the-fence,Erect the Fence,Hard,,57.0%,"Array, Math, Geometry, Convex Hull, Polygons",all
-149,https://leetcode.com/problems/max-points-on-a-line,Max Points on a Line,Hard,,57.0%,"Array, Hash Table, Math, Geometry, Euclidean Algorithm, Greatest Common Divisor",all
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,57.0%,"Array, Divide and Conquer, Dynamic Programming",all
-713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,57.0%,"Array, Binary Search, Sliding Window, Prefix Sum",all
-122,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,Best Time to Buy and Sell Stock II,Medium,,57.0%,"Array, Dynamic Programming, Greedy",all
-45,https://leetcode.com/problems/jump-game-ii,Jump Game II,Medium,,57.0%,"Array, Dynamic Programming, Greedy",all
+3513,https://leetcode.com/problems/number-of-unique-xor-triplets-i,Number of Unique XOR Triplets I,Medium,,96.3%,"Array, Math, Bit Manipulation",more_than_6m
+197,https://leetcode.com/problems/rising-temperature,Rising Temperature,Easy,,78.2%,Database,more_than_6m
+754,https://leetcode.com/problems/reach-a-number,Reach a Number,Medium,,74.7%,"Math, Binary Search",more_than_6m
+115,https://leetcode.com/problems/distinct-subsequences,Distinct Subsequences,Hard,,74.3%,"String, Dynamic Programming",more_than_6m
+1235,https://leetcode.com/problems/maximum-profit-in-job-scheduling,Maximum Profit in Job Scheduling,Hard,,73.0%,"Array, Binary Search, Dynamic Programming, Sorting",more_than_6m
+1639,https://leetcode.com/problems/number-of-ways-to-form-a-target-string-given-a-dictionary,Number of Ways to Form a Target String Given a Dictionary,Hard,,70.6%,"Array, String, Dynamic Programming",more_than_6m
+2444,https://leetcode.com/problems/count-subarrays-with-fixed-bounds,Count Subarrays With Fixed Bounds,Hard,,67.6%,"Array, Queue, Sliding Window, Monotonic Queue",more_than_6m
+328,https://leetcode.com/problems/odd-even-linked-list,Odd Even Linked List,Medium,,62.1%,Linked List,more_than_6m
+587,https://leetcode.com/problems/erect-the-fence,Erect the Fence,Hard,,61.1%,"Array, Math, Geometry, Convex Hull, Polygons",more_than_6m
+805,https://leetcode.com/problems/split-array-with-same-average,Split Array With Same Average,Hard,,60.9%,"Array, Hash Table, Math, Dynamic Programming, Bit Manipulation, Meet in the Middle, Bitmask",more_than_6m
+31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,60.6%,"Array, Two Pointers",more_than_6m
+626,https://leetcode.com/problems/exchange-seats,Exchange Seats,Medium,,58.4%,Database,more_than_6m
+355,https://leetcode.com/problems/design-twitter,Design Twitter,Medium,,56.7%,"Hash Table, Linked List, Design, Heap (Priority Queue)",more_than_6m
+2751,https://leetcode.com/problems/robot-collisions,Robot Collisions,Hard,,56.1%,"Array, Stack, Sorting, Simulation",more_than_6m
+2603,https://leetcode.com/problems/collect-coins-in-a-tree,Collect Coins in a Tree,Hard,,55.9%,"Array, Tree, Graph Theory, Topological Sort",more_than_6m
+76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,55.1%,"Hash Table, String, Sliding Window",more_than_6m
+886,https://leetcode.com/problems/possible-bipartition,Possible Bipartition,Medium,,53.6%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Graph Coloring, Bipartite Graph",more_than_6m
+2187,https://leetcode.com/problems/minimum-time-to-complete-trips,Minimum Time to Complete Trips,Medium,,48.6%,"Array, Binary Search",more_than_6m
+53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,47.9%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
+735,https://leetcode.com/problems/asteroid-collision,Asteroid Collision,Medium,,47.7%,"Array, Stack, Simulation",more_than_6m
+180,https://leetcode.com/problems/consecutive-numbers,Consecutive Numbers,Medium,,44.0%,Database,more_than_6m
+149,https://leetcode.com/problems/max-points-on-a-line,Max Points on a Line,Hard,,43.4%,"Array, Hash Table, Math, Geometry, Euclidean Algorithm, Greatest Common Divisor",more_than_6m
+15,https://leetcode.com/problems/3sum,3Sum,Medium,,37.7%,"Array, Two Pointers, Sorting",more_than_6m
+1326,https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden,Minimum Number of Taps to Open to Water a Garden,Hard,,5.0%,"Array, Dynamic Programming, Greedy",more_than_6m
+2930,https://leetcode.com/problems/number-of-strings-which-can-be-rearranged-to-contain-substring,Number of Strings Which Can Be Rearranged to Contain Substring,Medium,,100.0%,"Math, Dynamic Programming, Combinatorics",all
+2959,https://leetcode.com/problems/number-of-possible-sets-of-closing-branches,Number of Possible Sets of Closing Branches,Hard,,100.0%,"Bit Manipulation, Graph Theory, Heap (Priority Queue), Enumeration, Shortest Path",all
+2953,https://leetcode.com/problems/count-complete-substrings,Count Complete Substrings,Hard,,100.0%,"Hash Table, String, Sliding Window",all
+,https://leetcode.com/problems/design-exam-scores-tracker,Design Exam Scores Tracker,Medium,,100.0%,"Array, Binary Search, Design, Prefix Sum",all
+3715,https://leetcode.com/problems/sum-of-perfect-square-ancestors,Sum of Perfect Square Ancestors,Hard,,100.0%,"Array, Hash Table, Math, Tree, Depth-First Search, Counting, Number Theory",all
+3514,https://leetcode.com/problems/number-of-unique-xor-triplets-ii,Number of Unique XOR Triplets II,Medium,,79.5%,"Array, Math, Bit Manipulation, Enumeration",all
+3513,https://leetcode.com/problems/number-of-unique-xor-triplets-i,Number of Unique XOR Triplets I,Medium,,76.2%,"Array, Math, Bit Manipulation",all
+197,https://leetcode.com/problems/rising-temperature,Rising Temperature,Easy,,60.3%,Database,all
+122,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,Best Time to Buy and Sell Stock II,Medium,,57.4%,"Array, Dynamic Programming, Greedy",all
+754,https://leetcode.com/problems/reach-a-number,Reach a Number,Medium,,57.3%,"Math, Binary Search",all
+713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,57.3%,"Array, Binary Search, Sliding Window, Prefix Sum",all
+115,https://leetcode.com/problems/distinct-subsequences,Distinct Subsequences,Hard,,56.9%,"String, Dynamic Programming",all
+1235,https://leetcode.com/problems/maximum-profit-in-job-scheduling,Maximum Profit in Job Scheduling,Hard,,55.8%,"Array, Binary Search, Dynamic Programming, Sorting",all
+1944,https://leetcode.com/problems/number-of-visible-people-in-a-queue,Number of Visible People in a Queue,Hard,,54.4%,"Array, Stack, Monotonic Stack",all
+1639,https://leetcode.com/problems/number-of-ways-to-form-a-target-string-given-a-dictionary,Number of Ways to Form a Target String Given a Dictionary,Hard,,53.7%,"Array, String, Dynamic Programming",all
+2444,https://leetcode.com/problems/count-subarrays-with-fixed-bounds,Count Subarrays With Fixed Bounds,Hard,,51.0%,"Array, Queue, Sliding Window, Monotonic Queue",all
+328,https://leetcode.com/problems/odd-even-linked-list,Odd Even Linked List,Medium,,46.2%,Linked List,all
+587,https://leetcode.com/problems/erect-the-fence,Erect the Fence,Hard,,45.4%,"Array, Math, Geometry, Convex Hull, Polygons",all
+45,https://leetcode.com/problems/jump-game-ii,Jump Game II,Medium,,45.3%,"Array, Dynamic Programming, Greedy",all
+805,https://leetcode.com/problems/split-array-with-same-average,Split Array With Same Average,Hard,,45.2%,"Array, Hash Table, Math, Dynamic Programming, Bit Manipulation, Meet in the Middle, Bitmask",all
+31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,44.9%,"Array, Two Pointers",all
+626,https://leetcode.com/problems/exchange-seats,Exchange Seats,Medium,,43.0%,Database,all
+355,https://leetcode.com/problems/design-twitter,Design Twitter,Medium,,41.5%,"Hash Table, Linked List, Design, Heap (Priority Queue)",all
+2751,https://leetcode.com/problems/robot-collisions,Robot Collisions,Hard,,41.0%,"Array, Stack, Sorting, Simulation",all
+2603,https://leetcode.com/problems/collect-coins-in-a-tree,Collect Coins in a Tree,Hard,,40.9%,"Array, Tree, Graph Theory, Topological Sort",all
+76,https://leetcode.com/problems/minimum-window-substring,Minimum Window Substring,Hard,,40.1%,"Hash Table, String, Sliding Window",all
+886,https://leetcode.com/problems/possible-bipartition,Possible Bipartition,Medium,,38.9%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Graph Coloring, Bipartite Graph",all
+2187,https://leetcode.com/problems/minimum-time-to-complete-trips,Minimum Time to Complete Trips,Medium,,34.5%,"Array, Binary Search",all
+53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,34.0%,"Array, Divide and Conquer, Dynamic Programming",all
+735,https://leetcode.com/problems/asteroid-collision,Asteroid Collision,Medium,,33.8%,"Array, Stack, Simulation",all
+180,https://leetcode.com/problems/consecutive-numbers,Consecutive Numbers,Medium,,30.6%,Database,all
+149,https://leetcode.com/problems/max-points-on-a-line,Max Points on a Line,Hard,,30.2%,"Array, Hash Table, Math, Geometry, Euclidean Algorithm, Greatest Common Divisor",all
+15,https://leetcode.com/problems/3sum,3Sum,Medium,,25.4%,"Array, Two Pointers, Sorting",all
+1326,https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden,Minimum Number of Taps to Open to Water a Garden,Hard,,5.0%,"Array, Dynamic Programming, Greedy",all

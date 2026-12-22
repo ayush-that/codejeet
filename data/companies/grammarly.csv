@@ -1,65 +1,62 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-1028,https://leetcode.com/problems/recover-a-tree-from-preorder-traversal,Recover a Tree From Preorder Traversal,Hard,,100.0%,"String, Tree, Depth-First Search, Binary Tree",3_months
-139,https://leetcode.com/problems/word-break,Word Break,Medium,,90.1%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",3_months
-35,https://leetcode.com/problems/search-insert-position,Search Insert Position,Easy,,90.1%,"Array, Binary Search",3_months
-2054,https://leetcode.com/problems/two-best-non-overlapping-events,Two Best Non-Overlapping Events,Medium,,90.1%,"Array, Binary Search, Dynamic Programming, Sorting, Heap (Priority Queue)",3_months
-435,https://leetcode.com/problems/non-overlapping-intervals,Non-overlapping Intervals,Medium,,90.1%,"Array, Dynamic Programming, Greedy, Sorting",3_months
-435,https://leetcode.com/problems/non-overlapping-intervals,Non-overlapping Intervals,Medium,,100.0%,"Array, Dynamic Programming, Greedy, Sorting",6_months
+2054,https://leetcode.com/problems/two-best-non-overlapping-events,Two Best Non-Overlapping Events,Medium,,100.0%,"Array, Binary Search, Dynamic Programming, Sorting, Heap (Priority Queue)",30_days
+2054,https://leetcode.com/problems/two-best-non-overlapping-events,Two Best Non-Overlapping Events,Medium,,100.0%,"Array, Binary Search, Dynamic Programming, Sorting, Heap (Priority Queue)",3_months
+435,https://leetcode.com/problems/non-overlapping-intervals,Non-overlapping Intervals,Medium,,89.9%,"Array, Dynamic Programming, Greedy, Sorting",3_months
 2054,https://leetcode.com/problems/two-best-non-overlapping-events,Two Best Non-Overlapping Events,Medium,,100.0%,"Array, Binary Search, Dynamic Programming, Sorting, Heap (Priority Queue)",6_months
-1028,https://leetcode.com/problems/recover-a-tree-from-preorder-traversal,Recover a Tree From Preorder Traversal,Hard,,97.4%,"String, Tree, Depth-First Search, Binary Tree",6_months
-35,https://leetcode.com/problems/search-insert-position,Search Insert Position,Easy,,87.2%,"Array, Binary Search",6_months
-3144,https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency,Minimum Substring Partition of Equal Character Frequency,Medium,,87.2%,"Hash Table, String, Dynamic Programming, Counting",6_months
-79,https://leetcode.com/problems/word-search,Word Search,Medium,,67.1%,"Array, String, Backtracking, Depth-First Search, Matrix",6_months
-139,https://leetcode.com/problems/word-break,Word Break,Medium,,67.1%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",6_months
+435,https://leetcode.com/problems/non-overlapping-intervals,Non-overlapping Intervals,Medium,,91.1%,"Array, Dynamic Programming, Greedy, Sorting",6_months
+1028,https://leetcode.com/problems/recover-a-tree-from-preorder-traversal,Recover a Tree From Preorder Traversal,Hard,,85.7%,"String, Tree, Depth-First Search, Binary Tree",6_months
+35,https://leetcode.com/problems/search-insert-position,Search Insert Position,Easy,,81.6%,"Array, Binary Search",6_months
+79,https://leetcode.com/problems/word-search,Word Search,Medium,,75.8%,"Array, String, Backtracking, Depth-First Search, Matrix",6_months
+139,https://leetcode.com/problems/word-break,Word Break,Medium,,67.8%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",6_months
+3144,https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency,Minimum Substring Partition of Equal Character Frequency,Medium,,67.3%,"Hash Table, String, Dynamic Programming, Counting",6_months
+138,https://leetcode.com/problems/copy-list-with-random-pointer,Copy List with Random Pointer,Medium,,55.7%,"Hash Table, Linked List",6_months
 56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,100.0%,"Array, Sorting, Quicksort",more_than_6m
-1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,97.2%,"String, Stack",more_than_6m
-1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,95.6%,"String, Stack",more_than_6m
-380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,95.6%,"Array, Hash Table, Math, Design, Randomized",more_than_6m
-966,https://leetcode.com/problems/vowel-spellchecker,Vowel Spellchecker,Medium,,92.2%,"Array, Hash Table, String",more_than_6m
-33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,90.2%,"Array, Binary Search",more_than_6m
-187,https://leetcode.com/problems/repeated-dna-sequences,Repeated DNA Sequences,Medium,,88.1%,"Hash Table, String, Bit Manipulation, Sliding Window, Rolling Hash, Hash Function, Z Algorithm, Boyer–Moore String-Search Algorithm",more_than_6m
-70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,88.1%,"Math, Dynamic Programming, Memoization",more_than_6m
-22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,83.1%,"String, Dynamic Programming, Backtracking, Bracket Sequences",more_than_6m
-69,https://leetcode.com/problems/sqrtx,Sqrt(x),Easy,,83.1%,"Math, Binary Search, Newton's Method",more_than_6m
-507,https://leetcode.com/problems/perfect-number,Perfect Number,Easy,,80.1%,Math,more_than_6m
-359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,76.6%,"Hash Table, Design, Data Stream",more_than_6m
-404,https://leetcode.com/problems/sum-of-left-leaves,Sum of Left Leaves,Easy,,76.6%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",more_than_6m
-150,https://leetcode.com/problems/evaluate-reverse-polish-notation,Evaluate Reverse Polish Notation,Medium,,67.5%,"Array, Math, Stack",more_than_6m
-35,https://leetcode.com/problems/search-insert-position,Search Insert Position,Easy,,67.5%,"Array, Binary Search",more_than_6m
-208,https://leetcode.com/problems/implement-trie-prefix-tree,Implement Trie (Prefix Tree),Medium,,61.1%,"Hash Table, String, Design, Trie",more_than_6m
-1461,https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k,Check If a String Contains All Binary Codes of Size K,Medium,,61.1%,"Hash Table, String, Bit Manipulation, Rolling Hash, Hash Function, Directed Acyclic Graph",more_than_6m
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,52.0%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
-79,https://leetcode.com/problems/word-search,Word Search,Medium,,52.0%,"Array, String, Backtracking, Depth-First Search, Matrix",more_than_6m
-2075,https://leetcode.com/problems/decode-the-slanted-ciphertext,Decode the Slanted Ciphertext,Medium,,52.0%,"String, Simulation",more_than_6m
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,52.0%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
-62,https://leetcode.com/problems/unique-paths,Unique Paths,Medium,,52.0%,"Math, Dynamic Programming, Combinatorics",more_than_6m
-139,https://leetcode.com/problems/word-break,Word Break,Medium,,52.0%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",more_than_6m
-435,https://leetcode.com/problems/non-overlapping-intervals,Non-overlapping Intervals,Medium,,52.0%,"Array, Dynamic Programming, Greedy, Sorting",more_than_6m
-2054,https://leetcode.com/problems/two-best-non-overlapping-events,Two Best Non-Overlapping Events,Medium,,52.0%,"Array, Binary Search, Dynamic Programming, Sorting, Heap (Priority Queue)",more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,100.0%,"Array, Sorting, Quicksort",all
-1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,97.1%,"String, Stack",all
-1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,95.5%,"String, Stack",all
-380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,95.5%,"Array, Hash Table, Math, Design, Randomized",all
-966,https://leetcode.com/problems/vowel-spellchecker,Vowel Spellchecker,Medium,,92.0%,"Array, Hash Table, String",all
-33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,90.0%,"Array, Binary Search",all
-435,https://leetcode.com/problems/non-overlapping-intervals,Non-overlapping Intervals,Medium,,90.0%,"Array, Dynamic Programming, Greedy, Sorting",all
-2054,https://leetcode.com/problems/two-best-non-overlapping-events,Two Best Non-Overlapping Events,Medium,,90.0%,"Array, Binary Search, Dynamic Programming, Sorting, Heap (Priority Queue)",all
-187,https://leetcode.com/problems/repeated-dna-sequences,Repeated DNA Sequences,Medium,,87.8%,"Hash Table, String, Bit Manipulation, Sliding Window, Rolling Hash, Hash Function, Z Algorithm, Boyer–Moore String-Search Algorithm",all
-70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,87.8%,"Math, Dynamic Programming, Memoization",all
-35,https://leetcode.com/problems/search-insert-position,Search Insert Position,Easy,,85.4%,"Array, Binary Search",all
-22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,82.7%,"String, Dynamic Programming, Backtracking, Bracket Sequences",all
-69,https://leetcode.com/problems/sqrtx,Sqrt(x),Easy,,82.7%,"Math, Binary Search, Newton's Method",all
-1028,https://leetcode.com/problems/recover-a-tree-from-preorder-traversal,Recover a Tree From Preorder Traversal,Hard,,82.7%,"String, Tree, Depth-First Search, Binary Tree",all
-507,https://leetcode.com/problems/perfect-number,Perfect Number,Easy,,79.6%,Math,all
-359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,76.1%,"Hash Table, Design, Data Stream",all
-404,https://leetcode.com/problems/sum-of-left-leaves,Sum of Left Leaves,Easy,,76.1%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
-3144,https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency,Minimum Substring Partition of Equal Character Frequency,Medium,,71.9%,"Hash Table, String, Dynamic Programming, Counting",all
-139,https://leetcode.com/problems/word-break,Word Break,Medium,,66.8%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",all
-79,https://leetcode.com/problems/word-search,Word Search,Medium,,66.8%,"Array, String, Backtracking, Depth-First Search, Matrix",all
-150,https://leetcode.com/problems/evaluate-reverse-polish-notation,Evaluate Reverse Polish Notation,Medium,,66.8%,"Array, Math, Stack",all
-208,https://leetcode.com/problems/implement-trie-prefix-tree,Implement Trie (Prefix Tree),Medium,,60.2%,"Hash Table, String, Design, Trie",all
-1461,https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k,Check If a String Contains All Binary Codes of Size K,Medium,,60.2%,"Hash Table, String, Bit Manipulation, Rolling Hash, Hash Function, Directed Acyclic Graph",all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,51.0%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-2075,https://leetcode.com/problems/decode-the-slanted-ciphertext,Decode the Slanted Ciphertext,Medium,,51.0%,"String, Simulation",all
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,51.0%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
-62,https://leetcode.com/problems/unique-paths,Unique Paths,Medium,,51.0%,"Math, Dynamic Programming, Combinatorics",all
+1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,91.3%,"String, Stack",more_than_6m
+966,https://leetcode.com/problems/vowel-spellchecker,Vowel Spellchecker,Medium,,90.7%,"Array, Hash Table, String",more_than_6m
+435,https://leetcode.com/problems/non-overlapping-intervals,Non-overlapping Intervals,Medium,,90.2%,"Array, Dynamic Programming, Greedy, Sorting",more_than_6m
+380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,84.3%,"Array, Hash Table, Math, Design, Randomized",more_than_6m
+33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,82.7%,"Array, Binary Search",more_than_6m
+359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,80.0%,"Hash Table, Design, Data Stream",more_than_6m
+1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,79.4%,"String, Stack",more_than_6m
+187,https://leetcode.com/problems/repeated-dna-sequences,Repeated DNA Sequences,Medium,,79.1%,"Hash Table, String, Bit Manipulation, Sliding Window, Rolling Hash, Hash Function, Z Algorithm, Boyer–Moore String-Search Algorithm",more_than_6m
+35,https://leetcode.com/problems/search-insert-position,Search Insert Position,Easy,,78.3%,"Array, Binary Search",more_than_6m
+70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,78.2%,"Math, Dynamic Programming, Memoization",more_than_6m
+69,https://leetcode.com/problems/sqrtx,Sqrt(x),Easy,,77.7%,"Math, Binary Search, Newton's Method",more_than_6m
+2054,https://leetcode.com/problems/two-best-non-overlapping-events,Two Best Non-Overlapping Events,Medium,,72.6%,"Array, Binary Search, Dynamic Programming, Sorting, Heap (Priority Queue)",more_than_6m
+404,https://leetcode.com/problems/sum-of-left-leaves,Sum of Left Leaves,Easy,,71.2%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",more_than_6m
+507,https://leetcode.com/problems/perfect-number,Perfect Number,Easy,,70.4%,Math,more_than_6m
+3144,https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency,Minimum Substring Partition of Equal Character Frequency,Medium,,63.9%,"Hash Table, String, Dynamic Programming, Counting",more_than_6m
+1028,https://leetcode.com/problems/recover-a-tree-from-preorder-traversal,Recover a Tree From Preorder Traversal,Hard,,63.5%,"String, Tree, Depth-First Search, Binary Tree",more_than_6m
+150,https://leetcode.com/problems/evaluate-reverse-polish-notation,Evaluate Reverse Polish Notation,Medium,,62.9%,"Array, Math, Stack",more_than_6m
+22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,60.6%,"String, Dynamic Programming, Backtracking, Bracket Sequences",more_than_6m
+1461,https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k,Check If a String Contains All Binary Codes of Size K,Medium,,57.7%,"Hash Table, String, Bit Manipulation, Rolling Hash, Hash Function, Directed Acyclic Graph",more_than_6m
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,43.7%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+79,https://leetcode.com/problems/word-search,Word Search,Medium,,42.6%,"Array, String, Backtracking, Depth-First Search, Matrix",more_than_6m
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,41.7%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
+62,https://leetcode.com/problems/unique-paths,Unique Paths,Medium,,27.5%,"Math, Dynamic Programming, Combinatorics",more_than_6m
+2054,https://leetcode.com/problems/two-best-non-overlapping-events,Two Best Non-Overlapping Events,Medium,,100.0%,"Array, Binary Search, Dynamic Programming, Sorting, Heap (Priority Queue)",all
+435,https://leetcode.com/problems/non-overlapping-intervals,Non-overlapping Intervals,Medium,,98.7%,"Array, Dynamic Programming, Greedy, Sorting",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,88.8%,"Array, Sorting, Quicksort",all
+35,https://leetcode.com/problems/search-insert-position,Search Insert Position,Easy,,88.1%,"Array, Binary Search",all
+1028,https://leetcode.com/problems/recover-a-tree-from-preorder-traversal,Recover a Tree From Preorder Traversal,Hard,,86.2%,"String, Tree, Depth-First Search, Binary Tree",all
+1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,80.7%,"String, Stack",all
+966,https://leetcode.com/problems/vowel-spellchecker,Vowel Spellchecker,Medium,,80.2%,"Array, Hash Table, String",all
+380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,74.2%,"Array, Hash Table, Math, Design, Randomized",all
+3144,https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency,Minimum Substring Partition of Equal Character Frequency,Medium,,73.4%,"Hash Table, String, Dynamic Programming, Counting",all
+79,https://leetcode.com/problems/word-search,Word Search,Medium,,73.3%,"Array, String, Backtracking, Depth-First Search, Matrix",all
+33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,72.8%,"Array, Binary Search",all
+359,https://leetcode.com/problems/logger-rate-limiter,Logger Rate Limiter,Easy,,70.2%,"Hash Table, Design, Data Stream",all
+1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,69.7%,"String, Stack",all
+187,https://leetcode.com/problems/repeated-dna-sequences,Repeated DNA Sequences,Medium,,69.4%,"Hash Table, String, Bit Manipulation, Sliding Window, Rolling Hash, Hash Function, Z Algorithm, Boyer–Moore String-Search Algorithm",all
+70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,68.6%,"Math, Dynamic Programming, Memoization",all
+69,https://leetcode.com/problems/sqrtx,Sqrt(x),Easy,,68.1%,"Math, Binary Search, Newton's Method",all
+139,https://leetcode.com/problems/word-break,Word Break,Medium,,66.4%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",all
+404,https://leetcode.com/problems/sum-of-left-leaves,Sum of Left Leaves,Easy,,62.0%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
+507,https://leetcode.com/problems/perfect-number,Perfect Number,Easy,,61.3%,Math,all
+150,https://leetcode.com/problems/evaluate-reverse-polish-notation,Evaluate Reverse Polish Notation,Medium,,54.4%,"Array, Math, Stack",all
+22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,52.2%,"String, Dynamic Programming, Backtracking, Bracket Sequences",all
+1461,https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k,Check If a String Contains All Binary Codes of Size K,Medium,,49.6%,"Hash Table, String, Bit Manipulation, Rolling Hash, Hash Function, Directed Acyclic Graph",all
+138,https://leetcode.com/problems/copy-list-with-random-pointer,Copy List with Random Pointer,Medium,,46.4%,"Hash Table, Linked List",all
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,36.6%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,34.8%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
+62,https://leetcode.com/problems/unique-paths,Unique Paths,Medium,,22.0%,"Math, Dynamic Programming, Combinatorics",all

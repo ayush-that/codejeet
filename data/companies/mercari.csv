@@ -6,4 +6,4 @@ ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 2598,https://leetcode.com/problems/smallest-missing-non-negative-integer-after-operations,Smallest Missing Non-negative Integer After Operations,Medium,,100.0%,"Array, Hash Table, Math, Greedy",all
 1403,https://leetcode.com/problems/minimum-subsequence-in-non-increasing-order,Minimum Subsequence in Non-Increasing Order,Easy,,100.0%,"Array, Greedy, Sorting",all
 1432,https://leetcode.com/problems/max-difference-you-can-get-from-changing-an-integer,Max Difference You Can Get From Changing an Integer,Medium,,100.0%,"Math, Greedy",all
-1396,https://leetcode.com/problems/design-underground-system,Design Underground System,Medium,,89.3%,"Hash Table, String, Design",all
+1396,https://leetcode.com/problems/design-underground-system,Design Underground System,Medium,,78.7%,"Hash Table, String, Design",all

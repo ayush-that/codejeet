@@ -1,54 +1,56 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,100.0%,"Array, Binary Search, Design, Queue, Data Stream",30_days
 362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,100.0%,"Array, Binary Search, Design, Queue, Data Stream",3_months
-438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,100.0%,"Hash Table, String, Sliding Window",3_months
+348,https://leetcode.com/problems/design-tic-tac-toe,Design Tic-Tac-Toe,Medium,,92.5%,"Array, Hash Table, Design, Matrix, Simulation",3_months
+751,https://leetcode.com/problems/ip-to-cidr,IP to CIDR,Medium,,91.8%,"String, Bit Manipulation",3_months
+900,https://leetcode.com/problems/rle-iterator,RLE Iterator,Medium,,82.4%,"Array, Design, Counting, Iterator",3_months
+438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,81.3%,"Hash Table, String, Sliding Window",3_months
 362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,100.0%,"Array, Binary Search, Design, Queue, Data Stream",6_months
-438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,89.9%,"Hash Table, String, Sliding Window",6_months
-751,https://leetcode.com/problems/ip-to-cidr,IP to CIDR,Medium,,70.3%,"String, Bit Manipulation",6_months
-751,https://leetcode.com/problems/ip-to-cidr,IP to CIDR,Medium,,100.0%,"String, Bit Manipulation",more_than_6m
-362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,99.6%,"Array, Binary Search, Design, Queue, Data Stream",more_than_6m
-348,https://leetcode.com/problems/design-tic-tac-toe,Design Tic-Tac-Toe,Medium,,95.0%,"Array, Hash Table, Design, Matrix, Simulation",more_than_6m
-2096,https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another,Step-By-Step Directions From a Binary Tree Node to Another,Medium,,85.4%,"String, Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor",more_than_6m
-438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,85.4%,"Hash Table, String, Sliding Window",more_than_6m
-198,https://leetcode.com/problems/house-robber,House Robber,Medium,,82.0%,"Array, Dynamic Programming",more_than_6m
-213,https://leetcode.com/problems/house-robber-ii,House Robber II,Medium,,78.9%,"Array, Dynamic Programming",more_than_6m
-981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,68.9%,"Hash Table, String, Binary Search, Design",more_than_6m
-900,https://leetcode.com/problems/rle-iterator,RLE Iterator,Medium,,66.9%,"Array, Design, Counting, Iterator",more_than_6m
-933,https://leetcode.com/problems/number-of-recent-calls,Number of Recent Calls,Easy,,64.7%,"Design, Queue, Data Stream",more_than_6m
-1293,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,Shortest Path in a Grid with Obstacles Elimination,Hard,,64.7%,"Array, Breadth-First Search, Matrix",more_than_6m
-1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,62.2%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",more_than_6m
-980,https://leetcode.com/problems/unique-paths-iii,Unique Paths III,Hard,,55.8%,"Array, Backtracking, Bit Manipulation, Matrix, Hamiltonian Path",more_than_6m
-567,https://leetcode.com/problems/permutation-in-string,Permutation in String,Medium,,55.8%,"Hash Table, Two Pointers, String, Sliding Window",more_than_6m
-1091,https://leetcode.com/problems/shortest-path-in-binary-matrix,Shortest Path in Binary Matrix,Medium,,46.2%,"Array, Breadth-First Search, Matrix",more_than_6m
-1928,https://leetcode.com/problems/minimum-cost-to-reach-destination-in-time,Minimum Cost to Reach Destination in Time,Hard,,46.2%,"Array, Dynamic Programming, Graph Theory, Dijkstra's Algorithm",more_than_6m
-1197,https://leetcode.com/problems/minimum-knight-moves,Minimum Knight Moves,Medium,,46.2%,"Breadth-First Search, Heuristic Search, Bidirectional Search, A* Search",more_than_6m
-2276,https://leetcode.com/problems/count-integers-in-intervals,Count Integers in Intervals,Hard,,46.2%,"Design, Segment Tree, Ordered Set",more_than_6m
-68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,38.6%,"Array, String, Simulation",more_than_6m
-8,https://leetcode.com/problems/string-to-integer-atoi,String to Integer (atoi),Medium,,38.6%,String,more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,38.6%,"Array, Sorting, Quicksort",more_than_6m
-994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,38.6%,"Array, Breadth-First Search, Matrix",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,38.6%,"Array, Hash Table",more_than_6m
+348,https://leetcode.com/problems/design-tic-tac-toe,Design Tic-Tac-Toe,Medium,,90.7%,"Array, Hash Table, Design, Matrix, Simulation",6_months
+751,https://leetcode.com/problems/ip-to-cidr,IP to CIDR,Medium,,89.7%,"String, Bit Manipulation",6_months
+438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,82.3%,"Hash Table, String, Sliding Window",6_months
+900,https://leetcode.com/problems/rle-iterator,RLE Iterator,Medium,,75.1%,"Array, Design, Counting, Iterator",6_months
+362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,100.0%,"Array, Binary Search, Design, Queue, Data Stream",more_than_6m
+751,https://leetcode.com/problems/ip-to-cidr,IP to CIDR,Medium,,98.1%,"String, Bit Manipulation",more_than_6m
+348,https://leetcode.com/problems/design-tic-tac-toe,Design Tic-Tac-Toe,Medium,,91.3%,"Array, Hash Table, Design, Matrix, Simulation",more_than_6m
+438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,88.3%,"Hash Table, String, Sliding Window",more_than_6m
+2096,https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another,Step-By-Step Directions From a Binary Tree Node to Another,Medium,,85.7%,"String, Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor",more_than_6m
+198,https://leetcode.com/problems/house-robber,House Robber,Medium,,71.9%,"Array, Dynamic Programming",more_than_6m
+900,https://leetcode.com/problems/rle-iterator,RLE Iterator,Medium,,68.5%,"Array, Design, Counting, Iterator",more_than_6m
+981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,64.4%,"Hash Table, String, Binary Search, Design",more_than_6m
+213,https://leetcode.com/problems/house-robber-ii,House Robber II,Medium,,63.2%,"Array, Dynamic Programming",more_than_6m
+1293,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,Shortest Path in a Grid with Obstacles Elimination,Hard,,57.2%,"Array, Breadth-First Search, Matrix",more_than_6m
+1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,54.0%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",more_than_6m
+567,https://leetcode.com/problems/permutation-in-string,Permutation in String,Medium,,51.9%,"Hash Table, Two Pointers, String, Sliding Window",more_than_6m
+933,https://leetcode.com/problems/number-of-recent-calls,Number of Recent Calls,Easy,,48.2%,"Design, Queue, Data Stream",more_than_6m
+980,https://leetcode.com/problems/unique-paths-iii,Unique Paths III,Hard,,47.4%,"Array, Backtracking, Bit Manipulation, Matrix, Hamiltonian Path",more_than_6m
+1197,https://leetcode.com/problems/minimum-knight-moves,Minimum Knight Moves,Medium,,46.9%,"Breadth-First Search, Heuristic Search, Bidirectional Search, A* Search",more_than_6m
+2276,https://leetcode.com/problems/count-integers-in-intervals,Count Integers in Intervals,Hard,,44.0%,"Design, Segment Tree, Ordered Set",more_than_6m
+1928,https://leetcode.com/problems/minimum-cost-to-reach-destination-in-time,Minimum Cost to Reach Destination in Time,Hard,,43.8%,"Array, Dynamic Programming, Graph Theory, Dijkstra's Algorithm",more_than_6m
+1091,https://leetcode.com/problems/shortest-path-in-binary-matrix,Shortest Path in Binary Matrix,Medium,,43.6%,"Array, Breadth-First Search, Matrix",more_than_6m
+994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,38.4%,"Array, Breadth-First Search, Matrix",more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,37.3%,"Array, Sorting, Quicksort",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,34.9%,"Array, Hash Table",more_than_6m
 362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,100.0%,"Array, Binary Search, Design, Queue, Data Stream",all
-751,https://leetcode.com/problems/ip-to-cidr,IP to CIDR,Medium,,98.3%,"String, Bit Manipulation",all
-348,https://leetcode.com/problems/design-tic-tac-toe,Design Tic-Tac-Toe,Medium,,93.2%,"Array, Hash Table, Design, Matrix, Simulation",all
-438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,86.7%,"Hash Table, String, Sliding Window",all
-2096,https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another,Step-By-Step Directions From a Binary Tree Node to Another,Medium,,84.0%,"String, Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor",all
-198,https://leetcode.com/problems/house-robber,House Robber,Medium,,79.8%,"Array, Dynamic Programming",all
-981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,77.8%,"Hash Table, String, Binary Search, Design",all
-213,https://leetcode.com/problems/house-robber-ii,House Robber II,Medium,,76.8%,"Array, Dynamic Programming",all
-933,https://leetcode.com/problems/number-of-recent-calls,Number of Recent Calls,Easy,,64.9%,"Design, Queue, Data Stream",all
-1293,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,Shortest Path in a Grid with Obstacles Elimination,Hard,,64.9%,"Array, Breadth-First Search, Matrix",all
-900,https://leetcode.com/problems/rle-iterator,RLE Iterator,Medium,,64.9%,"Array, Design, Counting, Iterator",all
-2131,https://leetcode.com/problems/longest-palindrome-by-concatenating-two-letter-words,Longest Palindrome by Concatenating Two Letter Words,Medium,,62.7%,"Array, Hash Table, String, Greedy, Counting",all
-1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,62.7%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",all
-742,https://leetcode.com/problems/closest-leaf-in-a-binary-tree,Closest Leaf in a Binary Tree,Medium,,62.7%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
-980,https://leetcode.com/problems/unique-paths-iii,Unique Paths III,Hard,,53.9%,"Array, Backtracking, Bit Manipulation, Matrix, Hamiltonian Path",all
-567,https://leetcode.com/problems/permutation-in-string,Permutation in String,Medium,,53.9%,"Hash Table, Two Pointers, String, Sliding Window",all
-1091,https://leetcode.com/problems/shortest-path-in-binary-matrix,Shortest Path in Binary Matrix,Medium,,44.4%,"Array, Breadth-First Search, Matrix",all
-1928,https://leetcode.com/problems/minimum-cost-to-reach-destination-in-time,Minimum Cost to Reach Destination in Time,Hard,,44.4%,"Array, Dynamic Programming, Graph Theory, Dijkstra's Algorithm",all
-2276,https://leetcode.com/problems/count-integers-in-intervals,Count Integers in Intervals,Hard,,44.4%,"Design, Segment Tree, Ordered Set",all
-1197,https://leetcode.com/problems/minimum-knight-moves,Minimum Knight Moves,Medium,,44.4%,"Breadth-First Search, Heuristic Search, Bidirectional Search, A* Search",all
-994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,44.4%,"Array, Breadth-First Search, Matrix",all
-68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,36.9%,"Array, String, Simulation",all
-8,https://leetcode.com/problems/string-to-integer-atoi,String to Integer (atoi),Medium,,36.9%,String,all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,36.9%,"Array, Sorting, Quicksort",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,36.9%,"Array, Hash Table",all
+751,https://leetcode.com/problems/ip-to-cidr,IP to CIDR,Medium,,96.8%,"String, Bit Manipulation",all
+348,https://leetcode.com/problems/design-tic-tac-toe,Design Tic-Tac-Toe,Medium,,91.5%,"Array, Hash Table, Design, Matrix, Simulation",all
+438,https://leetcode.com/problems/find-all-anagrams-in-a-string,Find All Anagrams in a String,Medium,,87.7%,"Hash Table, String, Sliding Window",all
+981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,83.6%,"Hash Table, String, Binary Search, Design",all
+2096,https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another,Step-By-Step Directions From a Binary Tree Node to Another,Medium,,83.0%,"String, Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor",all
+2131,https://leetcode.com/problems/longest-palindrome-by-concatenating-two-letter-words,Longest Palindrome by Concatenating Two Letter Words,Medium,,76.0%,"Array, Hash Table, String, Greedy, Counting",all
+742,https://leetcode.com/problems/closest-leaf-in-a-binary-tree,Closest Leaf in a Binary Tree,Medium,,76.0%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
+900,https://leetcode.com/problems/rle-iterator,RLE Iterator,Medium,,71.3%,"Array, Design, Counting, Iterator",all
+198,https://leetcode.com/problems/house-robber,House Robber,Medium,,67.5%,"Array, Dynamic Programming",all
+213,https://leetcode.com/problems/house-robber-ii,House Robber II,Medium,,58.9%,"Array, Dynamic Programming",all
+1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,56.5%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",all
+1293,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,Shortest Path in a Grid with Obstacles Elimination,Hard,,53.0%,"Array, Breadth-First Search, Matrix",all
+2276,https://leetcode.com/problems/count-integers-in-intervals,Count Integers in Intervals,Hard,,50.7%,"Design, Segment Tree, Ordered Set",all
+567,https://leetcode.com/problems/permutation-in-string,Permutation in String,Medium,,47.8%,"Hash Table, Two Pointers, String, Sliding Window",all
+994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,45.3%,"Array, Breadth-First Search, Matrix",all
+933,https://leetcode.com/problems/number-of-recent-calls,Number of Recent Calls,Easy,,44.1%,"Design, Queue, Data Stream",all
+980,https://leetcode.com/problems/unique-paths-iii,Unique Paths III,Hard,,43.4%,"Array, Backtracking, Bit Manipulation, Matrix, Hamiltonian Path",all
+1197,https://leetcode.com/problems/minimum-knight-moves,Minimum Knight Moves,Medium,,42.9%,"Breadth-First Search, Heuristic Search, Bidirectional Search, A* Search",all
+1928,https://leetcode.com/problems/minimum-cost-to-reach-destination-in-time,Minimum Cost to Reach Destination in Time,Hard,,39.9%,"Array, Dynamic Programming, Graph Theory, Dijkstra's Algorithm",all
+1091,https://leetcode.com/problems/shortest-path-in-binary-matrix,Shortest Path in Binary Matrix,Medium,,39.6%,"Array, Breadth-First Search, Matrix",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,39.2%,"Array, Hash Table",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,33.4%,"Array, Sorting, Quicksort",all

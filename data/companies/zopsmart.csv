@@ -1,30 +1,24 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 6,https://leetcode.com/problems/zigzag-conversion,Zigzag Conversion,Medium,,100.0%,String,6_months
-394,https://leetcode.com/problems/decode-string,Decode String,Medium,,89.2%,"String, Stack, Recursion",6_months
-93,https://leetcode.com/problems/restore-ip-addresses,Restore IP Addresses,Medium,,62.5%,"String, Backtracking",6_months
-25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,62.5%,"Linked List, Recursion",6_months
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,95.5%,"String, Stack, Recursion",6_months
 6,https://leetcode.com/problems/zigzag-conversion,Zigzag Conversion,Medium,,100.0%,String,more_than_6m
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,96.7%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
-394,https://leetcode.com/problems/decode-string,Decode String,Medium,,78.0%,"String, Stack, Recursion",more_than_6m
-299,https://leetcode.com/problems/bulls-and-cows,Bulls and Cows,Medium,,73.3%,"Hash Table, String, Counting",more_than_6m
-151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,73.3%,"Two Pointers, String",more_than_6m
-402,https://leetcode.com/problems/remove-k-digits,Remove K Digits,Medium,,67.1%,"String, Stack, Greedy, Monotonic Stack",more_than_6m
-991,https://leetcode.com/problems/broken-calculator,Broken Calculator,Medium,,67.1%,"Math, Greedy",more_than_6m
-17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,58.5%,"Hash Table, String, Backtracking",more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,58.5%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
-3602,https://leetcode.com/problems/hexadecimal-and-hexatrigesimal-conversion,Hexadecimal and Hexatrigesimal Conversion,Easy,,58.5%,"Math, String",more_than_6m
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,58.5%,"Hash Table, String, Sorting",more_than_6m
-6,https://leetcode.com/problems/zigzag-conversion,Zigzag Conversion,Medium,,100.0%,String,all
-394,https://leetcode.com/problems/decode-string,Decode String,Medium,,85.1%,"String, Stack, Recursion",all
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,83.6%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
-3602,https://leetcode.com/problems/hexadecimal-and-hexatrigesimal-conversion,Hexadecimal and Hexatrigesimal Conversion,Easy,,80.0%,"Math, String",all
-2074,https://leetcode.com/problems/reverse-nodes-in-even-length-groups,Reverse Nodes in Even Length Groups,Medium,,75.7%,Linked List,all
-299,https://leetcode.com/problems/bulls-and-cows,Bulls and Cows,Medium,,62.3%,"Hash Table, String, Counting",all
-151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,62.3%,"Two Pointers, String",all
-402,https://leetcode.com/problems/remove-k-digits,Remove K Digits,Medium,,56.7%,"String, Stack, Greedy, Monotonic Stack",all
-17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,56.7%,"Hash Table, String, Backtracking",all
-991,https://leetcode.com/problems/broken-calculator,Broken Calculator,Medium,,56.7%,"Math, Greedy",all
-25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,56.7%,"Linked List, Recursion",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,48.9%,"Two Pointers, String, Dynamic Programming, Manacher",all
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,48.9%,"Hash Table, String, Sorting",all
-93,https://leetcode.com/problems/restore-ip-addresses,Restore IP Addresses,Medium,,48.9%,"String, Backtracking",all
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,98.1%,"String, Stack, Recursion",more_than_6m
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,76.2%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
+93,https://leetcode.com/problems/restore-ip-addresses,Restore IP Addresses,Medium,,62.2%,"String, Backtracking",more_than_6m
+991,https://leetcode.com/problems/broken-calculator,Broken Calculator,Medium,,57.4%,"Math, Greedy",more_than_6m
+151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,55.3%,"Two Pointers, String",more_than_6m
+17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,53.9%,"Hash Table, String, Backtracking",more_than_6m
+25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,48.3%,"Linked List, Recursion",more_than_6m
+3602,https://leetcode.com/problems/hexadecimal-and-hexatrigesimal-conversion,Hexadecimal and Hexatrigesimal Conversion,Easy,,42.8%,"Math, String",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,30.5%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
+3602,https://leetcode.com/problems/hexadecimal-and-hexatrigesimal-conversion,Hexadecimal and Hexatrigesimal Conversion,Easy,,100.0%,"Math, String",all
+6,https://leetcode.com/problems/zigzag-conversion,Zigzag Conversion,Medium,,99.2%,String,all
+2074,https://leetcode.com/problems/reverse-nodes-in-even-length-groups,Reverse Nodes in Even Length Groups,Medium,,98.5%,Linked List,all
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,97.1%,"String, Stack, Recursion",all
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,72.5%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
+25,https://leetcode.com/problems/reverse-nodes-in-k-group,Reverse Nodes in k-Group,Hard,,59.7%,"Linked List, Recursion",all
+93,https://leetcode.com/problems/restore-ip-addresses,Restore IP Addresses,Medium,,58.1%,"String, Backtracking",all
+991,https://leetcode.com/problems/broken-calculator,Broken Calculator,Medium,,53.3%,"Math, Greedy",all
+151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,51.1%,"Two Pointers, String",all
+17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,49.7%,"Hash Table, String, Backtracking",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,26.1%,"Two Pointers, String, Dynamic Programming, Manacher",all

@@ -2,11 +2,11 @@ ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",3_months
 20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",6_months
 20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",more_than_6m
-383,https://leetcode.com/problems/ransom-note,Ransom Note,Easy,,74.1%,"Hash Table, String, Counting",more_than_6m
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,66.0%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
-155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,66.0%,"Stack, Design",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",all
-1002,https://leetcode.com/problems/find-common-characters,Find Common Characters,Easy,,89.0%,"Array, Hash Table, String",all
-383,https://leetcode.com/problems/ransom-note,Ransom Note,Easy,,69.7%,"Hash Table, String, Counting",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,61.7%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,61.7%,"Stack, Design",all
+155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,73.5%,"Stack, Design",more_than_6m
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,54.6%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
+383,https://leetcode.com/problems/ransom-note,Ransom Note,Easy,,47.0%,"Hash Table, String, Counting",more_than_6m
+1002,https://leetcode.com/problems/find-common-characters,Find Common Characters,Easy,,100.0%,"Array, Hash Table, String",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,95.8%,"String, Stack, Bracket Sequences",all
+155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,55.0%,"Stack, Design",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,37.9%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+383,https://leetcode.com/problems/ransom-note,Ransom Note,Easy,,31.2%,"Hash Table, String, Counting",all

@@ -2,31 +2,35 @@ ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 2512,https://leetcode.com/problems/reward-top-k-students,Reward Top K Students,Medium,,100.0%,"Array, Hash Table, String, Sorting, Heap (Priority Queue)",3_months
 49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,88.6%,"Array, Hash Table, String, Sorting",3_months
 2512,https://leetcode.com/problems/reward-top-k-students,Reward Top K Students,Medium,,100.0%,"Array, Hash Table, String, Sorting, Heap (Priority Queue)",6_months
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,72.9%,"Array, Hash Table, String, Sorting",6_months
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,56.3%,"Array, Hash Table, String, Sorting",6_months
 2512,https://leetcode.com/problems/reward-top-k-students,Reward Top K Students,Medium,,100.0%,"Array, Hash Table, String, Sorting, Heap (Priority Queue)",more_than_6m
-239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,86.1%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",more_than_6m
-332,https://leetcode.com/problems/reconstruct-itinerary,Reconstruct Itinerary,Hard,,86.1%,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph",more_than_6m
-12,https://leetcode.com/problems/integer-to-roman,Integer to Roman,Medium,,86.1%,"Hash Table, Math, String",more_than_6m
-46,https://leetcode.com/problems/permutations,Permutations,Medium,,86.1%,"Array, Backtracking",more_than_6m
-13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,79.0%,"Hash Table, Math, String",more_than_6m
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,79.0%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
-221,https://leetcode.com/problems/maximal-square,Maximal Square,Medium,,69.0%,"Array, Dynamic Programming, Matrix",more_than_6m
-32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,69.0%,"String, Dynamic Programming, Stack, Bracket Sequences",more_than_6m
-207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,69.0%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",more_than_6m
+46,https://leetcode.com/problems/permutations,Permutations,Medium,,86.2%,"Array, Backtracking",more_than_6m
+239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,78.1%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",more_than_6m
+92,https://leetcode.com/problems/reverse-linked-list-ii,Reverse Linked List II,Medium,,77.2%,Linked List,more_than_6m
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,76.2%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
+221,https://leetcode.com/problems/maximal-square,Maximal Square,Medium,,71.2%,"Array, Dynamic Programming, Matrix",more_than_6m
+207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,63.7%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",more_than_6m
+13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,44.8%,"Hash Table, Math, String",more_than_6m
+12,https://leetcode.com/problems/integer-to-roman,Integer to Roman,Medium,,43.5%,"Hash Table, Math, String",more_than_6m
+332,https://leetcode.com/problems/reconstruct-itinerary,Reconstruct Itinerary,Hard,,39.2%,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph",more_than_6m
 2512,https://leetcode.com/problems/reward-top-k-students,Reward Top K Students,Medium,,100.0%,"Array, Hash Table, String, Sorting, Heap (Priority Queue)",all
-2032,https://leetcode.com/problems/two-out-of-three,Two Out of Three,Easy,,82.0%,"Array, Hash Table, Bit Manipulation",all
-1948,https://leetcode.com/problems/delete-duplicate-folders-in-system,Delete Duplicate Folders in System,Hard,,79.5%,"Array, Hash Table, String, Depth-First Search, Trie, Sorting, Hash Function",all
-1034,https://leetcode.com/problems/coloring-a-border,Coloring A Border,Medium,,79.5%,"Array, Depth-First Search, Breadth-First Search, Matrix",all
-2146,https://leetcode.com/problems/k-highest-ranked-items-within-a-price-range,K Highest Ranked Items Within a Price Range,Medium,,79.5%,"Array, Breadth-First Search, Sorting, Heap (Priority Queue), Matrix",all
-2159,https://leetcode.com/problems/order-two-columns-independently,Order Two Columns Independently,Medium,,79.5%,Database,all
-239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,69.5%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",all
-46,https://leetcode.com/problems/permutations,Permutations,Medium,,69.5%,"Array, Backtracking",all
-332,https://leetcode.com/problems/reconstruct-itinerary,Reconstruct Itinerary,Hard,,64.8%,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph",all
-12,https://leetcode.com/problems/integer-to-roman,Integer to Roman,Medium,,64.8%,"Hash Table, Math, String",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,58.7%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,58.7%,"Hash Table, Math, String",all
-221,https://leetcode.com/problems/maximal-square,Maximal Square,Medium,,50.2%,"Array, Dynamic Programming, Matrix",all
-32,https://leetcode.com/problems/longest-valid-parentheses,Longest Valid Parentheses,Hard,,50.2%,"String, Dynamic Programming, Stack, Bracket Sequences",all
-207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,50.2%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,50.2%,"String, Stack, Bracket Sequences",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,50.2%,"Array, Hash Table, String, Sorting",all
+2032,https://leetcode.com/problems/two-out-of-three,Two Out of Three,Easy,,87.5%,"Array, Hash Table, Bit Manipulation",all
+1948,https://leetcode.com/problems/delete-duplicate-folders-in-system,Delete Duplicate Folders in System,Hard,,86.4%,"Array, Hash Table, String, Depth-First Search, Trie, Sorting, Hash Function",all
+1034,https://leetcode.com/problems/coloring-a-border,Coloring A Border,Medium,,86.4%,"Array, Depth-First Search, Breadth-First Search, Matrix",all
+2146,https://leetcode.com/problems/k-highest-ranked-items-within-a-price-range,K Highest Ranked Items Within a Price Range,Medium,,86.4%,"Array, Breadth-First Search, Sorting, Heap (Priority Queue), Matrix",all
+2159,https://leetcode.com/problems/order-two-columns-independently,Order Two Columns Independently,Medium,,86.4%,Database,all
+239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,57.1%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",all
+221,https://leetcode.com/problems/maximal-square,Maximal Square,Medium,,56.2%,"Array, Dynamic Programming, Matrix",all
+46,https://leetcode.com/problems/permutations,Permutations,Medium,,53.5%,"Array, Backtracking",all
+139,https://leetcode.com/problems/word-break,Word Break,Medium,,49.5%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",all
+322,https://leetcode.com/problems/coin-change,Coin Change,Medium,,47.6%,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack",all
+92,https://leetcode.com/problems/reverse-linked-list-ii,Reverse Linked List II,Medium,,46.5%,Linked List,all
+283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,46.0%,"Array, Two Pointers",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,45.8%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,45.7%,"Hash Table, String, Sliding Window",all
+207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,36.1%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,34.9%,"Array, Hash Table, String, Sorting",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,32.9%,"Array, Hash Table",all
+13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,22.2%,"Hash Table, Math, String",all
+12,https://leetcode.com/problems/integer-to-roman,Integer to Roman,Medium,,21.3%,"Hash Table, Math, String",all
+332,https://leetcode.com/problems/reconstruct-itinerary,Reconstruct Itinerary,Hard,,18.3%,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph",all

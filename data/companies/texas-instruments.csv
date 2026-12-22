@@ -1,7 +1,9 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+396,https://leetcode.com/problems/rotate-function,Rotate Function,Medium,,100.0%,"Array, Math, Dynamic Programming",6_months
 64,https://leetcode.com/problems/minimum-path-sum,Minimum Path Sum,Medium,,100.0%,"Array, Dynamic Programming, Matrix",more_than_6m
-30,https://leetcode.com/problems/substring-with-concatenation-of-all-words,Substring with Concatenation of All Words,Hard,,88.6%,"Hash Table, String, Sliding Window",more_than_6m
-215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,88.6%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",more_than_6m
-64,https://leetcode.com/problems/minimum-path-sum,Minimum Path Sum,Medium,,100.0%,"Array, Dynamic Programming, Matrix",all
-30,https://leetcode.com/problems/substring-with-concatenation-of-all-words,Substring with Concatenation of All Words,Hard,,88.4%,"Hash Table, String, Sliding Window",all
-215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,88.4%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",all
+215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,90.9%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",more_than_6m
+30,https://leetcode.com/problems/substring-with-concatenation-of-all-words,Substring with Concatenation of All Words,Hard,,43.7%,"Hash Table, String, Sliding Window",more_than_6m
+396,https://leetcode.com/problems/rotate-function,Rotate Function,Medium,,100.0%,"Array, Math, Dynamic Programming",all
+64,https://leetcode.com/problems/minimum-path-sum,Minimum Path Sum,Medium,,94.0%,"Array, Dynamic Programming, Matrix",all
+215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,85.2%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",all
+30,https://leetcode.com/problems/substring-with-concatenation-of-all-words,Substring with Concatenation of All Words,Hard,,39.5%,"Hash Table, String, Sliding Window",all

@@ -1,10 +1,13 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+2227,https://leetcode.com/problems/encrypt-and-decrypt-strings,Encrypt and Decrypt Strings,Hard,,100.0%,"Array, Hash Table, String, Design, Trie",3_months
 2227,https://leetcode.com/problems/encrypt-and-decrypt-strings,Encrypt and Decrypt Strings,Hard,,100.0%,"Array, Hash Table, String, Design, Trie",6_months
-2227,https://leetcode.com/problems/encrypt-and-decrypt-strings,Encrypt and Decrypt Strings,Hard,,100.0%,"Array, Hash Table, String, Design, Trie",more_than_6m
-329,https://leetcode.com/problems/longest-increasing-path-in-a-matrix,Longest Increasing Path in a Matrix,Hard,,92.7%,"Array, Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Memoization, Matrix, Directed Acyclic Graph",more_than_6m
-2365,https://leetcode.com/problems/task-scheduler-ii,Task Scheduler II,Medium,,87.9%,"Array, Hash Table, Simulation",more_than_6m
+329,https://leetcode.com/problems/longest-increasing-path-in-a-matrix,Longest Increasing Path in a Matrix,Hard,,100.0%,"Array, Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Memoization, Matrix, Directed Acyclic Graph",more_than_6m
+2227,https://leetcode.com/problems/encrypt-and-decrypt-strings,Encrypt and Decrypt Strings,Hard,,99.9%,"Array, Hash Table, String, Design, Trie",more_than_6m
+2365,https://leetcode.com/problems/task-scheduler-ii,Task Scheduler II,Medium,,99.1%,"Array, Hash Table, Simulation",more_than_6m
+3552,https://leetcode.com/problems/grid-teleportation-traversal,Grid Teleportation Traversal,Medium,,86.7%,"Array, Hash Table, Breadth-First Search, Matrix",more_than_6m
 2227,https://leetcode.com/problems/encrypt-and-decrypt-strings,Encrypt and Decrypt Strings,Hard,,100.0%,"Array, Hash Table, String, Design, Trie",all
-2090,https://leetcode.com/problems/k-radius-subarray-averages,K Radius Subarray Averages,Medium,,83.3%,"Array, Sliding Window",all
-1733,https://leetcode.com/problems/minimum-number-of-people-to-teach,Minimum Number of People to Teach,Medium,,83.3%,"Array, Hash Table, Greedy",all
-2365,https://leetcode.com/problems/task-scheduler-ii,Task Scheduler II,Medium,,74.3%,"Array, Hash Table, Simulation",all
-329,https://leetcode.com/problems/longest-increasing-path-in-a-matrix,Longest Increasing Path in a Matrix,Hard,,74.3%,"Array, Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Memoization, Matrix, Directed Acyclic Graph",all
+2090,https://leetcode.com/problems/k-radius-subarray-averages,K Radius Subarray Averages,Medium,,89.7%,"Array, Sliding Window",all
+1733,https://leetcode.com/problems/minimum-number-of-people-to-teach,Minimum Number of People to Teach,Medium,,89.7%,"Array, Hash Table, Greedy",all
+2365,https://leetcode.com/problems/task-scheduler-ii,Task Scheduler II,Medium,,66.7%,"Array, Hash Table, Simulation",all
+329,https://leetcode.com/problems/longest-increasing-path-in-a-matrix,Longest Increasing Path in a Matrix,Hard,,60.1%,"Array, Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Memoization, Matrix, Directed Acyclic Graph",all
+3552,https://leetcode.com/problems/grid-teleportation-traversal,Grid Teleportation Traversal,Medium,,50.3%,"Array, Hash Table, Breadth-First Search, Matrix",all

@@ -1,10 +1,10 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+736,https://leetcode.com/problems/parse-lisp-expression,Parse Lisp Expression,Hard,,100.0%,"Hash Table, String, Stack, Recursion",30_days
+736,https://leetcode.com/problems/parse-lisp-expression,Parse Lisp Expression,Hard,,100.0%,"Hash Table, String, Stack, Recursion",3_months
 736,https://leetcode.com/problems/parse-lisp-expression,Parse Lisp Expression,Hard,,100.0%,"Hash Table, String, Stack, Recursion",6_months
-1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,100.0%,"String, Stack",more_than_6m
-736,https://leetcode.com/problems/parse-lisp-expression,Parse Lisp Expression,Hard,,96.0%,"Hash Table, String, Stack, Recursion",more_than_6m
-724,https://leetcode.com/problems/find-pivot-index,Find Pivot Index,Easy,,67.8%,"Array, Prefix Sum",more_than_6m
-680,https://leetcode.com/problems/valid-palindrome-ii,Valid Palindrome II,Easy,,60.0%,"Two Pointers, String, Greedy",more_than_6m
-1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,100.0%,"String, Stack",all
-736,https://leetcode.com/problems/parse-lisp-expression,Parse Lisp Expression,Hard,,97.6%,"Hash Table, String, Stack, Recursion",all
-724,https://leetcode.com/problems/find-pivot-index,Find Pivot Index,Easy,,66.8%,"Array, Prefix Sum",all
-680,https://leetcode.com/problems/valid-palindrome-ii,Valid Palindrome II,Easy,,59.0%,"Two Pointers, String, Greedy",all
+736,https://leetcode.com/problems/parse-lisp-expression,Parse Lisp Expression,Hard,,100.0%,"Hash Table, String, Stack, Recursion",more_than_6m
+1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,96.0%,"String, Stack",more_than_6m
+724,https://leetcode.com/problems/find-pivot-index,Find Pivot Index,Easy,,59.4%,"Array, Prefix Sum",more_than_6m
+736,https://leetcode.com/problems/parse-lisp-expression,Parse Lisp Expression,Hard,,100.0%,"Hash Table, String, Stack, Recursion",all
+1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,88.9%,"String, Stack",all
+724,https://leetcode.com/problems/find-pivot-index,Find Pivot Index,Easy,,52.0%,"Array, Prefix Sum",all

@@ -1,34 +1,31 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,100.0%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",3_months
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,100.0%,"Hash Table, String, Sliding Window",6_months
-1152,https://leetcode.com/problems/analyze-user-website-visit-pattern,Analyze User Website Visit Pattern,Medium,,84.5%,"Array, Hash Table, String, Sorting",6_months
-215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,84.5%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",6_months
-295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,84.5%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",6_months
-346,https://leetcode.com/problems/moving-average-from-data-stream,Moving Average from Data Stream,Easy,,75.4%,"Array, Design, Queue, Data Stream",6_months
+295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,100.0%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",6_months
+215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,96.8%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",6_months
 346,https://leetcode.com/problems/moving-average-from-data-stream,Moving Average from Data Stream,Easy,,100.0%,"Array, Design, Queue, Data Stream",more_than_6m
-1152,https://leetcode.com/problems/analyze-user-website-visit-pattern,Analyze User Website Visit Pattern,Medium,,83.1%,"Array, Hash Table, String, Sorting",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,78.1%,"Array, Hash Table",more_than_6m
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,78.1%,"Hash Table, String, Sliding Window",more_than_6m
-215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,78.1%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,75.1%,"String, Stack, Bracket Sequences",more_than_6m
-480,https://leetcode.com/problems/sliding-window-median,Sliding Window Median,Hard,,71.5%,"Array, Hash Table, Sliding Window, Heap (Priority Queue), Treap",more_than_6m
-383,https://leetcode.com/problems/ransom-note,Ransom Note,Easy,,61.3%,"Hash Table, String, Counting",more_than_6m
-509,https://leetcode.com/problems/fibonacci-number,Fibonacci Number,Easy,,61.3%,"Math, Dynamic Programming, Recursion, Memoization",more_than_6m
-295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,53.3%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",more_than_6m
-104,https://leetcode.com/problems/maximum-depth-of-binary-tree,Maximum Depth of Binary Tree,Easy,,53.3%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",more_than_6m
-125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,53.3%,"Two Pointers, String",more_than_6m
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,88.2%,"Hash Table, String, Sliding Window",more_than_6m
+215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,84.8%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",more_than_6m
+1152,https://leetcode.com/problems/analyze-user-website-visit-pattern,Analyze User Website Visit Pattern,Medium,,79.6%,"Array, Hash Table, String, Sorting",more_than_6m
+480,https://leetcode.com/problems/sliding-window-median,Sliding Window Median,Hard,,71.2%,"Array, Hash Table, Sliding Window, Heap (Priority Queue), Treap",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,69.2%,"String, Stack, Bracket Sequences",more_than_6m
+295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,65.0%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,60.2%,"Array, Hash Table",more_than_6m
+509,https://leetcode.com/problems/fibonacci-number,Fibonacci Number,Easy,,59.3%,"Math, Dynamic Programming, Recursion, Memoization",more_than_6m
+125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,52.3%,"Two Pointers, String",more_than_6m
+104,https://leetcode.com/problems/maximum-depth-of-binary-tree,Maximum Depth of Binary Tree,Easy,,50.4%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",more_than_6m
+383,https://leetcode.com/problems/ransom-note,Ransom Note,Easy,,49.3%,"Hash Table, String, Counting",more_than_6m
 346,https://leetcode.com/problems/moving-average-from-data-stream,Moving Average from Data Stream,Easy,,100.0%,"Array, Design, Queue, Data Stream",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,86.8%,"Hash Table, String, Sliding Window",all
-1152,https://leetcode.com/problems/analyze-user-website-visit-pattern,Analyze User Website Visit Pattern,Medium,,86.8%,"Array, Hash Table, String, Sorting",all
-215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,83.2%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,78.6%,"Array, Hash Table",all
-1917,https://leetcode.com/problems/leetcodify-friends-recommendations,Leetcodify Friends Recommendations,Hard,,78.6%,Database,all
-1919,https://leetcode.com/problems/leetcodify-similar-friends,Leetcodify Similar Friends,Hard,,78.6%,Database,all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,72.8%,"String, Stack, Bracket Sequences",all
-480,https://leetcode.com/problems/sliding-window-median,Sliding Window Median,Hard,,69.2%,"Array, Hash Table, Sliding Window, Heap (Priority Queue), Treap",all
-295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,69.2%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",all
-383,https://leetcode.com/problems/ransom-note,Ransom Note,Easy,,64.6%,"Hash Table, String, Counting",all
-509,https://leetcode.com/problems/fibonacci-number,Fibonacci Number,Easy,,58.8%,"Math, Dynamic Programming, Recursion, Memoization",all
-104,https://leetcode.com/problems/maximum-depth-of-binary-tree,Maximum Depth of Binary Tree,Easy,,50.7%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
-125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,50.7%,"Two Pointers, String",all
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,50.7%,"Hash Table, String, Sorting",all
+1917,https://leetcode.com/problems/leetcodify-friends-recommendations,Leetcodify Friends Recommendations,Hard,,98.3%,Database,all
+1919,https://leetcode.com/problems/leetcodify-similar-friends,Leetcodify Similar Friends,Hard,,98.3%,Database,all
+215,https://leetcode.com/problems/kth-largest-element-in-an-array,Kth Largest Element in an Array,Medium,,85.5%,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,85.2%,"Hash Table, String, Sliding Window",all
+1152,https://leetcode.com/problems/analyze-user-website-visit-pattern,Analyze User Website Visit Pattern,Medium,,81.3%,"Array, Hash Table, String, Sorting",all
+295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,70.6%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",all
+480,https://leetcode.com/problems/sliding-window-median,Sliding Window Median,Hard,,67.8%,"Array, Hash Table, Sliding Window, Heap (Priority Queue), Treap",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,65.7%,"String, Stack, Bracket Sequences",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,62.4%,"Array, Hash Table",all
+509,https://leetcode.com/problems/fibonacci-number,Fibonacci Number,Easy,,55.6%,"Math, Dynamic Programming, Recursion, Memoization",all
+242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,53.7%,"Hash Table, String, Sorting",all
+125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,48.5%,"Two Pointers, String",all
+104,https://leetcode.com/problems/maximum-depth-of-binary-tree,Maximum Depth of Binary Tree,Easy,,46.5%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
+383,https://leetcode.com/problems/ransom-note,Ransom Note,Easy,,45.4%,"Hash Table, String, Counting",all

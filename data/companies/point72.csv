@@ -5,4 +5,4 @@ ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 1440,https://leetcode.com/problems/evaluate-boolean-expression,Evaluate Boolean Expression,Medium,,100.0%,Database,all
 1321,https://leetcode.com/problems/restaurant-growth,Restaurant Growth,Medium,,100.0%,Database,all
 1378,https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier,Replace Employee ID With The Unique Identifier,Easy,,100.0%,Database,all
-2680,https://leetcode.com/problems/maximum-or,Maximum OR,Medium,,67.6%,"Array, Greedy, Bit Manipulation, Prefix Sum",all
+2680,https://leetcode.com/problems/maximum-or,Maximum OR,Medium,,55.5%,"Array, Greedy, Bit Manipulation, Prefix Sum",all

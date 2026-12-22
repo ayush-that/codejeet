@@ -1,35 +1,36 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-452,https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons,Minimum Number of Arrows to Burst Balloons,Medium,,100.0%,"Array, Greedy, Sorting",3_months
-546,https://leetcode.com/problems/remove-boxes,Remove Boxes,Hard,,100.0%,"Array, Dynamic Programming, Memoization",6_months
-176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,100.0%,Database,6_months
-452,https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons,Minimum Number of Arrows to Burst Balloons,Medium,,100.0%,"Array, Greedy, Sorting",6_months
+2127,https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting,Maximum Employees to Be Invited to a Meeting,Hard,,100.0%,"Array, Dynamic Programming, Depth-First Search, Graph Theory, Topological Sort, Kosaraju's Algorithm, Tarjan's SCC Algorithm",3_months
+2127,https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting,Maximum Employees to Be Invited to a Meeting,Hard,,100.0%,"Array, Dynamic Programming, Depth-First Search, Graph Theory, Topological Sort, Kosaraju's Algorithm, Tarjan's SCC Algorithm",6_months
+452,https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons,Minimum Number of Arrows to Burst Balloons,Medium,,97.8%,"Array, Greedy, Sorting",6_months
+546,https://leetcode.com/problems/remove-boxes,Remove Boxes,Hard,,93.1%,"Array, Dynamic Programming, Memoization",6_months
+176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,85.4%,Database,6_months
 3474,https://leetcode.com/problems/lexicographically-smallest-generated-string,Lexicographically Smallest Generated String,Hard,,100.0%,"String, Greedy, String Matching",more_than_6m
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,55.7%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
-176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,55.7%,Database,more_than_6m
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,55.7%,"Array, String, Trie",more_than_6m
-496,https://leetcode.com/problems/next-greater-element-i,Next Greater Element I,Easy,,55.7%,"Array, Hash Table, Stack, Monotonic Stack",more_than_6m
-151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,55.7%,"Two Pointers, String",more_than_6m
-1482,https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets,Minimum Number of Days to Make m Bouquets,Medium,,55.7%,"Array, Binary Search",more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,55.7%,"Array, Sorting, Quicksort",more_than_6m
-763,https://leetcode.com/problems/partition-labels,Partition Labels,Medium,,55.7%,"Hash Table, Two Pointers, String, Greedy",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,55.7%,"String, Stack, Bracket Sequences",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,55.7%,"Array, Hash Table",more_than_6m
-3474,https://leetcode.com/problems/lexicographically-smallest-generated-string,Lexicographically Smallest Generated String,Hard,,100.0%,"String, Greedy, String Matching",all
-2961,https://leetcode.com/problems/double-modular-exponentiation,Double Modular Exponentiation,Medium,,86.4%,"Array, Math, Simulation",all
-2833,https://leetcode.com/problems/furthest-point-from-origin,Furthest Point From Origin,Easy,,84.2%,"String, Counting",all
-3070,https://leetcode.com/problems/count-submatrices-with-top-left-element-and-sum-less-than-k,Count Submatrices with Top-Left Element and Sum Less Than k,Medium,,81.7%,"Array, Matrix, Prefix Sum",all
-3080,https://leetcode.com/problems/mark-elements-on-array-by-performing-queries,Mark Elements on Array by Performing Queries,Medium,,81.7%,"Array, Hash Table, Sorting, Heap (Priority Queue), Simulation",all
-176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,67.1%,Database,all
-763,https://leetcode.com/problems/partition-labels,Partition Labels,Medium,,61.0%,"Hash Table, Two Pointers, String, Greedy",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,61.0%,"Array, Hash Table",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,61.0%,"Array, Sorting, Quicksort",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,52.5%,"String, Stack, Bracket Sequences",all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,52.5%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,52.5%,"Array, String, Trie",all
-496,https://leetcode.com/problems/next-greater-element-i,Next Greater Element I,Easy,,52.5%,"Array, Hash Table, Stack, Monotonic Stack",all
-151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,52.5%,"Two Pointers, String",all
-1482,https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets,Minimum Number of Days to Make m Bouquets,Medium,,52.5%,"Array, Binary Search",all
-546,https://leetcode.com/problems/remove-boxes,Remove Boxes,Hard,,52.5%,"Array, Dynamic Programming, Memoization",all
-2241,https://leetcode.com/problems/design-an-atm-machine,Design an ATM Machine,Medium,,52.5%,"Array, Greedy, Design",all
-452,https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons,Minimum Number of Arrows to Burst Balloons,Medium,,52.5%,"Array, Greedy, Sorting",all
-2127,https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting,Maximum Employees to Be Invited to a Meeting,Hard,,52.5%,"Array, Dynamic Programming, Depth-First Search, Graph Theory, Topological Sort, Kosaraju's Algorithm, Tarjan's SCC Algorithm",all
+763,https://leetcode.com/problems/partition-labels,Partition Labels,Medium,,70.2%,"Hash Table, Two Pointers, String, Greedy",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,59.8%,"Array, Hash Table",more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,58.8%,"Array, Sorting, Quicksort",more_than_6m
+1482,https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets,Minimum Number of Days to Make m Bouquets,Medium,,57.1%,"Array, Binary Search",more_than_6m
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,48.2%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,42.0%,"Two Pointers, String",more_than_6m
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,40.5%,"Array, String, Trie",more_than_6m
+176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,33.8%,Database,more_than_6m
+496,https://leetcode.com/problems/next-greater-element-i,Next Greater Element I,Easy,,29.7%,"Array, Hash Table, Stack, Monotonic Stack",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,5.0%,"String, Stack, Bracket Sequences",more_than_6m
+2961,https://leetcode.com/problems/double-modular-exponentiation,Double Modular Exponentiation,Medium,,100.0%,"Array, Math, Simulation",all
+2833,https://leetcode.com/problems/furthest-point-from-origin,Furthest Point From Origin,Easy,,98.1%,"String, Counting",all
+3070,https://leetcode.com/problems/count-submatrices-with-top-left-element-and-sum-less-than-k,Count Submatrices with Top-Left Element and Sum Less Than k,Medium,,97.2%,"Array, Matrix, Prefix Sum",all
+3080,https://leetcode.com/problems/mark-elements-on-array-by-performing-queries,Mark Elements on Array by Performing Queries,Medium,,97.2%,"Array, Hash Table, Sorting, Heap (Priority Queue), Simulation",all
+3474,https://leetcode.com/problems/lexicographically-smallest-generated-string,Lexicographically Smallest Generated String,Hard,,93.2%,"String, Greedy, String Matching",all
+2127,https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting,Maximum Employees to Be Invited to a Meeting,Hard,,65.6%,"Array, Dynamic Programming, Depth-First Search, Graph Theory, Topological Sort, Kosaraju's Algorithm, Tarjan's SCC Algorithm",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,62.2%,"Array, Sorting, Quicksort",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,61.9%,"Array, Hash Table",all
+452,https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons,Minimum Number of Arrows to Burst Balloons,Medium,,60.5%,"Array, Greedy, Sorting",all
+763,https://leetcode.com/problems/partition-labels,Partition Labels,Medium,,59.6%,"Hash Table, Two Pointers, String, Greedy",all
+546,https://leetcode.com/problems/remove-boxes,Remove Boxes,Hard,,56.9%,"Array, Dynamic Programming, Memoization",all
+176,https://leetcode.com/problems/second-highest-salary,Second Highest Salary,Medium,,56.7%,Database,all
+2241,https://leetcode.com/problems/design-an-atm-machine,Design an ATM Machine,Medium,,53.3%,"Array, Greedy, Design",all
+1482,https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets,Minimum Number of Days to Make m Bouquets,Medium,,46.1%,"Array, Binary Search",all
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,37.1%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,30.9%,"Two Pointers, String",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,29.5%,"Array, String, Trie",all
+496,https://leetcode.com/problems/next-greater-element-i,Next Greater Element I,Easy,,19.2%,"Array, Hash Table, Stack, Monotonic Stack",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,5.0%,"String, Stack, Bracket Sequences",all

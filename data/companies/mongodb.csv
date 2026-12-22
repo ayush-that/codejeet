@@ -1,56 +1,49 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,100.0%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",30_days
-2591,https://leetcode.com/problems/distribute-money-to-maximum-children,Distribute Money to Maximum Children,Easy,,100.0%,"Math, Greedy",3_months
-1438,https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit,Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit,Medium,,89.4%,"Array, Queue, Sliding Window, Heap (Priority Queue), Ordered Set, Monotonic Queue",3_months
-1488,https://leetcode.com/problems/avoid-flood-in-the-city,Avoid Flood in The City,Medium,,89.4%,"Array, Hash Table, Binary Search, Greedy, Heap (Priority Queue)",3_months
-1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,89.4%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",3_months
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",6_months
+1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,100.0%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",3_months
 2591,https://leetcode.com/problems/distribute-money-to-maximum-children,Distribute Money to Maximum Children,Easy,,100.0%,"Math, Greedy",6_months
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,88.6%,"Hash Table, Linked List, Design, Doubly-Linked List",6_months
-1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,88.6%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",6_months
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,88.6%,"Array, Sorting, Quicksort",6_months
-1438,https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit,Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit,Medium,,88.6%,"Array, Queue, Sliding Window, Heap (Priority Queue), Ordered Set, Monotonic Queue",6_months
-1488,https://leetcode.com/problems/avoid-flood-in-the-city,Avoid Flood in The City,Medium,,88.6%,"Array, Hash Table, Binary Search, Greedy, Heap (Priority Queue)",6_months
-210,https://leetcode.com/problems/course-schedule-ii,Course Schedule II,Medium,,88.6%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort",6_months
-208,https://leetcode.com/problems/implement-trie-prefix-tree,Implement Trie (Prefix Tree),Medium,,100.0%,"Hash Table, String, Design, Trie",more_than_6m
-349,https://leetcode.com/problems/intersection-of-two-arrays,Intersection of Two Arrays,Easy,,97.2%,"Array, Hash Table, Two Pointers, Binary Search, Sorting",more_than_6m
-1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,97.2%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",more_than_6m
-139,https://leetcode.com/problems/word-break,Word Break,Medium,,93.9%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",more_than_6m
-68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,85.8%,"Array, String, Simulation",more_than_6m
-2759,https://leetcode.com/problems/convert-json-string-to-object,Convert JSON String to Object,Hard,,80.4%,,more_than_6m
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,80.4%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
-1242,https://leetcode.com/problems/web-crawler-multithreaded,Web Crawler Multithreaded,Medium,,73.4%,"Depth-First Search, Breadth-First Search, Concurrency",more_than_6m
-23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,73.4%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",more_than_6m
-617,https://leetcode.com/problems/merge-two-binary-trees,Merge Two Binary Trees,Easy,,63.7%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",more_than_6m
-2034,https://leetcode.com/problems/stock-price-fluctuation,Stock Price Fluctuation,Medium,,63.7%,"Hash Table, Design, Heap (Priority Queue), Data Stream, Ordered Set",more_than_6m
-642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,63.7%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",more_than_6m
-210,https://leetcode.com/problems/course-schedule-ii,Course Schedule II,Medium,,63.7%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort",more_than_6m
-1650,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii,Lowest Common Ancestor of a Binary Tree III,Medium,,63.7%,"Hash Table, Two Pointers, Tree, Binary Tree, Binary Lifting, Lowest Common Ancestor",more_than_6m
-443,https://leetcode.com/problems/string-compression,String Compression,Medium,,63.7%,"Two Pointers, String",more_than_6m
-133,https://leetcode.com/problems/clone-graph,Clone Graph,Medium,,63.7%,"Hash Table, Depth-First Search, Breadth-First Search, Graph Theory",more_than_6m
-981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,63.7%,"Hash Table, String, Binary Search, Design",more_than_6m
-208,https://leetcode.com/problems/implement-trie-prefix-tree,Implement Trie (Prefix Tree),Medium,,100.0%,"Hash Table, String, Design, Trie",all
-1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,100.0%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",all
-349,https://leetcode.com/problems/intersection-of-two-arrays,Intersection of Two Arrays,Easy,,94.5%,"Array, Hash Table, Two Pointers, Binary Search, Sorting",all
-139,https://leetcode.com/problems/word-break,Word Break,Medium,,91.3%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,87.5%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,83.1%,"Array, String, Simulation",all
-1242,https://leetcode.com/problems/web-crawler-multithreaded,Web Crawler Multithreaded,Medium,,77.6%,"Depth-First Search, Breadth-First Search, Concurrency",all
-2759,https://leetcode.com/problems/convert-json-string-to-object,Convert JSON String to Object,Hard,,77.6%,,all
-210,https://leetcode.com/problems/course-schedule-ii,Course Schedule II,Medium,,77.6%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort",all
-23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,70.6%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",all
-642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,70.6%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",all
-981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,70.6%,"Hash Table, String, Binary Search, Design",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,70.6%,"Array, Sorting, Quicksort",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,70.6%,"Array, Hash Table",all
-2591,https://leetcode.com/problems/distribute-money-to-maximum-children,Distribute Money to Maximum Children,Easy,,70.6%,"Math, Greedy",all
-617,https://leetcode.com/problems/merge-two-binary-trees,Merge Two Binary Trees,Easy,,60.7%,"Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
-2034,https://leetcode.com/problems/stock-price-fluctuation,Stock Price Fluctuation,Medium,,60.7%,"Hash Table, Design, Heap (Priority Queue), Data Stream, Ordered Set",all
-239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,60.7%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",all
-1650,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii,Lowest Common Ancestor of a Binary Tree III,Medium,,60.7%,"Hash Table, Two Pointers, Tree, Binary Tree, Binary Lifting, Lowest Common Ancestor",all
-443,https://leetcode.com/problems/string-compression,String Compression,Medium,,60.7%,"Two Pointers, String",all
-133,https://leetcode.com/problems/clone-graph,Clone Graph,Medium,,60.7%,"Hash Table, Depth-First Search, Breadth-First Search, Graph Theory",all
-165,https://leetcode.com/problems/compare-version-numbers,Compare Version Numbers,Medium,,60.7%,"Two Pointers, String",all
-1438,https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit,Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit,Medium,,60.7%,"Array, Queue, Sliding Window, Heap (Priority Queue), Ordered Set, Monotonic Queue",all
-1488,https://leetcode.com/problems/avoid-flood-in-the-city,Avoid Flood in The City,Medium,,60.7%,"Array, Hash Table, Binary Search, Greedy, Heap (Priority Queue)",all
-207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,60.7%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",all
+642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,90.4%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",6_months
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,90.4%,"Hash Table, Linked List, Design, Doubly-Linked List",6_months
+1488,https://leetcode.com/problems/avoid-flood-in-the-city,Avoid Flood in The City,Medium,,88.9%,"Array, Hash Table, Binary Search, Greedy, Heap (Priority Queue)",6_months
+1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,71.7%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",6_months
+1438,https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit,Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit,Medium,,69.7%,"Array, Queue, Sliding Window, Heap (Priority Queue), Ordered Set, Monotonic Queue",6_months
+1242,https://leetcode.com/problems/web-crawler-multithreaded,Web Crawler Multithreaded,Medium,,66.6%,"Depth-First Search, Breadth-First Search, Concurrency",6_months
+1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,100.0%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",more_than_6m
+208,https://leetcode.com/problems/implement-trie-prefix-tree,Implement Trie (Prefix Tree),Medium,,99.1%,"Hash Table, String, Design, Trie",more_than_6m
+349,https://leetcode.com/problems/intersection-of-two-arrays,Intersection of Two Arrays,Easy,,94.0%,"Array, Hash Table, Two Pointers, Binary Search, Sorting",more_than_6m
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,94.0%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
+139,https://leetcode.com/problems/word-break,Word Break,Medium,,85.1%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",more_than_6m
+2759,https://leetcode.com/problems/convert-json-string-to-object,Convert JSON String to Object,Hard,,77.2%,,more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,74.3%,"Array, Sorting, Quicksort",more_than_6m
+210,https://leetcode.com/problems/course-schedule-ii,Course Schedule II,Medium,,73.7%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort",more_than_6m
+68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,72.4%,"Array, String, Simulation",more_than_6m
+981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,68.0%,"Hash Table, String, Binary Search, Design",more_than_6m
+23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,67.4%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",more_than_6m
+443,https://leetcode.com/problems/string-compression,String Compression,Medium,,63.6%,"Two Pointers, String",more_than_6m
+1650,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii,Lowest Common Ancestor of a Binary Tree III,Medium,,60.6%,"Hash Table, Two Pointers, Tree, Binary Tree, Binary Lifting, Lowest Common Ancestor",more_than_6m
+642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,55.6%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,38.1%,"Array, Hash Table",more_than_6m
+1242,https://leetcode.com/problems/web-crawler-multithreaded,Web Crawler Multithreaded,Medium,,37.5%,"Depth-First Search, Breadth-First Search, Concurrency",more_than_6m
+2034,https://leetcode.com/problems/stock-price-fluctuation,Stock Price Fluctuation,Medium,,37.0%,"Hash Table, Design, Heap (Priority Queue), Data Stream, Ordered Set",more_than_6m
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+1146,https://leetcode.com/problems/snapshot-array,Snapshot Array,Medium,,99.0%,"Array, Hash Table, Binary Search, Design, Persistent Data Structure",all
+208,https://leetcode.com/problems/implement-trie-prefix-tree,Implement Trie (Prefix Tree),Medium,,97.7%,"Hash Table, String, Design, Trie",all
+349,https://leetcode.com/problems/intersection-of-two-arrays,Intersection of Two Arrays,Easy,,87.1%,"Array, Hash Table, Two Pointers, Binary Search, Sorting",all
+2591,https://leetcode.com/problems/distribute-money-to-maximum-children,Distribute Money to Maximum Children,Easy,,83.3%,"Math, Greedy",all
+642,https://leetcode.com/problems/design-search-autocomplete-system,Design Search Autocomplete System,Hard,,82.9%,"String, Depth-First Search, Design, Trie, Sorting, Heap (Priority Queue), Data Stream",all
+210,https://leetcode.com/problems/course-schedule-ii,Course Schedule II,Medium,,79.9%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort",all
+139,https://leetcode.com/problems/word-break,Word Break,Medium,,78.3%,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search",all
+981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,76.9%,"Hash Table, String, Binary Search, Design",all
+1488,https://leetcode.com/problems/avoid-flood-in-the-city,Avoid Flood in The City,Medium,,72.4%,"Array, Hash Table, Binary Search, Greedy, Heap (Priority Queue)",all
+2759,https://leetcode.com/problems/convert-json-string-to-object,Convert JSON String to Object,Hard,,70.6%,,all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,67.7%,"Array, Sorting, Quicksort",all
+68,https://leetcode.com/problems/text-justification,Text Justification,Hard,,65.8%,"Array, String, Simulation",all
+207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,65.1%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,62.3%,"Array, Hash Table",all
+165,https://leetcode.com/problems/compare-version-numbers,Compare Version Numbers,Medium,,61.5%,"Two Pointers, String",all
+1242,https://leetcode.com/problems/web-crawler-multithreaded,Web Crawler Multithreaded,Medium,,61.2%,"Depth-First Search, Breadth-First Search, Concurrency",all
+23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,60.9%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",all
+443,https://leetcode.com/problems/string-compression,String Compression,Medium,,57.2%,"Two Pointers, String",all
+1650,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii,Lowest Common Ancestor of a Binary Tree III,Medium,,54.2%,"Hash Table, Two Pointers, Tree, Binary Tree, Binary Lifting, Lowest Common Ancestor",all
+1438,https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit,Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit,Medium,,53.8%,"Array, Queue, Sliding Window, Heap (Priority Queue), Ordered Set, Monotonic Queue",all
+2034,https://leetcode.com/problems/stock-price-fluctuation,Stock Price Fluctuation,Medium,,31.3%,"Hash Table, Design, Heap (Priority Queue), Data Stream, Ordered Set",all

@@ -1,27 +1,27 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,100.0%,"Array, Hash Table, Design, Simulation",more_than_6m
-843,https://leetcode.com/problems/guess-the-word,Guess the Word,Hard,,85.6%,"Array, Math, String, Minimax, Interactive, Game Theory",more_than_6m
-135,https://leetcode.com/problems/candy,Candy,Hard,,75.0%,"Array, Greedy",more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,66.6%,"Array, Sorting, Quicksort",more_than_6m
-2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,100.0%,"Array, Hash Table, Design, Simulation",all
-1236,https://leetcode.com/problems/web-crawler,Web Crawler,Medium,,95.0%,"String, Depth-First Search, Breadth-First Search, Interactive",all
-1242,https://leetcode.com/problems/web-crawler-multithreaded,Web Crawler Multithreaded,Medium,,95.0%,"Depth-First Search, Breadth-First Search, Concurrency",all
-924,https://leetcode.com/problems/minimize-malware-spread,Minimize Malware Spread,Hard,,95.0%,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,92.1%,"Array, Hash Table",all
-4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,92.1%,"Array, Binary Search, Divide and Conquer",all
-17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,92.1%,"Hash Table, String, Backtracking",all
-1001,https://leetcode.com/problems/grid-illumination,Grid Illumination,Hard,,92.1%,"Array, Hash Table",all
-609,https://leetcode.com/problems/find-duplicate-file-in-system,Find Duplicate File in System,Medium,,92.1%,"Array, Hash Table, String",all
-140,https://leetcode.com/problems/word-break-ii,Word Break II,Hard,,92.1%,"Array, Hash Table, String, Dynamic Programming, Backtracking, Trie, Memoization",all
-1178,https://leetcode.com/problems/number-of-valid-words-for-each-puzzle,Number of Valid Words for Each Puzzle,Hard,,92.1%,"Array, Hash Table, String, Bit Manipulation, Trie",all
-290,https://leetcode.com/problems/word-pattern,Word Pattern,Easy,,92.1%,"Hash Table, String",all
-289,https://leetcode.com/problems/game-of-life,Game of Life,Medium,,92.1%,"Array, Matrix, Simulation",all
-291,https://leetcode.com/problems/word-pattern-ii,Word Pattern II,Medium,,92.1%,"Hash Table, String, Backtracking",all
-2296,https://leetcode.com/problems/design-a-text-editor,Design a Text Editor,Hard,,92.1%,"Linked List, String, Stack, Design, Simulation, Doubly-Linked List",all
-1250,https://leetcode.com/problems/check-if-it-is-a-good-array,Check If It Is a Good Array,Hard,,92.1%,"Array, Math, Number Theory, Bézout's Lemma, Euclidean Algorithm, Greatest Common Divisor, Extended Euclidean Algorithm",all
-362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,92.1%,"Array, Binary Search, Design, Queue, Data Stream",all
-1845,https://leetcode.com/problems/seat-reservation-manager,Seat Reservation Manager,Medium,,92.1%,"Design, Heap (Priority Queue)",all
-928,https://leetcode.com/problems/minimize-malware-spread-ii,Minimize Malware Spread II,Hard,,92.1%,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",all
-843,https://leetcode.com/problems/guess-the-word,Guess the Word,Hard,,80.5%,"Array, Math, String, Minimax, Interactive, Game Theory",all
-135,https://leetcode.com/problems/candy,Candy,Hard,,67.9%,"Array, Greedy",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,58.0%,"Array, Sorting, Quicksort",all
+843,https://leetcode.com/problems/guess-the-word,Guess the Word,Hard,,84.9%,"Array, Math, String, Minimax, Interactive, Game Theory",more_than_6m
+135,https://leetcode.com/problems/candy,Candy,Hard,,84.8%,"Array, Greedy",more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,71.1%,"Array, Sorting, Quicksort",more_than_6m
+924,https://leetcode.com/problems/minimize-malware-spread,Minimize Malware Spread,Hard,,100.0%,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",all
+1236,https://leetcode.com/problems/web-crawler,Web Crawler,Medium,,99.9%,"String, Depth-First Search, Breadth-First Search, Interactive",all
+1242,https://leetcode.com/problems/web-crawler-multithreaded,Web Crawler Multithreaded,Medium,,99.9%,"Depth-First Search, Breadth-First Search, Concurrency",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,98.8%,"Array, Hash Table",all
+4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,98.8%,"Array, Binary Search, Divide and Conquer",all
+17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,98.8%,"Hash Table, String, Backtracking",all
+1001,https://leetcode.com/problems/grid-illumination,Grid Illumination,Hard,,98.8%,"Array, Hash Table",all
+609,https://leetcode.com/problems/find-duplicate-file-in-system,Find Duplicate File in System,Medium,,98.8%,"Array, Hash Table, String",all
+140,https://leetcode.com/problems/word-break-ii,Word Break II,Hard,,98.8%,"Array, Hash Table, String, Dynamic Programming, Backtracking, Trie, Memoization",all
+1178,https://leetcode.com/problems/number-of-valid-words-for-each-puzzle,Number of Valid Words for Each Puzzle,Hard,,98.8%,"Array, Hash Table, String, Bit Manipulation, Trie",all
+290,https://leetcode.com/problems/word-pattern,Word Pattern,Easy,,98.8%,"Hash Table, String",all
+289,https://leetcode.com/problems/game-of-life,Game of Life,Medium,,98.8%,"Array, Matrix, Simulation",all
+291,https://leetcode.com/problems/word-pattern-ii,Word Pattern II,Medium,,98.8%,"Hash Table, String, Backtracking",all
+2296,https://leetcode.com/problems/design-a-text-editor,Design a Text Editor,Hard,,98.8%,"Linked List, String, Stack, Design, Simulation, Doubly-Linked List",all
+1250,https://leetcode.com/problems/check-if-it-is-a-good-array,Check If It Is a Good Array,Hard,,98.8%,"Array, Math, Number Theory, Bézout's Lemma, Euclidean Algorithm, Greatest Common Divisor, Extended Euclidean Algorithm",all
+362,https://leetcode.com/problems/design-hit-counter,Design Hit Counter,Medium,,98.8%,"Array, Binary Search, Design, Queue, Data Stream",all
+1845,https://leetcode.com/problems/seat-reservation-manager,Seat Reservation Manager,Medium,,98.8%,"Design, Heap (Priority Queue)",all
+928,https://leetcode.com/problems/minimize-malware-spread-ii,Minimize Malware Spread II,Hard,,98.8%,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",all
+2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,69.2%,"Array, Hash Table, Design, Simulation",all
+843,https://leetcode.com/problems/guess-the-word,Guess the Word,Hard,,53.5%,"Array, Math, String, Minimax, Interactive, Game Theory",all
+135,https://leetcode.com/problems/candy,Candy,Hard,,53.4%,"Array, Greedy",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,39.4%,"Array, Sorting, Quicksort",all

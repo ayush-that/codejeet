@@ -2,65 +2,64 @@ ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 407,https://leetcode.com/problems/trapping-rain-water-ii,Trapping Rain Water II,Hard,,100.0%,"Array, Breadth-First Search, Heap (Priority Queue), Matrix",30_days
 42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,77.4%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",30_days
 407,https://leetcode.com/problems/trapping-rain-water-ii,Trapping Rain Water II,Hard,,100.0%,"Array, Breadth-First Search, Heap (Priority Queue), Matrix",3_months
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,75.0%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",3_months
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,75.8%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",3_months
 407,https://leetcode.com/problems/trapping-rain-water-ii,Trapping Rain Water II,Hard,,100.0%,"Array, Breadth-First Search, Heap (Priority Queue), Matrix",6_months
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,73.7%,"Hash Table, String, Sliding Window",6_months
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,73.7%,"Array, Dynamic Programming",6_months
-105,https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal,Construct Binary Tree from Preorder and Inorder Traversal,Medium,,73.7%,"Array, Hash Table, Divide and Conquer, Tree, Binary Tree",6_months
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,73.7%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",6_months
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,73.9%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",6_months
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,71.0%,"Hash Table, String, Sliding Window",6_months
+105,https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal,Construct Binary Tree from Preorder and Inorder Traversal,Medium,,70.2%,"Array, Hash Table, Divide and Conquer, Tree, Binary Tree",6_months
+1021,https://leetcode.com/problems/remove-outermost-parentheses,Remove Outermost Parentheses,Easy,,55.2%,"String, Stack, Bracket Sequences",6_months
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,42.7%,"Array, Dynamic Programming",6_months
 407,https://leetcode.com/problems/trapping-rain-water-ii,Trapping Rain Water II,Hard,,100.0%,"Array, Breadth-First Search, Heap (Priority Queue), Matrix",more_than_6m
-354,https://leetcode.com/problems/russian-doll-envelopes,Russian Doll Envelopes,Hard,,84.7%,"Array, Binary Search, Dynamic Programming, Sorting, Longest Increasing Subsequence",more_than_6m
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,77.2%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
-947,https://leetcode.com/problems/most-stones-removed-with-same-row-or-column,Most Stones Removed with Same Row or Column,Medium,,77.2%,"Hash Table, Depth-First Search, Union-Find, Graph Theory, Bipartite Graph",more_than_6m
-2538,https://leetcode.com/problems/difference-between-maximum-and-minimum-price-sum,Difference Between Maximum and Minimum Price Sum,Hard,,72.3%,"Array, Dynamic Programming, Tree, Depth-First Search, DP on Trees",more_than_6m
-2572,https://leetcode.com/problems/count-the-number-of-square-free-subsets,Count the Number of Square-Free Subsets,Medium,,65.9%,"Array, Math, Dynamic Programming, Bit Manipulation, Number Theory, Bitmask",more_than_6m
-2382,https://leetcode.com/problems/maximum-segment-sum-after-removals,Maximum Segment Sum After Removals,Hard,,65.9%,"Array, Union-Find, Prefix Sum, Ordered Set",more_than_6m
-668,https://leetcode.com/problems/kth-smallest-number-in-multiplication-table,Kth Smallest Number in Multiplication Table,Hard,,65.9%,"Math, Binary Search",more_than_6m
-2945,https://leetcode.com/problems/find-maximum-non-decreasing-array-length,Find Maximum Non-decreasing Array Length,Hard,,65.9%,"Array, Binary Search, Dynamic Programming, Stack, Queue, Monotonic Stack, Prefix Sum, Monotonic Queue",more_than_6m
-3291,https://leetcode.com/problems/minimum-number-of-valid-strings-to-form-target-i,Minimum Number of Valid Strings to Form Target I,Medium,,65.9%,"Array, String, Binary Search, Dynamic Programming, Greedy, Trie, Segment Tree, Rolling Hash, String Matching, Hash Function",more_than_6m
-70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,65.9%,"Math, Dynamic Programming, Memoization",more_than_6m
-1376,https://leetcode.com/problems/time-needed-to-inform-all-employees,Time Needed to Inform All Employees,Medium,,57.0%,"Tree, Depth-First Search, Breadth-First Search",more_than_6m
-406,https://leetcode.com/problems/queue-reconstruction-by-height,Queue Reconstruction by Height,Medium,,57.0%,"Array, Binary Indexed Tree, Segment Tree, Sorting",more_than_6m
-1994,https://leetcode.com/problems/the-number-of-good-subsets,The Number of Good Subsets,Hard,,57.0%,"Array, Hash Table, Math, Dynamic Programming, Bit Manipulation, Counting, Number Theory, Bitmask, Sieve Theory",more_than_6m
-827,https://leetcode.com/problems/making-a-large-island,Making A Large Island,Hard,,57.0%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
-99,https://leetcode.com/problems/recover-binary-search-tree,Recover Binary Search Tree,Medium,,57.0%,"Tree, Depth-First Search, Binary Search Tree, Binary Tree",more_than_6m
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,57.0%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
-407,https://leetcode.com/problems/trapping-rain-water-ii,Trapping Rain Water II,Hard,,100.0%,"Array, Breadth-First Search, Heap (Priority Queue), Matrix",all
-2538,https://leetcode.com/problems/difference-between-maximum-and-minimum-price-sum,Difference Between Maximum and Minimum Price Sum,Hard,,88.4%,"Array, Dynamic Programming, Tree, Depth-First Search, DP on Trees",all
-2572,https://leetcode.com/problems/count-the-number-of-square-free-subsets,Count the Number of Square-Free Subsets,Medium,,86.4%,"Array, Math, Dynamic Programming, Bit Manipulation, Number Theory, Bitmask",all
-1959,https://leetcode.com/problems/minimum-total-space-wasted-with-k-resizing-operations,Minimum Total Space Wasted With K Resizing Operations,Medium,,81.8%,"Array, Dynamic Programming, Prefix Sum",all
-1938,https://leetcode.com/problems/maximum-genetic-difference-query,Maximum Genetic Difference Query,Hard,,79.2%,"Array, Hash Table, Bit Manipulation, Depth-First Search, Trie",all
-2473,https://leetcode.com/problems/minimum-cost-to-buy-apples,Minimum Cost to Buy Apples,Medium,,79.2%,"Array, Graph Theory, Heap (Priority Queue), Shortest Path",all
-2479,https://leetcode.com/problems/maximum-xor-of-two-non-overlapping-subtrees,Maximum XOR of Two Non-Overlapping Subtrees,Hard,,79.2%,"Tree, Depth-First Search, Graph Theory, Trie",all
-2852,https://leetcode.com/problems/sum-of-remoteness-of-all-cells,Sum of Remoteness of All Cells,Medium,,79.2%,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-2874,https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-ii,Maximum Value of an Ordered Triplet II,Medium,,79.2%,"Array, Prefix Sum",all
-2873,https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-i,Maximum Value of an Ordered Triplet I,Easy,,79.2%,"Array, Prefix Sum",all
-1642,https://leetcode.com/problems/furthest-building-you-can-reach,Furthest Building You Can Reach,Medium,,79.2%,"Array, Greedy, Heap (Priority Queue)",all
-1222,https://leetcode.com/problems/queens-that-can-attack-the-king,Queens That Can Attack the King,Medium,,79.2%,"Array, Matrix, Simulation",all
-1266,https://leetcode.com/problems/minimum-time-visiting-all-points,Minimum Time Visiting All Points,Easy,,79.2%,"Array, Math, Geometry",all
-1787,https://leetcode.com/problems/make-the-xor-of-all-segments-equal-to-zero,Make the XOR of All Segments Equal to Zero,Hard,,79.2%,"Array, Hash Table, Dynamic Programming, Bit Manipulation, Counting",all
-1879,https://leetcode.com/problems/minimum-xor-sum-of-two-arrays,Minimum XOR Sum of Two Arrays,Hard,,79.2%,"Array, Dynamic Programming, Bit Manipulation, Bitmask, Hungarian Algorithm, Bipartite Graph, Successive Shortest Path Algorithm",all
-2835,https://leetcode.com/problems/minimum-operations-to-form-subsequence-with-target-sum,Minimum Operations to Form Subsequence With Target Sum,Hard,,79.2%,"Array, Greedy, Bit Manipulation",all
-3660,https://leetcode.com/problems/jump-game-ix,Jump Game IX,Medium,,79.2%,"Array, Dynamic Programming",all
-,https://leetcode.com/problems/count-subarrays-with-distant-sums,Count Subarrays with Distant Sums,Hard,,79.2%,"Array, Binary Search, Binary Indexed Tree, Segment Tree, Prefix Sum",all
-,https://leetcode.com/problems/lexicographically-largest-power-array,Lexicographically Largest Power Array,Hard,,79.2%,"Array, Greedy, Bit Manipulation",all
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,76.1%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
-354,https://leetcode.com/problems/russian-doll-envelopes,Russian Doll Envelopes,Hard,,76.1%,"Array, Binary Search, Dynamic Programming, Sorting, Longest Increasing Subsequence",all
-947,https://leetcode.com/problems/most-stones-removed-with-same-row-or-column,Most Stones Removed with Same Row or Column,Medium,,68.5%,"Hash Table, Depth-First Search, Union-Find, Graph Theory, Bipartite Graph",all
-2382,https://leetcode.com/problems/maximum-segment-sum-after-removals,Maximum Segment Sum After Removals,Hard,,56.9%,"Array, Union-Find, Prefix Sum, Ordered Set",all
-668,https://leetcode.com/problems/kth-smallest-number-in-multiplication-table,Kth Smallest Number in Multiplication Table,Hard,,56.9%,"Math, Binary Search",all
-2945,https://leetcode.com/problems/find-maximum-non-decreasing-array-length,Find Maximum Non-decreasing Array Length,Hard,,56.9%,"Array, Binary Search, Dynamic Programming, Stack, Queue, Monotonic Stack, Prefix Sum, Monotonic Queue",all
-3291,https://leetcode.com/problems/minimum-number-of-valid-strings-to-form-target-i,Minimum Number of Valid Strings to Form Target I,Medium,,56.9%,"Array, String, Binary Search, Dynamic Programming, Greedy, Trie, Segment Tree, Rolling Hash, String Matching, Hash Function",all
-70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,56.9%,"Math, Dynamic Programming, Memoization",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,56.9%,"Hash Table, String, Sliding Window",all
-1376,https://leetcode.com/problems/time-needed-to-inform-all-employees,Time Needed to Inform All Employees,Medium,,47.8%,"Tree, Depth-First Search, Breadth-First Search",all
-406,https://leetcode.com/problems/queue-reconstruction-by-height,Queue Reconstruction by Height,Medium,,47.8%,"Array, Binary Indexed Tree, Segment Tree, Sorting",all
-1994,https://leetcode.com/problems/the-number-of-good-subsets,The Number of Good Subsets,Hard,,47.8%,"Array, Hash Table, Math, Dynamic Programming, Bit Manipulation, Counting, Number Theory, Bitmask, Sieve Theory",all
-827,https://leetcode.com/problems/making-a-large-island,Making A Large Island,Hard,,47.8%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-99,https://leetcode.com/problems/recover-binary-search-tree,Recover Binary Search Tree,Medium,,47.8%,"Tree, Depth-First Search, Binary Search Tree, Binary Tree",all
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,47.8%,"Array, Divide and Conquer, Dynamic Programming",all
-121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,47.8%,"Array, Dynamic Programming",all
-2,https://leetcode.com/problems/add-two-numbers,Add Two Numbers,Medium,,47.8%,"Linked List, Math, Recursion",all
-105,https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal,Construct Binary Tree from Preorder and Inorder Traversal,Medium,,47.8%,"Array, Hash Table, Divide and Conquer, Tree, Binary Tree",all
-567,https://leetcode.com/problems/permutation-in-string,Permutation in String,Medium,,47.8%,"Hash Table, Two Pointers, String, Sliding Window",all
-1021,https://leetcode.com/problems/remove-outermost-parentheses,Remove Outermost Parentheses,Easy,,47.8%,"String, Stack, Bracket Sequences",all
+354,https://leetcode.com/problems/russian-doll-envelopes,Russian Doll Envelopes,Hard,,90.9%,"Array, Binary Search, Dynamic Programming, Sorting, Longest Increasing Subsequence",more_than_6m
+947,https://leetcode.com/problems/most-stones-removed-with-same-row-or-column,Most Stones Removed with Same Row or Column,Medium,,77.0%,"Hash Table, Depth-First Search, Union-Find, Graph Theory, Bipartite Graph",more_than_6m
+2538,https://leetcode.com/problems/difference-between-maximum-and-minimum-price-sum,Difference Between Maximum and Minimum Price Sum,Hard,,75.1%,"Array, Dynamic Programming, Tree, Depth-First Search, DP on Trees",more_than_6m
+3291,https://leetcode.com/problems/minimum-number-of-valid-strings-to-form-target-i,Minimum Number of Valid Strings to Form Target I,Medium,,69.6%,"Array, String, Binary Search, Dynamic Programming, Greedy, Trie, Segment Tree, Rolling Hash, String Matching, Hash Function",more_than_6m
+2382,https://leetcode.com/problems/maximum-segment-sum-after-removals,Maximum Segment Sum After Removals,Hard,,67.0%,"Array, Union-Find, Prefix Sum, Ordered Set",more_than_6m
+2572,https://leetcode.com/problems/count-the-number-of-square-free-subsets,Count the Number of Square-Free Subsets,Medium,,66.5%,"Array, Math, Dynamic Programming, Bit Manipulation, Number Theory, Bitmask",more_than_6m
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,66.5%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
+668,https://leetcode.com/problems/kth-smallest-number-in-multiplication-table,Kth Smallest Number in Multiplication Table,Hard,,61.6%,"Math, Binary Search",more_than_6m
+99,https://leetcode.com/problems/recover-binary-search-tree,Recover Binary Search Tree,Medium,,59.8%,"Tree, Depth-First Search, Binary Search Tree, Binary Tree",more_than_6m
+70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,58.7%,"Math, Dynamic Programming, Memoization",more_than_6m
+827,https://leetcode.com/problems/making-a-large-island,Making A Large Island,Hard,,57.4%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+1994,https://leetcode.com/problems/the-number-of-good-subsets,The Number of Good Subsets,Hard,,56.1%,"Array, Hash Table, Math, Dynamic Programming, Bit Manipulation, Counting, Number Theory, Bitmask, Sieve Theory",more_than_6m
+2945,https://leetcode.com/problems/find-maximum-non-decreasing-array-length,Find Maximum Non-decreasing Array Length,Hard,,55.9%,"Array, Binary Search, Dynamic Programming, Stack, Queue, Monotonic Stack, Prefix Sum, Monotonic Queue",more_than_6m
+53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,40.1%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
+406,https://leetcode.com/problems/queue-reconstruction-by-height,Queue Reconstruction by Height,Medium,,29.3%,"Array, Binary Indexed Tree, Segment Tree, Sorting",more_than_6m
+2538,https://leetcode.com/problems/difference-between-maximum-and-minimum-price-sum,Difference Between Maximum and Minimum Price Sum,Hard,,100.0%,"Array, Dynamic Programming, Tree, Depth-First Search, DP on Trees",all
+407,https://leetcode.com/problems/trapping-rain-water-ii,Trapping Rain Water II,Hard,,99.1%,"Array, Breadth-First Search, Heap (Priority Queue), Matrix",all
+2572,https://leetcode.com/problems/count-the-number-of-square-free-subsets,Count the Number of Square-Free Subsets,Medium,,98.8%,"Array, Math, Dynamic Programming, Bit Manipulation, Number Theory, Bitmask",all
+1959,https://leetcode.com/problems/minimum-total-space-wasted-with-k-resizing-operations,Minimum Total Space Wasted With K Resizing Operations,Medium,,96.4%,"Array, Dynamic Programming, Prefix Sum",all
+1938,https://leetcode.com/problems/maximum-genetic-difference-query,Maximum Genetic Difference Query,Hard,,95.3%,"Array, Hash Table, Bit Manipulation, Depth-First Search, Trie",all
+2473,https://leetcode.com/problems/minimum-cost-to-buy-apples,Minimum Cost to Buy Apples,Medium,,95.3%,"Array, Graph Theory, Heap (Priority Queue), Shortest Path",all
+2479,https://leetcode.com/problems/maximum-xor-of-two-non-overlapping-subtrees,Maximum XOR of Two Non-Overlapping Subtrees,Hard,,95.3%,"Tree, Depth-First Search, Graph Theory, Trie",all
+2852,https://leetcode.com/problems/sum-of-remoteness-of-all-cells,Sum of Remoteness of All Cells,Medium,,95.3%,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+2874,https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-ii,Maximum Value of an Ordered Triplet II,Medium,,95.3%,"Array, Prefix Sum",all
+2873,https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-i,Maximum Value of an Ordered Triplet I,Easy,,95.3%,"Array, Prefix Sum",all
+1642,https://leetcode.com/problems/furthest-building-you-can-reach,Furthest Building You Can Reach,Medium,,95.3%,"Array, Greedy, Heap (Priority Queue)",all
+1222,https://leetcode.com/problems/queens-that-can-attack-the-king,Queens That Can Attack the King,Medium,,95.3%,"Array, Matrix, Simulation",all
+1266,https://leetcode.com/problems/minimum-time-visiting-all-points,Minimum Time Visiting All Points,Easy,,95.3%,"Array, Math, Geometry",all
+1787,https://leetcode.com/problems/make-the-xor-of-all-segments-equal-to-zero,Make the XOR of All Segments Equal to Zero,Hard,,95.3%,"Array, Hash Table, Dynamic Programming, Bit Manipulation, Counting",all
+1879,https://leetcode.com/problems/minimum-xor-sum-of-two-arrays,Minimum XOR Sum of Two Arrays,Hard,,95.3%,"Array, Dynamic Programming, Bit Manipulation, Bitmask, Hungarian Algorithm, Bipartite Graph, Successive Shortest Path Algorithm",all
+2835,https://leetcode.com/problems/minimum-operations-to-form-subsequence-with-target-sum,Minimum Operations to Form Subsequence With Target Sum,Hard,,95.3%,"Array, Greedy, Bit Manipulation",all
+3660,https://leetcode.com/problems/jump-game-ix,Jump Game IX,Medium,,95.3%,"Array, Dynamic Programming",all
+,https://leetcode.com/problems/count-subarrays-with-distant-sums,Count Subarrays with Distant Sums,Hard,,95.3%,"Array, Binary Search, Binary Indexed Tree, Segment Tree, Prefix Sum",all
+,https://leetcode.com/problems/lexicographically-largest-power-array,Lexicographically Largest Power Array,Hard,,95.3%,"Array, Greedy, Bit Manipulation",all
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,68.8%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
+354,https://leetcode.com/problems/russian-doll-envelopes,Russian Doll Envelopes,Hard,,68.7%,"Array, Binary Search, Dynamic Programming, Sorting, Longest Increasing Subsequence",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,61.3%,"Hash Table, String, Sliding Window",all
+99,https://leetcode.com/problems/recover-binary-search-tree,Recover Binary Search Tree,Medium,,57.1%,"Tree, Depth-First Search, Binary Search Tree, Binary Tree",all
+947,https://leetcode.com/problems/most-stones-removed-with-same-row-or-column,Most Stones Removed with Same Row or Column,Medium,,55.1%,"Hash Table, Depth-First Search, Union-Find, Graph Theory, Bipartite Graph",all
+105,https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal,Construct Binary Tree from Preorder and Inorder Traversal,Medium,,51.7%,"Array, Hash Table, Divide and Conquer, Tree, Binary Tree",all
+3291,https://leetcode.com/problems/minimum-number-of-valid-strings-to-form-target-i,Minimum Number of Valid Strings to Form Target I,Medium,,47.9%,"Array, String, Binary Search, Dynamic Programming, Greedy, Trie, Segment Tree, Rolling Hash, String Matching, Hash Function",all
+1021,https://leetcode.com/problems/remove-outermost-parentheses,Remove Outermost Parentheses,Easy,,46.4%,"String, Stack, Bracket Sequences",all
+2382,https://leetcode.com/problems/maximum-segment-sum-after-removals,Maximum Segment Sum After Removals,Hard,,45.4%,"Array, Union-Find, Prefix Sum, Ordered Set",all
+121,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,Best Time to Buy and Sell Stock,Easy,,43.9%,"Array, Dynamic Programming",all
+668,https://leetcode.com/problems/kth-smallest-number-in-multiplication-table,Kth Smallest Number in Multiplication Table,Hard,,40.3%,"Math, Binary Search",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,39.4%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,37.5%,"Math, Dynamic Programming, Memoization",all
+827,https://leetcode.com/problems/making-a-large-island,Making A Large Island,Hard,,36.3%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+1994,https://leetcode.com/problems/the-number-of-good-subsets,The Number of Good Subsets,Hard,,35.1%,"Array, Hash Table, Math, Dynamic Programming, Bit Manipulation, Counting, Number Theory, Bitmask, Sieve Theory",all
+2945,https://leetcode.com/problems/find-maximum-non-decreasing-array-length,Find Maximum Non-decreasing Array Length,Hard,,34.9%,"Array, Binary Search, Dynamic Programming, Stack, Queue, Monotonic Stack, Prefix Sum, Monotonic Queue",all
+2,https://leetcode.com/problems/add-two-numbers,Add Two Numbers,Medium,,31.3%,"Linked List, Math, Recursion",all
+53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,20.9%,"Array, Divide and Conquer, Dynamic Programming",all
+406,https://leetcode.com/problems/queue-reconstruction-by-height,Queue Reconstruction by Height,Medium,,12.7%,"Array, Binary Indexed Tree, Segment Tree, Sorting",all

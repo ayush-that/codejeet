@@ -1,12 +1,8 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 1664,https://leetcode.com/problems/ways-to-make-a-fair-array,Ways to Make a Fair Array,Medium,,100.0%,"Array, Prefix Sum",3_months
 1664,https://leetcode.com/problems/ways-to-make-a-fair-array,Ways to Make a Fair Array,Medium,,100.0%,"Array, Prefix Sum",6_months
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,100.0%,"Array, Sorting, Quicksort",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,87.7%,"String, Stack, Bracket Sequences",more_than_6m
-1761,https://leetcode.com/problems/minimum-degree-of-a-connected-trio-in-a-graph,Minimum Degree of a Connected Trio in a Graph,Hard,,77.9%,"Graph Theory, Enumeration",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,100.0%,"String, Stack, Bracket Sequences",more_than_6m
 441,https://leetcode.com/problems/arranging-coins,Arranging Coins,Easy,,100.0%,"Math, Binary Search",all
-443,https://leetcode.com/problems/string-compression,String Compression,Medium,,97.4%,"Two Pointers, String",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,86.9%,"Array, Sorting, Quicksort",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,75.5%,"String, Stack, Bracket Sequences",all
-1761,https://leetcode.com/problems/minimum-degree-of-a-connected-trio-in-a-graph,Minimum Degree of a Connected Trio in a Graph,Hard,,66.5%,"Graph Theory, Enumeration",all
-1664,https://leetcode.com/problems/ways-to-make-a-fair-array,Ways to Make a Fair Array,Medium,,66.5%,"Array, Prefix Sum",all
+443,https://leetcode.com/problems/string-compression,String Compression,Medium,,98.1%,"Two Pointers, String",all
+1664,https://leetcode.com/problems/ways-to-make-a-fair-array,Ways to Make a Fair Array,Medium,,72.6%,"Array, Prefix Sum",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,54.9%,"String, Stack, Bracket Sequences",all

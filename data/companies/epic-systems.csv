@@ -1,34 +1,35 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 306,https://leetcode.com/problems/additive-number,Additive Number,Medium,,100.0%,"String, Backtracking",3_months
 54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,100.0%,"Array, Matrix, Simulation",3_months
-306,https://leetcode.com/problems/additive-number,Additive Number,Medium,,100.0%,"String, Backtracking",6_months
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,83.9%,"String, Stack, Bracket Sequences",6_months
-54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,83.9%,"Array, Matrix, Simulation",6_months
-54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,100.0%,"Array, Matrix, Simulation",more_than_6m
-306,https://leetcode.com/problems/additive-number,Additive Number,Medium,,98.3%,"String, Backtracking",more_than_6m
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,92.0%,"String, Stack, Bracket Sequences",more_than_6m
-17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,89.4%,"Hash Table, String, Backtracking",more_than_6m
-79,https://leetcode.com/problems/word-search,Word Search,Medium,,68.0%,"Array, String, Backtracking, Depth-First Search, Matrix",more_than_6m
-1344,https://leetcode.com/problems/angle-between-hands-of-a-clock,Angle Between Hands of a Clock,Medium,,68.0%,Math,more_than_6m
-204,https://leetcode.com/problems/count-primes,Count Primes,Medium,,68.0%,"Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,59.2%,"Array, Hash Table",more_than_6m
-46,https://leetcode.com/problems/permutations,Permutations,Medium,,59.2%,"Array, Backtracking",more_than_6m
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,59.2%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
-647,https://leetcode.com/problems/palindromic-substrings,Palindromic Substrings,Medium,,59.2%,"Two Pointers, String, Dynamic Programming",more_than_6m
-329,https://leetcode.com/problems/longest-increasing-path-in-a-matrix,Longest Increasing Path in a Matrix,Hard,,59.2%,"Array, Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Memoization, Matrix, Directed Acyclic Graph",more_than_6m
+17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,100.0%,"Hash Table, String, Backtracking",6_months
+306,https://leetcode.com/problems/additive-number,Additive Number,Medium,,97.1%,"String, Backtracking",6_months
+54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,73.7%,"Array, Matrix, Simulation",6_months
+306,https://leetcode.com/problems/additive-number,Additive Number,Medium,,100.0%,"String, Backtracking",more_than_6m
+54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,92.9%,"Array, Matrix, Simulation",more_than_6m
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,86.0%,"String, Stack, Bracket Sequences",more_than_6m
+17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,79.6%,"Hash Table, String, Backtracking",more_than_6m
+1344,https://leetcode.com/problems/angle-between-hands-of-a-clock,Angle Between Hands of a Clock,Medium,,70.7%,Math,more_than_6m
+79,https://leetcode.com/problems/word-search,Word Search,Medium,,59.4%,"Array, String, Backtracking, Depth-First Search, Matrix",more_than_6m
+204,https://leetcode.com/problems/count-primes,Count Primes,Medium,,57.6%,"Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve",more_than_6m
+647,https://leetcode.com/problems/palindromic-substrings,Palindromic Substrings,Medium,,51.2%,"Two Pointers, String, Dynamic Programming",more_than_6m
+46,https://leetcode.com/problems/permutations,Permutations,Medium,,49.1%,"Array, Backtracking",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,43.3%,"Array, Hash Table",more_than_6m
+329,https://leetcode.com/problems/longest-increasing-path-in-a-matrix,Longest Increasing Path in a Matrix,Hard,,37.9%,"Array, Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Memoization, Matrix, Directed Acyclic Graph",more_than_6m
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,21.0%,"Two Pointers, String, Dynamic Programming, Manacher",more_than_6m
 306,https://leetcode.com/problems/additive-number,Additive Number,Medium,,100.0%,"String, Backtracking",all
-54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,90.6%,"Array, Matrix, Simulation",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,84.4%,"String, Stack, Bracket Sequences",all
-17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,80.4%,"Hash Table, String, Backtracking",all
-1215,https://leetcode.com/problems/stepping-numbers,Stepping Numbers,Medium,,78.1%,"Math, Backtracking, Breadth-First Search",all
-728,https://leetcode.com/problems/self-dividing-numbers,Self Dividing Numbers,Easy,,78.1%,Math,all
-1344,https://leetcode.com/problems/angle-between-hands-of-a-clock,Angle Between Hands of a Clock,Medium,,64.3%,Math,all
-79,https://leetcode.com/problems/word-search,Word Search,Medium,,58.6%,"Array, String, Backtracking, Depth-First Search, Matrix",all
-5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,58.6%,"Two Pointers, String, Dynamic Programming, Manacher",all
-204,https://leetcode.com/problems/count-primes,Count Primes,Medium,,58.6%,"Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,50.5%,"Array, Hash Table",all
-647,https://leetcode.com/problems/palindromic-substrings,Palindromic Substrings,Medium,,50.5%,"Two Pointers, String, Dynamic Programming",all
-46,https://leetcode.com/problems/permutations,Permutations,Medium,,50.5%,"Array, Backtracking",all
-329,https://leetcode.com/problems/longest-increasing-path-in-a-matrix,Longest Increasing Path in a Matrix,Hard,,50.5%,"Array, Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Memoization, Matrix, Directed Acyclic Graph",all
-125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,50.5%,"Two Pointers, String",all
-299,https://leetcode.com/problems/bulls-and-cows,Bulls and Cows,Medium,,50.5%,"Hash Table, String, Counting",all
+1215,https://leetcode.com/problems/stepping-numbers,Stepping Numbers,Medium,,88.9%,"Math, Backtracking, Breadth-First Search",all
+728,https://leetcode.com/problems/self-dividing-numbers,Self Dividing Numbers,Easy,,88.9%,Math,all
+54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,73.5%,"Array, Matrix, Simulation",all
+17,https://leetcode.com/problems/letter-combinations-of-a-phone-number,Letter Combinations of a Phone Number,Medium,,71.7%,"Hash Table, String, Backtracking",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,64.1%,"String, Stack, Bracket Sequences",all
+38,https://leetcode.com/problems/count-and-say,Count and Say,Medium,,55.3%,String,all
+1344,https://leetcode.com/problems/angle-between-hands-of-a-clock,Angle Between Hands of a Clock,Medium,,51.4%,Math,all
+125,https://leetcode.com/problems/valid-palindrome,Valid Palindrome,Easy,,50.9%,"Two Pointers, String",all
+299,https://leetcode.com/problems/bulls-and-cows,Bulls and Cows,Medium,,43.5%,"Hash Table, String, Counting",all
+79,https://leetcode.com/problems/word-search,Word Search,Medium,,42.0%,"Array, String, Backtracking, Depth-First Search, Matrix",all
+204,https://leetcode.com/problems/count-primes,Count Primes,Medium,,40.4%,"Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve",all
+5,https://leetcode.com/problems/longest-palindromic-substring,Longest Palindromic Substring,Medium,,35.2%,"Two Pointers, String, Dynamic Programming, Manacher",all
+647,https://leetcode.com/problems/palindromic-substrings,Palindromic Substrings,Medium,,35.1%,"Two Pointers, String, Dynamic Programming",all
+46,https://leetcode.com/problems/permutations,Permutations,Medium,,33.4%,"Array, Backtracking",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,28.7%,"Array, Hash Table",all
+329,https://leetcode.com/problems/longest-increasing-path-in-a-matrix,Longest Increasing Path in a Matrix,Hard,,24.3%,"Array, Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Memoization, Matrix, Directed Acyclic Graph",all

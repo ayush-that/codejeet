@@ -1,13 +1,13 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,100.0%,"Array, Sorting, Quicksort",more_than_6m
-443,https://leetcode.com/problems/string-compression,String Compression,Medium,,89.0%,"Two Pointers, String",more_than_6m
-1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,89.0%,"String, Stack",more_than_6m
-875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,89.0%,"Array, Binary Search",more_than_6m
-224,https://leetcode.com/problems/basic-calculator,Basic Calculator,Hard,,89.0%,"Math, String, Stack, Recursion",more_than_6m
-853,https://leetcode.com/problems/car-fleet,Car Fleet,Medium,,89.0%,"Array, Stack, Sorting, Monotonic Stack",more_than_6m
+853,https://leetcode.com/problems/car-fleet,Car Fleet,Medium,,87.7%,"Array, Stack, Sorting, Monotonic Stack",more_than_6m
+443,https://leetcode.com/problems/string-compression,String Compression,Medium,,81.0%,"Two Pointers, String",more_than_6m
+224,https://leetcode.com/problems/basic-calculator,Basic Calculator,Hard,,78.9%,"Math, String, Stack, Recursion",more_than_6m
+1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,78.1%,"String, Stack",more_than_6m
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,56.4%,"Array, Binary Search",more_than_6m
 56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,100.0%,"Array, Sorting, Quicksort",all
-443,https://leetcode.com/problems/string-compression,String Compression,Medium,,82.4%,"Two Pointers, String",all
-875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,82.4%,"Array, Binary Search",all
-224,https://leetcode.com/problems/basic-calculator,Basic Calculator,Hard,,82.4%,"Math, String, Stack, Recursion",all
-853,https://leetcode.com/problems/car-fleet,Car Fleet,Medium,,82.4%,"Array, Stack, Sorting, Monotonic Stack",all
-1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,82.4%,"String, Stack",all
+853,https://leetcode.com/problems/car-fleet,Car Fleet,Medium,,76.3%,"Array, Stack, Sorting, Monotonic Stack",all
+443,https://leetcode.com/problems/string-compression,String Compression,Medium,,70.4%,"Two Pointers, String",all
+224,https://leetcode.com/problems/basic-calculator,Basic Calculator,Hard,,68.5%,"Math, String, Stack, Recursion",all
+1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,67.7%,"String, Stack",all
+875,https://leetcode.com/problems/koko-eating-bananas,Koko Eating Bananas,Medium,,48.4%,"Array, Binary Search",all

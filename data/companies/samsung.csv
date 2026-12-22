@@ -1,94 +1,82 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,100.0%,"Array, Hash Table",6_months
-300,https://leetcode.com/problems/longest-increasing-subsequence,Longest Increasing Subsequence,Medium,,100.0%,"Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence",more_than_6m
-312,https://leetcode.com/problems/burst-balloons,Burst Balloons,Hard,,97.8%,"Array, Dynamic Programming",more_than_6m
-30,https://leetcode.com/problems/substring-with-concatenation-of-all-words,Substring with Concatenation of All Words,Hard,,95.4%,"Hash Table, String, Sliding Window",more_than_6m
-374,https://leetcode.com/problems/guess-number-higher-or-lower,Guess Number Higher or Lower,Easy,,95.4%,"Binary Search, Interactive",more_than_6m
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,92.8%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,92.8%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,86.5%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,78.0%,"Array, Hash Table",more_than_6m
-886,https://leetcode.com/problems/possible-bipartition,Possible Bipartition,Medium,,78.0%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Graph Coloring, Bipartite Graph",more_than_6m
-502,https://leetcode.com/problems/ipo,IPO,Hard,,78.0%,"Array, Greedy, Sorting, Heap (Priority Queue)",more_than_6m
-785,https://leetcode.com/problems/is-graph-bipartite,Is Graph Bipartite?,Medium,,72.4%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Graph Coloring, Bipartite Graph",more_than_6m
-713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,72.4%,"Array, Binary Search, Sliding Window, Prefix Sum",more_than_6m
-162,https://leetcode.com/problems/find-peak-element,Find Peak Element,Medium,,72.4%,"Array, Binary Search",more_than_6m
-994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,65.2%,"Array, Breadth-First Search, Matrix",more_than_6m
-849,https://leetcode.com/problems/maximize-distance-to-closest-person,Maximize Distance to Closest Person,Medium,,65.2%,Array,more_than_6m
-23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,65.2%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",more_than_6m
-29,https://leetcode.com/problems/divide-two-integers,Divide Two Integers,Medium,,65.2%,"Math, Bit Manipulation",more_than_6m
-22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,65.2%,"String, Dynamic Programming, Backtracking, Bracket Sequences",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,55.1%,"Array, Two Pointers, Sorting",more_than_6m
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,55.1%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
-189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,55.1%,"Array, Math, Two Pointers",more_than_6m
-46,https://leetcode.com/problems/permutations,Permutations,Medium,,55.1%,"Array, Backtracking",more_than_6m
-33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,55.1%,"Array, Binary Search",more_than_6m
-407,https://leetcode.com/problems/trapping-rain-water-ii,Trapping Rain Water II,Hard,,55.1%,"Array, Breadth-First Search, Heap (Priority Queue), Matrix",more_than_6m
-75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,55.1%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,55.1%,"Array, Sorting, Quicksort",more_than_6m
-160,https://leetcode.com/problems/intersection-of-two-linked-lists,Intersection of Two Linked Lists,Easy,,55.1%,"Hash Table, Linked List, Two Pointers",more_than_6m
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,55.1%,"Array, Two Pointers, Sorting",more_than_6m
-410,https://leetcode.com/problems/split-array-largest-sum,Split Array Largest Sum,Hard,,55.1%,"Array, Binary Search, Dynamic Programming, Greedy, Prefix Sum",more_than_6m
-4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,55.1%,"Array, Binary Search, Divide and Conquer",more_than_6m
-956,https://leetcode.com/problems/tallest-billboard,Tallest Billboard,Hard,,55.1%,"Array, Dynamic Programming, Meet in the Middle, Knapsack Problem, 0-1 Knapsack",more_than_6m
-1391,https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid,Check if There is a Valid Path in a Grid,Medium,,55.1%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
-48,https://leetcode.com/problems/rotate-image,Rotate Image,Medium,,55.1%,"Array, Math, Matrix",more_than_6m
-72,https://leetcode.com/problems/edit-distance,Edit Distance,Medium,,55.1%,"String, Dynamic Programming",more_than_6m
-855,https://leetcode.com/problems/exam-room,Exam Room,Medium,,55.1%,"Design, Heap (Priority Queue), Ordered Set",more_than_6m
-991,https://leetcode.com/problems/broken-calculator,Broken Calculator,Medium,,55.1%,"Math, Greedy",more_than_6m
-11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,55.1%,"Array, Two Pointers, Greedy",more_than_6m
-300,https://leetcode.com/problems/longest-increasing-subsequence,Longest Increasing Subsequence,Medium,,100.0%,"Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence",all
-312,https://leetcode.com/problems/burst-balloons,Burst Balloons,Hard,,100.0%,"Array, Dynamic Programming",all
-30,https://leetcode.com/problems/substring-with-concatenation-of-all-words,Substring with Concatenation of All Words,Hard,,95.1%,"Hash Table, String, Sliding Window",all
-374,https://leetcode.com/problems/guess-number-higher-or-lower,Guess Number Higher or Lower,Easy,,95.1%,"Binary Search, Interactive",all
-42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,92.3%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
-987,https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree,Vertical Order Traversal of a Binary Tree,Hard,,92.3%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, Sorting, Binary Tree",all
-146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,92.3%,"Hash Table, Linked List, Design, Doubly-Linked List",all
-1301,https://leetcode.com/problems/number-of-paths-with-max-score,Number of Paths with Max Score,Hard,,92.3%,"Array, Dynamic Programming, Matrix",all
-2662,https://leetcode.com/problems/minimum-cost-of-a-path-with-special-roads,Minimum Cost of a Path With Special Roads,Medium,,92.3%,"Array, Graph Theory, Heap (Priority Queue), Shortest Path",all
-1675,https://leetcode.com/problems/minimize-deviation-in-array,Minimize Deviation in Array,Hard,,92.3%,"Array, Greedy, Heap (Priority Queue), Ordered Set",all
-1830,https://leetcode.com/problems/minimum-number-of-operations-to-make-string-sorted,Minimum Number of Operations to Make String Sorted,Hard,,92.3%,"Hash Table, Math, String, Combinatorics, Counting, Fermat's Little Theorem",all
-3796,https://leetcode.com/problems/find-maximum-value-in-a-constrained-sequence,Find Maximum Value in a Constrained Sequence,Medium,,92.3%,"Array, Greedy",all
-2029,https://leetcode.com/problems/stone-game-ix,Stone Game IX,Medium,,89.2%,"Array, Math, Greedy, Minimax, Counting, Game Theory, Nim Game, Zero-Sum Game",all
-2035,https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference,Partition Array Into Two Arrays to Minimize Sum Difference,Hard,,89.2%,"Array, Two Pointers, Binary Search, Dynamic Programming, Bit Manipulation, Meet in the Middle, Sorting, Ordered Set, Bitmask",all
-1139,https://leetcode.com/problems/largest-1-bordered-square,Largest 1-Bordered Square,Medium,,89.2%,"Array, Dynamic Programming, Matrix",all
-1691,https://leetcode.com/problems/maximum-height-by-stacking-cuboids,Maximum Height by Stacking Cuboids,Hard,,89.2%,"Array, Dynamic Programming, Sorting",all
-1464,https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array,Maximum Product of Two Elements in an Array,Easy,,89.2%,"Array, Sorting, Heap (Priority Queue)",all
-1519,https://leetcode.com/problems/number-of-nodes-in-the-sub-tree-with-the-same-label,Number of Nodes in the Sub-Tree With the Same Label,Medium,,89.2%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, Counting, DP on Trees",all
-2639,https://leetcode.com/problems/find-the-width-of-columns-of-a-grid,Find the Width of Columns of a Grid,Easy,,89.2%,"Array, Matrix",all
-2642,https://leetcode.com/problems/design-graph-with-shortest-path-calculator,Design Graph With Shortest Path Calculator,Hard,,89.2%,"Graph Theory, Design, Heap (Priority Queue), Shortest Path",all
-653,https://leetcode.com/problems/two-sum-iv-input-is-a-bst,Two Sum IV - Input is a BST,Easy,,89.2%,"Hash Table, Two Pointers, Tree, Depth-First Search, Breadth-First Search, Binary Search Tree, Binary Tree",all
-2810,https://leetcode.com/problems/faulty-keyboard,Faulty Keyboard,Easy,,89.2%,"String, Simulation",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,85.6%,"Array, Hash Table",all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,85.6%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-886,https://leetcode.com/problems/possible-bipartition,Possible Bipartition,Medium,,76.7%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Graph Coloring, Bipartite Graph",all
-502,https://leetcode.com/problems/ipo,IPO,Hard,,76.7%,"Array, Greedy, Sorting, Heap (Priority Queue)",all
-785,https://leetcode.com/problems/is-graph-bipartite,Is Graph Bipartite?,Medium,,70.7%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Graph Coloring, Bipartite Graph",all
-713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,70.7%,"Array, Binary Search, Sliding Window, Prefix Sum",all
-162,https://leetcode.com/problems/find-peak-element,Find Peak Element,Medium,,70.7%,"Array, Binary Search",all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,63.1%,"Array, Two Pointers, Sorting",all
-849,https://leetcode.com/problems/maximize-distance-to-closest-person,Maximize Distance to Closest Person,Medium,,63.1%,Array,all
-994,https://leetcode.com/problems/rotting-oranges,Rotting Oranges,Medium,,63.1%,"Array, Breadth-First Search, Matrix",all
-23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,63.1%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",all
-29,https://leetcode.com/problems/divide-two-integers,Divide Two Integers,Medium,,63.1%,"Math, Bit Manipulation",all
-22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,63.1%,"String, Dynamic Programming, Backtracking, Bracket Sequences",all
-160,https://leetcode.com/problems/intersection-of-two-linked-lists,Intersection of Two Linked Lists,Easy,,63.1%,"Hash Table, Linked List, Two Pointers",all
-4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,63.1%,"Array, Binary Search, Divide and Conquer",all
-48,https://leetcode.com/problems/rotate-image,Rotate Image,Medium,,63.1%,"Array, Math, Matrix",all
-33,https://leetcode.com/problems/search-in-rotated-sorted-array,Search in Rotated Sorted Array,Medium,,52.5%,"Array, Binary Search",all
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,52.5%,"Array, Divide and Conquer, Dynamic Programming",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,52.5%,"Array, Sorting, Quicksort",all
-189,https://leetcode.com/problems/rotate-array,Rotate Array,Medium,,52.5%,"Array, Math, Two Pointers",all
-46,https://leetcode.com/problems/permutations,Permutations,Medium,,52.5%,"Array, Backtracking",all
-407,https://leetcode.com/problems/trapping-rain-water-ii,Trapping Rain Water II,Hard,,52.5%,"Array, Breadth-First Search, Heap (Priority Queue), Matrix",all
-75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,52.5%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",all
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,52.5%,"Array, Two Pointers, Sorting",all
-31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,52.5%,"Array, Two Pointers",all
-410,https://leetcode.com/problems/split-array-largest-sum,Split Array Largest Sum,Hard,,52.5%,"Array, Binary Search, Dynamic Programming, Greedy, Prefix Sum",all
-72,https://leetcode.com/problems/edit-distance,Edit Distance,Medium,,52.5%,"String, Dynamic Programming",all
-855,https://leetcode.com/problems/exam-room,Exam Room,Medium,,52.5%,"Design, Heap (Priority Queue), Ordered Set",all
-1391,https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid,Check if There is a Valid Path in a Grid,Medium,,52.5%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-956,https://leetcode.com/problems/tallest-billboard,Tallest Billboard,Hard,,52.5%,"Array, Dynamic Programming, Meet in the Middle, Knapsack Problem, 0-1 Knapsack",all
-991,https://leetcode.com/problems/broken-calculator,Broken Calculator,Medium,,52.5%,"Math, Greedy",all
-295,https://leetcode.com/problems/find-median-from-data-stream,Find Median from Data Stream,Hard,,52.5%,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream",all
-11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,52.5%,"Array, Two Pointers, Greedy",all
+312,https://leetcode.com/problems/burst-balloons,Burst Balloons,Hard,,100.0%,"Array, Dynamic Programming",more_than_6m
+374,https://leetcode.com/problems/guess-number-higher-or-lower,Guess Number Higher or Lower,Easy,,96.0%,"Binary Search, Interactive",more_than_6m
+300,https://leetcode.com/problems/longest-increasing-subsequence,Longest Increasing Subsequence,Medium,,95.5%,"Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence",more_than_6m
+30,https://leetcode.com/problems/substring-with-concatenation-of-all-words,Substring with Concatenation of All Words,Hard,,94.4%,"Hash Table, String, Sliding Window",more_than_6m
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,92.3%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,91.0%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",more_than_6m
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,82.4%,"Hash Table, Linked List, Design, Doubly-Linked List",more_than_6m
+502,https://leetcode.com/problems/ipo,IPO,Hard,,82.2%,"Array, Greedy, Sorting, Heap (Priority Queue)",more_than_6m
+886,https://leetcode.com/problems/possible-bipartition,Possible Bipartition,Medium,,72.0%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Graph Coloring, Bipartite Graph",more_than_6m
+48,https://leetcode.com/problems/rotate-image,Rotate Image,Medium,,70.9%,"Array, Math, Matrix",more_than_6m
+4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,70.1%,"Array, Binary Search, Divide and Conquer",more_than_6m
+785,https://leetcode.com/problems/is-graph-bipartite,Is Graph Bipartite?,Medium,,66.1%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Graph Coloring, Bipartite Graph",more_than_6m
+162,https://leetcode.com/problems/find-peak-element,Find Peak Element,Medium,,65.2%,"Array, Binary Search",more_than_6m
+160,https://leetcode.com/problems/intersection-of-two-linked-lists,Intersection of Two Linked Lists,Easy,,63.9%,"Hash Table, Linked List, Two Pointers",more_than_6m
+713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,63.3%,"Array, Binary Search, Sliding Window, Prefix Sum",more_than_6m
+956,https://leetcode.com/problems/tallest-billboard,Tallest Billboard,Hard,,61.6%,"Array, Dynamic Programming, Meet in the Middle, Knapsack Problem, 0-1 Knapsack",more_than_6m
+1391,https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid,Check if There is a Valid Path in a Grid,Medium,,61.4%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+991,https://leetcode.com/problems/broken-calculator,Broken Calculator,Medium,,59.5%,"Math, Greedy",more_than_6m
+72,https://leetcode.com/problems/edit-distance,Edit Distance,Medium,,59.0%,"String, Dynamic Programming",more_than_6m
+855,https://leetcode.com/problems/exam-room,Exam Room,Medium,,58.8%,"Design, Heap (Priority Queue), Ordered Set",more_than_6m
+22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,58.2%,"String, Dynamic Programming, Backtracking, Bracket Sequences",more_than_6m
+849,https://leetcode.com/problems/maximize-distance-to-closest-person,Maximize Distance to Closest Person,Medium,,57.1%,Array,more_than_6m
+407,https://leetcode.com/problems/trapping-rain-water-ii,Trapping Rain Water II,Hard,,55.8%,"Array, Breadth-First Search, Heap (Priority Queue), Matrix",more_than_6m
+75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,54.2%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",more_than_6m
+410,https://leetcode.com/problems/split-array-largest-sum,Split Array Largest Sum,Hard,,52.1%,"Array, Binary Search, Dynamic Programming, Greedy, Prefix Sum",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,50.8%,"Array, Hash Table",more_than_6m
+29,https://leetcode.com/problems/divide-two-integers,Divide Two Integers,Medium,,49.4%,"Math, Bit Manipulation",more_than_6m
+23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,45.3%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",more_than_6m
+15,https://leetcode.com/problems/3sum,3Sum,Medium,,39.1%,"Array, Two Pointers, Sorting",more_than_6m
+11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,38.3%,"Array, Two Pointers, Greedy",more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,28.8%,"Array, Sorting, Quicksort",more_than_6m
+3796,https://leetcode.com/problems/find-maximum-value-in-a-constrained-sequence,Find Maximum Value in a Constrained Sequence,Medium,,100.0%,"Array, Greedy",all
+987,https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree,Vertical Order Traversal of a Binary Tree,Hard,,99.9%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, Sorting, Binary Tree",all
+2662,https://leetcode.com/problems/minimum-cost-of-a-path-with-special-roads,Minimum Cost of a Path With Special Roads,Medium,,99.9%,"Array, Graph Theory, Heap (Priority Queue), Shortest Path",all
+1301,https://leetcode.com/problems/number-of-paths-with-max-score,Number of Paths with Max Score,Hard,,99.6%,"Array, Dynamic Programming, Matrix",all
+2029,https://leetcode.com/problems/stone-game-ix,Stone Game IX,Medium,,98.4%,"Array, Math, Greedy, Minimax, Counting, Game Theory, Nim Game, Zero-Sum Game",all
+2035,https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference,Partition Array Into Two Arrays to Minimize Sum Difference,Hard,,98.4%,"Array, Two Pointers, Binary Search, Dynamic Programming, Bit Manipulation, Meet in the Middle, Sorting, Ordered Set, Bitmask",all
+1139,https://leetcode.com/problems/largest-1-bordered-square,Largest 1-Bordered Square,Medium,,98.4%,"Array, Dynamic Programming, Matrix",all
+1691,https://leetcode.com/problems/maximum-height-by-stacking-cuboids,Maximum Height by Stacking Cuboids,Hard,,98.4%,"Array, Dynamic Programming, Sorting",all
+1464,https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array,Maximum Product of Two Elements in an Array,Easy,,98.4%,"Array, Sorting, Heap (Priority Queue)",all
+1519,https://leetcode.com/problems/number-of-nodes-in-the-sub-tree-with-the-same-label,Number of Nodes in the Sub-Tree With the Same Label,Medium,,98.4%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, Counting, DP on Trees",all
+2639,https://leetcode.com/problems/find-the-width-of-columns-of-a-grid,Find the Width of Columns of a Grid,Easy,,98.4%,"Array, Matrix",all
+2642,https://leetcode.com/problems/design-graph-with-shortest-path-calculator,Design Graph With Shortest Path Calculator,Hard,,98.4%,"Graph Theory, Design, Heap (Priority Queue), Shortest Path",all
+653,https://leetcode.com/problems/two-sum-iv-input-is-a-bst,Two Sum IV - Input is a BST,Easy,,98.4%,"Hash Table, Two Pointers, Tree, Depth-First Search, Breadth-First Search, Binary Search Tree, Binary Tree",all
+1675,https://leetcode.com/problems/minimize-deviation-in-array,Minimize Deviation in Array,Hard,,98.4%,"Array, Greedy, Heap (Priority Queue), Ordered Set",all
+2810,https://leetcode.com/problems/faulty-keyboard,Faulty Keyboard,Easy,,98.4%,"String, Simulation",all
+1830,https://leetcode.com/problems/minimum-number-of-operations-to-make-string-sorted,Minimum Number of Operations to Make String Sorted,Hard,,98.4%,"Hash Table, Math, String, Combinatorics, Counting, Fermat's Little Theorem",all
+,https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-iii,Find the Maximum Length of Valid Subsequence III,Medium,,98.4%,"Array, Two Pointers, Dynamic Programming, Greedy",all
+312,https://leetcode.com/problems/burst-balloons,Burst Balloons,Hard,,77.4%,"Array, Dynamic Programming",all
+374,https://leetcode.com/problems/guess-number-higher-or-lower,Guess Number Higher or Lower,Easy,,73.7%,"Binary Search, Interactive",all
+300,https://leetcode.com/problems/longest-increasing-subsequence,Longest Increasing Subsequence,Medium,,73.3%,"Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence",all
+30,https://leetcode.com/problems/substring-with-concatenation-of-all-words,Substring with Concatenation of All Words,Hard,,72.3%,"Hash Table, String, Sliding Window",all
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,70.3%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+502,https://leetcode.com/problems/ipo,IPO,Hard,,70.1%,"Array, Greedy, Sorting, Heap (Priority Queue)",all
+42,https://leetcode.com/problems/trapping-rain-water,Trapping Rain Water,Hard,,69.1%,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,61.4%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+886,https://leetcode.com/problems/possible-bipartition,Possible Bipartition,Medium,,52.0%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Graph Coloring, Bipartite Graph",all
+48,https://leetcode.com/problems/rotate-image,Rotate Image,Medium,,51.0%,"Array, Math, Matrix",all
+4,https://leetcode.com/problems/median-of-two-sorted-arrays,Median of Two Sorted Arrays,Hard,,50.3%,"Array, Binary Search, Divide and Conquer",all
+15,https://leetcode.com/problems/3sum,3Sum,Medium,,47.9%,"Array, Two Pointers, Sorting",all
+785,https://leetcode.com/problems/is-graph-bipartite,Is Graph Bipartite?,Medium,,46.6%,"Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Graph Coloring, Bipartite Graph",all
+29,https://leetcode.com/problems/divide-two-integers,Divide Two Integers,Medium,,46.2%,"Math, Bit Manipulation",all
+162,https://leetcode.com/problems/find-peak-element,Find Peak Element,Medium,,45.9%,"Array, Binary Search",all
+160,https://leetcode.com/problems/intersection-of-two-linked-lists,Intersection of Two Linked Lists,Easy,,44.7%,"Hash Table, Linked List, Two Pointers",all
+713,https://leetcode.com/problems/subarray-product-less-than-k,Subarray Product Less Than K,Medium,,44.2%,"Array, Binary Search, Sliding Window, Prefix Sum",all
+956,https://leetcode.com/problems/tallest-billboard,Tallest Billboard,Hard,,42.7%,"Array, Dynamic Programming, Meet in the Middle, Knapsack Problem, 0-1 Knapsack",all
+31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,42.6%,"Array, Two Pointers",all
+1391,https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid,Check if There is a Valid Path in a Grid,Medium,,42.5%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+991,https://leetcode.com/problems/broken-calculator,Broken Calculator,Medium,,40.8%,"Math, Greedy",all
+72,https://leetcode.com/problems/edit-distance,Edit Distance,Medium,,40.3%,"String, Dynamic Programming",all
+855,https://leetcode.com/problems/exam-room,Exam Room,Medium,,40.2%,"Design, Heap (Priority Queue), Ordered Set",all
+22,https://leetcode.com/problems/generate-parentheses,Generate Parentheses,Medium,,39.6%,"String, Dynamic Programming, Backtracking, Bracket Sequences",all
+849,https://leetcode.com/problems/maximize-distance-to-closest-person,Maximize Distance to Closest Person,Medium,,38.6%,Array,all
+407,https://leetcode.com/problems/trapping-rain-water-ii,Trapping Rain Water II,Hard,,37.5%,"Array, Breadth-First Search, Heap (Priority Queue), Matrix",all
+75,https://leetcode.com/problems/sort-colors,Sort Colors,Medium,,36.1%,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort",all
+410,https://leetcode.com/problems/split-array-largest-sum,Split Array Largest Sum,Hard,,34.3%,"Array, Binary Search, Dynamic Programming, Greedy, Prefix Sum",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,33.2%,"Array, Hash Table",all
+23,https://leetcode.com/problems/merge-k-sorted-lists,Merge k Sorted Lists,Hard,,28.4%,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort",all
+11,https://leetcode.com/problems/container-with-most-water,Container With Most Water,Medium,,22.7%,"Array, Two Pointers, Greedy",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,15.4%,"Array, Sorting, Quicksort",all

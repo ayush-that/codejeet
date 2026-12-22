@@ -1,32 +1,30 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 2038,https://leetcode.com/problems/remove-colored-pieces-if-both-neighbors-are-the-same-color,Remove Colored Pieces if Both Neighbors are the Same Color,Medium,,100.0%,"Math, String, Greedy, Game Theory",more_than_6m
-1436,https://leetcode.com/problems/destination-city,Destination City,Easy,,68.4%,"Array, Hash Table, String",more_than_6m
-2904,https://leetcode.com/problems/shortest-and-lexicographically-smallest-beautiful-string,Shortest and Lexicographically Smallest Beautiful String,Medium,,68.4%,"String, Sliding Window",more_than_6m
+1436,https://leetcode.com/problems/destination-city,Destination City,Easy,,66.7%,"Array, Hash Table, String",more_than_6m
 1436,https://leetcode.com/problems/destination-city,Destination City,Easy,,100.0%,"Array, Hash Table, String",all
-2038,https://leetcode.com/problems/remove-colored-pieces-if-both-neighbors-are-the-same-color,Remove Colored Pieces if Both Neighbors are the Same Color,Medium,,100.0%,"Math, String, Greedy, Game Theory",all
-1333,https://leetcode.com/problems/filter-restaurants-by-vegan-friendly-price-and-distance,"Filter Restaurants by Vegan-Friendly, Price and Distance",Medium,,97.3%,"Array, Sorting",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,94.2%,"Array, Hash Table",all
-3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,94.2%,"Hash Table, String, Sliding Window",all
-14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,94.2%,"Array, String, Trie",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,94.2%,"Array, Hash Table, String, Sorting",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,94.2%,"Array, Sorting, Quicksort",all
-126,https://leetcode.com/problems/word-ladder-ii,Word Ladder II,Hard,,94.2%,"Hash Table, String, Backtracking, Breadth-First Search, Bidirectional Search",all
-127,https://leetcode.com/problems/word-ladder,Word Ladder,Hard,,94.2%,"Hash Table, String, Breadth-First Search, Bidirectional Search",all
-151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,94.2%,"Two Pointers, String",all
-1126,https://leetcode.com/problems/active-businesses,Active Businesses,Medium,,94.2%,Database,all
-206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,94.2%,"Linked List, Recursion",all
-207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,94.2%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",all
-218,https://leetcode.com/problems/the-skyline-problem,The Skyline Problem,Hard,,94.2%,"Array, Divide and Conquer, Binary Indexed Tree, Segment Tree, Sweep Line, Sorting, Heap (Priority Queue), Ordered Set",all
-242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,94.2%,"Hash Table, String, Sorting",all
-347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,94.2%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
-380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,94.2%,"Array, Hash Table, Math, Design, Randomized",all
-381,https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed,Insert Delete GetRandom O(1) - Duplicates allowed,Hard,,94.2%,"Array, Hash Table, Math, Design, Randomized",all
-394,https://leetcode.com/problems/decode-string,Decode String,Medium,,94.2%,"String, Stack, Recursion",all
-443,https://leetcode.com/problems/string-compression,String Compression,Medium,,94.2%,"Two Pointers, String",all
-1455,https://leetcode.com/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence,Check If a Word Occurs As a Prefix of Any Word in a Sentence,Easy,,94.2%,"Two Pointers, String, String Matching",all
-564,https://leetcode.com/problems/find-the-closest-palindrome,Find the Closest Palindrome,Hard,,94.2%,"Math, String",all
-599,https://leetcode.com/problems/minimum-index-sum-of-two-lists,Minimum Index Sum of Two Lists,Easy,,94.2%,"Array, Hash Table, String",all
-692,https://leetcode.com/problems/top-k-frequent-words,Top K Frequent Words,Medium,,94.2%,"Array, Hash Table, String, Trie, Sorting, Heap (Priority Queue), Bucket Sort, Counting",all
-784,https://leetcode.com/problems/letter-case-permutation,Letter Case Permutation,Medium,,94.2%,"String, Backtracking, Bit Manipulation",all
-2904,https://leetcode.com/problems/shortest-and-lexicographically-smallest-beautiful-string,Shortest and Lexicographically Smallest Beautiful String,Medium,,58.5%,"String, Sliding Window",all
-1413,https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum,Minimum Value to Get Positive Step by Step Sum,Easy,,58.5%,"Array, Prefix Sum",all
+1333,https://leetcode.com/problems/filter-restaurants-by-vegan-friendly-price-and-distance,"Filter Restaurants by Vegan-Friendly, Price and Distance",Medium,,98.9%,"Array, Sorting",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,97.8%,"Array, Hash Table",all
+3,https://leetcode.com/problems/longest-substring-without-repeating-characters,Longest Substring Without Repeating Characters,Medium,,97.8%,"Hash Table, String, Sliding Window",all
+14,https://leetcode.com/problems/longest-common-prefix,Longest Common Prefix,Easy,,97.8%,"Array, String, Trie",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,97.8%,"Array, Hash Table, String, Sorting",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,97.8%,"Array, Sorting, Quicksort",all
+126,https://leetcode.com/problems/word-ladder-ii,Word Ladder II,Hard,,97.8%,"Hash Table, String, Backtracking, Breadth-First Search, Bidirectional Search",all
+127,https://leetcode.com/problems/word-ladder,Word Ladder,Hard,,97.8%,"Hash Table, String, Breadth-First Search, Bidirectional Search",all
+151,https://leetcode.com/problems/reverse-words-in-a-string,Reverse Words in a String,Medium,,97.8%,"Two Pointers, String",all
+1126,https://leetcode.com/problems/active-businesses,Active Businesses,Medium,,97.8%,Database,all
+206,https://leetcode.com/problems/reverse-linked-list,Reverse Linked List,Easy,,97.8%,"Linked List, Recursion",all
+207,https://leetcode.com/problems/course-schedule,Course Schedule,Medium,,97.8%,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph",all
+218,https://leetcode.com/problems/the-skyline-problem,The Skyline Problem,Hard,,97.8%,"Array, Divide and Conquer, Binary Indexed Tree, Segment Tree, Sweep Line, Sorting, Heap (Priority Queue), Ordered Set",all
+242,https://leetcode.com/problems/valid-anagram,Valid Anagram,Easy,,97.8%,"Hash Table, String, Sorting",all
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,97.8%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
+380,https://leetcode.com/problems/insert-delete-getrandom-o1,Insert Delete GetRandom O(1),Medium,,97.8%,"Array, Hash Table, Math, Design, Randomized",all
+381,https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed,Insert Delete GetRandom O(1) - Duplicates allowed,Hard,,97.8%,"Array, Hash Table, Math, Design, Randomized",all
+394,https://leetcode.com/problems/decode-string,Decode String,Medium,,97.8%,"String, Stack, Recursion",all
+443,https://leetcode.com/problems/string-compression,String Compression,Medium,,97.8%,"Two Pointers, String",all
+1455,https://leetcode.com/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence,Check If a Word Occurs As a Prefix of Any Word in a Sentence,Easy,,97.8%,"Two Pointers, String, String Matching",all
+564,https://leetcode.com/problems/find-the-closest-palindrome,Find the Closest Palindrome,Hard,,97.8%,"Math, String",all
+599,https://leetcode.com/problems/minimum-index-sum-of-two-lists,Minimum Index Sum of Two Lists,Easy,,97.8%,"Array, Hash Table, String",all
+692,https://leetcode.com/problems/top-k-frequent-words,Top K Frequent Words,Medium,,97.8%,"Array, Hash Table, String, Trie, Sorting, Heap (Priority Queue), Bucket Sort, Counting",all
+784,https://leetcode.com/problems/letter-case-permutation,Letter Case Permutation,Medium,,97.8%,"String, Backtracking, Bit Manipulation",all
+2038,https://leetcode.com/problems/remove-colored-pieces-if-both-neighbors-are-the-same-color,Remove Colored Pieces if Both Neighbors are the Same Color,Medium,,73.5%,"Math, String, Greedy, Game Theory",all
+1413,https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum,Minimum Value to Get Positive Step by Step Sum,Easy,,44.7%,"Array, Prefix Sum",all

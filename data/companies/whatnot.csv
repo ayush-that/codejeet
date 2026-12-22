@@ -1,26 +1,27 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,100.0%,"String, Stack",30_days
 1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,100.0%,"String, Stack",3_months
-935,https://leetcode.com/problems/knight-dialer,Knight Dialer,Medium,,100.0%,Dynamic Programming,6_months
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,79.7%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",3_months
 1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,100.0%,"String, Stack",6_months
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,76.7%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",6_months
+935,https://leetcode.com/problems/knight-dialer,Knight Dialer,Medium,,63.7%,Dynamic Programming,6_months
 680,https://leetcode.com/problems/valid-palindrome-ii,Valid Palindrome II,Easy,,100.0%,"Two Pointers, String, Greedy",more_than_6m
-1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,95.1%,"String, Stack",more_than_6m
-935,https://leetcode.com/problems/knight-dialer,Knight Dialer,Medium,,84.8%,Dynamic Programming,more_than_6m
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,79.9%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
-977,https://leetcode.com/problems/squares-of-a-sorted-array,Squares of a Sorted Array,Easy,,79.9%,"Array, Two Pointers, Sorting",more_than_6m
-1152,https://leetcode.com/problems/analyze-user-website-visit-pattern,Analyze User Website Visit Pattern,Medium,,79.9%,"Array, Hash Table, String, Sorting",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,64.6%,"Array, Hash Table, String, Sorting",more_than_6m
-221,https://leetcode.com/problems/maximal-square,Maximal Square,Medium,,64.6%,"Array, Dynamic Programming, Matrix",more_than_6m
-253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,64.6%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",more_than_6m
-973,https://leetcode.com/problems/k-closest-points-to-origin,K Closest Points to Origin,Medium,,64.6%,"Array, Math, Divide and Conquer, Geometry, Sorting, Heap (Priority Queue), Quickselect, K-D Tree",more_than_6m
-278,https://leetcode.com/problems/first-bad-version,First Bad Version,Easy,,64.6%,"Binary Search, Interactive",more_than_6m
-680,https://leetcode.com/problems/valid-palindrome-ii,Valid Palindrome II,Easy,,100.0%,"Two Pointers, String, Greedy",all
+935,https://leetcode.com/problems/knight-dialer,Knight Dialer,Medium,,93.7%,Dynamic Programming,more_than_6m
+1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,91.5%,"String, Stack",more_than_6m
+977,https://leetcode.com/problems/squares-of-a-sorted-array,Squares of a Sorted Array,Easy,,71.4%,"Array, Two Pointers, Sorting",more_than_6m
+1152,https://leetcode.com/problems/analyze-user-website-visit-pattern,Analyze User Website Visit Pattern,Medium,,69.8%,"Array, Hash Table, String, Sorting",more_than_6m
+278,https://leetcode.com/problems/first-bad-version,First Bad Version,Easy,,65.8%,"Binary Search, Interactive",more_than_6m
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,65.2%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+973,https://leetcode.com/problems/k-closest-points-to-origin,K Closest Points to Origin,Medium,,63.9%,"Array, Math, Divide and Conquer, Geometry, Sorting, Heap (Priority Queue), Quickselect, K-D Tree",more_than_6m
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,61.0%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",more_than_6m
 1047,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,Remove All Adjacent Duplicates In String,Easy,,100.0%,"String, Stack",all
-935,https://leetcode.com/problems/knight-dialer,Knight Dialer,Medium,,90.1%,Dynamic Programming,all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,77.9%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-977,https://leetcode.com/problems/squares-of-a-sorted-array,Squares of a Sorted Array,Easy,,77.9%,"Array, Two Pointers, Sorting",all
-1152,https://leetcode.com/problems/analyze-user-website-visit-pattern,Analyze User Website Visit Pattern,Medium,,77.9%,"Array, Hash Table, String, Sorting",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,62.9%,"Array, Hash Table, String, Sorting",all
-221,https://leetcode.com/problems/maximal-square,Maximal Square,Medium,,62.9%,"Array, Dynamic Programming, Matrix",all
-253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,62.9%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
-973,https://leetcode.com/problems/k-closest-points-to-origin,K Closest Points to Origin,Medium,,62.9%,"Array, Math, Divide and Conquer, Geometry, Sorting, Heap (Priority Queue), Quickselect, K-D Tree",all
-278,https://leetcode.com/problems/first-bad-version,First Bad Version,Easy,,62.9%,"Binary Search, Interactive",all
+680,https://leetcode.com/problems/valid-palindrome-ii,Valid Palindrome II,Easy,,90.1%,"Two Pointers, String, Greedy",all
+935,https://leetcode.com/problems/knight-dialer,Knight Dialer,Medium,,86.0%,Dynamic Programming,all
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,76.3%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+1152,https://leetcode.com/problems/analyze-user-website-visit-pattern,Analyze User Website Visit Pattern,Medium,,70.8%,"Array, Hash Table, String, Sorting",all
+1209,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,Remove All Adjacent Duplicates in String II,Medium,,63.2%,"String, Stack",all
+74,https://leetcode.com/problems/search-a-2d-matrix,Search a 2D Matrix,Medium,,62.0%,"Array, Binary Search, Matrix",all
+977,https://leetcode.com/problems/squares-of-a-sorted-array,Squares of a Sorted Array,Easy,,60.3%,"Array, Two Pointers, Sorting",all
+278,https://leetcode.com/problems/first-bad-version,First Bad Version,Easy,,55.2%,"Binary Search, Interactive",all
+973,https://leetcode.com/problems/k-closest-points-to-origin,K Closest Points to Origin,Medium,,53.5%,"Array, Math, Divide and Conquer, Geometry, Sorting, Heap (Priority Queue), Quickselect, K-D Tree",all
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,50.9%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all

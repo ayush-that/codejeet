@@ -1,21 +1,19 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 277,https://leetcode.com/problems/find-the-celebrity,Find the Celebrity,Medium,,100.0%,"Two Pointers, Graph Theory, Interactive",more_than_6m
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,79.5%,"Array, Two Pointers, Sorting",more_than_6m
-2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,79.5%,"Array, Hash Table, Design, Simulation",more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,77.5%,"Array, Sorting, Quicksort",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,72.9%,"Array, Hash Table",more_than_6m
-1297,https://leetcode.com/problems/maximum-number-of-occurrences-of-a-substring,Maximum Number of Occurrences of a Substring,Medium,,66.6%,"Hash Table, String, Sliding Window",more_than_6m
-21,https://leetcode.com/problems/merge-two-sorted-lists,Merge Two Sorted Lists,Easy,,66.6%,"Linked List, Recursion",more_than_6m
-253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,62.4%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",more_than_6m
-2386,https://leetcode.com/problems/find-the-k-sum-of-an-array,Find the K-Sum of an Array,Hard,,49.5%,"Array, Sorting, Heap (Priority Queue)",more_than_6m
-2623,https://leetcode.com/problems/memoize,Memoize,Medium,,49.5%,,more_than_6m
+2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,74.8%,"Array, Hash Table, Design, Simulation",more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,68.5%,"Array, Sorting, Quicksort",more_than_6m
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,55.7%,"Array, Two Pointers, Sorting",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,50.7%,"Array, Hash Table",more_than_6m
+2623,https://leetcode.com/problems/memoize,Memoize,Medium,,41.9%,,more_than_6m
+21,https://leetcode.com/problems/merge-two-sorted-lists,Merge Two Sorted Lists,Easy,,40.9%,"Linked List, Recursion",more_than_6m
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,40.3%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",more_than_6m
+1297,https://leetcode.com/problems/maximum-number-of-occurrences-of-a-substring,Maximum Number of Occurrences of a Substring,Medium,,39.6%,"Hash Table, String, Sliding Window",more_than_6m
 277,https://leetcode.com/problems/find-the-celebrity,Find the Celebrity,Medium,,100.0%,"Two Pointers, Graph Theory, Interactive",all
-2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,81.3%,"Array, Hash Table, Design, Simulation",all
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,79.5%,"Array, Two Pointers, Sorting",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,77.5%,"Array, Sorting, Quicksort",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,72.8%,"Array, Hash Table",all
-1297,https://leetcode.com/problems/maximum-number-of-occurrences-of-a-substring,Maximum Number of Occurrences of a Substring,Medium,,66.6%,"Hash Table, String, Sliding Window",all
-21,https://leetcode.com/problems/merge-two-sorted-lists,Merge Two Sorted Lists,Easy,,66.6%,"Linked List, Recursion",all
-253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,62.4%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
-2386,https://leetcode.com/problems/find-the-k-sum-of-an-array,Find the K-Sum of an Array,Hard,,49.5%,"Array, Sorting, Heap (Priority Queue)",all
-2623,https://leetcode.com/problems/memoize,Memoize,Medium,,49.5%,,all
+2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,74.8%,"Array, Hash Table, Design, Simulation",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,68.5%,"Array, Sorting, Quicksort",all
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,55.7%,"Array, Two Pointers, Sorting",all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,50.7%,"Array, Hash Table",all
+2623,https://leetcode.com/problems/memoize,Memoize,Medium,,41.9%,,all
+21,https://leetcode.com/problems/merge-two-sorted-lists,Merge Two Sorted Lists,Easy,,40.9%,"Linked List, Recursion",all
+253,https://leetcode.com/problems/meeting-rooms-ii,Meeting Rooms II,Medium,,40.3%,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum",all
+1297,https://leetcode.com/problems/maximum-number-of-occurrences-of-a-substring,Maximum Number of Occurrences of a Substring,Medium,,39.6%,"Hash Table, String, Sliding Window",all

@@ -1,23 +1,25 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,100.0%,"Array, Sorting, Quicksort",6_months
-2303,https://leetcode.com/problems/calculate-amount-paid-in-taxes,Calculate Amount Paid in Taxes,Easy,,100.0%,"Array, Simulation",more_than_6m
-1169,https://leetcode.com/problems/invalid-transactions,Invalid Transactions,Medium,,96.8%,"Array, Hash Table, String, Sorting",more_than_6m
-787,https://leetcode.com/problems/cheapest-flights-within-k-stops,Cheapest Flights Within K Stops,Medium,,88.9%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Heap (Priority Queue), Shortest Path",more_than_6m
-1087,https://leetcode.com/problems/brace-expansion,Brace Expansion,Medium,,83.6%,"String, Backtracking, Stack, Breadth-First Search, Sorting",more_than_6m
-2050,https://leetcode.com/problems/parallel-courses-iii,Parallel Courses III,Hard,,67.3%,"Array, Dynamic Programming, Graph Theory, Topological Sort, Directed Acyclic Graph",more_than_6m
-161,https://leetcode.com/problems/one-edit-distance,One Edit Distance,Medium,,67.3%,"Two Pointers, String",more_than_6m
-2768,https://leetcode.com/problems/number-of-black-blocks,Number of Black Blocks,Medium,,67.3%,"Array, Hash Table, Enumeration",more_than_6m
-2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,67.3%,"Array, Hash Table, Design, Simulation",more_than_6m
-1604,https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period,Alert Using Same Key-Card Three or More Times in a One Hour Period,Medium,,67.3%,"Array, Hash Table, String, Sorting",more_than_6m
+1272,https://leetcode.com/problems/remove-interval,Remove Interval,Medium,,100.0%,Array,3_months
+1272,https://leetcode.com/problems/remove-interval,Remove Interval,Medium,,100.0%,Array,6_months
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,93.7%,"Array, Sorting, Quicksort",6_months
+1169,https://leetcode.com/problems/invalid-transactions,Invalid Transactions,Medium,,100.0%,"Array, Hash Table, String, Sorting",more_than_6m
+2303,https://leetcode.com/problems/calculate-amount-paid-in-taxes,Calculate Amount Paid in Taxes,Easy,,90.7%,"Array, Simulation",more_than_6m
+1087,https://leetcode.com/problems/brace-expansion,Brace Expansion,Medium,,74.8%,"String, Backtracking, Stack, Breadth-First Search, Sorting",more_than_6m
+1604,https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period,Alert Using Same Key-Card Three or More Times in a One Hour Period,Medium,,68.2%,"Array, Hash Table, String, Sorting",more_than_6m
+2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,65.4%,"Array, Hash Table, Design, Simulation",more_than_6m
+787,https://leetcode.com/problems/cheapest-flights-within-k-stops,Cheapest Flights Within K Stops,Medium,,57.1%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Heap (Priority Queue), Shortest Path",more_than_6m
+2768,https://leetcode.com/problems/number-of-black-blocks,Number of Black Blocks,Medium,,52.9%,"Array, Hash Table, Enumeration",more_than_6m
+161,https://leetcode.com/problems/one-edit-distance,One Edit Distance,Medium,,42.6%,"Two Pointers, String",more_than_6m
 2483,https://leetcode.com/problems/minimum-penalty-for-a-shop,Minimum Penalty for a Shop,Medium,,100.0%,"String, Prefix Sum",all
-2303,https://leetcode.com/problems/calculate-amount-paid-in-taxes,Calculate Amount Paid in Taxes,Easy,,97.2%,"Array, Simulation",all
-1169,https://leetcode.com/problems/invalid-transactions,Invalid Transactions,Medium,,94.0%,"Array, Hash Table, String, Sorting",all
-787,https://leetcode.com/problems/cheapest-flights-within-k-stops,Cheapest Flights Within K Stops,Medium,,86.0%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Heap (Priority Queue), Shortest Path",all
-1087,https://leetcode.com/problems/brace-expansion,Brace Expansion,Medium,,80.8%,"String, Backtracking, Stack, Breadth-First Search, Sorting",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,73.9%,"Array, Sorting, Quicksort",all
-2050,https://leetcode.com/problems/parallel-courses-iii,Parallel Courses III,Hard,,64.3%,"Array, Dynamic Programming, Graph Theory, Topological Sort, Directed Acyclic Graph",all
-161,https://leetcode.com/problems/one-edit-distance,One Edit Distance,Medium,,64.3%,"Two Pointers, String",all
-2768,https://leetcode.com/problems/number-of-black-blocks,Number of Black Blocks,Medium,,64.3%,"Array, Hash Table, Enumeration",all
-1604,https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period,Alert Using Same Key-Card Three or More Times in a One Hour Period,Medium,,64.3%,"Array, Hash Table, String, Sorting",all
-2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,64.3%,"Array, Hash Table, Design, Simulation",all
-31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,64.3%,"Array, Two Pointers",all
+1169,https://leetcode.com/problems/invalid-transactions,Invalid Transactions,Medium,,86.5%,"Array, Hash Table, String, Sorting",all
+2303,https://leetcode.com/problems/calculate-amount-paid-in-taxes,Calculate Amount Paid in Taxes,Easy,,73.3%,"Array, Simulation",all
+1272,https://leetcode.com/problems/remove-interval,Remove Interval,Medium,,67.7%,Array,all
+2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,67.1%,"Array, Hash Table, Design, Simulation",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,62.6%,"Array, Sorting, Quicksort",all
+31,https://leetcode.com/problems/next-permutation,Next Permutation,Medium,,62.1%,"Array, Two Pointers",all
+465,https://leetcode.com/problems/optimal-account-balancing,Optimal Account Balancing,Hard,,61.6%,"Array, Dynamic Programming, Backtracking, Bit Manipulation, Bitmask",all
+1087,https://leetcode.com/problems/brace-expansion,Brace Expansion,Medium,,59.3%,"String, Backtracking, Stack, Breadth-First Search, Sorting",all
+1604,https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period,Alert Using Same Key-Card Three or More Times in a One Hour Period,Medium,,53.4%,"Array, Hash Table, String, Sorting",all
+787,https://leetcode.com/problems/cheapest-flights-within-k-stops,Cheapest Flights Within K Stops,Medium,,43.7%,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Heap (Priority Queue), Shortest Path",all
+2768,https://leetcode.com/problems/number-of-black-blocks,Number of Black Blocks,Medium,,39.9%,"Array, Hash Table, Enumeration",all
+161,https://leetcode.com/problems/one-edit-distance,One Edit Distance,Medium,,31.0%,"Two Pointers, String",all

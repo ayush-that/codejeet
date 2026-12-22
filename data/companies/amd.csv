@@ -1,33 +1,33 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",3_months
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,100.0%,"Hash Table, Linked List, Design, Doubly-Linked List",6_months
 13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,100.0%,"Hash Table, Math, String",more_than_6m
-54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,82.0%,"Array, Matrix, Simulation",more_than_6m
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,82.0%,"Array, Hash Table",more_than_6m
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,82.0%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
-560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,71.5%,"Array, Hash Table, Prefix Sum",more_than_6m
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,71.5%,"Array, Sorting, Quicksort",more_than_6m
-9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,71.5%,Math,more_than_6m
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,71.5%,"Array, Two Pointers, Sorting",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,71.5%,"Array, Two Pointers, Sorting",more_than_6m
-876,https://leetcode.com/problems/middle-of-the-linked-list,Middle of the Linked List,Easy,,71.5%,"Linked List, Two Pointers",more_than_6m
-283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,71.5%,"Array, Two Pointers",more_than_6m
-12,https://leetcode.com/problems/integer-to-roman,Integer to Roman,Medium,,71.5%,"Hash Table, Math, String",more_than_6m
-347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,71.5%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",more_than_6m
-70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,71.5%,"Math, Dynamic Programming, Memoization",more_than_6m
-234,https://leetcode.com/problems/palindrome-linked-list,Palindrome Linked List,Easy,,71.5%,"Linked List, Two Pointers, Stack, Recursion",more_than_6m
+234,https://leetcode.com/problems/palindrome-linked-list,Palindrome Linked List,Easy,,94.0%,"Linked List, Two Pointers, Stack, Recursion",more_than_6m
+560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,89.0%,"Array, Hash Table, Prefix Sum",more_than_6m
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,88.8%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",more_than_6m
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,88.0%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",more_than_6m
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,85.8%,"Array, Two Pointers, Sorting",more_than_6m
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,83.3%,"Array, Sorting, Quicksort",more_than_6m
+12,https://leetcode.com/problems/integer-to-roman,Integer to Roman,Medium,,81.8%,"Hash Table, Math, String",more_than_6m
+70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,72.9%,"Math, Dynamic Programming, Memoization",more_than_6m
+54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,64.2%,"Array, Matrix, Simulation",more_than_6m
+9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,55.3%,Math,more_than_6m
+283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,49.1%,"Array, Two Pointers",more_than_6m
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,34.4%,"Array, Hash Table",more_than_6m
 13,https://leetcode.com/problems/roman-to-integer,Roman to Integer,Easy,,100.0%,"Hash Table, Math, String",all
-54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,78.7%,"Array, Matrix, Simulation",all
-1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,78.7%,"Array, Hash Table",all
-560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,78.7%,"Array, Hash Table, Prefix Sum",all
-200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,78.7%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
-56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,68.5%,"Array, Sorting, Quicksort",all
-9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,68.5%,Math,all
-88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,68.5%,"Array, Two Pointers, Sorting",all
-283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,68.5%,"Array, Two Pointers",all
-347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,68.5%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
-12,https://leetcode.com/problems/integer-to-roman,Integer to Roman,Medium,,68.5%,"Hash Table, Math, String",all
-234,https://leetcode.com/problems/palindrome-linked-list,Palindrome Linked List,Easy,,68.5%,"Linked List, Two Pointers, Stack, Recursion",all
-70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,68.5%,"Math, Dynamic Programming, Memoization",all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,68.5%,"Array, Two Pointers, Sorting",all
-876,https://leetcode.com/problems/middle-of-the-linked-list,Middle of the Linked List,Easy,,68.5%,"Linked List, Two Pointers",all
-155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,68.5%,"Stack, Design",all
-20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,68.5%,"String, Stack, Bracket Sequences",all
+146,https://leetcode.com/problems/lru-cache,LRU Cache,Medium,,94.6%,"Hash Table, Linked List, Design, Doubly-Linked List",all
+155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,85.9%,"Stack, Design",all
+20,https://leetcode.com/problems/valid-parentheses,Valid Parentheses,Easy,,83.9%,"String, Stack, Bracket Sequences",all
+868,https://leetcode.com/problems/binary-gap,Binary Gap,Easy,,80.8%,Bit Manipulation,all
+234,https://leetcode.com/problems/palindrome-linked-list,Palindrome Linked List,Easy,,78.8%,"Linked List, Two Pointers, Stack, Recursion",all
+560,https://leetcode.com/problems/subarray-sum-equals-k,Subarray Sum Equals K,Medium,,74.4%,"Array, Hash Table, Prefix Sum",all
+200,https://leetcode.com/problems/number-of-islands,Number of Islands,Medium,,74.2%,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix",all
+347,https://leetcode.com/problems/top-k-frequent-elements,Top K Frequent Elements,Medium,,73.6%,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect",all
+283,https://leetcode.com/problems/move-zeroes,Move Zeroes,Easy,,72.0%,"Array, Two Pointers",all
+88,https://leetcode.com/problems/merge-sorted-array,Merge Sorted Array,Easy,,71.6%,"Array, Two Pointers, Sorting",all
+56,https://leetcode.com/problems/merge-intervals,Merge Intervals,Medium,,69.4%,"Array, Sorting, Quicksort",all
+12,https://leetcode.com/problems/integer-to-roman,Integer to Roman,Medium,,68.1%,"Hash Table, Math, String",all
+70,https://leetcode.com/problems/climbing-stairs,Climbing Stairs,Easy,,60.2%,"Math, Dynamic Programming, Memoization",all
+54,https://leetcode.com/problems/spiral-matrix,Spiral Matrix,Medium,,52.6%,"Array, Matrix, Simulation",all
+9,https://leetcode.com/problems/palindrome-number,Palindrome Number,Easy,,44.8%,Math,all
+1,https://leetcode.com/problems/two-sum,Two Sum,Easy,,26.7%,"Array, Hash Table",all

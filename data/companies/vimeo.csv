@@ -1,10 +1,4 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
-1042,https://leetcode.com/problems/flower-planting-with-no-adjacent,Flower Planting With No Adjacent,Medium,,100.0%,"Depth-First Search, Breadth-First Search, Graph Theory, Graph Coloring",more_than_6m
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,100.0%,"Array, Divide and Conquer, Dynamic Programming",more_than_6m
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,100.0%,"Array, Two Pointers, Sorting",more_than_6m
 155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,100.0%,"Stack, Design",more_than_6m
 1803,https://leetcode.com/problems/count-pairs-with-xor-in-a-range,Count Pairs With XOR in a Range,Hard,,100.0%,"Array, Bit Manipulation, Trie",all
-1042,https://leetcode.com/problems/flower-planting-with-no-adjacent,Flower Planting With No Adjacent,Medium,,70.6%,"Depth-First Search, Breadth-First Search, Graph Theory, Graph Coloring",all
-53,https://leetcode.com/problems/maximum-subarray,Maximum Subarray,Medium,,70.6%,"Array, Divide and Conquer, Dynamic Programming",all
-15,https://leetcode.com/problems/3sum,3Sum,Medium,,70.6%,"Array, Two Pointers, Sorting",all
-155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,70.6%,"Stack, Design",all
+155,https://leetcode.com/problems/min-stack,Min Stack,Medium,,50.4%,"Stack, Design",all

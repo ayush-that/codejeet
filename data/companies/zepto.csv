@@ -1,10 +1,9 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 863,https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree,All Nodes Distance K in Binary Tree,Medium,,100.0%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, Binary Tree",6_months
 687,https://leetcode.com/problems/longest-univalue-path,Longest Univalue Path,Medium,,100.0%,"Tree, Depth-First Search, Binary Tree, DP on Trees",more_than_6m
-239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,87.3%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",more_than_6m
-962,https://leetcode.com/problems/maximum-width-ramp,Maximum Width Ramp,Medium,,77.2%,"Array, Two Pointers, Stack, Monotonic Stack",more_than_6m
-687,https://leetcode.com/problems/longest-univalue-path,Longest Univalue Path,Medium,,100.0%,"Tree, Depth-First Search, Binary Tree, DP on Trees",all
-239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,87.1%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",all
-1094,https://leetcode.com/problems/car-pooling,Car Pooling,Medium,,76.8%,"Array, Sorting, Heap (Priority Queue), Simulation, Prefix Sum",all
-962,https://leetcode.com/problems/maximum-width-ramp,Maximum Width Ramp,Medium,,76.8%,"Array, Two Pointers, Stack, Monotonic Stack",all
-863,https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree,All Nodes Distance K in Binary Tree,Medium,,76.8%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
+1094,https://leetcode.com/problems/car-pooling,Car Pooling,Medium,,91.2%,"Array, Sorting, Heap (Priority Queue), Simulation, Prefix Sum",more_than_6m
+239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,86.8%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",more_than_6m
+863,https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree,All Nodes Distance K in Binary Tree,Medium,,100.0%,"Hash Table, Tree, Depth-First Search, Breadth-First Search, Binary Tree",all
+687,https://leetcode.com/problems/longest-univalue-path,Longest Univalue Path,Medium,,96.9%,"Tree, Depth-First Search, Binary Tree, DP on Trees",all
+1094,https://leetcode.com/problems/car-pooling,Car Pooling,Medium,,88.2%,"Array, Sorting, Heap (Priority Queue), Simulation, Prefix Sum",all
+239,https://leetcode.com/problems/sliding-window-maximum,Sliding Window Maximum,Hard,,83.7%,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query",all

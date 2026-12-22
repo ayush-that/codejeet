@@ -1,19 +1,19 @@
 ID,URL,Title,Difficulty,Acceptance %,Frequency %,Topics,Timeframe
 977,https://leetcode.com/problems/squares-of-a-sorted-array,Squares of a Sorted Array,Easy,,100.0%,"Array, Two Pointers, Sorting",6_months
-34,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array,Find First and Last Position of Element in Sorted Array,Medium,,100.0%,"Array, Binary Search",more_than_6m
-1701,https://leetcode.com/problems/average-waiting-time,Average Waiting Time,Medium,,93.9%,"Array, Simulation",more_than_6m
-977,https://leetcode.com/problems/squares-of-a-sorted-array,Squares of a Sorted Array,Easy,,85.4%,"Array, Two Pointers, Sorting",more_than_6m
-981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,76.8%,"Hash Table, String, Binary Search, Design",more_than_6m
-3043,https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix,Find the Length of the Longest Common Prefix,Medium,,76.8%,"Array, Hash Table, String, Trie",more_than_6m
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,70.8%,"Array, Hash Table, String, Sorting",more_than_6m
-44,https://leetcode.com/problems/wildcard-matching,Wildcard Matching,Hard,,62.2%,"String, Dynamic Programming, Greedy, Recursion",more_than_6m
-2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,62.2%,"Array, Hash Table, Design, Simulation",more_than_6m
-34,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array,Find First and Last Position of Element in Sorted Array,Medium,,100.0%,"Array, Binary Search",all
-1701,https://leetcode.com/problems/average-waiting-time,Average Waiting Time,Medium,,92.2%,"Array, Simulation",all
-2133,https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers,Check if Every Row and Column Contains All Numbers,Easy,,89.7%,"Array, Hash Table, Matrix",all
-977,https://leetcode.com/problems/squares-of-a-sorted-array,Squares of a Sorted Array,Easy,,89.7%,"Array, Two Pointers, Sorting",all
-981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,74.9%,"Hash Table, String, Binary Search, Design",all
-3043,https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix,Find the Length of the Longest Common Prefix,Medium,,74.9%,"Array, Hash Table, String, Trie",all
-44,https://leetcode.com/problems/wildcard-matching,Wildcard Matching,Hard,,68.8%,"String, Dynamic Programming, Greedy, Recursion",all
-2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,68.8%,"Array, Hash Table, Design, Simulation",all
-49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,68.8%,"Array, Hash Table, String, Sorting",all
+1701,https://leetcode.com/problems/average-waiting-time,Average Waiting Time,Medium,,100.0%,"Array, Simulation",more_than_6m
+34,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array,Find First and Last Position of Element in Sorted Array,Medium,,96.3%,"Array, Binary Search",more_than_6m
+3043,https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix,Find the Length of the Longest Common Prefix,Medium,,80.6%,"Array, Hash Table, String, Trie",more_than_6m
+2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,77.0%,"Array, Hash Table, Design, Simulation",more_than_6m
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,76.1%,"Array, Hash Table, String, Sorting",more_than_6m
+977,https://leetcode.com/problems/squares-of-a-sorted-array,Squares of a Sorted Array,Easy,,74.6%,"Array, Two Pointers, Sorting",more_than_6m
+44,https://leetcode.com/problems/wildcard-matching,Wildcard Matching,Hard,,66.8%,"String, Dynamic Programming, Greedy, Recursion",more_than_6m
+981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,61.8%,"Hash Table, String, Binary Search, Design",more_than_6m
+2133,https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers,Check if Every Row and Column Contains All Numbers,Easy,,100.0%,"Array, Hash Table, Matrix",all
+34,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array,Find First and Last Position of Element in Sorted Array,Medium,,86.0%,"Array, Binary Search",all
+1701,https://leetcode.com/problems/average-waiting-time,Average Waiting Time,Medium,,85.2%,"Array, Simulation",all
+977,https://leetcode.com/problems/squares-of-a-sorted-array,Squares of a Sorted Array,Easy,,78.1%,"Array, Two Pointers, Sorting",all
+3043,https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix,Find the Length of the Longest Common Prefix,Medium,,67.7%,"Array, Hash Table, String, Trie",all
+2043,https://leetcode.com/problems/simple-bank-system,Simple Bank System,Medium,,64.4%,"Array, Hash Table, Design, Simulation",all
+49,https://leetcode.com/problems/group-anagrams,Group Anagrams,Medium,,63.7%,"Array, Hash Table, String, Sorting",all
+44,https://leetcode.com/problems/wildcard-matching,Wildcard Matching,Hard,,55.3%,"String, Dynamic Programming, Greedy, Recursion",all
+981,https://leetcode.com/problems/time-based-key-value-store,Time Based Key-Value Store,Medium,,50.8%,"Hash Table, String, Binary Search, Design",all
