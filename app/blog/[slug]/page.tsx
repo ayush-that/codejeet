@@ -59,7 +59,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   const content = rawContent
     .replace(/<div class="code-group">\s*\n/g, '<div class="code-group">\n\n')
-    .replace(/\n\s*<\/div>/g, "\n\n</div>");
+    .replace(/^([ \t]*)<\/div>/gm, "\n$1</div>\n");
 
   const blogIndex = await getBlogIndex();
   const related = blogIndex
