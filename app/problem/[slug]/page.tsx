@@ -125,6 +125,7 @@ export default async function ProblemPage({ params }: { params: Promise<{ slug: 
               <Link
                 key={companySlug}
                 href={`/company/${companySlug}`}
+                prefetch={false}
                 className="px-2 py-1 rounded-full text-xs bg-secondary text-secondary-foreground hover:bg-accent transition-colors"
               >
                 {capitalizeWords(companySlug)}
@@ -150,6 +151,7 @@ export default async function ProblemPage({ params }: { params: Promise<{ slug: 
               <Link
                 key={topic}
                 href={`/topic/${topicSlug(topic)}`}
+                prefetch={false}
                 className="px-2.5 py-1 rounded-md text-xs font-medium bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
               >
                 {topic}

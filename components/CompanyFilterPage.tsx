@@ -429,6 +429,7 @@ function DifficultyFilterView({
               <Link
                 key={topic}
                 href={`/topic/${toTopicSlug(topic)}`}
+                prefetch={false}
                 className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
               >
                 {topic}
@@ -565,6 +566,7 @@ async function ProblemFilterView({
               <Link
                 key={topic}
                 href={`/topic/${toTopicSlug(topic)}`}
+                prefetch={false}
                 className="px-2.5 py-1 rounded-md text-xs font-medium bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
               >
                 {topic}
@@ -585,6 +587,7 @@ async function ProblemFilterView({
               <Link
                 key={companySlug}
                 href={`/company/${companySlug}`}
+                prefetch={false}
                 className="px-2 py-1 rounded-full text-xs bg-secondary text-secondary-foreground hover:bg-accent transition-colors"
               >
                 {companyProfiles[companySlug]?.displayName ?? companySlug}
@@ -633,6 +636,7 @@ async function ProblemFilterView({
               <Link
                 key={q.slug}
                 href={`/company/${slug}/${q.slug}`}
+                prefetch={false}
                 className="flex items-center justify-between gap-3 px-4 py-3 rounded-lg border border-border bg-card hover:bg-accent transition-colors"
               >
                 <span className="text-sm font-medium text-card-foreground truncate">{q.title}</span>

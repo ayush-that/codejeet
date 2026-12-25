@@ -98,6 +98,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
               <Link
                 key={company.slug}
                 href={`/company/${company.slug}`}
+                prefetch={false}
                 className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
               >
                 {company.name}

@@ -10,5 +10,5 @@ export async function ProblemLink({
 }: Omit<ComponentProps<typeof Link>, "href"> & { slug: string }) {
   const slugs = await availableProblems();
   const href = slugs.has(slug) ? `/problem/${slug}` : `https://leetcode.com/problems/${slug}/`;
-  return <Link {...props} href={href} />;
+  return <Link prefetch={false} {...props} href={href} />;
 }
