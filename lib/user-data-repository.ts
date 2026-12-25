@@ -10,6 +10,11 @@ interface ProgressRow extends Record<string, unknown> {
   solved_at: string;
 }
 
+export interface ProgressEntry {
+  slug: string;
+  completed: boolean;
+}
+
 interface NoteRow extends Record<string, unknown> {
   slug: string;
   note: string;
@@ -46,6 +51,38 @@ export async function setProgress(
   }
 
   await client.query("DELETE FROM progress WHERE user_id = $1 AND slug = $2", [userId, slug]);
+}
+
+export async function setProgressBatch(
+  client: UserDataQueryClient,
+  userId: string,
+  entries: ProgressEntry[],
+  now: string
+): Promise<void> {
+  if (!entries.length) return;
+
+  await client.query(
+    `WITH input AS (
+       SELECT slug, completed
+       FROM unnest($2::text[], $3::boolean[]) AS input_rows(slug, completed)
+     ), deleted AS (
+       DELETE FROM progress
+       WHERE user_id = $1
+         AND slug IN (SELECT slug FROM input WHERE NOT completed)
+       RETURNING slug
+     ), inserted AS (
+       INSERT INTO progress (user_id, slug, solved_at)
+       SELECT $1, slug, $4
+       FROM input
+       WHERE completed
+       ON CONFLICT (user_id, slug) DO NOTHING
+       RETURNING slug
+     )
+     SELECT
+       (SELECT count(*) FROM deleted) AS deleted_count,
+       (SELECT count(*) FROM inserted) AS inserted_count`,
+    [userId, entries.map((entry) => entry.slug), entries.map((entry) => entry.completed), now]
+  );
 }
 
 export async function listNotes(
