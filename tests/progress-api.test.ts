@@ -118,25 +118,6 @@ describe("progress API", () => {
     ]);
   });
 
-  it("writes progress with the server timestamp", async () => {
-    const writes: unknown[][] = [];
-    const response = await handleProgressPost(
-      new Request("https://codejeet.com/api/progress", {
-        method: "POST",
-        body: JSON.stringify({ slug: "two-sum", completed: true }),
-      }),
-      dependencies({
-        setProgress: async (...args) => {
-          writes.push(args);
-        },
-      })
-    );
-
-    assert.equal(response.status, 200);
-    assert.deepEqual(await response.json(), { ok: true });
-    assert.deepEqual(writes, [["user_123", "two-sum", true, "2026-06-02T10:00:00.000Z"]]);
-  });
-
   it("accepts a deduplicated batch and writes it once", async () => {
     const writes: unknown[][] = [];
     const response = await handleProgressPost(

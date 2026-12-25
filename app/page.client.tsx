@@ -43,7 +43,7 @@ export default function HomeClient() {
                 <DsaPreview />
               </div>
               <div className={focusLabel === "DSA" ? "invisible" : undefined}>
-                <SystemDesignPreview />
+                <SystemDesignPreview active={focusLabel === "System Design"} />
               </div>
             </div>
           </div>
