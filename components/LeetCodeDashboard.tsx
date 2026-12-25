@@ -11,11 +11,7 @@ import React, {
 } from "react";
 import { useSearchParams } from "next/navigation";
 import { useUser } from "@clerk/nextjs";
-import {
-  fetchUserProgress,
-  updateQuestionProgress,
-  updateQuestionProgressBatch,
-} from "@/utils/progressUtils";
+import { syncSignedInProgress, updateQuestionProgress } from "@/utils/progressUtils";
 import { Card, CardContent } from "@/components/ui/card";
 import {
   Table,
@@ -113,46 +109,43 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
   const deferredSearch = useDeferredValue(searchQuery);
 
   const { isSignedIn } = useUser();
-  const mergedRef = useRef(false);
+  const checkedItemsRef = useRef(checkedItems);
+  const touchedDuringSyncRef = useRef<Set<string>>(new Set());
 
-  // On sign-in: merge any existing local marks into the account (additive, never
-  // deletes), then adopt the server's progress as source of truth.
+  useEffect(() => {
+    checkedItemsRef.current = checkedItems;
+  }, [checkedItems]);
+
+  // On sign-in: adopt server progress, then sync only local marks not on server.
   useEffect(() => {
     if (!isSignedIn) return;
     let cancelled = false;
     (async () => {
-      if (!mergedRef.current) {
-        mergedRef.current = true;
-        const trueSlugs = Object.keys(checkedItems).filter((k) => checkedItems[k]);
-        if (trueSlugs.length) {
-          // A failed batch is not synced; signing out and back in can retry it.
-          mergedRef.current = await updateQuestionProgressBatch(
-            trueSlugs.map((slug) => ({ slug, completed: true }))
-          );
-        }
+      touchedDuringSyncRef.current.clear();
+      const { remote } = await syncSignedInProgress(
+        () => checkedItemsRef.current,
+        () => cancelled
+      );
+      if (cancelled || remote === null) return;
+      const next = { ...checkedItemsRef.current };
+      for (const slug of Object.keys(remote)) {
+        if (!touchedDuringSyncRef.current.has(slug)) next[slug] = true;
       }
-      const remote = await fetchUserProgress();
-      if (cancelled) return;
-      setCheckedItems((prev) => {
-        const next = { ...prev };
-        for (const slug of Object.keys(remote)) next[slug] = true;
-        localStorage.setItem("leetcode-checked-items", JSON.stringify(next));
-        return next;
-      });
+      checkedItemsRef.current = next;
+      setCheckedItems(next);
+      localStorage.setItem("leetcode-checked-items", JSON.stringify(next));
     })();
     return () => {
       cancelled = true;
     };
-    // checkedItems intentionally snapshotted at sign-in; mergedRef guards re-runs.
-    // oxlint-disable-next-line react/exhaustive-deps
   }, [isSignedIn]);
 
   const handleCheckboxChange = (id: string, value: boolean) => {
-    setCheckedItems((prev) => {
-      const next = { ...prev, [id]: value };
-      localStorage.setItem("leetcode-checked-items", JSON.stringify(next));
-      return next;
-    });
+    touchedDuringSyncRef.current.add(id);
+    const next = { ...checkedItemsRef.current, [id]: value };
+    checkedItemsRef.current = next;
+    setCheckedItems(next);
+    localStorage.setItem("leetcode-checked-items", JSON.stringify(next));
     // Fire-and-forget: never block the UI on the network.
     if (isSignedIn) void updateQuestionProgress(id, value);
   };
