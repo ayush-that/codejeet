@@ -5,6 +5,7 @@ import {
   listProgress,
   setNote,
   setProgress,
+  setProgressBatch,
   type UserDataQueryClient,
 } from "../lib/user-data-repository";
 
@@ -58,6 +59,43 @@ describe("user data repository", () => {
 
     assert.match(client.queries[0]?.text ?? "", /^DELETE FROM progress/i);
     assert.deepEqual(client.queries[0]?.values, ["user_123", "two-sum"]);
+  });
+
+  it("writes mixed progress batches in one atomic statement", async () => {
+    const client = new RecordingClient();
+
+    await setProgressBatch(
+      client,
+      "user_123",
+      [
+        { slug: "two-sum", completed: true },
+        { slug: "three-sum", completed: false },
+        { slug: "four-sum", completed: true },
+      ],
+      "2026-06-01T10:00:00.000Z"
+    );
+
+    assert.equal(client.queries.length, 1);
+    const text = client.queries[0]?.text.replace(/\s+/g, " ") ?? "";
+    assert.match(text, /^WITH input AS/i);
+    assert.match(text, /unnest\(\$2::text\[\], \$3::boolean\[\]\)/i);
+    assert.match(text, /DELETE FROM progress/i);
+    assert.match(text, /INSERT INTO progress/i);
+    assert.match(text, /ON CONFLICT \(user_id, slug\) DO NOTHING/i);
+    assert.deepEqual(client.queries[0]?.values, [
+      "user_123",
+      ["two-sum", "three-sum", "four-sum"],
+      [true, false, true],
+      "2026-06-01T10:00:00.000Z",
+    ]);
+  });
+
+  it("skips empty progress batches", async () => {
+    const client = new RecordingClient();
+
+    await setProgressBatch(client, "user_123", [], "2026-06-01T10:00:00.000Z");
+
+    assert.deepEqual(client.queries, []);
   });
 
   it("returns note text and update timestamps keyed by slug", async () => {

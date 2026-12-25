@@ -11,6 +11,7 @@ function dependencies(overrides: Partial<ProgressApiDependencies> = {}): Progres
     getUserId: async () => "user_123",
     listProgress: async () => ({ "two-sum": "2026-06-01T10:00:00.000Z" }),
     setProgress: async () => {},
+    setProgressBatch: async () => {},
     now: () => "2026-06-02T10:00:00.000Z",
     readOnly: false,
     ...overrides,
@@ -134,6 +135,93 @@ describe("progress API", () => {
     assert.equal(response.status, 200);
     assert.deepEqual(await response.json(), { ok: true });
     assert.deepEqual(writes, [["user_123", "two-sum", true, "2026-06-02T10:00:00.000Z"]]);
+  });
+
+  it("accepts a deduplicated batch and writes it once", async () => {
+    const writes: unknown[][] = [];
+    const response = await handleProgressPost(
+      new Request("https://codejeet.com/api/progress", {
+        method: "POST",
+        body: JSON.stringify({
+          entries: [
+            { slug: "two-sum", completed: true },
+            { slug: "three-sum", completed: false },
+            { slug: "two-sum", completed: false },
+            { slug: "four-sum", completed: true },
+          ],
+        }),
+      }),
+      dependencies({
+        setProgressBatch: async (...args) => {
+          writes.push(args);
+        },
+      })
+    );
+
+    assert.equal(response.status, 200);
+    assert.deepEqual(await response.json(), { ok: true });
+    assert.deepEqual(writes, [
+      [
+        "user_123",
+        [
+          { slug: "three-sum", completed: false },
+          { slug: "two-sum", completed: false },
+          { slug: "four-sum", completed: true },
+        ],
+        "2026-06-02T10:00:00.000Z",
+      ],
+    ]);
+  });
+
+  it("accepts a 5000-entry batch", async () => {
+    const entries = Array.from({ length: 5000 }, (_, index) => ({
+      slug: `problem-${index}`,
+      completed: true,
+    }));
+    const response = await handleProgressPost(
+      new Request("https://codejeet.com/api/progress", {
+        method: "POST",
+        body: JSON.stringify({ entries }),
+      }),
+      dependencies()
+    );
+
+    assert.equal(response.status, 200);
+  });
+
+  it("rejects invalid batches before writing", async () => {
+    const writes: unknown[][] = [];
+    const deps = dependencies({
+      setProgressBatch: async (...args) => {
+        writes.push(args);
+      },
+    });
+    const bodies = [
+      { entries: {} },
+      {
+        entries: Array.from({ length: 5001 }, (_, index) => ({
+          slug: `problem-${index}`,
+          completed: true,
+        })),
+      },
+      { entries: [{ slug: "", completed: true }] },
+      { entries: [{ slug: 1, completed: true }] },
+      { entries: [{ slug: "x".repeat(257), completed: true }] },
+      { entries: [{ slug: "two-sum", completed: "true" }] },
+      { entries: [null] },
+    ];
+
+    for (const body of bodies) {
+      const response = await handleProgressPost(
+        new Request("https://codejeet.com/api/progress", {
+          method: "POST",
+          body: JSON.stringify(body),
+        }),
+        deps
+      );
+      assert.equal(response.status, 400);
+    }
+    assert.deepEqual(writes, []);
   });
 
   it("keeps reads available while mutations are frozen", async () => {

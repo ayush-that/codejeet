@@ -11,7 +11,11 @@ import React, {
 } from "react";
 import { useSearchParams } from "next/navigation";
 import { useUser } from "@clerk/nextjs";
-import { fetchUserProgress, updateQuestionProgress } from "@/utils/progressUtils";
+import {
+  fetchUserProgress,
+  updateQuestionProgress,
+  updateQuestionProgressBatch,
+} from "@/utils/progressUtils";
 import { Card, CardContent } from "@/components/ui/card";
 import {
   Table,
@@ -121,7 +125,10 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
         mergedRef.current = true;
         const trueSlugs = Object.keys(checkedItems).filter((k) => checkedItems[k]);
         if (trueSlugs.length) {
-          await Promise.all(trueSlugs.map((slug) => updateQuestionProgress(slug, true)));
+          // A failed batch is not synced; signing out and back in can retry it.
+          mergedRef.current = await updateQuestionProgressBatch(
+            trueSlugs.map((slug) => ({ slug, completed: true }))
+          );
         }
       }
       const remote = await fetchUserProgress();

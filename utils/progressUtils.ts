@@ -17,6 +17,26 @@ export async function fetchUserProgress(): Promise<ProgressMap> {
   }
 }
 
+export interface ProgressEntry {
+  slug: string;
+  completed: boolean;
+}
+
+export async function updateQuestionProgressBatch(entries: ProgressEntry[]): Promise<boolean> {
+  if (!entries.length) return true;
+  try {
+    const res = await fetch("/api/progress", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ entries }),
+    });
+    return res.ok;
+  } catch (error) {
+    console.error("updateQuestionProgressBatch failed:", error);
+    return false;
+  }
+}
+
 export async function updateQuestionProgress(slug: string, completed: boolean): Promise<boolean> {
   try {
     const res = await fetch("/api/progress", {
