@@ -5,6 +5,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { after, before, describe, it } from "node:test";
+import { buildDifficultyProfiles, buildTopicProfiles } from "../scripts/build-data";
 
 const globals = globalThis as Record<symbol, unknown>;
 const contextKey = Symbol.for("__cloudflare-context__");
@@ -49,5 +50,66 @@ describe("precomputed topic and difficulty pages", () => {
     assert.equal(topic?.questions[0].slug, "two-sum");
     assert.equal(difficulty?.totalQuestions, 1);
     assert.deepEqual(requested, ["/data/topic-profiles.json", "/data/difficulty-profiles.json"]);
+  });
+});
+
+function row(slug: string, company: string, title = slug) {
+  return {
+    slug,
+    title,
+    difficulty: "Easy" as const,
+    company,
+    topics: ["Array"],
+    "Acceptance %": "50.0%",
+  };
+}
+
+describe("topic and difficulty builders", () => {
+  const slugs = Array.from({ length: 205 }, (_, i) => `q${i}`);
+  // q3 and q1 tie on two companies each, and q1 appears first in the data.
+  const rows = [
+    ...slugs.map((slug) => row(slug, "acme")),
+    row("q3", "globex", "later title"),
+    row("q1", "globex", "later title"),
+    row("q1", "globex"),
+    ...Array.from({ length: 15 }, (_, i) => row("q0", `co${i}`)),
+  ];
+
+  it("keeps the topic total while listing the first 100 unique questions", () => {
+    const { array } = buildTopicProfiles(rows);
+
+    assert.equal(array.questionCount, 205);
+    assert.deepEqual(
+      array.questions.map((q) => q.slug),
+      slugs.slice(0, 100)
+    );
+    assert.deepEqual(array.questions[1], {
+      slug: "q1",
+      title: "q1",
+      difficulty: "Easy",
+      acceptance: "50.0%",
+    });
+  });
+
+  it("ranks difficulty questions by company count and caps at 200", () => {
+    const { easy } = buildDifficultyProfiles(rows, { acme: { displayName: "Acme Inc" } });
+
+    assert.equal(easy.totalQuestions, 205);
+    assert.deepEqual(
+      easy.questions.map((q) => q.slug),
+      ["q0", "q1", "q3", "q2", ...slugs.slice(4, 200)]
+    );
+    assert.deepEqual(easy.questions[1], {
+      slug: "q1",
+      title: "q1",
+      difficulty: "Easy",
+      acceptance: "50.0%",
+      companyCount: 2,
+    });
+    assert.deepEqual(easy.topCompanies, [
+      { slug: "acme", name: "Acme Inc", count: 205 },
+      { slug: "globex", name: "globex", count: 3 },
+      ...Array.from({ length: 13 }, (_, i) => ({ slug: `co${i}`, name: `co${i}`, count: 1 })),
+    ]);
   });
 });
