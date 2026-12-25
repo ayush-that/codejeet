@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { CompanyProfile, ComparisonPair } from "./pseo-data";
+import { companyPagePath } from "./company-pagination";
 import { isCompareIndexable } from "./compare";
 import {
   CONTACT_EMAIL,
@@ -129,25 +130,27 @@ export function faqJsonLd(questions: { question: string; answer: string }[]) {
   };
 }
 
-export function companyMetadata(profile: CompanyProfile): Metadata {
+export function companyMetadata(profile: CompanyProfile, page = 1): Metadata {
   const { displayName, questionCount, difficultyDist, topTopics } = profile;
   const topTopicNames = topTopics
     .slice(0, 3)
     .map((t) => t.name)
     .join(", ");
+  const pageTitle = page === 1 ? "" : ` - Page ${page}`;
+  const url = `${SITE_URL}${companyPagePath(profile.slug, page)}`;
 
   return {
-    title: `${displayName} Interview Questions (${questionCount} LeetCode Problems)`,
+    title: `${displayName} Interview Questions${pageTitle} (${questionCount} LeetCode Problems)`,
     description:
       `Practice ${questionCount} ${displayName} LeetCode interview questions. ` +
       `${difficultyDist.easy} Easy, ${difficultyDist.medium} Medium, ${difficultyDist.hard} Hard. ` +
       `Top topics: ${topTopicNames}.`,
-    alternates: { canonical: `${SITE_URL}/company/${profile.slug}` },
+    alternates: { canonical: url },
     openGraph: {
-      title: `${displayName} Interview Questions | ${SITE_NAME}`,
+      title: `${displayName} Interview Questions${pageTitle} | ${SITE_NAME}`,
       description: `Browse ${questionCount} ${displayName} LeetCode problems sorted by frequency.`,
       type: "website",
-      url: `${SITE_URL}/company/${profile.slug}`,
+      url,
     },
   };
 }
