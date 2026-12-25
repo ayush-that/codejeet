@@ -2,10 +2,22 @@ import { clerkMiddleware } from "@clerk/nextjs/server";
 import { NextResponse, type NextFetchEvent, type NextRequest } from "next/server";
 import { resolveLegacyPath } from "@/lib/company-aliases";
 
-// Public-by-default: clerkMiddleware only attaches auth context; it gates nothing.
-// /api/progress does its own `auth()` check and returns empty for signed-out users,
-// so signed-out browsing and static /data/*.json fetches are never blocked.
+// Public-by-default: clerkMiddleware only attaches auth context for routes that
+// call server-side `auth()` (/api/notes, /api/progress) or handle Clerk
+// handshake redirects (`?__clerk_handshake`). Static pages and /api/ads bypass
+// middleware completely.
 const withClerk = clerkMiddleware();
+
+function needsClerkAuth(request: NextRequest) {
+  const { pathname, searchParams } = request.nextUrl;
+  return (
+    pathname === "/api/notes" ||
+    pathname.startsWith("/api/notes/") ||
+    pathname === "/api/progress" ||
+    pathname.startsWith("/api/progress/") ||
+    searchParams.has("__clerk_handshake")
+  );
+}
 
 export default function proxy(request: NextRequest, event: NextFetchEvent) {
   // Companies upstream has renamed keep their old URLs alive.
@@ -16,14 +28,24 @@ export default function proxy(request: NextRequest, event: NextFetchEvent) {
     return NextResponse.redirect(url, 308);
   }
 
-  return withClerk(request, event);
+  if (needsClerkAuth(request)) {
+    return withClerk(request, event);
+  }
+
+  return NextResponse.next();
 }
 
 export const config = {
   matcher: [
-    // Run on everything except Next internals and static assets (incl. .json data files).
-    "/((?!_next|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|txt|xml|webmanifest)).*)",
-    // Always run on API routes.
-    "/(api|trpc)(.*)",
+    "/company/:path+",
+    "/compare/:path+",
+    "/api/notes",
+    "/api/notes/:path*",
+    "/api/progress",
+    "/api/progress/:path*",
+    {
+      source: "/((?!_next).*)",
+      has: [{ type: "query", key: "__clerk_handshake" }],
+    },
   ],
 };
