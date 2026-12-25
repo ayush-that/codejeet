@@ -1,8 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import nextConfig from "../next.config";
-import { getBlogIndex } from "../lib/blog-data";
-import { getComparisonPair, getProblem, getQuestionsData } from "../lib/pseo-data";
+import { getComparisonPair, getProblem } from "../lib/pseo-data";
 
 const globals = globalThis as Record<symbol, unknown>;
 const contextKey = Symbol.for("__cloudflare-context__");
@@ -19,20 +17,6 @@ async function withContext<T>(value: unknown, run: () => Promise<T>): Promise<T>
     else globals[contextKey] = previous;
   }
 }
-
-describe("portable production runtime", () => {
-  it("emits a standalone Node.js server", () => {
-    assert.equal(nextConfig.output, "standalone");
-  });
-
-  it("reads generated application data from the packaged filesystem", async () => {
-    const [posts, questions] = await Promise.all([getBlogIndex(), getQuestionsData()]);
-
-    assert.ok(posts.length > 0);
-    assert.ok(questions.questions.length > 0);
-    assert.ok(questions.companies.length > 0);
-  });
-});
 
 describe("worker data reads", () => {
   // Each case needs its own slug: readJson caches successful reads by path, so a

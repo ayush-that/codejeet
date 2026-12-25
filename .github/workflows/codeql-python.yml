@@ -1,0 +1,47 @@
+name: CodeQL (Python)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scraper/**"
+      - ".github/workflows/codeql-python.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "scraper/**"
+      - ".github/workflows/codeql-python.yml"
+  schedule:
+    - cron: "23 6 * * 1"
+
+concurrency:
+  group: codeql-python-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name != 'schedule' }}
+
+jobs:
+  analyze:
+    name: Analyze (python)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      actions: read
+      contents: read
+      packages: read
+      security-events: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v4
+        with:
+          languages: python
+          build-mode: none
+          config: |
+            threat-models: [remote]
+            paths: [scraper]
+
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@v4
+        with:
+          category: "/language:python"

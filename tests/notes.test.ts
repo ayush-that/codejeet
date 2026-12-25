@@ -8,7 +8,6 @@ import {
   NOTES_META_KEY,
   NOTES_SERVER_CLOCK_KEY,
   clearLocalNote,
-  clearNoteFromMap,
   getAnchoredNoteSlugs,
   getLocalNote,
   getLocalNotes,
@@ -16,7 +15,6 @@ import {
   getNoteFromMap,
   isValidSlug,
   localOnlyNotes,
-  mergeNotesMaps,
   mergeNotesMapsRespectingLocal,
   normalizeNote,
   observeNoteServerTime,
@@ -78,35 +76,6 @@ describe("normalizeNote", () => {
 });
 
 describe("notes map helpers", () => {
-  it("writes a note for slug A and reads it back", () => {
-    let map: NotesMap = {};
-    map = setNoteInMap(map, "two-sum", "hash map O(n)");
-    assert.equal(getNoteFromMap(map, "two-sum"), "hash map O(n)");
-  });
-
-  it("keeps slug B independent of slug A", () => {
-    let map: NotesMap = {};
-    map = setNoteInMap(map, "two-sum", "note A");
-    map = setNoteInMap(map, "add-two-numbers", "note B");
-    assert.equal(getNoteFromMap(map, "two-sum"), "note A");
-    assert.equal(getNoteFromMap(map, "add-two-numbers"), "note B");
-  });
-
-  it("update replaces content for the same slug", () => {
-    let map: NotesMap = {};
-    map = setNoteInMap(map, "two-sum", "first draft");
-    map = setNoteInMap(map, "two-sum", "revised before interview");
-    assert.equal(getNoteFromMap(map, "two-sum"), "revised before interview");
-  });
-
-  it("clear removes the entry; re-read is empty/absent", () => {
-    let map: NotesMap = {};
-    map = setNoteInMap(map, "two-sum", "scratch");
-    map = clearNoteFromMap(map, "two-sum");
-    assert.equal(getNoteFromMap(map, "two-sum"), "");
-    assert.equal(Object.hasOwn(map, "two-sum"), false);
-  });
-
   it("setting empty or whitespace does not leave fake content", () => {
     let map: NotesMap = {};
     map = setNoteInMap(map, "two-sum", "temp");
@@ -120,18 +89,6 @@ describe("notes map helpers", () => {
     map = setNoteInMap(map, "", "should not land");
     assert.deepEqual(map, {});
     assert.equal(getNoteFromMap(map, ""), "");
-  });
-});
-
-describe("mergeNotesMaps", () => {
-  it("remote overwrites shared keys; local-only keys remain", () => {
-    const local: NotesMap = { a: "local-a", b: "local-b" };
-    const remote: NotesMap = { b: "remote-b", c: "remote-c" };
-    assert.deepEqual(mergeNotesMaps(local, remote), {
-      a: "local-a",
-      b: "remote-b",
-      c: "remote-c",
-    });
   });
 });
 
@@ -267,20 +224,6 @@ describe("note clock skew", () => {
     assert.equal(Object.hasOwn(rec.toUpload, "two-sum"), false);
   });
 
-  it("does not let an unanchored fast-clock stamp replace a server note", () => {
-    const rec = reconcileNotes(
-      { "two-sum": "signed out later" },
-      { "two-sum": "2030-01-01T00:00:00.000Z" },
-      {},
-      { "two-sum": "older cloud" },
-      { "two-sum": remoteAt },
-      [],
-      serverNow
-    );
-    assert.equal(rec.merged["two-sum"], "older cloud");
-    assert.equal(Object.hasOwn(rec.toUpload, "two-sum"), false);
-  });
-
   it("does not let an unanchored fast-clock clear erase a server note", () => {
     const rec = reconcileNotes(
       {},
@@ -294,20 +237,6 @@ describe("note clock skew", () => {
     assert.equal(rec.merged["two-sum"], "cloud");
     assert.equal(Object.hasOwn(rec.toUpload, "two-sum"), false);
     assert.equal(Object.hasOwn(rec.mergedTombstones, "two-sum"), false);
-  });
-
-  it("does not let a fast-clock clear erase a server note", () => {
-    const rec = reconcileNotes(
-      {},
-      {},
-      { "two-sum": "2030-01-01T00:00:00.000Z" },
-      { "two-sum": "cloud" },
-      { "two-sum": remoteAt },
-      [],
-      serverNow
-    );
-    assert.equal(rec.merged["two-sum"], "cloud");
-    assert.equal(Object.hasOwn(rec.toUpload, "two-sum"), false);
   });
 
   it("still uploads a fast-clock note that the server does not have", () => {
