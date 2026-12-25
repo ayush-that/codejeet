@@ -131,15 +131,9 @@ async function main() {
     (await fs.readdir(BLOG_DIR)).filter((f) => f.endsWith(".md")).map((f) => f.replace(/\.md$/, ""))
   );
 
-  const companiesDir = path.join(DATA_DIR, "companies");
-  const companyProfiles: Record<string, CompanyProfile> = {};
-  for (const file of await fs.readdir(companiesDir)) {
-    if (!file.endsWith(".json")) continue;
-    const profile = JSON.parse(
-      await fs.readFile(path.join(companiesDir, file), "utf8")
-    ) as CompanyProfile;
-    companyProfiles[profile.slug] = profile;
-  }
+  const companyProfiles: Record<string, CompanyProfile> = JSON.parse(
+    await fs.readFile(path.join(DATA_DIR, "company-index.json"), "utf8")
+  );
   const topicProfiles: Record<string, TopicProfile> = JSON.parse(
     await fs.readFile(path.join(DATA_DIR, "topic-profiles.json"), "utf8")
   );
