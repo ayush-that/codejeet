@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { AsyncLocalStorage } from "node:async_hooks";
-import { after, before, describe, it } from "node:test";
+import { after, before, describe, it, mock } from "node:test";
 import type { NextFetchEvent } from "next/server";
 
 const fakeEvent = {
@@ -139,16 +139,25 @@ describe("proxy matcher and routing", () => {
 
 describe("/api/ads edge cache headers", () => {
   it("emits shared-cache and stale-while-revalidate directives", async () => {
-    const { GET } = await import("../app/api/ads/route");
-    const res = await GET();
-    assert.equal(res.status, 200);
-    assert.equal(
-      res.headers.get("cache-control"),
-      "public, max-age=30, s-maxage=30, stale-while-revalidate=300"
-    );
-    assert.equal(
-      res.headers.get("cdn-cache-control"),
-      "public, max-age=30, stale-while-revalidate=300"
-    );
+    const prevDatabaseUrl = process.env.DATABASE_URL;
+    delete process.env.DATABASE_URL;
+    const errorMock = mock.method(console, "error", () => {});
+    try {
+      const { GET } = await import("../app/api/ads/route");
+      const res = await GET();
+      assert.equal(res.status, 200);
+      assert.equal(
+        res.headers.get("cache-control"),
+        "public, max-age=30, s-maxage=30, stale-while-revalidate=300"
+      );
+      assert.equal(
+        res.headers.get("cdn-cache-control"),
+        "public, max-age=30, stale-while-revalidate=300"
+      );
+    } finally {
+      errorMock.mock.restore();
+      if (prevDatabaseUrl === undefined) delete process.env.DATABASE_URL;
+      else process.env.DATABASE_URL = prevDatabaseUrl;
+    }
   });
 });
