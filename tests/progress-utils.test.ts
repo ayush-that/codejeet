@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import {
-  diffUnsyncedSlugs,
   fetchUserProgress,
+  syncSignedInProgress,
   updateQuestionProgressBatch,
 } from "../utils/progressUtils";
 
@@ -61,17 +61,8 @@ describe("progress utils", () => {
           : Response.json({ progress: { "two-sum": "2026-01-01" } });
       },
       async () => {
-        const remote = await fetchUserProgress();
-        assert.notEqual(remote, null);
-        if (remote === null) return;
-        const localOnly = diffUnsyncedSlugs({ "two-sum": true }, remote);
-        if (localOnly.length) {
-          merged = await updateQuestionProgressBatch(
-            localOnly.map((slug) => ({ slug, completed: true }))
-          );
-        } else {
-          merged = true;
-        }
+        const result = await syncSignedInProgress(() => ({ "two-sum": true }));
+        merged = result.merged;
       }
     );
 
@@ -92,20 +83,12 @@ describe("progress utils", () => {
           : Response.json({ progress: { "two-sum": "2026-01-01" } });
       },
       async () => {
-        const remote = await fetchUserProgress();
-        assert.notEqual(remote, null);
-        if (remote === null) return;
-        const localOnly = diffUnsyncedSlugs(
-          { "two-sum": true, "three-sum": true, "four-sum": false },
-          remote
-        );
-        if (localOnly.length) {
-          merged = await updateQuestionProgressBatch(
-            localOnly.map((slug) => ({ slug, completed: true }))
-          );
-        } else {
-          merged = true;
-        }
+        const result = await syncSignedInProgress(() => ({
+          "two-sum": true,
+          "three-sum": true,
+          "four-sum": false,
+        }));
+        merged = result.merged;
       }
     );
 
@@ -129,16 +112,8 @@ describe("progress utils", () => {
           return new Response(null, { status: 504 });
         },
         async () => {
-          const remote = await fetchUserProgress();
-          if (remote === null) return;
-          const localOnly = diffUnsyncedSlugs({ "two-sum": true }, remote);
-          if (localOnly.length) {
-            merged = await updateQuestionProgressBatch(
-              localOnly.map((slug) => ({ slug, completed: true }))
-            );
-          } else {
-            merged = true;
-          }
+          const result = await syncSignedInProgress(() => ({ "two-sum": true }));
+          merged = result.merged;
         }
       )
     );
@@ -146,6 +121,32 @@ describe("progress utils", () => {
     assert.equal(calls.length, 1);
     assert.equal(calls[0]?.init?.method, undefined);
     assert.equal(merged, false);
+  });
+
+  it("uses the latest local state when a problem is unchecked during the GET", async () => {
+    const calls: { input: unknown; init?: RequestInit }[] = [];
+    let local = { "two-sum": true };
+    let resolveGet: ((response: Response) => void) | undefined;
+    const pendingGet = new Promise<Response>((resolve) => {
+      resolveGet = resolve;
+    });
+
+    await withFetch(
+      async (input, init) => {
+        calls.push({ input, init });
+        return init?.method === "POST" ? Response.json({ ok: true }) : pendingGet;
+      },
+      async () => {
+        const syncing = syncSignedInProgress(() => local);
+        local = { "two-sum": false };
+        resolveGet?.(Response.json({ progress: {} }));
+        const result = await syncing;
+        assert.deepEqual(result.remote, {});
+        assert.equal(result.merged, true);
+      }
+    );
+
+    assert.equal(calls.length, 1);
   });
 
   it("returns false when the batch connection drops", async () => {
