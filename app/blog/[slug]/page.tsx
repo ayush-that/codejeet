@@ -18,6 +18,9 @@ import "./code-theme.css";
 export const dynamic = "force-static";
 export const dynamicParams = false;
 
+const highlight = rehypeHighlight();
+const sharedHighlight = () => highlight;
+
 export async function generateStaticParams() {
   const slugs = await getBlogSlugs();
   return slugs.map((slug) => ({ slug }));
@@ -119,7 +122,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <div className="prose dark:prose-invert max-w-none prose-headings:mt-8 prose-headings:mb-3 prose-p:my-3 prose-ul:my-3 prose-ol:my-3 prose-li:my-1 prose-pre:my-4 prose-table:my-4 prose-a:text-primary">
           <ReactMarkdown
             remarkPlugins={[remarkGfm]}
-            rehypePlugins={[rehypeRaw, rehypeSlug, rehypeHighlight]}
+            rehypePlugins={[rehypeRaw, rehypeSlug, sharedHighlight]}
             components={{
               a: ({ href, children }) => {
                 if (href?.startsWith("/")) {
