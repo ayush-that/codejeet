@@ -12,6 +12,8 @@ export interface BlogStore {
   error: string | null;
 }
 
+export const BLOG_PAGE_SIZE = 22;
+
 const LOAD_ERROR = "Couldn't load posts.";
 
 export function blogStatusCopy(snapshot: BlogStore, visibleCount: number): string | null {
@@ -31,7 +33,11 @@ export function createBlogStore(load: () => Promise<BlogPost[]>) {
   }
 
   function apply(next: BlogStore) {
-    if (next.posts === store.posts && next.loading === store.loading && next.error === store.error) {
+    if (
+      next.posts === store.posts &&
+      next.loading === store.loading &&
+      next.error === store.error
+    ) {
       return;
     }
     store = next;

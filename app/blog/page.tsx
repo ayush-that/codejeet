@@ -3,6 +3,7 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { collectionJsonLd } from "@/lib/seo";
 import { getBlogIndex } from "@/lib/blog-data";
+import { BLOG_PAGE_SIZE } from "@/lib/blog-store";
 import { BlogClient } from "./page.client";
 
 export const dynamic = "force-static";
@@ -38,7 +39,7 @@ export default async function BlogIndexPage() {
         </p>
       </header>
 
-      <BlogClient />
+      <BlogClient initialPosts={blogIndex.slice(0, BLOG_PAGE_SIZE)} totalCount={blogIndex.length} />
 
       <JsonLd
         data={collectionJsonLd({
