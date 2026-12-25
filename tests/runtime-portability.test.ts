@@ -19,8 +19,8 @@ async function withContext<T>(value: unknown, run: () => Promise<T>): Promise<T>
 }
 
 describe("worker data reads", () => {
-  // Each case needs its own slug: readJson caches successful reads by path, so a
-  // slug reused across cases would be served from the cache instead of the binding.
+  // Per-slug reads are not stored in the process-wide Map, so keep distinct
+  // slugs here to stay independent of request-level caching.
   const workerContext = (fetch: (url: URL) => Promise<Response>) => ({
     env: { ASSETS: { fetch } },
   });
