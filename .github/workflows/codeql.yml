@@ -1,0 +1,69 @@
+name: CodeQL
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "content/**"
+      - "data/**"
+      - "docs/**"
+      - "public/**"
+      - "**/*.md"
+      - "**/*.png"
+      - "**/*.webp"
+      - "**/*.svg"
+      - "**/*.csv"
+  pull_request:
+    branches: [main]
+    paths-ignore:
+      - "content/**"
+      - "data/**"
+      - "docs/**"
+      - "public/**"
+      - "**/*.md"
+      - "**/*.png"
+      - "**/*.webp"
+      - "**/*.svg"
+      - "**/*.csv"
+  schedule:
+    - cron: "23 6 * * 1"
+
+concurrency:
+  group: codeql-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name != 'schedule' }}
+
+jobs:
+  analyze:
+    name: Analyze (${{ matrix.language }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      actions: read
+      contents: read
+      packages: read
+      security-events: write
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - language: javascript-typescript
+            build-mode: none
+          - language: python
+            build-mode: none
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: ${{ matrix.build-mode }}
+          config: |
+            threat-models:
+              - remote
+
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@v4
+        with:
+          category: "/language:${{ matrix.language }}"
