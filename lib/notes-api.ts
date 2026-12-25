@@ -15,6 +15,13 @@ export interface NotesApiDependencies {
     notes: Record<string, string>;
     updatedAt: Record<string, string>;
   }>;
+  getNote?(
+    userId: string,
+    slug: string
+  ): Promise<{
+    notes: Record<string, string>;
+    updatedAt: Record<string, string>;
+  }>;
   setNote(userId: string, slug: string, note: string, now: string): Promise<void>;
   setNoteBatch(userId: string, entries: NoteEntry[], now: string): Promise<void>;
   now(): string;
@@ -51,11 +58,28 @@ function parseNotesBatch(entries: unknown): ParsedNotesBatch {
   };
 }
 
-export async function handleNotesGet(dependencies: NotesApiDependencies): Promise<Response> {
+export async function handleNotesGet(
+  dependencies: NotesApiDependencies,
+  request?: Request
+): Promise<Response> {
+  const slug = request ? new URL(request.url).searchParams.get("slug") : null;
+  if (slug !== null && !isValidSlug(slug)) return new Response("Invalid slug", { status: 400 });
+
   const userId = await dependencies.getUserId();
   if (!userId) return Response.json({ notes: {}, updatedAt: {} });
 
-  const listed = await dependencies.listNotes(userId);
+  let listed: { notes: Record<string, string>; updatedAt: Record<string, string> };
+  if (slug === null) {
+    listed = await dependencies.listNotes(userId);
+  } else if (dependencies.getNote) {
+    listed = await dependencies.getNote(userId, slug);
+  } else {
+    const all = await dependencies.listNotes(userId);
+    listed = {
+      notes: Object.hasOwn(all.notes, slug) ? { [slug]: all.notes[slug] } : {},
+      updatedAt: Object.hasOwn(all.updatedAt, slug) ? { [slug]: all.updatedAt[slug] } : {},
+    };
+  }
   return Response.json({ ...listed, serverTime: dependencies.now() });
 }
 

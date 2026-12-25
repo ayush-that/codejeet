@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import {
+  getNote,
   listNotes,
   listProgress,
   setNote,
@@ -113,6 +114,27 @@ describe("user data repository", () => {
       updatedAt: { "two-sum": "2026-06-03T10:00:00.000Z" },
     });
     assert.deepEqual(client.queries[0]?.values, ["user_123"]);
+  });
+
+  it("reads one note by user and slug, skipping empty notes", async () => {
+    const client = new RecordingClient([
+      {
+        slug: "two-sum",
+        note: "Use a map",
+        updated_at: "2026-06-03T10:00:00.000Z",
+      },
+      { slug: "two-sum", note: "   ", updated_at: "2026-06-03T11:00:00.000Z" },
+    ]);
+
+    assert.deepEqual(await getNote(client, "user_123", "two-sum"), {
+      notes: { "two-sum": "Use a map" },
+      updatedAt: { "two-sum": "2026-06-03T10:00:00.000Z" },
+    });
+    assert.match(
+      client.queries[0]?.text ?? "",
+      /SELECT slug, note, updated_at FROM notes WHERE user_id = \$1 AND slug = \$2/i
+    );
+    assert.deepEqual(client.queries[0]?.values, ["user_123", "two-sum"]);
   });
 
   it("upserts a note and its timestamp", async () => {

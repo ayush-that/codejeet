@@ -32,6 +32,89 @@ describe("notes API", () => {
     });
   });
 
+  it("returns only the requested slug through getNote", async () => {
+    const calls: unknown[][] = [];
+    const response = await handleNotesGet(
+      dependencies({
+        getNote: async (...args) => {
+          calls.push(args);
+          return {
+            notes: { "two-sum": "Use a map" },
+            updatedAt: { "two-sum": "2026-06-03T10:00:00.000Z" },
+          };
+        },
+        listNotes: async () => {
+          throw new Error("full list must not be queried");
+        },
+      }),
+      new Request("https://codejeet.com/api/notes?slug=two-sum")
+    );
+
+    assert.equal(response.status, 200);
+    assert.deepEqual(calls, [["user_123", "two-sum"]]);
+    assert.deepEqual(await response.json(), {
+      notes: { "two-sum": "Use a map" },
+      updatedAt: { "two-sum": "2026-06-03T10:00:00.000Z" },
+      serverTime: "2026-06-04T10:00:00.000Z",
+    });
+  });
+
+  it("filters the full list when getNote is unavailable", async () => {
+    const response = await handleNotesGet(
+      dependencies({
+        listNotes: async () => ({
+          notes: { "two-sum": "Use a map", "three-sum": "Other note" },
+          updatedAt: {
+            "two-sum": "2026-06-03T10:00:00.000Z",
+            "three-sum": "2026-06-03T11:00:00.000Z",
+          },
+        }),
+      }),
+      new Request("https://codejeet.com/api/notes?slug=two-sum")
+    );
+
+    assert.deepEqual(await response.json(), {
+      notes: { "two-sum": "Use a map" },
+      updatedAt: { "two-sum": "2026-06-03T10:00:00.000Z" },
+      serverTime: "2026-06-04T10:00:00.000Z",
+    });
+  });
+
+  it("rejects empty and oversized slug query parameters before auth or storage", async () => {
+    for (const slug of ["", "x".repeat(257)]) {
+      let called = false;
+      const response = await handleNotesGet(
+        dependencies({
+          getUserId: async () => {
+            called = true;
+            return "user_123";
+          },
+        }),
+        new Request(`https://codejeet.com/api/notes?slug=${slug}`)
+      );
+      assert.equal(response.status, 400);
+      assert.equal(await response.text(), "Invalid slug");
+      assert.equal(called, false);
+    }
+  });
+
+  it("returns empty maps to signed-out readers for a slug query", async () => {
+    let queried = false;
+    const response = await handleNotesGet(
+      dependencies({
+        getUserId: async () => null,
+        getNote: async () => {
+          queried = true;
+          return { notes: {}, updatedAt: {} };
+        },
+      }),
+      new Request("https://codejeet.com/api/notes?slug=two-sum")
+    );
+    assert.equal(response.status, 200);
+    assert.deepEqual(await response.json(), { notes: {}, updatedAt: {} });
+    assert.equal(queried, false);
+  });
+
   it("rejects signed-out mutations", async () => {
     const response = await handleNotesPost(
       new Request("https://codejeet.com/api/notes", {

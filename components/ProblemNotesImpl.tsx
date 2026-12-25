@@ -14,6 +14,7 @@ import {
   getLocalNoteTombstones,
   noteServerNowMs,
   reconcileNotes,
+  reconcileSingleNote,
   saveLocalNotes,
   saveLocalNotesMeta,
   saveLocalNoteTombstones,
@@ -28,81 +29,102 @@ interface ProblemNotesImplProps {
 
 type SaveState = "idle" | "saving" | "saved" | "error";
 
+let syncedFullNotesUserId: string | null = null;
+const pendingRetrySlugs = new Set<string>();
+
 export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
-  const { isSignedIn } = useUser();
-  const [text, setText] = useState(() => getLocalNote(slug));
+  const { isSignedIn, user } = useUser();
+  const userId = user?.id ?? null;
+  const [initialNote] = useState(() => getLocalNote(slug));
+  const [text, setText] = useState(initialNote);
+  const [hasStored, setHasStored] = useState(Boolean(initialNote));
   const [saveState, setSaveState] = useState<SaveState>("idle");
+  const [activeSlug, setActiveSlug] = useState(slug);
   // Unsaved typing: skip setText from remote, but do not treat as a committed clear/save.
   const dirtyRef = useRef(false);
   // Save/clear only: local wins merge for these slugs and they are re-pushed after fetch.
   const committedSlugsRef = useRef(new Set<string>());
-  const syncedOnSignInRef = useRef(false);
   // Bumps on every save/clear so a slow earlier request cannot apply after a later one.
   const mutationGenRef = useRef(0);
   const savingRef = useRef(false);
   const savedFlashTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
+  if (activeSlug !== slug) {
+    const stored = getLocalNote(slug);
+    setActiveSlug(slug);
+    setText(stored);
+    setHasStored(Boolean(stored));
+    setSaveState("idle");
+  }
+
+  useEffect(() => {
+    dirtyRef.current = false;
+  }, [slug]);
+
   useEffect(() => {
     if (!isSignedIn) {
-      syncedOnSignInRef.current = false;
+      if (isSignedIn === false) {
+        syncedFullNotesUserId = null;
+        pendingRetrySlugs.clear();
+      }
       // Drop session protection so a later sign-in uses LWW, not a stale save.
       committedSlugsRef.current.clear();
       return;
     }
+    if (!userId) return;
+
+    const useFullSync = syncedFullNotesUserId !== userId || pendingRetrySlugs.size > 0;
     let cancelled = false;
     let retryTimer: ReturnType<typeof setTimeout> | null = null;
     let slowRetries = 0;
+    let syncDone = false;
     const maxAttempts = 3;
     const maxSlowRetries = 5;
 
     const scheduleRetry = (nextAttempt: number) => {
-      if (cancelled || syncedOnSignInRef.current) return;
+      if (cancelled || syncDone) return;
       if (nextAttempt > maxAttempts) {
         // Keep recovering from transient outages without requiring remount.
         if (slowRetries >= maxSlowRetries) return;
         slowRetries += 1;
         retryTimer = setTimeout(() => {
-          if (!cancelled && !syncedOnSignInRef.current) void runSync(1);
+          if (!cancelled && !syncDone) void runSync(1);
         }, 30_000);
         return;
       }
       retryTimer = setTimeout(
         () => {
-          if (!cancelled && !syncedOnSignInRef.current) void runSync(nextAttempt);
+          if (!cancelled && !syncDone) void runSync(nextAttempt);
         },
         1000 * (nextAttempt - 1)
       );
     };
 
-    // Filled after successful GET.
-    let resultNotes: Record<string, string> = {};
-    let resultUpdatedAt: Record<string, string> = {};
-    let resultServerNowMs: number | undefined;
+    const finishSync = (wasFullSync: boolean, clearedRetries?: readonly string[]) => {
+      syncDone = true;
+      syncedFullNotesUserId = userId;
+      if (wasFullSync && clearedRetries) {
+        for (const retriedSlug of clearedRetries) pendingRetrySlugs.delete(retriedSlug);
+      } else {
+        pendingRetrySlugs.delete(slug);
+      }
+      // Protection only covers in-flight sync; further conflicts use LWW timestamps.
+      committedSlugsRef.current.clear();
+    };
 
-    const snapshotLocal = () =>
-      reconcileNotes(
-        getLocalNotes(),
-        getLocalNotesMeta(),
-        getLocalNoteTombstones(),
-        resultNotes,
-        resultUpdatedAt,
-        committedSlugsRef.current,
-        resultServerNowMs
-      );
-
-    const persistMerged = (settled: ReturnType<typeof reconcileNotes>) => {
+    const persistFullMerged = (settled: ReturnType<typeof reconcileNotes>) => {
       saveLocalNotes(settled.merged);
       saveLocalNotesMeta(settled.mergedMeta);
       saveLocalNoteTombstones(settled.mergedTombstones);
+      const mergedNote = settled.merged[slug] ?? "";
       if (!dirtyRef.current) {
-        setText(settled.merged[slug] ?? "");
+        setText(mergedNote);
       }
+      setHasStored(Boolean(mergedNote));
     };
 
-    const runSync = async (attempt: number) => {
-      // True only after a fully successful sign-in sync; never used as an in-flight lock.
-      if (syncedOnSignInRef.current) return;
-
+    const runFullSync = async (attempt: number) => {
+      const retrySlugsAtStart = Array.from(pendingRetrySlugs);
       const result = await fetchUserNotes();
       if (cancelled) return;
       // Failed GET must not look like an empty account (would mass-upload local over cloud).
@@ -110,9 +132,19 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
         scheduleRetry(attempt + 1);
         return;
       }
-      resultNotes = result.notes;
-      resultUpdatedAt = result.updatedAt;
-      resultServerNowMs = noteServerNowMs(result.serverTime);
+      const resultNotes = result.notes;
+      const resultUpdatedAt = result.updatedAt;
+      const resultServerNowMs = noteServerNowMs(result.serverTime);
+      const snapshotLocal = () =>
+        reconcileNotes(
+          getLocalNotes(),
+          getLocalNotesMeta(),
+          getLocalNoteTombstones(),
+          resultNotes,
+          resultUpdatedAt,
+          committedSlugsRef.current,
+          resultServerNowMs
+        );
 
       // Upload until local reconcile is stable (covers concurrent save/clear mid-batch).
       // Map of slug -> last body successfully POSTed this sync.
@@ -128,12 +160,8 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
         );
 
         if (pending.length === 0) {
-          persistMerged(rec);
-          if (!cancelled) {
-            syncedOnSignInRef.current = true;
-            // Protection only covers in-flight sync; further conflicts use LWW timestamps.
-            committedSlugsRef.current.clear();
-          }
+          persistFullMerged(rec);
+          if (!cancelled) finishSync(true, retrySlugsAtStart);
           return;
         }
 
@@ -150,11 +178,11 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
         }
 
         // Keep local map current even if more rounds remain.
-        persistMerged(snapshotLocal());
+        persistFullMerged(snapshotLocal());
       }
 
       // Exhausted stabilize rounds and/or had POST failures.
-      persistMerged(snapshotLocal());
+      persistFullMerged(snapshotLocal());
       if (
         roundFailed ||
         Object.entries(snapshotLocal().toUpload).some(([s, n]) => uploaded.get(s) !== n)
@@ -162,10 +190,86 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
         scheduleRetry(attempt + 1);
         return;
       }
-      if (!cancelled) {
-        syncedOnSignInRef.current = true;
-        committedSlugsRef.current.clear();
+      if (!cancelled) finishSync(true, retrySlugsAtStart);
+    };
+
+    const persistSingleMerged = (settled: ReturnType<typeof reconcileSingleNote>) => {
+      if (settled.changed) {
+        saveLocalNotes(settled.nextNotes);
+        saveLocalNotesMeta(settled.nextMeta);
+        saveLocalNoteTombstones(settled.nextTombstones);
       }
+      if (!dirtyRef.current) {
+        setText(settled.mergedNote);
+      }
+      setHasStored(Boolean(settled.mergedNote));
+    };
+
+    const runSingleSync = async (attempt: number) => {
+      const result = await fetchUserNotes(slug);
+      if (cancelled) return;
+      // Failed GET must not look like an empty remote note and delete local work.
+      if (!result.ok) {
+        scheduleRetry(attempt + 1);
+        return;
+      }
+      const resultServerNowMs = noteServerNowMs(result.serverTime);
+      const snapshotSingle = () =>
+        reconcileSingleNote(
+          slug,
+          getLocalNotes(),
+          getLocalNotesMeta(),
+          getLocalNoteTombstones(),
+          result.notes,
+          result.updatedAt,
+          committedSlugsRef.current,
+          resultServerNowMs
+        );
+
+      const uploaded = new Map<string, string>();
+      const maxRounds = 5;
+      let roundFailed = false;
+
+      for (let round = 0; round < maxRounds; round++) {
+        if (cancelled) return;
+        const rec = snapshotSingle();
+        const noteToUpload = rec.toUpload;
+        if (noteToUpload === undefined || uploaded.get(slug) === noteToUpload) {
+          persistSingleMerged(rec);
+          if (!cancelled) finishSync(false);
+          return;
+        }
+
+        const ok = await updateUserNote(slug, noteToUpload);
+        if (cancelled) return;
+        if (!ok) {
+          roundFailed = true;
+          pendingRetrySlugs.add(slug);
+        } else {
+          uploaded.set(slug, noteToUpload);
+          pendingRetrySlugs.delete(slug);
+        }
+
+        // Keep local state current even if more rounds remain.
+        persistSingleMerged(snapshotSingle());
+      }
+
+      persistSingleMerged(snapshotSingle());
+      const remainingUpload = snapshotSingle().toUpload;
+      if (
+        roundFailed ||
+        (remainingUpload !== undefined && uploaded.get(slug) !== remainingUpload)
+      ) {
+        scheduleRetry(attempt + 1);
+        return;
+      }
+      if (!cancelled) finishSync(false);
+    };
+
+    const runSync = async (attempt: number) => {
+      if (syncDone) return;
+      if (useFullSync) await runFullSync(attempt);
+      else await runSingleSync(attempt);
     };
 
     void runSync(1);
@@ -173,7 +277,7 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
       cancelled = true;
       if (retryTimer) clearTimeout(retryTimer);
     };
-  }, [isSignedIn, slug]);
+  }, [isSignedIn, userId, slug]);
 
   useEffect(() => {
     return () => {
@@ -194,10 +298,14 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
     dirtyRef.current = true;
     committedSlugsRef.current.add(slug);
     setSaveState("saving");
-    setLocalNote(slug, text);
+    const nextNotes = setLocalNote(slug, text);
+    const savedNote = nextNotes[slug] ?? "";
+    setHasStored(Boolean(savedNote));
     try {
       if (isSignedIn) {
+        pendingRetrySlugs.add(slug);
         const ok = await updateUserNote(slug, text);
+        if (ok) pendingRetrySlugs.delete(slug);
         if (gen !== mutationGenRef.current) return;
         if (!ok) {
           setSaveState("error");
@@ -205,7 +313,7 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
         }
       }
       if (gen !== mutationGenRef.current) return;
-      setText(getLocalNote(slug));
+      setText(savedNote);
       flashSaved();
     } catch {
       if (gen === mutationGenRef.current) setSaveState("error");
@@ -224,6 +332,7 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
     const previous = getLocalNote(slug);
     clearLocalNote(slug);
     setText("");
+    setHasStored(false);
     try {
       if (isSignedIn) {
         const ok = await updateUserNote(slug, "");
@@ -231,6 +340,7 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
         if (!ok) {
           setLocalNote(slug, previous);
           setText(previous);
+          setHasStored(Boolean(previous));
           setSaveState("error");
           return;
         }
@@ -241,6 +351,7 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
       if (gen === mutationGenRef.current) {
         setLocalNote(slug, previous);
         setText(previous);
+        setHasStored(Boolean(previous));
         setSaveState("error");
       }
     } finally {
@@ -249,7 +360,6 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
   }, [slug, isSignedIn, flashSaved]);
 
   const remaining = MAX_NOTE_LENGTH - text.length;
-  const hasStored = Boolean(getLocalNote(slug));
   const busy = saveState === "saving";
   const statusLabel =
     saveState === "saving"

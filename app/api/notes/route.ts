@@ -1,7 +1,7 @@
 import { auth } from "@clerk/nextjs/server";
 import { getDatabasePool } from "@/lib/database";
 import { handleNotesGet, handleNotesPost, type NoteEntry } from "@/lib/notes-api";
-import { listNotes, setNote, setNoteBatch } from "@/lib/user-data-repository";
+import { getNote, listNotes, setNote, setNoteBatch } from "@/lib/user-data-repository";
 
 // Reads Clerk identity + the D1 binding at request time — must be dynamic.
 export const dynamic = "force-dynamic";
@@ -11,6 +11,7 @@ function dependencies() {
   return {
     getUserId: async () => (await auth()).userId,
     listNotes: (userId: string) => listNotes(pool, userId),
+    getNote: (userId: string, slug: string) => getNote(pool, userId, slug),
     setNote: (userId: string, slug: string, note: string, now: string) =>
       setNote(pool, userId, slug, note, now),
     setNoteBatch: (userId: string, entries: NoteEntry[], now: string) =>
@@ -22,8 +23,8 @@ function dependencies() {
 
 // GET -> { notes: { [slug]: text }, updatedAt: { [slug]: ISO } }.
 // Signed-out returns empty maps (200, not a redirect) so the client can call it unconditionally.
-export async function GET() {
-  return handleNotesGet(dependencies());
+export async function GET(req: Request) {
+  return handleNotesGet(dependencies(), req);
 }
 
 // POST { slug, note } or { entries: [{ slug, note }] }. Non-empty note -> upsert.
