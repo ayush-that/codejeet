@@ -17,6 +17,9 @@ import { SYSTEM_DESIGN_CHAPTERS } from "@/lib/system-design/generated";
 
 export const dynamicParams = true;
 
+const highlight = rehypeHighlight();
+const sharedHighlight = () => highlight;
+
 function findChapterBySlug(slug: string) {
   return SYSTEM_DESIGN_CHAPTERS.find((c) => c.slug === slug) ?? null;
 }
@@ -143,7 +146,7 @@ export default async function SystemDesignDetailPage({
               rehypeRaw,
               rehypeSlug,
               [rehypeAutolinkHeadings, { behavior: "wrap" }],
-              rehypeHighlight,
+              sharedHighlight,
             ]}
             className="prose dark:prose-invert max-w-none prose-headings:mt-6 prose-headings:mb-2 prose-p:my-2 prose-ul:my-2 prose-ol:my-2 prose-li:my-0 prose-pre:my-3 prose-table:my-4"
             components={{
