@@ -12,6 +12,12 @@ const NOTES_ANCHORED_SLUGS_KEY = "leetcode-problem-notes-anchored";
 const NOTES_TOMBSTONES_KEY = "leetcode-problem-notes-deleted";
 export const MAX_NOTE_LENGTH = 2000;
 export const MAX_SLUG_LENGTH = 256;
+export const MAX_NOTES_BATCH_SIZE = 500;
+
+export interface NoteEntry {
+  slug: string;
+  note: string;
+}
 
 // slug -> note text
 export type NotesMap = Record<string, string>;
@@ -475,6 +481,23 @@ export async function updateUserNote(slug: string, note: string | null): Promise
     return res.ok;
   } catch (error) {
     console.error("updateUserNote failed:", error);
+    return false;
+  }
+}
+
+export async function updateUserNotesBatch(entries: NoteEntry[]): Promise<boolean> {
+  if (!entries.length) return true;
+  try {
+    const res = await fetch("/api/notes", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        entries: entries.map((entry) => ({ slug: entry.slug, note: entry.note ?? "" })),
+      }),
+    });
+    return res.ok;
+  } catch (error) {
+    console.error("updateUserNotesBatch failed:", error);
     return false;
   }
 }

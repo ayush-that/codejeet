@@ -1,7 +1,7 @@
 import { auth } from "@clerk/nextjs/server";
 import { getDatabasePool } from "@/lib/database";
-import { handleNotesGet, handleNotesPost } from "@/lib/notes-api";
-import { listNotes, setNote } from "@/lib/user-data-repository";
+import { handleNotesGet, handleNotesPost, type NoteEntry } from "@/lib/notes-api";
+import { listNotes, setNote, setNoteBatch } from "@/lib/user-data-repository";
 
 // Reads Clerk identity + the D1 binding at request time — must be dynamic.
 export const dynamic = "force-dynamic";
@@ -13,6 +13,8 @@ function dependencies() {
     listNotes: (userId: string) => listNotes(pool, userId),
     setNote: (userId: string, slug: string, note: string, now: string) =>
       setNote(pool, userId, slug, note, now),
+    setNoteBatch: (userId: string, entries: NoteEntry[], now: string) =>
+      setNoteBatch(pool, userId, entries, now),
     now: () => new Date().toISOString(),
     readOnly: process.env.USER_DATA_READ_ONLY === "1",
   };
@@ -24,7 +26,8 @@ export async function GET() {
   return handleNotesGet(dependencies());
 }
 
-// POST { slug, note }. Non-empty note -> upsert. Empty/whitespace -> delete.
+// POST { slug, note } or { entries: [{ slug, note }] }. Non-empty note -> upsert.
+// Empty/whitespace -> delete.
 // user_id always comes from the server session, never the request body.
 export async function POST(req: Request) {
   return handleNotesPost(req, dependencies());

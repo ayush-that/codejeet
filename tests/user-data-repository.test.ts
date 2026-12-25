@@ -4,6 +4,7 @@ import {
   listNotes,
   listProgress,
   setNote,
+  setNoteBatch,
   setProgress,
   type UserDataQueryClient,
 } from "../lib/user-data-repository";
@@ -88,6 +89,45 @@ describe("user data repository", () => {
       "Use a map",
       "2026-06-03T10:00:00.000Z",
     ]);
+  });
+
+  it("writes mixed note batches in one statement", async () => {
+    const client = new RecordingClient();
+
+    await setNoteBatch(
+      client,
+      "user_123",
+      [
+        { slug: "two-sum", note: "Use a map" },
+        { slug: "three-sum", note: "" },
+      ],
+      "2026-06-03T10:00:00.000Z"
+    );
+
+    assert.equal(client.queries.length, 1);
+    const text = client.queries[0]?.text.replace(/\s+/g, " ") ?? "";
+    assert.match(text, /^WITH input AS/i);
+    assert.match(text, /unnest\(\$2::text\[\], \$3::text\[\]\)/i);
+    assert.match(text, /DELETE FROM notes/i);
+    assert.match(text, /INSERT INTO notes/i);
+    assert.match(
+      text,
+      /ON CONFLICT \(user_id, slug\) DO UPDATE SET note = EXCLUDED\.note, updated_at = EXCLUDED\.updated_at/i
+    );
+    assert.deepEqual(client.queries[0]?.values, [
+      "user_123",
+      ["two-sum", "three-sum"],
+      ["Use a map", ""],
+      "2026-06-03T10:00:00.000Z",
+    ]);
+  });
+
+  it("skips empty note batches", async () => {
+    const client = new RecordingClient();
+
+    await setNoteBatch(client, "user_123", [], "unused");
+
+    assert.deepEqual(client.queries, []);
   });
 
   it("deletes an empty note only for the authenticated user and slug", async () => {
