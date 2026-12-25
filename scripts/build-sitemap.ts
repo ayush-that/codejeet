@@ -3,6 +3,7 @@ import path from "path";
 import { pathToFileURL } from "node:url";
 import { dedupeSitemapEntries } from "../lib/sitemap/dedupe";
 import { classifySitemapPath, shouldIncludeInSitemap } from "../lib/sitemap/filters";
+import { writeIfChanged } from "./write-if-changed";
 
 const DATA_DIR = path.join(process.cwd(), "public", "data");
 const OUT_FILE = path.join(process.cwd(), "lib", "sitemap", "generated.ts");
@@ -74,8 +75,7 @@ async function main() {
     "}\n\n";
   const body = `export const SITEMAP_ENTRIES: SitemapEntry[] = ${JSON.stringify(entries, null, 2)};\n`;
 
-  await fs.mkdir(path.dirname(OUT_FILE), { recursive: true });
-  await fs.writeFile(OUT_FILE, banner + typeDef + body, "utf8");
+  const wrote = await writeIfChanged(OUT_FILE, banner + typeDef + body);
 
   const groups: Record<string, number> = {};
   for (const e of entries) {
@@ -83,7 +83,7 @@ async function main() {
     groups[g] = (groups[g] ?? 0) + 1;
   }
   console.log(
-    `Wrote ${entries.length} sitemap entries to ${path.relative(process.cwd(), OUT_FILE)}`,
+    `${wrote ? "Wrote" : "Kept"} ${entries.length} sitemap entries in ${path.relative(process.cwd(), OUT_FILE)}`,
     groups
   );
 }

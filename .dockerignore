@@ -7,5 +7,8 @@ node_modules
 !.env.example
 npm-debug.log*
 pnpm-debug.log*
-scraper/.venv
-scraper/output
+scraper
+docs
+.liquidslr
+tests
+.agents
