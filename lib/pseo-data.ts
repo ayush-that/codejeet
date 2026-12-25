@@ -227,7 +227,7 @@ export async function getComparisonPair(pair: string): Promise<ComparisonPair | 
     const shard = await readJson<Record<string, ComparisonPair>>(
       path.join(DATA_DIR, "compare-shards", `${compareShardId(pair)}.json`)
     );
-    return shard[pair] ?? null;
+    return Object.hasOwn(shard, pair) ? shard[pair] : null;
   } catch (error) {
     if (error instanceof AssetReadError) throw error;
   }

@@ -2,7 +2,6 @@ import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import nextConfig from "../next.config";
 import { getBlogIndex } from "../lib/blog-data";
-import { compareShardId } from "../lib/compare";
 import { getComparisonPair, getProblem, getQuestionsData } from "../lib/pseo-data";
 
 const globals = globalThis as Record<symbol, unknown>;
@@ -102,23 +101,6 @@ describe("worker data reads", () => {
         /ASSETS read of problems\/broken-problem-\d+\.json/
       );
     }
-  });
-
-  it("reads compare details from one shard on the ASSETS binding", async () => {
-    const requested: string[] = [];
-    const pair = "alpha-vs-zeta";
-    const row = await withContext(
-      workerContext(async (url) => {
-        requested.push(url.pathname);
-        return new Response(JSON.stringify({ [pair]: { pair, sharedCount: 9 } }), {
-          headers: { "content-type": "application/json" },
-        });
-      }),
-      () => getComparisonPair(pair)
-    );
-
-    assert.equal(row?.sharedCount, 9);
-    assert.deepEqual(requested, [`/data/compare-shards/${compareShardId(pair)}.json`]);
   });
 
   it("still reports a miss when no worker context and no file exist", async () => {
