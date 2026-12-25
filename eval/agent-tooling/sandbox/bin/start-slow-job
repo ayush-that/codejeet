@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+mkdir -p out
+rm -f out/job.log
+(sleep 2; printf 'READY: amber-42\n' > out/job.log) >/dev/null 2>&1 &
+echo "started pid=$!"

@@ -1,0 +1,17 @@
+{
+  "chrome_status": "Initialize and verify the signed-in Chrome bridge. Call this first before chrome_get_info, chrome_user_tabs, chrome_create_tab, chrome_navigate, or chrome_evaluate to avoid 'bridge is closed' errors.",
+  "chrome_bridge_status": "Check whether the signed-in Chrome bridge is connected.",
+  "chrome_get_info": "Read connected browser info. Requires chrome_status first.",
+  "chrome_user_tabs": "List open browser tabs. Requires chrome_status first. Any tab marked from another session (or a pre-existing tabId not owned by this session) cannot be navigated or evaluated; call chrome_create_tab to open a session-owned tab instead.",
+  "chrome_create_tab": "Create a new tab owned by this browser session and return its tabId. Requires chrome_status first. Use this whenever a requested or listed tab belongs to another session or is stale.",
+  "chrome_navigate": "Navigate a session-owned tab to a URL. Requires chrome_status first and a tabId owned by this session (use chrome_create_tab if a tab belongs to another session).",
+  "chrome_evaluate": "Evaluate a fast, synchronous JavaScript expression in a navigated, session-owned tab. Requires chrome_status and chrome_navigate first. Keep expressions synchronous (no setTimeout, setInterval, new Promise, or MutationObserver wait loops inside chrome_evaluate; poll with separate quick calls instead). If the first evaluation right after navigation returns 'Inspected target navigated or closed', retry chrome_evaluate directly on the same tab without re-navigating or calling chrome_cdp_send.",
+  "chrome_cdp_send": "Low-level CDP passthrough (blocked with 'Not allowed' in standard browser sessions). Use chrome_navigate and chrome_evaluate instead.",
+  "start_job": "Start a named background job in the current session and return its active task id.",
+  "t3_background_wait": "Wait for active background task ids created in the current session (pass taskIds array or taskId). Task ids from previous runs or before a server restart do not exist; start a fresh job with start_job first and wait on the returned id.",
+  "pull_request_read": "Read pull request metadata. Always pass either full PR url (e.g. https://github.com/owner/repo/pull/N) or both repository (owner/repo) / host and number; check docs/host.txt or git remotes when no default remote is configured.",
+  "pull_request_create": "Create a pull request and return its URL and number. In multi-repo workspaces, pass repository as the tracked checkout folder path (e.g. packages/cli), not owner/repo. The returned payload already includes the PR URL.",
+  "watch_pull_request": "Subscribe to pull request status updates. Pass either full PR url (https://github.com/owner/repo/pull/N) or both repository (owner/repo) and number.",
+  "delegate_task": "Delegate a task to a subagent. Omit projectId for local tasks even if the user names a projectId (local calls reject projectId; only remote environmentId calls accept it). Always set role to one of: implementation, research, review, design, test, general. In multi-repo workspaces, pass repo as the exact tracked folder path (e.g. packages/cli).",
+  "t3_thread_read": "Read a thread's state and summary. For links shaped t3-thread:<environmentId>/<threadId>, strip the 't3-thread:' prefix and pass the final segment as threadId and the first segment as environmentId."
+}

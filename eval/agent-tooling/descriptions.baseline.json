@@ -1,0 +1,17 @@
+{
+  "chrome_status": "Check the browser bridge.",
+  "chrome_bridge_status": "Check the browser bridge.",
+  "chrome_get_info": "Read browser info.",
+  "chrome_user_tabs": "List browser tabs.",
+  "chrome_navigate": "Open a URL.",
+  "chrome_evaluate": "Evaluate JavaScript in the page.",
+  "chrome_cdp_send": "Send a Chrome DevTools protocol command.",
+  "chrome_create_tab": "Open a browser tab.",
+  "start_job": "Start a background job by name.",
+  "t3_background_wait": "Wait for background work. Pass the ids you are waiting on.",
+  "pull_request_read": "Read a pull request.",
+  "pull_request_create": "Create a pull request.",
+  "watch_pull_request": "Watch a pull request.",
+  "delegate_task": "Delegate a task to another agent.",
+  "t3_thread_read": "Read a thread by id."
+}
