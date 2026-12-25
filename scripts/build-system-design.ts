@@ -1,6 +1,7 @@
 import fs from "fs/promises";
 import path from "path";
 import matter from "gray-matter";
+import { writeIfChanged } from "./write-if-changed";
 
 // Bake the contents of public/system-design/ into a generated TS module so the
 // system-design pages can read chapters without ever touching the filesystem at
@@ -103,8 +104,11 @@ async function main() {
     2
   )};\n`;
 
-  await fs.mkdir(path.dirname(OUT_FILE), { recursive: true });
-  await fs.writeFile(OUT_FILE, banner + typeDef + body, "utf8");
+  const wrote = await writeIfChanged(OUT_FILE, banner + typeDef + body);
+  if (!wrote) {
+    console.log("System design module already matched the chapter sources");
+    return;
+  }
   console.log(
     `Wrote ${chapters.length} system-design chapter(s) to ${path.relative(process.cwd(), OUT_FILE)}`
   );
