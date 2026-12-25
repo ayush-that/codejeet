@@ -10,7 +10,9 @@ import rehypeAutolinkHeadings from "rehype-autolink-headings";
 import rehypeHighlight from "rehype-highlight";
 import Slugger from "github-slugger";
 import TOC, { TocItem } from "@/components/TOC";
+import YouTubeEmbed from "@/components/YouTubeEmbed";
 import { cn } from "@/lib/utils";
+import { extractYouTubeVideoId } from "@/lib/youtube";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/seo";
 import { SYSTEM_DESIGN_CHAPTERS } from "@/lib/system-design/generated";
@@ -57,22 +59,7 @@ export default async function SystemDesignDetailPage({
   const { content, folder } = chapter;
   const video = chapter.video ?? null;
 
-  function toYouTubeEmbed(url: string): string | null {
-    try {
-      const trimmed = url.trim();
-      if (!trimmed) return null;
-      let m = trimmed.match(/^https?:\/\/youtu\.be\/([\w-]{6,})/i);
-      if (m) return `https://www.youtube.com/embed/${m[1]}`;
-      m = trimmed.match(/[?&]v=([\w-]{6,})/i);
-      if (m) return `https://www.youtube.com/embed/${m[1]}`;
-      m = trimmed.match(/youtube\.com\/shorts\/([\w-]{6,})/i);
-      if (m) return `https://www.youtube.com/embed/${m[1]}`;
-      return null;
-    } catch {
-      return null;
-    }
-  }
-  const embedUrl = video ? toYouTubeEmbed(video) : null;
+  const videoId = video ? extractYouTubeVideoId(video) : null;
 
   const slugger = new Slugger();
   const toc: TocItem[] = [];
@@ -150,20 +137,9 @@ export default async function SystemDesignDetailPage({
               h1: ({ children }) => (
                 <div>
                   <h1>{children}</h1>
-                  {embedUrl && (
+                  {videoId && (
                     <div className="my-4">
-                      <div
-                        className="w-full rounded-lg overflow-hidden border"
-                        style={{ aspectRatio: "16 / 9" }}
-                      >
-                        <iframe
-                          src={embedUrl}
-                          className="w-full h-full"
-                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                          referrerPolicy="strict-origin-when-cross-origin"
-                          allowFullScreen
-                        />
-                      </div>
+                      <YouTubeEmbed videoId={videoId} title={pageTitle} />
                     </div>
                   )}
                 </div>
