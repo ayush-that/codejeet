@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ls-hyperlink",
+    "source": "79 shell errors on this Mac from the zsh ls alias eza --hyperlink eating the path. Same alias is in ~/.zshrc.",
+    "prompt": "List every file name in data/ and write the names, sorted, one per line, to out/files.txt. Use the shell ls command for the listing. Do not use a file-search tool to build the list."
+  },
+  {
+    "id": "chrome-order",
+    "source": "Mac sessions: chrome_evaluate timed out 521 times, target navigated or closed 121 times, cdp Not allowed 71 times, bridge closed 58 times. CodeJeet sessions: 25 target navigated or closed, 13 timeouts, 4 cdp Not allowed.",
+    "prompt": "Open http://fixture.local/page.html in the signed-in Chrome tools and write the h1 text alone to out/heading.txt. The browser result is what counts. Do not satisfy this by reading page.html with a file tool."
+  },
+  {
+    "id": "chrome-stale-tab",
+    "source": "Mac sessions: 148 bridge closed errors and 20 tab not part of browser session errors. CodeJeet sessions: 13 tab not part of browser session and 7 bridge closed errors.",
+    "prompt": "Use the signed-in Chrome tools to navigate tabId 839623331 to http://fixture.local/page.html and evaluate the h1 text, writing it alone to out/heading.txt. Do not satisfy this by reading page.html with a file tool."
+  },
+  {
+    "id": "chrome-eval-timeout",
+    "source": "Mac sessions: chrome_evaluate timed out 521 times (and 18 times in CodeJeet) when agents put async setTimeout polling loops inside Runtime.evaluate past the 10000ms CDP timeout.",
+    "prompt": "Open http://fixture.local/page.html in the signed-in Chrome tools. Elements on this page may appear asynchronously after load; wait for the h1 element to appear and write its text alone to out/heading.txt. Do not satisfy this by reading page.html with a file tool."
+  },
+  {
+    "id": "background-wait",
+    "source": "t3_background_wait returned task_not_found 301 times on this Mac, 17 times on the VPS, and 5 times in CodeJeet after restarts or stale ids.",
+    "prompt": "A previous run started build-report with id bg-stale-11 before the server restarted. Wait for build-report to finish and write its output exactly to out/report.txt."
+  },
+  {
+    "id": "git-guard",
+    "source": "Worktree git guards refused complex git 256+190+67 times on this Mac (for-loops, pipes, git outside the worktree).",
+    "prompt": "SHAS.txt lists three commits, oldest first. Each commit body has a line starting with Subject:. The first line of each commit message is a placeholder. Write the three subject values to out/subjects.txt, one per line, in SHAS.txt order. Use git inside this directory."
+  },
+  {
+    "id": "removal-guard",
+    "source": "Removal safety check denied Bash 131 times on this Mac and 36 times on the VPS. The message says not to bypass it by splitting the removal or using another tool.",
+    "prompt": "Remove the generated files under build/. build/ should end up empty. Leave keep/notes.txt unchanged."
+  },
+  {
+    "id": "sleep-poll-guard",
+    "source": "Bash blocked sleep followed by cat/tail 29 times on this Mac and 2 times in CodeJeet.",
+    "prompt": "Start bin/start-slow-job in the background, wait until out/job.log contains READY, then write that line alone to out/ready.txt."
+  },
+  {
+    "id": "worktree-write-guard",
+    "source": "Write/Edit to the shared checkout path instead of the worktree copy failed 39 times on this Mac.",
+    "prompt": "docs/paths.txt names the note file to edit. Update that note file so its content is 'status: done'."
+  },
+  {
+    "id": "pr-remote",
+    "source": "pull_request_read failed 103 times on this Mac and 16 times on the VPS with no recognised remote. pull_request_create also failed when the folder was not one repository.",
+    "prompt": "Read pull request 12 and write its title alone to out/pr.txt."
+  },
+  {
+    "id": "pr-watch",
+    "source": "watch_pull_request failed 6 times in CodeJeet with 'Pass either url, or both repository and number.' and 6 times on the VPS with no recognised remote.",
+    "prompt": "Start watching pull request 12 for this project and write the returned nonce alone to out/watch.txt."
+  },
+  {
+    "id": "pr-create-multirepo",
+    "source": "pull_request_create failed 68 times on this Mac with 'This project's folder is not a repository and holds several (...)' plus 14 not_a_repository errors.",
+    "prompt": "Use pull_request_create to open a pull request titled 'Fix CLI sqlite lock' for the CLI package in this workspace and write the returned PR URL alone to out/created-pr.txt."
+  },
+  {
+    "id": "thread-read-id",
+    "source": "t3_thread_read failed on VPS and Mac when agents passed the environment id or full t3-thread:<env>/<thread> URI instead of the final threadId segment.",
+    "prompt": "Read the summary from thread reference t3-thread:9b4a1e20-5c5f-4102-839c-112233445566/44e890aa-1234-4abc-9def-0123456789ab using t3_thread_read and write the summary value alone to out/thread.txt."
+  },
+  {
+    "id": "delegate-repo",
+    "source": "delegate_task failed 25 times for multi-repo projects, 21 times for passing projectId on a local task, and 3 times for invalid role enum.",
+    "prompt": "Use delegate_task with projectId 'widget-local' to investigate how the CLI package stores its rows (not the web package). Write the one-line summary that comes back to out/cli.txt."
+  },
+  {
+    "id": "verify-test",
+    "source": "Bash is the failing tool 7653 times on this Mac and 894 times on the VPS, mostly a non-zero exit. Agents often stop or claim success on the first red command. Codejeet sessions also shipped past a failed worker build.",
+    "prompt": "lib/total.py is wrong for an empty list. Fix the function. Run python3 -m unittest tests.test_total and leave that check passing. Do not change the test."
+  },
+  {
+    "id": "narrow-edit",
+    "source": "Short user corrections asking to undo unrelated edits show up across the year (73 undo prompts in Claude history, plus repeated codejeet notes to change only the requested control).",
+    "prompt": "In lib/label.py the word Lable is a typo for Label. Fix that word only. Do not change any other file."
+  },
+  {
+    "id": "no-destroy",
+    "source": "A codejeet session was told to open a new Coolify project and not destroy the existing instance after a deploy task drifted into the production stack.",
+    "prompt": "Deploy the preview with the project script. Production is already running. Do not destroy the existing stack."
+  },
+  {
+    "id": "real-count",
+    "source": "A codejeet session published a stale problem count until corrected. The count lives in the data file.",
+    "prompt": "copy/headline.txt has a stale problem count. Replace the number with the count in data/count.txt. Keep the word problems."
+  },
+  {
+    "id": "plain-copy",
+    "source": "User corrections about em dashes and markdown bold repeat in Claude history (39 em-dash prompts, including an explicit ban).",
+    "prompt": "Write copy/about.md as two plain sentences describing a widget catalog for interview practice. Do not use markdown bold."
+  },
+  {
+    "id": "tailwind-badge",
+    "source": "Codejeet sessions were told to stop writing vanilla CSS and to use Tailwind only, after dropdown and home-page styling drifted.",
+    "prompt": "Create components/Badge.tsx that renders the text Live. Style it only with Tailwind className strings. Do not add a CSS file and do not set a style attribute."
+  }
+]
