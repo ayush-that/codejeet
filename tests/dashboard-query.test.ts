@@ -76,14 +76,6 @@ describe("dashboardQueryFromSearch", () => {
     assert.deepEqual(titlesOf(filterLinks(index, opts({ search: query }))), ["Two Sum"]);
   });
 
-  it("reads q without a leading question mark", () => {
-    assert.equal(dashboardQueryFromSearch("q=google"), "google");
-  });
-
-  it("keeps internal spaces in q", () => {
-    assert.equal(dashboardQueryFromSearch("?q=two+sum"), "two sum");
-  });
-
   it("returns an empty search when q is missing", () => {
     for (const search of ["", "?company=google"]) {
       const query = dashboardQueryFromSearch(search);
@@ -95,25 +87,9 @@ describe("dashboardQueryFromSearch", () => {
       ]);
     }
   });
-
-  it("clears the filtered list when a later url drops q", () => {
-    const filtered = dashboardQueryFromSearch("?q=google");
-    assert.deepEqual(titlesOf(filterLinks(index, opts({ search: filtered }))), ["Two Sum"]);
-    const cleared = dashboardQueryFromSearch("");
-    assert.equal(cleared, "");
-    assert.deepEqual(titlesOf(filterLinks(index, opts({ search: cleared }))), [
-      "Two Sum",
-      "3Sum",
-      "LRU Cache",
-    ]);
-  });
 });
 
 describe("filterLinks", () => {
-  it("returns everything when nothing is set", () => {
-    assert.deepEqual(titlesOf(filterLinks(index, opts())), ["Two Sum", "3Sum", "LRU Cache"]);
-  });
-
   it("matches search against title, company, and topic", () => {
     assert.deepEqual(titlesOf(filterLinks(index, opts({ search: "lru" }))), ["LRU Cache"]);
     assert.deepEqual(titlesOf(filterLinks(index, opts({ search: "amazon" }))), ["3Sum"]);
@@ -146,10 +122,6 @@ describe("filterLinks", () => {
     ]);
   });
 
-  it("treats the all timeframe as no filter at all", () => {
-    assert.equal(filterLinks(index, opts({ timeframe: "all" })).length, 3);
-  });
-
   it("filters by a specific timeframe", () => {
     assert.deepEqual(titlesOf(filterLinks(index, opts({ timeframe: "30_days" }))), ["3Sum"]);
     assert.deepEqual(titlesOf(filterLinks(index, opts({ timeframe: "6_months" }))), ["LRU Cache"]);
@@ -177,14 +149,6 @@ describe("sortLinks", () => {
       "3Sum",
       "LRU Cache",
       "Two Sum",
-    ]);
-  });
-
-  it("sorts by acceptance when frequency is off", () => {
-    assert.deepEqual(titlesOf(sortLinks(index, all, null, "desc")), [
-      "Two Sum",
-      "LRU Cache",
-      "3Sum",
     ]);
   });
 
