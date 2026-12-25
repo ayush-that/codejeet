@@ -12,6 +12,7 @@ import React, {
 import { useSearchParams } from "next/navigation";
 import { useUser } from "@clerk/nextjs";
 import {
+  diffUnsyncedSlugs,
   fetchUserProgress,
   updateQuestionProgress,
   updateQuestionProgressBatch,
@@ -115,30 +116,32 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
   const { isSignedIn } = useUser();
   const mergedRef = useRef(false);
 
-  // On sign-in: merge any existing local marks into the account (additive, never
-  // deletes), then adopt the server's progress as source of truth.
+  // On sign-in: adopt server progress, then sync only local marks not on server.
   useEffect(() => {
     if (!isSignedIn) return;
     let cancelled = false;
     (async () => {
-      if (!mergedRef.current) {
-        mergedRef.current = true;
-        const trueSlugs = Object.keys(checkedItems).filter((k) => checkedItems[k]);
-        if (trueSlugs.length) {
-          // A failed batch is not synced; signing out and back in can retry it.
-          mergedRef.current = await updateQuestionProgressBatch(
-            trueSlugs.map((slug) => ({ slug, completed: true }))
-          );
-        }
-      }
       const remote = await fetchUserProgress();
-      if (cancelled) return;
+      if (cancelled || remote === null) return;
       setCheckedItems((prev) => {
         const next = { ...prev };
         for (const slug of Object.keys(remote)) next[slug] = true;
         localStorage.setItem("leetcode-checked-items", JSON.stringify(next));
         return next;
       });
+
+      if (!mergedRef.current) {
+        const localOnly = diffUnsyncedSlugs(checkedItems, remote);
+        if (!localOnly.length) {
+          mergedRef.current = true;
+          return;
+        }
+        // A failed batch is not synced; a later sign-in can retry it.
+        mergedRef.current = true;
+        mergedRef.current = await updateQuestionProgressBatch(
+          localOnly.map((slug) => ({ slug, completed: true }))
+        );
+      }
     })();
     return () => {
       cancelled = true;

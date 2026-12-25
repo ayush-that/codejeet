@@ -5,7 +5,7 @@
 // slug -> ISO solve timestamp
 export type ProgressMap = Record<string, string>;
 
-export async function fetchUserProgress(): Promise<ProgressMap> {
+export async function fetchUserProgress(): Promise<ProgressMap | null> {
   try {
     const res = await fetch("/api/progress");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -13,13 +13,20 @@ export async function fetchUserProgress(): Promise<ProgressMap> {
     return data.progress || {};
   } catch (error) {
     console.error("fetchUserProgress failed:", error);
-    return {};
+    return null;
   }
 }
 
 export interface ProgressEntry {
   slug: string;
   completed: boolean;
+}
+
+export function diffUnsyncedSlugs(
+  checkedItems: Record<string, boolean>,
+  remote: ProgressMap
+): string[] {
+  return Object.keys(checkedItems).filter((slug) => checkedItems[slug] && !(slug in remote));
 }
 
 export async function updateQuestionProgressBatch(entries: ProgressEntry[]): Promise<boolean> {
