@@ -1,3 +1,4 @@
+import { cache as reactCache } from "react";
 import fs from "fs/promises";
 import path from "path";
 import { compareShardId } from "./compare";
@@ -49,22 +50,24 @@ async function readFromAssets<T>(filePath: string): Promise<T | null> {
   }
 }
 
-async function readJson<T>(filePath: string): Promise<T> {
-  const cached = cache.get(filePath);
-  if (cached) return cached as T;
-
-  let data: T;
+async function readJsonUncached<T>(filePath: string): Promise<T> {
   try {
-    data = JSON.parse(await fs.readFile(filePath, "utf8")) as T;
+    return JSON.parse(await fs.readFile(filePath, "utf8")) as T;
   } catch (error) {
     // No copy on the binding either, so the file is genuinely missing. Rethrow
     // the filesystem error: getProblem / getComparisonPair rely on it to 404,
     // and it stays the miss signal in the worker, where fs fails for every path.
     const fromAssets = await readFromAssets<T>(filePath);
     if (fromAssets === null) throw error;
-    data = fromAssets;
+    return fromAssets;
   }
+}
 
+async function readJson<T>(filePath: string): Promise<T> {
+  const cached = cache.get(filePath);
+  if (cached) return cached as T;
+
+  const data = await readJsonUncached<T>(filePath);
   cache.set(filePath, data);
   return data;
 }
@@ -139,16 +142,16 @@ export interface ScrapedProblem {
   hints: string[];
 }
 
-export async function getProblem(slug: string): Promise<ScrapedProblem | null> {
+export const getProblem = reactCache(async (slug: string): Promise<ScrapedProblem | null> => {
   try {
-    return await readJson<ScrapedProblem>(path.join(PROBLEMS_DIR, `${slug}.json`));
+    return await readJsonUncached<ScrapedProblem>(path.join(PROBLEMS_DIR, `${slug}.json`));
   } catch (error) {
     // A missing problem is a normal 404. A read that reached the binding and
     // failed is not a miss, so let it surface instead of serving "Not Found".
     if (error instanceof AssetReadError) throw error;
     return null;
   }
-}
+});
 
 export async function getProblemSlugs(): Promise<string[]> {
   return readJson(path.join(DATA_DIR, "problem-slugs.json"));
