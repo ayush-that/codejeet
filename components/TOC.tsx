@@ -2,6 +2,11 @@
 
 import React from "react";
 import Link from "next/link";
+import {
+  resolveActiveHeadingFromPositions,
+  resolveActiveHeadingId,
+  TOC_ACTIVE_TOP_OFFSET,
+} from "@/lib/toc";
 import { cn } from "@/lib/utils";
 
 export interface TocItem {
@@ -10,29 +15,52 @@ export interface TocItem {
   depth: number;
 }
 
-function subscribeToScroll(callback: () => void) {
-  window.addEventListener("scroll", callback, { passive: true });
-  window.addEventListener("resize", callback, { passive: true });
-  return () => {
-    window.removeEventListener("scroll", callback);
-    window.removeEventListener("resize", callback);
-  };
-}
-
-function getActiveHeadingId(items: TocItem[]): string {
-  const headings = items.map((i) => document.getElementById(i.id)).filter(Boolean) as HTMLElement[];
-  let current = headings[0]?.id || "";
-  for (const h of headings) {
-    const top = h.getBoundingClientRect().top;
-    if (top <= 100) current = h.id;
-    else break;
-  }
-  return current;
-}
-
 export default function TOC({ items }: { items: TocItem[] }) {
-  const getSnapshot = React.useCallback(() => getActiveHeadingId(items), [items]);
-  const activeId = React.useSyncExternalStore(subscribeToScroll, getSnapshot, () => "");
+  const [activeId, setActiveId] = React.useState("");
+
+  React.useEffect(() => {
+    if (items.length === 0 || typeof IntersectionObserver === "undefined") return;
+
+    const headings = items
+      .map((item) => document.getElementById(item.id))
+      .filter((el): el is HTMLElement => el !== null);
+    if (headings.length === 0) return;
+
+    const orderedIds = headings.map((h) => h.id);
+    const visibleTops = new Map<string, number>();
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const exited: { id: string; top: number }[] = [];
+        for (const entry of entries) {
+          const id = entry.target.id;
+          const top = entry.boundingClientRect.top;
+          if (entry.isIntersecting) {
+            visibleTops.set(id, top);
+          } else {
+            visibleTops.delete(id);
+            exited.push({ id, top });
+          }
+        }
+        setActiveId((prev) => {
+          const next =
+            visibleTops.size > 0
+              ? resolveActiveHeadingId(orderedIds, visibleTops, exited, prev)
+              : resolveActiveHeadingFromPositions(
+                  headings.map((h) => ({ id: h.id, top: h.getBoundingClientRect().top }))
+                );
+          return prev === next ? prev : next;
+        });
+      },
+      { rootMargin: `-${TOC_ACTIVE_TOP_OFFSET}px 0px 0px 0px`, threshold: [0, 1] }
+    );
+
+    for (const heading of headings) {
+      observer.observe(heading);
+    }
+
+    return () => observer.disconnect();
+  }, [items]);
 
   if (items.length === 0) return null;
 
