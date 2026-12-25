@@ -1,28 +1,21 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
-import {
-  getAllCompanyProfiles,
-  getProblem,
-  getProblemSlugs,
-  getProblemCompanies,
-} from "@/lib/pseo-data";
+import { getProblem, getProblemCompanies } from "@/lib/pseo-data";
 import { problemMetadata, problemJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { ProblemLink } from "@/components/seo/ProblemLink";
 import { DifficultyBadge } from "@/components/ui/difficulty-badge";
 import ProblemNotes from "@/components/ProblemNotes";
+import { capitalizeWords } from "@/utils/utils";
 
 export const dynamicParams = true;
 
-/* ------------------------------------------------------------------ */
-/*  Static params — pre-render all problem pages at build time         */
-/* ------------------------------------------------------------------ */
-
-export async function generateStaticParams() {
-  const slugs = await getProblemSlugs();
-  return slugs.map((slug) => ({ slug }));
+// Known problems render on demand. Pre-rendering every slug was most of the
+// ~14k-page static build that needed a 6 GB Node heap.
+export function generateStaticParams() {
+  return [];
 }
 
 /* ------------------------------------------------------------------ */
@@ -76,10 +69,7 @@ export default async function ProblemPage({ params }: { params: Promise<{ slug: 
   const problem = await getProblem(slug);
   if (!problem) return notFound();
 
-  const [companiesMap, companyProfiles] = await Promise.all([
-    getProblemCompanies(),
-    getAllCompanyProfiles(),
-  ]);
+  const companiesMap = await getProblemCompanies();
   const companies = companiesMap[slug] ?? [];
 
   const MAX_COMPANIES = 20;
@@ -137,7 +127,7 @@ export default async function ProblemPage({ params }: { params: Promise<{ slug: 
                 href={`/company/${companySlug}`}
                 className="px-2 py-1 rounded-full text-xs bg-secondary text-secondary-foreground hover:bg-accent transition-colors"
               >
-                {companyProfiles[companySlug]?.displayName ?? companySlug}
+                {capitalizeWords(companySlug)}
               </Link>
             ))}
             {remainingCount > 0 && (

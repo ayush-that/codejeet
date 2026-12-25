@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getAllCompanyProfiles, getCompanyProfile } from "@/lib/pseo-data";
+import { getCompanyProfile } from "@/lib/pseo-data";
 import { companyMetadata } from "@/lib/seo";
 import { CompanyProfilePage } from "@/components/CompanyProfilePage";
 
 export const dynamicParams = true;
 
-export async function generateStaticParams() {
-  const profiles = await getAllCompanyProfiles();
-  return Object.keys(profiles).map((slug) => ({ slug }));
+// On demand, same as company filters. Loading every company profile here
+// pulled the full question lists into the static build.
+export function generateStaticParams() {
+  return [];
 }
 
 export async function generateMetadata({
