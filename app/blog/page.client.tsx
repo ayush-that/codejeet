@@ -11,10 +11,12 @@ import {
   getBlogServerSnapshot,
   blogStatusCopy,
   retryBlog,
+  BLOG_PAGE_SIZE,
+  type BlogPost,
+  type BlogStore,
 } from "@/lib/blog-store";
 
 // Two of every page's 24 cards are sponsor slots, placed after these posts.
-const ITEMS_PER_PAGE = 22;
 const AD_AFTER = new Set([1, 11]);
 
 const CATEGORIES = [
@@ -24,12 +26,35 @@ const CATEGORIES = [
   { label: "Tips & Strategies", value: "tips" },
 ] as const;
 
-export function BlogClient() {
-  const snapshot = useSyncExternalStore(subscribeToBlog, getBlogSnapshot, getBlogServerSnapshot);
-  const { posts, loading, error } = snapshot;
+const idleSnapshot: BlogStore = { posts: [], loading: false, error: null };
+
+function subscribeIdle() {
+  return () => {};
+}
+
+function getIdleSnapshot() {
+  return idleSnapshot;
+}
+
+export function BlogClient({
+  initialPosts,
+  totalCount,
+}: {
+  initialPosts: BlogPost[];
+  totalCount: number;
+}) {
   const [category, setCategory] = useState("all");
   const [search, setSearch] = useState("");
   const [page, setPage] = useState(1);
+  const needsFullIndex = category !== "all" || search.trim() !== "" || page > 1;
+  const snapshot = useSyncExternalStore(
+    needsFullIndex ? subscribeToBlog : subscribeIdle,
+    needsFullIndex ? getBlogSnapshot : getIdleSnapshot,
+    needsFullIndex ? getBlogServerSnapshot : getIdleSnapshot
+  );
+  const posts = needsFullIndex ? snapshot.posts : initialPosts;
+  const loading = needsFullIndex ? snapshot.loading : false;
+  const error = needsFullIndex ? snapshot.error : null;
 
   function updateCategory(v: string) {
     setCategory(v);
@@ -52,39 +77,17 @@ export function BlogClient() {
     return result;
   }, [posts, category, search]);
 
-  const totalPages = Math.max(1, Math.ceil(filtered.length / ITEMS_PER_PAGE));
+  const matchCount = needsFullIndex ? filtered.length : totalCount;
+  const totalPages = Math.max(1, Math.ceil(matchCount / BLOG_PAGE_SIZE));
   const currentPage = Math.min(page, totalPages);
   const paginated = filtered.slice(
-    (currentPage - 1) * ITEMS_PER_PAGE,
-    currentPage * ITEMS_PER_PAGE
+    (currentPage - 1) * BLOG_PAGE_SIZE,
+    currentPage * BLOG_PAGE_SIZE
   );
-  const status = blogStatusCopy(snapshot, filtered.length);
-
-  if (loading) {
-    return (
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        {Array.from({ length: 12 }).map((_, i) => (
-          <div key={i} className="rounded-lg border bg-card p-5 animate-pulse">
-            <div className="h-5 bg-muted rounded w-3/4 mb-3" />
-            <div className="h-4 bg-muted rounded w-full mb-2" />
-            <div className="h-4 bg-muted rounded w-2/3 mb-3" />
-            <div className="h-3 bg-muted rounded w-1/4" />
-          </div>
-        ))}
-      </div>
-    );
-  }
-
-  if (error) {
-    return (
-      <div className="py-12 text-center">
-        <p className="text-muted-foreground">{status}</p>
-        <Button variant="outline" size="sm" className="mt-4" onClick={() => retryBlog()}>
-          Retry
-        </Button>
-      </div>
-    );
-  }
+  const status = blogStatusCopy(
+    needsFullIndex ? snapshot : idleSnapshot,
+    needsFullIndex ? filtered.length : matchCount
+  );
 
   return (
     <div>
@@ -109,54 +112,78 @@ export function BlogClient() {
         />
       </div>
 
-      <p className="text-sm text-muted-foreground mb-4">
-        {filtered.length} {filtered.length === 1 ? "post" : "posts"}
-        {category !== "all" || search ? " found" : ""}
-      </p>
-
-      {paginated.length > 0 ? (
+      {loading ? (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {paginated.map((post, index) => [
-            <Link
-              key={post.slug}
-              href={`/blog/${post.slug}`}
-              className="group block rounded-lg border bg-card p-5 hover:bg-accent transition-colors"
-            >
-              <h3 className="font-semibold text-card-foreground group-hover:text-accent-foreground">
-                {post.title}
-              </h3>
-              <p className="mt-2 text-sm text-muted-foreground line-clamp-2">{post.description}</p>
-              <time className="mt-3 block text-xs text-muted-foreground">{post.date}</time>
-            </Link>,
-            AD_AFTER.has(index) && <ContentSponsor key={`ad-${index}`} />,
-          ])}
+          {Array.from({ length: 12 }).map((_, i) => (
+            <div key={i} className="rounded-lg border bg-card p-5 animate-pulse">
+              <div className="h-5 bg-muted rounded w-3/4 mb-3" />
+              <div className="h-4 bg-muted rounded w-full mb-2" />
+              <div className="h-4 bg-muted rounded w-2/3 mb-3" />
+              <div className="h-3 bg-muted rounded w-1/4" />
+            </div>
+          ))}
+        </div>
+      ) : error ? (
+        <div className="py-12 text-center">
+          <p className="text-muted-foreground">{status}</p>
+          <Button variant="outline" size="sm" className="mt-4" onClick={() => retryBlog()}>
+            Retry
+          </Button>
         </div>
       ) : (
-        <p className="text-muted-foreground py-12 text-center">{status}</p>
-      )}
+        <>
+          <p className="text-sm text-muted-foreground mb-4">
+            {matchCount} {matchCount === 1 ? "post" : "posts"}
+            {category !== "all" || search ? " found" : ""}
+          </p>
 
-      {totalPages > 1 && (
-        <div className="flex items-center justify-center gap-4 mt-8">
-          <Button
-            variant="outline"
-            size="sm"
-            disabled={currentPage <= 1}
-            onClick={() => setPage((p) => p - 1)}
-          >
-            Previous
-          </Button>
-          <span className="text-sm text-muted-foreground">
-            Page {currentPage} of {totalPages}
-          </span>
-          <Button
-            variant="outline"
-            size="sm"
-            disabled={currentPage >= totalPages}
-            onClick={() => setPage((p) => p + 1)}
-          >
-            Next
-          </Button>
-        </div>
+          {paginated.length > 0 ? (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {paginated.map((post, index) => [
+                <Link
+                  key={post.slug}
+                  href={`/blog/${post.slug}`}
+                  className="group block rounded-lg border bg-card p-5 hover:bg-accent transition-colors"
+                >
+                  <h3 className="font-semibold text-card-foreground group-hover:text-accent-foreground">
+                    {post.title}
+                  </h3>
+                  <p className="mt-2 text-sm text-muted-foreground line-clamp-2">
+                    {post.description}
+                  </p>
+                  <time className="mt-3 block text-xs text-muted-foreground">{post.date}</time>
+                </Link>,
+                AD_AFTER.has(index) && <ContentSponsor key={`ad-${index}`} />,
+              ])}
+            </div>
+          ) : (
+            <p className="text-muted-foreground py-12 text-center">{status}</p>
+          )}
+
+          {totalPages > 1 && (
+            <div className="flex items-center justify-center gap-4 mt-8">
+              <Button
+                variant="outline"
+                size="sm"
+                disabled={currentPage <= 1}
+                onClick={() => setPage((p) => p - 1)}
+              >
+                Previous
+              </Button>
+              <span className="text-sm text-muted-foreground">
+                Page {currentPage} of {totalPages}
+              </span>
+              <Button
+                variant="outline"
+                size="sm"
+                disabled={currentPage >= totalPages}
+                onClick={() => setPage((p) => p + 1)}
+              >
+                Next
+              </Button>
+            </div>
+          )}
+        </>
       )}
     </div>
   );

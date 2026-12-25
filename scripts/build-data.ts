@@ -49,13 +49,43 @@ interface CompanyProfile {
   }[];
 }
 
+interface TopicQuestion {
+  slug: string;
+  title: string;
+  difficulty: "Easy" | "Medium" | "Hard";
+  acceptance: string;
+}
+
 interface TopicProfile {
   name: string;
   slug: string;
   questionCount: number;
   difficultyDist: DifficultyDist;
   topCompanies: { name: string; slug: string; count: number }[];
-  questionSlugs: string[];
+  questions: TopicQuestion[];
+}
+
+type QuestionRow = Pick<
+  QuestionWithDetails,
+  "slug" | "title" | "difficulty" | "company" | "topics" | "Acceptance %"
+>;
+
+// Keyed by slug in first-occurrence order, which is the order pages list them.
+function uniqueBySlug(rows: QuestionRow[]) {
+  const unique = new Map<string, { question: TopicQuestion; companies: Set<string> }>();
+  for (const q of rows) {
+    let entry = unique.get(q.slug);
+    if (!entry) {
+      const { slug, title, difficulty } = q;
+      entry = {
+        question: { slug, title, difficulty, acceptance: q["Acceptance %"] },
+        companies: new Set(),
+      };
+      unique.set(slug, entry);
+    }
+    entry.companies.add(q.company);
+  }
+  return unique;
 }
 
 function topicSlug(topic: string): string {
@@ -65,6 +95,89 @@ function topicSlug(topic: string): string {
     .replace(/\s+/g, "-")
     .replace(/-+/g, "-")
     .replace(/[()]/g, "");
+}
+
+export function buildTopicProfiles(rows: QuestionRow[]): Record<string, TopicProfile> {
+  const topicMap = new Map<
+    string,
+    { questions: Set<string>; companies: Map<string, number>; dist: DifficultyDist }
+  >();
+  for (const q of rows) {
+    for (const t of q.topics) {
+      if (!topicMap.has(t)) {
+        topicMap.set(t, {
+          questions: new Set(),
+          companies: new Map(),
+          dist: { easy: 0, medium: 0, hard: 0 },
+        });
+      }
+      const entry = topicMap.get(t)!;
+      if (!entry.questions.has(q.slug)) {
+        entry.questions.add(q.slug);
+        if (q.difficulty === "Easy") entry.dist.easy++;
+        else if (q.difficulty === "Medium") entry.dist.medium++;
+        else entry.dist.hard++;
+      }
+      entry.companies.set(q.company, (entry.companies.get(q.company) || 0) + 1);
+    }
+  }
+
+  const allQuestions = Array.from(uniqueBySlug(rows).values(), (u) => u.question);
+  const topicProfiles: Record<string, TopicProfile> = {};
+  for (const [name, data] of topicMap) {
+    const slug = topicSlug(name);
+    topicProfiles[slug] = {
+      name,
+      slug,
+      questionCount: data.questions.size,
+      difficultyDist: data.dist,
+      topCompanies: Array.from(data.companies.entries())
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 10)
+        .map(([compSlug, count]) => ({ name: capitalizeWords(compSlug), slug: compSlug, count })),
+      questions: allQuestions.filter((q) => data.questions.has(q.slug)).slice(0, 100),
+    };
+  }
+
+  return topicProfiles;
+}
+
+export function buildDifficultyProfiles(
+  allRows: QuestionRow[],
+  companyProfiles: Record<string, { displayName: string }>
+) {
+  return Object.fromEntries(
+    (["Easy", "Medium", "Hard"] as const).map((difficulty) => {
+      const level = difficulty.toLowerCase();
+      const rows = allRows.filter((q) => q.difficulty === difficulty);
+      const unique = Array.from(uniqueBySlug(rows).values(), ({ question, companies }) => ({
+        ...question,
+        companyCount: companies.size,
+      })).sort((a, b) => b.companyCount - a.companyCount);
+
+      const companyCounts = new Map<string, number>();
+      for (const q of rows) {
+        companyCounts.set(q.company, (companyCounts.get(q.company) || 0) + 1);
+      }
+
+      return [
+        level,
+        {
+          level,
+          totalQuestions: unique.length,
+          topCompanies: Array.from(companyCounts.entries())
+            .sort((a, b) => b[1] - a[1])
+            .slice(0, 15)
+            .map(([slug, count]) => ({
+              slug,
+              name: companyProfiles[slug]?.displayName ?? slug,
+              count,
+            })),
+          questions: unique.slice(0, 200),
+        },
+      ];
+    })
+  );
 }
 
 export async function loadScrapedProblems(
@@ -272,8 +385,26 @@ async function main() {
     };
   }
 
-  await fs.writeFile(path.join(outDir, "company-profiles.json"), JSON.stringify(companyProfiles));
-  console.log(`Wrote ${Object.keys(companyProfiles).length} company profiles`);
+  const companiesOutDir = path.join(outDir, "companies");
+  await fs.rm(companiesOutDir, { recursive: true, force: true });
+  await fs.mkdir(companiesOutDir, { recursive: true });
+  await fs.unlink(path.join(outDir, "company-profiles.json")).catch(() => {});
+
+  const companyIndex: Record<string, Omit<CompanyProfile, "questions">> = {};
+  for (const [slug, profile] of Object.entries(companyProfiles)) {
+    if (slug.length === 0 || slug.includes("..") || slug.includes("/")) continue;
+    companyIndex[slug] = {
+      slug: profile.slug,
+      displayName: profile.displayName,
+      questionCount: profile.questionCount,
+      difficultyDist: profile.difficultyDist,
+      topTopics: profile.topTopics,
+    };
+    await fs.writeFile(path.join(companiesOutDir, `${slug}.json`), JSON.stringify(profile));
+  }
+
+  await fs.writeFile(path.join(outDir, "company-index.json"), JSON.stringify(companyIndex));
+  console.log(`Wrote ${Object.keys(companyIndex).length} company profiles`);
 
   // 2. Build problem-companies reverse map (which companies ask each problem)
   const problemCompanies: Record<string, string[]> = {};
@@ -294,48 +425,19 @@ async function main() {
   console.log(`Wrote problem-companies map for ${Object.keys(problemCompanies).length} problems`);
 
   // 3. Build topic profiles
-  const topicMap = new Map<
-    string,
-    { questions: Set<string>; companies: Map<string, number>; dist: DifficultyDist }
-  >();
-  for (const q of enrichedQuestions) {
-    for (const t of q.topics) {
-      if (!topicMap.has(t)) {
-        topicMap.set(t, {
-          questions: new Set(),
-          companies: new Map(),
-          dist: { easy: 0, medium: 0, hard: 0 },
-        });
-      }
-      const entry = topicMap.get(t)!;
-      if (!entry.questions.has(q.slug)) {
-        entry.questions.add(q.slug);
-        if (q.difficulty === "Easy") entry.dist.easy++;
-        else if (q.difficulty === "Medium") entry.dist.medium++;
-        else entry.dist.hard++;
-      }
-      entry.companies.set(q.company, (entry.companies.get(q.company) || 0) + 1);
-    }
-  }
-
-  const topicProfiles: Record<string, TopicProfile> = {};
-  for (const [name, data] of topicMap) {
-    const slug = topicSlug(name);
-    topicProfiles[slug] = {
-      name,
-      slug,
-      questionCount: data.questions.size,
-      difficultyDist: data.dist,
-      topCompanies: Array.from(data.companies.entries())
-        .sort((a, b) => b[1] - a[1])
-        .slice(0, 10)
-        .map(([compSlug, count]) => ({ name: capitalizeWords(compSlug), slug: compSlug, count })),
-      questionSlugs: Array.from(data.questions),
-    };
-  }
+  const topicProfiles = buildTopicProfiles(enrichedQuestions);
 
   await fs.writeFile(path.join(outDir, "topic-profiles.json"), JSON.stringify(topicProfiles));
   console.log(`Wrote ${Object.keys(topicProfiles).length} topic profiles`);
+
+  // Difficulty profiles, so those pages never load questions.json at runtime
+  const difficultyProfiles = buildDifficultyProfiles(enrichedQuestions, companyProfiles);
+
+  await fs.writeFile(
+    path.join(outDir, "difficulty-profiles.json"),
+    JSON.stringify(difficultyProfiles)
+  );
+  console.log(`Wrote ${Object.keys(difficultyProfiles).length} difficulty profiles`);
 
   // 4. Build sitemap URL list
   const sitemapUrls: { path: string; priority: number; changeFrequency: string }[] = [];
