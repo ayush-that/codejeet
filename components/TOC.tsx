@@ -2,7 +2,11 @@
 
 import React from "react";
 import Link from "next/link";
-import { resolveActiveHeadingId, TOC_ACTIVE_TOP_OFFSET } from "@/lib/toc";
+import {
+  resolveActiveHeadingFromPositions,
+  resolveActiveHeadingId,
+  TOC_ACTIVE_TOP_OFFSET,
+} from "@/lib/toc";
 import { cn } from "@/lib/utils";
 
 export interface TocItem {
@@ -39,7 +43,12 @@ export default function TOC({ items }: { items: TocItem[] }) {
           }
         }
         setActiveId((prev) => {
-          const next = resolveActiveHeadingId(orderedIds, visibleTops, exited, prev);
+          const next =
+            visibleTops.size > 0
+              ? resolveActiveHeadingId(orderedIds, visibleTops, exited, prev)
+              : resolveActiveHeadingFromPositions(
+                  headings.map((h) => ({ id: h.id, top: h.getBoundingClientRect().top }))
+                );
           return prev === next ? prev : next;
         });
       },

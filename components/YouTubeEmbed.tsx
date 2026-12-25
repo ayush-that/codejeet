@@ -1,8 +1,8 @@
 "use client";
 
+import React from "react";
 import Image from "next/image";
 import { Play } from "lucide-react";
-import { useState } from "react";
 import { toYouTubeEmbedUrl, toYouTubeThumbnailUrl } from "@/lib/youtube";
 
 interface YouTubeEmbedProps {
@@ -11,7 +11,7 @@ interface YouTubeEmbedProps {
 }
 
 export default function YouTubeEmbed({ videoId, title }: YouTubeEmbedProps) {
-  const [playing, setPlaying] = useState(false);
+  const [playing, setPlaying] = React.useState(false);
 
   if (playing) {
     return (

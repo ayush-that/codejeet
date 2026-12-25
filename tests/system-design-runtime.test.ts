@@ -1,12 +1,12 @@
 import assert from "node:assert/strict";
-import { describe, it } from "node:test";
-import { createElement } from "react";
+import { describe, it, mock } from "node:test";
+import React, { createElement, type ReactElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { imageConfigDefault } from "next/dist/shared/lib/image-config";
 import { ImageConfigContext } from "next/dist/shared/lib/image-config-context.shared-runtime";
 import { extractYouTubeVideoId, toYouTubeEmbedUrl, toYouTubeThumbnailUrl } from "../lib/youtube";
 import YouTubeEmbed from "../components/YouTubeEmbed";
-import { resolveActiveHeadingId } from "../lib/toc";
+import { resolveActiveHeadingFromPositions, resolveActiveHeadingId } from "../lib/toc";
 
 const imageConfig = {
   ...imageConfigDefault,
@@ -43,21 +43,49 @@ describe("YouTube helpers", () => {
 });
 
 describe("YouTubeEmbed facade", () => {
-  it("renders a click-to-load thumbnail button without an eager iframe", () => {
-    const html = renderToStaticMarkup(
+  it("renders a click-to-load thumbnail button and swaps to an autoplay iframe on click", () => {
+    const props = {
+      videoId: "tjubQ97lxA4",
+      title: "Chapter 1: Scale from Zero to Millions of Users",
+    };
+
+    const initialHtml = renderToStaticMarkup(
       createElement(
         ImageConfigContext.Provider,
         { value: imageConfig },
-        createElement(YouTubeEmbed, {
-          videoId: "tjubQ97lxA4",
-          title: "Chapter 1: Scale from Zero to Millions of Users",
-        })
+        createElement(YouTubeEmbed, props)
       )
     );
-    assert.doesNotMatch(html, /<iframe/i);
-    assert.match(html, /<button/i);
-    assert.match(html, /Play video: Chapter 1: Scale from Zero to Millions of Users/);
-    assert.match(html, /i\.ytimg\.com/);
+    assert.doesNotMatch(initialHtml, /<iframe/i);
+    assert.match(initialHtml, /<button/i);
+    assert.match(initialHtml, /Play video: Chapter 1: Scale from Zero to Millions of Users/);
+    assert.match(initialHtml, /i\.ytimg\.com/);
+
+    let state = false;
+    const useStateMock = mock.method(React, "useState", () => [
+      state,
+      (next: boolean | ((prev: boolean) => boolean)) => {
+        state = typeof next === "function" ? next(state) : next;
+      },
+    ]);
+    try {
+      const buttonEl = YouTubeEmbed(props) as ReactElement<{ onClick?: () => void }>;
+      assert.equal(buttonEl.type, "button");
+      assert.equal(typeof buttonEl.props.onClick, "function");
+      buttonEl.props.onClick?.();
+      assert.equal(state, true);
+
+      const playingHtml = renderToStaticMarkup(YouTubeEmbed(props));
+      assert.doesNotMatch(playingHtml, /<button/i);
+      assert.match(playingHtml, /<iframe/i);
+      assert.match(
+        playingHtml,
+        /src="https:\/\/www\.youtube\.com\/embed\/tjubQ97lxA4\?autoplay=1&amp;rel=0"/
+      );
+      assert.match(playingHtml, /title="Chapter 1: Scale from Zero to Millions of Users"/);
+    } finally {
+      useStateMock.mock.restore();
+    }
   });
 });
 
@@ -104,5 +132,15 @@ describe("TOC resolveActiveHeadingId", () => {
   it("handles instant hash jumps past earlier headings", () => {
     const visibleTops = new Map<string, number>([["sec-3", 120]]);
     assert.equal(resolveActiveHeadingId(ids, visibleTops, [], "intro"), "sec-2");
+  });
+
+  it("resolves skipped headings after a large jump into a long section with no visible heading", () => {
+    const positions = [
+      { id: "intro", top: -3200 },
+      { id: "sec-1", top: -1800 },
+      { id: "sec-2", top: -400 },
+      { id: "sec-3", top: 1400 },
+    ];
+    assert.equal(resolveActiveHeadingFromPositions(positions), "sec-2");
   });
 });

@@ -1,5 +1,18 @@
 export const TOC_ACTIVE_TOP_OFFSET = 100;
 
+export function resolveActiveHeadingFromPositions(
+  positions: ReadonlyArray<{ id: string; top: number }>,
+  topThreshold = TOC_ACTIVE_TOP_OFFSET
+): string {
+  if (positions.length === 0) return "";
+  let current = positions[0].id;
+  for (const pos of positions) {
+    if (pos.top <= topThreshold) current = pos.id;
+    else break;
+  }
+  return current;
+}
+
 export function resolveActiveHeadingId(
   orderedIds: string[],
   visibleTops: ReadonlyMap<string, number>,
