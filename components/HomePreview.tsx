@@ -270,7 +270,7 @@ const CHAPTERS = [
   "Chapter 16: Proximity Service",
 ];
 
-export function SystemDesignPreview() {
+export function SystemDesignPreview({ active = true }: { active?: boolean } = {}) {
   return (
     <div
       role="img"
@@ -295,14 +295,16 @@ export function SystemDesignPreview() {
       <div className="lg:col-span-6 prose dark:prose-invert max-w-none prose-headings:mt-6 prose-headings:mb-2 prose-p:my-2">
         <h1 className="!mt-0 underline">Chapter 1: Scale from Zero to Millions of Users</h1>
         <div className="relative my-4 aspect-video overflow-hidden rounded-lg border">
-          <Image
-            src="https://i.ytimg.com/vi/tjubQ97lxA4/maxresdefault.jpg"
-            alt=""
-            fill
-            loading="eager"
-            sizes="(max-width: 1024px) 92vw, 550px"
-            className="!m-0 object-cover"
-          />
+          {active && (
+            <Image
+              src="https://i.ytimg.com/vi/tjubQ97lxA4/maxresdefault.jpg"
+              alt=""
+              fill
+              loading="eager"
+              sizes="(max-width: 1024px) 92vw, 550px"
+              className="!m-0 object-cover"
+            />
+          )}
           <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-transparent" />
           <div className="absolute left-4 top-3 text-white">
             <div className="text-lg font-semibold leading-tight">
@@ -323,15 +325,22 @@ export function SystemDesignPreview() {
         <hr />
         <h2 className="underline">Section 1: Single Server Setup</h2>
         <p>Initially, all components (web app, database, cache) run on a single server.</p>
-        <Image
-          src="/system-design/01. Scaling/images/single-server.png"
-          alt=""
-          width={800}
-          height={600}
-          loading="eager"
-          sizes="(max-width: 1024px) 92vw, 450px"
-          className="rounded-lg border w-full max-w-[400px] sm:ml-12 h-auto"
-        />
+        {active ? (
+          <Image
+            src="/system-design/01. Scaling/images/single-server.png"
+            alt=""
+            width={800}
+            height={600}
+            loading="eager"
+            sizes="(max-width: 1024px) 92vw, 450px"
+            className="rounded-lg border w-full max-w-[400px] sm:ml-12 h-auto"
+          />
+        ) : (
+          <div
+            aria-hidden="true"
+            className="rounded-lg border w-full max-w-[400px] sm:ml-12 aspect-[4/3]"
+          />
+        )}
       </div>
       <ul className="hidden lg:block lg:col-span-3 space-y-1 text-sm">
         <li className="font-medium mb-2 text-muted-foreground">Chapters</li>
