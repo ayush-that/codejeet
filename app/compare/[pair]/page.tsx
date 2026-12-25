@@ -177,6 +177,7 @@ export default async function ComparePage({ params }: { params: Promise<{ pair: 
               <Link
                 key={topic.slug}
                 href={`/topic/${topic.slug}`}
+                prefetch={false}
                 className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-accent"
               >
                 {topic.name}

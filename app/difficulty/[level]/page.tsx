@@ -103,6 +103,7 @@ export default async function DifficultyPage({ params }: { params: Promise<{ lev
               <Link
                 key={company.slug}
                 href={`/company/${company.slug}`}
+                prefetch={false}
                 className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
               >
                 {company.name}

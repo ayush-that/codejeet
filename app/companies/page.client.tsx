@@ -61,6 +61,7 @@ export function CompaniesClient({ companies }: { companies: Company[] }) {
             <Link
               key={company.slug}
               href={`/company/${company.slug}`}
+              prefetch={false}
               className="group block rounded-lg border bg-card p-4 transition-colors hover:bg-accent"
             >
               <div className="flex items-start justify-between gap-2">

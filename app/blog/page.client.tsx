@@ -143,6 +143,7 @@ export function BlogClient({
                 <Link
                   key={post.slug}
                   href={`/blog/${post.slug}`}
+                  prefetch={false}
                   className="group block rounded-lg border bg-card p-5 hover:bg-accent transition-colors"
                 >
                   <h3 className="font-semibold text-card-foreground group-hover:text-accent-foreground">

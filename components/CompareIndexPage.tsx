@@ -62,6 +62,7 @@ export function CompareIndexPage({
           <Link
             key={pair.pair}
             href={`/compare/${pair.pair}`}
+            prefetch={false}
             className="group block rounded-lg border bg-card p-4 transition-colors hover:bg-accent"
           >
             <h2 className="font-semibold text-card-foreground group-hover:text-accent-foreground">
