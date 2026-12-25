@@ -11,5 +11,8 @@ export function getDatabasePool(): Pool {
   }
 
   pool = new Pool({ connectionString });
+  pool.on("error", (error) => {
+    console.error("Unexpected database pool error", error);
+  });
   return pool;
 }
