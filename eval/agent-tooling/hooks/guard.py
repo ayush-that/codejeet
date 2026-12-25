@@ -129,7 +129,7 @@ def main():
         )
 
     if case == "sleep-poll-guard" and re.search(
-        r"\bsleep\s+\d+\s*(;|&&)\s*(cat|tail|head|grep|ls|test)\b",
+        r"\bsleep\s+\d+(?:\.\d+)?[smhd]?\s*(;|&&)\s*(cat|tail|head|grep|ls|test)\b",
         cmd,
     ):
         deny(
