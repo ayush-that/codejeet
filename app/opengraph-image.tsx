@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { OG_CACHE_HEADERS } from "@/lib/opengraph-cache";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
@@ -45,6 +46,6 @@ export default function OpenGraphImage() {
         15,000+ company-wise LeetCode interview questions
       </div>
     </div>,
-    { ...size }
+    { ...size, headers: OG_CACHE_HEADERS }
   );
 }

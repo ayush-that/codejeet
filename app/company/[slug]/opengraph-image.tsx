@@ -1,5 +1,6 @@
 import { ImageResponse } from "next/og";
 import { getCompanyProfile } from "@/lib/pseo-data";
+import { OG_CACHE_HEADERS } from "@/lib/opengraph-cache";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
@@ -9,12 +10,15 @@ export const contentType = "image/png";
 export default async function OGImage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const profile = await getCompanyProfile(slug);
+  if (!profile) {
+    return new Response("Not Found", { status: 404, headers: { "Cache-Control": "no-store" } });
+  }
 
-  const name = profile?.displayName ?? slug;
-  const count = profile?.questionCount ?? 0;
-  const easy = profile?.difficultyDist.easy ?? 0;
-  const medium = profile?.difficultyDist.medium ?? 0;
-  const hard = profile?.difficultyDist.hard ?? 0;
+  const name = profile.displayName;
+  const count = profile.questionCount;
+  const easy = profile.difficultyDist.easy;
+  const medium = profile.difficultyDist.medium;
+  const hard = profile.difficultyDist.hard;
 
   return new ImageResponse(
     <div
@@ -99,6 +103,6 @@ export default async function OGImage({ params }: { params: Promise<{ slug: stri
         </div>
       </div>
     </div>,
-    { ...size }
+    { ...size, headers: OG_CACHE_HEADERS }
   );
 }

@@ -1,5 +1,6 @@
 import { ImageResponse } from "next/og";
 import { getProblem, getProblemCompanies } from "@/lib/pseo-data";
+import { OG_CACHE_HEADERS } from "@/lib/opengraph-cache";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
@@ -15,13 +16,17 @@ const DIFFICULTY_COLORS: Record<string, string> = {
 export default async function OGImage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const problem = await getProblem(slug);
+  if (!problem) {
+    return new Response("Not Found", { status: 404, headers: { "Cache-Control": "no-store" } });
+  }
+
   const companiesMap = await getProblemCompanies();
   const companies = companiesMap[slug] ?? [];
 
-  const title = problem?.title ?? slug;
-  const difficulty = problem?.difficulty ?? "Medium";
-  const acceptance = problem?.acceptance_rate ?? "";
-  const topics = problem?.topics.slice(0, 4) ?? [];
+  const title = problem.title;
+  const difficulty = problem.difficulty;
+  const acceptance = problem.acceptance_rate;
+  const topics = problem.topics.slice(0, 4);
   const diffColor = DIFFICULTY_COLORS[difficulty] ?? "#eab308";
 
   return new ImageResponse(
@@ -102,6 +107,6 @@ export default async function OGImage({ params }: { params: Promise<{ slug: stri
         </div>
       )}
     </div>,
-    { ...size }
+    { ...size, headers: OG_CACHE_HEADERS }
   );
 }
