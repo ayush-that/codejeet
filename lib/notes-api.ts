@@ -1,4 +1,13 @@
-import { parseNotesPostBody } from "@/utils/notesUtils";
+import {
+  isValidSlug,
+  MAX_NOTE_BODY_RAW,
+  MAX_NOTES_BATCH_SIZE,
+  normalizeNote,
+  parseNotesPostBody,
+  type NoteEntry,
+} from "@/utils/notesUtils";
+
+export type { NoteEntry };
 
 export interface NotesApiDependencies {
   getUserId(): Promise<string | null>;
@@ -7,8 +16,39 @@ export interface NotesApiDependencies {
     updatedAt: Record<string, string>;
   }>;
   setNote(userId: string, slug: string, note: string, now: string): Promise<void>;
+  setNoteBatch(userId: string, entries: NoteEntry[], now: string): Promise<void>;
   now(): string;
   readOnly: boolean;
+}
+
+type ParsedNotesBatch =
+  | { ok: true; entries: NoteEntry[] }
+  | { ok: false; status: number; error: string };
+
+function parseNotesBatch(entries: unknown): ParsedNotesBatch {
+  if (!Array.isArray(entries) || entries.length > MAX_NOTES_BATCH_SIZE) {
+    return { ok: false, status: 400, error: "Invalid entries" };
+  }
+
+  const deduped = new Map<string, string>();
+  for (const entry of entries) {
+    if (typeof entry !== "object" || entry === null) {
+      return { ok: false, status: 400, error: "Invalid entries" };
+    }
+    const { slug, note } = entry as { slug?: unknown; note?: unknown };
+    if (!isValidSlug(slug)) return { ok: false, status: 400, error: "Invalid slug" };
+    if (typeof note !== "string") return { ok: false, status: 400, error: "Invalid note" };
+    if (note.length > MAX_NOTE_BODY_RAW) {
+      return { ok: false, status: 400, error: "Note too long" };
+    }
+    if (deduped.has(slug)) deduped.delete(slug);
+    deduped.set(slug, normalizeNote(note));
+  }
+
+  return {
+    ok: true,
+    entries: [...deduped].map(([slug, note]) => ({ slug, note })),
+  };
 }
 
 export async function handleNotesGet(dependencies: NotesApiDependencies): Promise<Response> {
@@ -37,6 +77,15 @@ export async function handleNotesPost(
     body = await request.json();
   } catch {
     return new Response("Invalid JSON", { status: 400 });
+  }
+
+  if (typeof body === "object" && body !== null && "entries" in body) {
+    const parsed = parseNotesBatch((body as { entries: unknown }).entries);
+    if (!parsed.ok) return new Response(parsed.error, { status: parsed.status });
+    if (parsed.entries.length) {
+      await dependencies.setNoteBatch(userId, parsed.entries, dependencies.now());
+    }
+    return Response.json({ ok: true });
   }
 
   const parsed = parseNotesPostBody(body);

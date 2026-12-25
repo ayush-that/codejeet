@@ -21,6 +21,11 @@ interface NoteRow extends Record<string, unknown> {
   updated_at: string;
 }
 
+export interface NoteEntry {
+  slug: string;
+  note: string;
+}
+
 export async function listProgress(
   client: UserDataQueryClient,
   userId: string
@@ -123,5 +128,38 @@ export async function setNote(
      ON CONFLICT (user_id, slug)
      DO UPDATE SET note = EXCLUDED.note, updated_at = EXCLUDED.updated_at`,
     [userId, slug, note, now]
+  );
+}
+
+export async function setNoteBatch(
+  client: UserDataQueryClient,
+  userId: string,
+  entries: NoteEntry[],
+  now: string
+): Promise<void> {
+  if (!entries.length) return;
+
+  await client.query(
+    `WITH input AS (
+       SELECT slug, note
+       FROM unnest($2::text[], $3::text[]) AS input_rows(slug, note)
+     ), deleted AS (
+       DELETE FROM notes
+       WHERE user_id = $1
+         AND slug IN (SELECT slug FROM input WHERE note = '')
+       RETURNING slug
+     ), upserted AS (
+       INSERT INTO notes (user_id, slug, note, updated_at)
+       SELECT $1, slug, note, $4
+       FROM input
+       WHERE note <> ''
+       ON CONFLICT (user_id, slug)
+       DO UPDATE SET note = EXCLUDED.note, updated_at = EXCLUDED.updated_at
+       RETURNING slug
+     )
+     SELECT
+       (SELECT count(*) FROM deleted) AS deleted_count,
+       (SELECT count(*) FROM upserted) AS upserted_count`,
+    [userId, entries.map((entry) => entry.slug), entries.map((entry) => entry.note), now]
   );
 }

@@ -5,6 +5,7 @@ import { useUser } from "@clerk/nextjs";
 import { Button } from "@/components/ui/button";
 import {
   MAX_NOTE_LENGTH,
+  MAX_NOTES_BATCH_SIZE,
   clearLocalNote,
   fetchUserNotes,
   getLocalNote,
@@ -18,6 +19,7 @@ import {
   saveLocalNoteTombstones,
   setLocalNote,
   updateUserNote,
+  updateUserNotesBatch,
 } from "@/utils/notesUtils";
 
 interface ProblemNotesImplProps {
@@ -135,17 +137,16 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
           return;
         }
 
-        const results = await Promise.all(
-          pending.map(async ([s, note]) => {
-            const ok = await updateUserNote(s, note);
-            return { s, note, ok };
-          })
-        );
-        if (cancelled) return;
-
-        for (const r of results) {
-          if (r.ok) uploaded.set(r.s, r.note);
-          else roundFailed = true;
+        for (let index = 0; index < pending.length; index += MAX_NOTES_BATCH_SIZE) {
+          if (cancelled) return;
+          const chunk = pending.slice(index, index + MAX_NOTES_BATCH_SIZE);
+          const ok = await updateUserNotesBatch(chunk.map(([s, note]) => ({ slug: s, note })));
+          if (cancelled) return;
+          if (!ok) {
+            roundFailed = true;
+            continue;
+          }
+          for (const [s, note] of chunk) uploaded.set(s, note);
         }
 
         // Keep local map current even if more rounds remain.
