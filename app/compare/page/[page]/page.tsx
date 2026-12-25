@@ -22,12 +22,8 @@ async function resolveComparePage(pageParam: string) {
   return { pairs, page };
 }
 
-export async function generateStaticParams() {
-  const pairs = await loadIndexableComparisons();
-  const extraPages = comparePageCount(pairs.length) - 1;
-  return Array.from({ length: Math.max(0, extraPages) }, (_, index) => ({
-    page: String(index + 2),
-  }));
+export function generateStaticParams() {
+  return [];
 }
 
 export async function generateMetadata({
