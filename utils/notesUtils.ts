@@ -324,6 +324,84 @@ export function reconcileNotes(
   return { merged, mergedMeta, mergedTombstones, toUpload };
 }
 
+export type SingleNoteReconciliation = {
+  changed: boolean;
+  mergedNote: string;
+  toUpload?: string;
+  nextNotes: NotesMap;
+  nextMeta: NotesMeta;
+  nextTombstones: NotesMeta;
+};
+
+export function reconcileSingleNote(
+  slug: string,
+  localNotes: NotesMap,
+  localMeta: NotesMeta,
+  localTombstones: NotesMeta,
+  remoteNotes: NotesMap,
+  remoteUpdatedAt: NotesMeta,
+  committedSlugs: Iterable<string>,
+  serverNowMs?: number
+): SingleNoteReconciliation {
+  const scopedLocal: NotesMap = Object.hasOwn(localNotes, slug) ? { [slug]: localNotes[slug] } : {};
+  const scopedLocalMeta: NotesMeta = Object.hasOwn(localMeta, slug)
+    ? { [slug]: localMeta[slug] }
+    : {};
+  const scopedTombstones: NotesMeta = Object.hasOwn(localTombstones, slug)
+    ? { [slug]: localTombstones[slug] }
+    : {};
+  const scopedRemote: NotesMap = Object.hasOwn(remoteNotes, slug)
+    ? { [slug]: remoteNotes[slug] }
+    : {};
+  const scopedRemoteMeta: NotesMeta = Object.hasOwn(remoteUpdatedAt, slug)
+    ? { [slug]: remoteUpdatedAt[slug] }
+    : {};
+  const scopedProtected = [...committedSlugs].filter((committed) => committed === slug);
+  const settled = reconcileNotes(
+    scopedLocal,
+    scopedLocalMeta,
+    scopedTombstones,
+    scopedRemote,
+    scopedRemoteMeta,
+    scopedProtected,
+    serverNowMs
+  );
+
+  const entryMatches = (before: NotesMap, merged: NotesMap) =>
+    Object.hasOwn(before, slug) === Object.hasOwn(merged, slug) && before[slug] === merged[slug];
+  const changed =
+    !entryMatches(localNotes, settled.merged) ||
+    !entryMatches(localMeta, settled.mergedMeta) ||
+    !entryMatches(localTombstones, settled.mergedTombstones);
+
+  let nextNotes = localNotes;
+  let nextMeta = localMeta;
+  let nextTombstones = localTombstones;
+  if (changed) {
+    nextNotes = { ...localNotes };
+    nextMeta = { ...localMeta };
+    nextTombstones = { ...localTombstones };
+    delete nextNotes[slug];
+    delete nextMeta[slug];
+    delete nextTombstones[slug];
+    if (Object.hasOwn(settled.merged, slug)) nextNotes[slug] = settled.merged[slug];
+    if (Object.hasOwn(settled.mergedMeta, slug)) nextMeta[slug] = settled.mergedMeta[slug];
+    if (Object.hasOwn(settled.mergedTombstones, slug)) {
+      nextTombstones[slug] = settled.mergedTombstones[slug];
+    }
+  }
+
+  const result: SingleNoteReconciliation = {
+    changed,
+    mergedNote: settled.merged[slug] ?? "",
+    nextNotes,
+    nextMeta,
+    nextTombstones,
+  };
+  if (Object.hasOwn(settled.toUpload, slug)) result.toUpload = settled.toUpload[slug];
+  return result;
+}
+
 function readStringMap(key: string): Record<string, string> {
   if (typeof window === "undefined") return {};
   try {
@@ -438,9 +516,9 @@ export type FetchNotesResult =
   | { ok: true; notes: NotesMap; updatedAt: NotesMeta; serverTime?: string }
   | { ok: false };
 
-export async function fetchUserNotes(): Promise<FetchNotesResult> {
+export async function fetchUserNotes(slug?: string): Promise<FetchNotesResult> {
   try {
-    const res = await fetch("/api/notes");
+    const res = await fetch(slug ? `/api/notes?slug=${encodeURIComponent(slug)}` : "/api/notes");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     const serverTime = typeof data.serverTime === "string" ? data.serverTime : undefined;

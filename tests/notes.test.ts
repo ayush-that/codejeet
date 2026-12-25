@@ -9,6 +9,7 @@ import {
   NOTES_SERVER_CLOCK_KEY,
   clearLocalNote,
   clearNoteFromMap,
+  fetchUserNotes,
   getAnchoredNoteSlugs,
   getLocalNote,
   getLocalNotes,
@@ -22,6 +23,7 @@ import {
   observeNoteServerTime,
   parseNotesPostBody,
   reconcileNotes,
+  reconcileSingleNote,
   setLocalNote,
   setNoteInMap,
   type NotesMap,
@@ -449,6 +451,182 @@ describe("localStorage notes helpers (shipped path)", () => {
     assert.equal(Object.hasOwn(parsed, "two-sum"), false);
     assert.equal(parsed["add-two-numbers"], "linked list reverse");
     assert.ok(store.get(NOTES_META_KEY));
+  });
+});
+
+describe("reconcileSingleNote", () => {
+  const older = "2026-01-01T00:00:00.000Z";
+  const newer = "2026-06-01T00:00:00.000Z";
+
+  it("preserves 999 other notes while applying a newer remote target note", () => {
+    const local: NotesMap = { "two-sum": "stale target" };
+    const localMeta: NotesMeta = { "two-sum": older };
+    const tombs: NotesMeta = {};
+    for (let index = 0; index < 999; index++) {
+      const slug = `problem-${index}`;
+      local[slug] = `note ${index}`;
+      localMeta[slug] = older;
+      if (index === 0) tombs[`cleared-${index}`] = older;
+    }
+
+    const rec = reconcileSingleNote(
+      "two-sum",
+      local,
+      localMeta,
+      tombs,
+      { "two-sum": "remote target" },
+      { "two-sum": newer },
+      []
+    );
+
+    assert.equal(rec.changed, true);
+    assert.equal(rec.mergedNote, "remote target");
+    assert.equal(rec.nextNotes["two-sum"], "remote target");
+    assert.equal(rec.nextMeta["two-sum"], newer);
+    assert.equal(Object.keys(rec.nextNotes).length, 1000);
+    assert.equal(rec.nextNotes["problem-998"], "note 998");
+    assert.equal(rec.nextMeta["problem-998"], older);
+    assert.equal(rec.nextTombstones["cleared-0"], older);
+    assert.equal(rec.toUpload, undefined);
+  });
+
+  it("reports changed false when the scoped note, meta, and tombstone are identical", () => {
+    const local: NotesMap = { "two-sum": "same", other: "untouched" };
+    const localMeta: NotesMeta = { "two-sum": newer, other: older };
+    const tombs: NotesMeta = { otherclear: older };
+    const rec = reconcileSingleNote(
+      "two-sum",
+      local,
+      localMeta,
+      tombs,
+      { "two-sum": "same" },
+      { "two-sum": newer },
+      []
+    );
+
+    assert.equal(rec.changed, false);
+    assert.equal(rec.mergedNote, "same");
+    assert.equal(rec.toUpload, undefined);
+    assert.deepEqual(rec.nextNotes, local);
+    assert.deepEqual(rec.nextMeta, localMeta);
+    assert.deepEqual(rec.nextTombstones, tombs);
+  });
+
+  it("keeps changed false for an already stored local-only note that still needs upload", () => {
+    const local: NotesMap = { "two-sum": "offline note" };
+    const localMeta: NotesMeta = { "two-sum": newer };
+    const rec = reconcileSingleNote("two-sum", local, localMeta, {}, {}, {}, []);
+
+    assert.equal(rec.changed, false);
+    assert.equal(rec.mergedNote, "offline note");
+    assert.equal(rec.toUpload, "offline note");
+  });
+
+  it("lets a committed local note win even over newer remote content", () => {
+    const rec = reconcileSingleNote(
+      "two-sum",
+      { "two-sum": "just saved" },
+      { "two-sum": older },
+      {},
+      { "two-sum": "remote newer" },
+      { "two-sum": newer },
+      ["two-sum"]
+    );
+
+    assert.equal(rec.mergedNote, "just saved");
+    assert.equal(rec.toUpload, "just saved");
+    assert.equal(rec.nextNotes["two-sum"], "just saved");
+  });
+
+  it("lets a tombstone clear win over older remote content without touching other slugs", () => {
+    const rec = reconcileSingleNote(
+      "two-sum",
+      { other: "untouched" },
+      { other: older },
+      { "two-sum": newer },
+      { "two-sum": "remote older" },
+      { "two-sum": older },
+      []
+    );
+
+    assert.equal(rec.changed, false);
+    assert.equal(rec.mergedNote, "");
+    assert.equal(rec.toUpload, "");
+    assert.equal(Object.hasOwn(rec.nextNotes, "two-sum"), false);
+    assert.equal(rec.nextTombstones["two-sum"], newer);
+    assert.equal(rec.nextNotes.other, "untouched");
+    assert.equal(rec.nextMeta.other, older);
+  });
+});
+
+describe("fetchUserNotes scoped URL and failure safety", () => {
+  async function withFetch(
+    implementation: (input: RequestInfo | URL) => Promise<Response>,
+    run: () => Promise<void>
+  ) {
+    const originalFetch = globalThis.fetch;
+    const originalError = console.error;
+    globalThis.fetch = implementation as typeof fetch;
+    console.error = () => {};
+    try {
+      await run();
+    } finally {
+      globalThis.fetch = originalFetch;
+      console.error = originalError;
+    }
+  }
+
+  it("requests the scoped notes endpoint with an encoded slug", async () => {
+    const urls: string[] = [];
+    await withFetch(
+      async (input) => {
+        urls.push(String(input));
+        return Response.json({
+          notes: { "two-sum": "Use a map" },
+          updatedAt: { "two-sum": "2026-06-03T10:00:00.000Z" },
+          serverTime: "2026-06-04T10:00:00.000Z",
+        });
+      },
+      async () => {
+        const result = await fetchUserNotes("two-sum");
+        assert.equal(result.ok, true);
+        if (result.ok) assert.equal(result.notes["two-sum"], "Use a map");
+      }
+    );
+    assert.deepEqual(urls, ["/api/notes?slug=two-sum"]);
+  });
+
+  it("encodes query characters in scoped slugs", async () => {
+    const urls: string[] = [];
+    await withFetch(
+      async (input) => {
+        urls.push(String(input));
+        return Response.json({ notes: {}, updatedAt: {} });
+      },
+      async () => {
+        await fetchUserNotes("a/b?x&y");
+      }
+    );
+    assert.deepEqual(urls, ["/api/notes?slug=a%2Fb%3Fx%26y"]);
+  });
+
+  it("fails closed on HTTP and network failures instead of treating remote as empty", async () => {
+    await withFetch(
+      async () => new Response("server error", { status: 500 }),
+      async () => {
+        const result = await fetchUserNotes("two-sum");
+        assert.deepEqual(result, { ok: false });
+      }
+    );
+    await withFetch(
+      async () => {
+        throw new TypeError("dropped connection");
+      },
+      async () => {
+        const result = await fetchUserNotes("two-sum");
+        assert.deepEqual(result, { ok: false });
+      }
+    );
   });
 });
 

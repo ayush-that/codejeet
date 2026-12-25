@@ -110,6 +110,27 @@ export async function listNotes(
   return { notes, updatedAt };
 }
 
+export async function getNote(
+  client: UserDataQueryClient,
+  userId: string,
+  slug: string
+): Promise<{ notes: Record<string, string>; updatedAt: Record<string, string> }> {
+  const { rows } = await client.query<NoteRow>(
+    "SELECT slug, note, updated_at FROM notes WHERE user_id = $1 AND slug = $2",
+    [userId, slug]
+  );
+  const notes: Record<string, string> = {};
+  const updatedAt: Record<string, string> = {};
+
+  for (const row of rows) {
+    if (!row.note.trim()) continue;
+    notes[row.slug] = row.note;
+    if (row.updated_at) updatedAt[row.slug] = row.updated_at;
+  }
+
+  return { notes, updatedAt };
+}
+
 export async function setNote(
   client: UserDataQueryClient,
   userId: string,
