@@ -3,7 +3,12 @@ import path from "path";
 import { pathToFileURL } from "node:url";
 import matter from "gray-matter";
 import { spreadBlogDates } from "../lib/blog/dates";
-import { isCompareIndexable, parseComparePair } from "../lib/compare";
+import {
+  COMPARE_SHARD_COUNT,
+  compareShardId,
+  isCompareIndexable,
+  parseComparePair,
+} from "../lib/compare";
 import { loadAllQuestions, type QuestionWithDetails } from "../lib/data";
 import { encodeDashboardData } from "../lib/dashboard/encode";
 import { capitalizeWords } from "../utils/utils";
@@ -616,21 +621,18 @@ async function main() {
     companyQuestionSets.set(c.slug, new Set(c.questions.map((q) => q.slug)));
   }
 
-  function toCompareQuestion(q: CompanyProfile["questions"][number]): CompareQuestion {
-    return {
-      slug: q.slug,
-      title: q.title,
-      difficulty: q.difficulty,
-      topics: q.topics,
-    };
-  }
-
-  function questionForSlug(slug: string, ...profiles: CompanyProfile[]): CompareQuestion | null {
-    for (const profile of profiles) {
-      const q = profile.questions.find((item) => item.slug === slug);
-      if (q) return toCompareQuestion(q);
+  const companyQuestions = new Map<string, Map<string, CompareQuestion>>();
+  for (const c of topN) {
+    const bySlug = new Map<string, CompareQuestion>();
+    for (const q of c.questions) {
+      bySlug.set(q.slug, {
+        slug: q.slug,
+        title: q.title,
+        difficulty: q.difficulty,
+        topics: q.topics,
+      });
     }
-    return null;
+    companyQuestions.set(c.slug, bySlug);
   }
 
   for (let i = 0; i < topN.length; i++) {
@@ -643,12 +645,17 @@ async function main() {
 
       const setA = companyQuestionSets.get(first.slug)!;
       const setB = companyQuestionSets.get(second.slug)!;
-      const shared = first.questions.map((q) => q.slug).filter((slug) => setB.has(slug));
+      const questionsA = companyQuestions.get(first.slug)!;
+      const questionsB = companyQuestions.get(second.slug)!;
+      const shared: string[] = [];
+      for (const slug of setA) {
+        if (setB.has(slug)) shared.push(slug);
+      }
 
       const topicCounts = new Map<string, number>();
       const sharedProblems: CompareQuestion[] = [];
       for (const slug of shared.slice(0, 30)) {
-        const q = questionForSlug(slug, first, second);
+        const q = questionsA.get(slug) ?? questionsB.get(slug);
         if (!q) continue;
         sharedProblems.push(q);
         for (const topic of q.topics) {
@@ -668,11 +675,11 @@ async function main() {
       const exclusiveToA = first.questions
         .filter((q) => !setB.has(q.slug))
         .slice(0, 12)
-        .map(toCompareQuestion);
+        .map((q) => questionsA.get(q.slug)!);
       const exclusiveToB = second.questions
         .filter((q) => !setA.has(q.slug))
         .slice(0, 12)
-        .map(toCompareQuestion);
+        .map((q) => questionsB.get(q.slug)!);
 
       const parsed = parseComparePair(pair);
       const blogCandidates = parsed
@@ -709,8 +716,7 @@ async function main() {
     }
   }
 
-  const compareDir = path.join(outDir, "compare");
-  await fs.mkdir(compareDir, { recursive: true });
+  await fs.rm(path.join(outDir, "compare"), { recursive: true, force: true });
 
   const comparisonIndex = comparisonPairs.map((p) => ({
     pair: p.pair,
@@ -731,21 +737,32 @@ async function main() {
 
   await fs.writeFile(path.join(outDir, "comparison-index.json"), JSON.stringify(comparisonIndex));
 
-  let compareFilesWritten = 0;
+  const shards = Array.from(
+    { length: COMPARE_SHARD_COUNT },
+    () => ({}) as Record<string, (typeof comparisonPairs)[number]>
+  );
+  let compareCount = 0;
   for (const p of comparisonPairs) {
     if (!isCompareIndexable(p.sharedCount)) continue;
-    await fs.writeFile(path.join(compareDir, `${p.pair}.json`), JSON.stringify(p));
-    compareFilesWritten++;
+    shards[compareShardId(p.pair)][p.pair] = p;
+    compareCount++;
+  }
+
+  const shardDir = path.join(outDir, "compare-shards");
+  await fs.rm(shardDir, { recursive: true, force: true });
+  await fs.mkdir(shardDir, { recursive: true });
+  for (let i = 0; i < shards.length; i++) {
+    await fs.writeFile(path.join(shardDir, `${i}.json`), JSON.stringify(shards[i]));
   }
 
   try {
     await fs.unlink(path.join(outDir, "comparison-pairs.json"));
   } catch {
-    // legacy monolith removed — per-pair files stay under Cloudflare's 25 MiB asset limit
+    // legacy monolith removed — shards stay under Cloudflare's 25 MiB asset limit
   }
 
   console.log(
-    `Wrote ${comparisonPairs.length} comparison index entries and ${compareFilesWritten} compare detail files`
+    `Wrote ${comparisonPairs.length} comparison index entries and ${compareCount} compare details in ${COMPARE_SHARD_COUNT} shards`
   );
 
   // 8. Build filter type lookup (for page component to determine filter type)

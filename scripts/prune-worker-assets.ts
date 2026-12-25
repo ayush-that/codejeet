@@ -2,6 +2,7 @@ import fs from "fs/promises";
 import path from "path";
 
 const assetsDir = path.join(process.cwd(), ".open-next", "assets");
+// Per-post and per-pair files are build inputs. Compare pages read compare-shards/ instead.
 const buildOnlyDataDirs = ["blog", "compare"];
 
 async function main() {

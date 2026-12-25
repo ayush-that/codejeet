@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getComparisonIndex, getComparisonPair, type CompareQuestion } from "@/lib/pseo-data";
+import { getComparisonPair, type CompareQuestion } from "@/lib/pseo-data";
 import {
   breadcrumbJsonLd,
   buildCompareFaqs,
@@ -14,13 +14,13 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { ProblemLink } from "@/components/seo/ProblemLink";
 import { DifficultyBadge } from "@/components/ui/difficulty-badge";
-import { isCompareIndexable } from "@/lib/compare";
 
-export const dynamicParams = false;
+export const dynamicParams = true;
 
-export async function generateStaticParams() {
-  const pairs = await getComparisonIndex();
-  return pairs.filter((p) => isCompareIndexable(p.sharedCount)).map((p) => ({ pair: p.pair }));
+// On demand from compare-shards. Pre-rendering every indexable pair was
+// thousands of pages in the static build that needed a 6 GB Node heap.
+export function generateStaticParams() {
+  return [];
 }
 
 export async function generateMetadata({

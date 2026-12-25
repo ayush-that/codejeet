@@ -1,5 +1,6 @@
 import fs from "fs/promises";
 import path from "path";
+import { compareShardId } from "./compare";
 
 // Use explicit path segments so Turbopack doesn't over-bundle
 const DATA_DIR = path.join(process.cwd(), "public", "data");
@@ -263,6 +264,16 @@ export async function getComparisonIndex(): Promise<ComparisonIndexEntry[]> {
 }
 
 export async function getComparisonPair(pair: string): Promise<ComparisonPair | null> {
+  try {
+    const shard = await readJson<Record<string, ComparisonPair>>(
+      path.join(DATA_DIR, "compare-shards", `${compareShardId(pair)}.json`)
+    );
+    return Object.hasOwn(shard, pair) ? shard[pair] : null;
+  } catch (error) {
+    if (error instanceof AssetReadError) throw error;
+  }
+
+  // Data built before shards existed. The prebuild step removes this directory.
   try {
     return await readJson<ComparisonPair>(path.join(DATA_DIR, "compare", `${pair}.json`));
   } catch (error) {
