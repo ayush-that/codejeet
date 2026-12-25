@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
-import { getAllCompanyProfiles, getCompanyProfile } from "@/lib/pseo-data";
+import { getCompanyProfile } from "@/lib/pseo-data";
 import { companyMetadata } from "@/lib/seo";
 import { companyPageCount, parseCompanyPage } from "@/lib/company-pagination";
 import { CompanyProfilePage } from "@/components/CompanyProfilePage";
@@ -9,15 +9,8 @@ export const dynamicParams = true;
 
 type PageParams = { slug: string; page: string };
 
-export async function generateStaticParams() {
-  const profiles = await getAllCompanyProfiles();
-  return Object.values(profiles).flatMap((profile) => {
-    const extraPages = companyPageCount(profile.questionCount) - 1;
-    return Array.from({ length: extraPages }, (_, index) => ({
-      slug: profile.slug,
-      page: String(index + 2),
-    }));
-  });
+export function generateStaticParams() {
+  return [];
 }
 
 async function resolveCompanyPage(slug: string, pageParam: string) {
