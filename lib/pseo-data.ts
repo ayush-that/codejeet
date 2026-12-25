@@ -80,12 +80,15 @@ export async function getQuestionsData(): Promise<{
 
 // === Company Profiles ===
 
-export interface CompanyProfile {
+export interface CompanyIndexEntry {
   slug: string;
   displayName: string;
   questionCount: number;
   difficultyDist: { easy: number; medium: number; hard: number };
   topTopics: { name: string; slug: string; count: number }[];
+}
+
+export interface CompanyProfile extends CompanyIndexEntry {
   questions: {
     slug: string;
     title: string;
@@ -96,13 +99,22 @@ export interface CompanyProfile {
   }[];
 }
 
-export async function getAllCompanyProfiles(): Promise<Record<string, CompanyProfile>> {
-  return readJson(path.join(DATA_DIR, "company-profiles.json"));
+function isSafeCompanySlug(slug: string): boolean {
+  return slug.length > 0 && !slug.includes("..") && !slug.includes("/");
+}
+
+export async function getAllCompanyProfiles(): Promise<Record<string, CompanyIndexEntry>> {
+  return readJson(path.join(DATA_DIR, "company-index.json"));
 }
 
 export async function getCompanyProfile(slug: string): Promise<CompanyProfile | null> {
-  const profiles = await getAllCompanyProfiles();
-  return profiles[slug] ?? null;
+  if (!isSafeCompanySlug(slug)) return null;
+  try {
+    return await readJson<CompanyProfile>(path.join(DATA_DIR, "companies", `${slug}.json`));
+  } catch (error) {
+    if (error instanceof AssetReadError) throw error;
+    return null;
+  }
 }
 
 // === Problem Data ===
