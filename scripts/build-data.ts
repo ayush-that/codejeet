@@ -272,8 +272,26 @@ async function main() {
     };
   }
 
-  await fs.writeFile(path.join(outDir, "company-profiles.json"), JSON.stringify(companyProfiles));
-  console.log(`Wrote ${Object.keys(companyProfiles).length} company profiles`);
+  const companiesOutDir = path.join(outDir, "companies");
+  await fs.rm(companiesOutDir, { recursive: true, force: true });
+  await fs.mkdir(companiesOutDir, { recursive: true });
+  await fs.unlink(path.join(outDir, "company-profiles.json")).catch(() => {});
+
+  const companyIndex: Record<string, Omit<CompanyProfile, "questions">> = {};
+  for (const [slug, profile] of Object.entries(companyProfiles)) {
+    if (slug.length === 0 || slug.includes("..") || slug.includes("/")) continue;
+    companyIndex[slug] = {
+      slug: profile.slug,
+      displayName: profile.displayName,
+      questionCount: profile.questionCount,
+      difficultyDist: profile.difficultyDist,
+      topTopics: profile.topTopics,
+    };
+    await fs.writeFile(path.join(companiesOutDir, `${slug}.json`), JSON.stringify(profile));
+  }
+
+  await fs.writeFile(path.join(outDir, "company-index.json"), JSON.stringify(companyIndex));
+  console.log(`Wrote ${Object.keys(companyIndex).length} company profiles`);
 
   // 2. Build problem-companies reverse map (which companies ask each problem)
   const problemCompanies: Record<string, string[]> = {};

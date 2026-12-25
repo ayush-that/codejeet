@@ -132,7 +132,7 @@ async function main() {
   );
 
   const companyProfiles: Record<string, CompanyProfile> = JSON.parse(
-    await fs.readFile(path.join(DATA_DIR, "company-profiles.json"), "utf8")
+    await fs.readFile(path.join(DATA_DIR, "company-index.json"), "utf8")
   );
   const topicProfiles: Record<string, TopicProfile> = JSON.parse(
     await fs.readFile(path.join(DATA_DIR, "topic-profiles.json"), "utf8")

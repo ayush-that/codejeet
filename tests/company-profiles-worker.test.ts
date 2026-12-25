@@ -30,9 +30,7 @@ after(() => {
 describe("company profiles without a filesystem", () => {
   it("reads company profiles from the ASSETS binding", async () => {
     const requested: string[] = [];
-    const fixture = {
-      google: { slug: "google", displayName: "Google", questions: [] },
-    };
+    const fixture = { slug: "google", displayName: "Google", questions: [] };
 
     const globals = globalThis as Record<symbol, unknown>;
     globals[Symbol.for("__cloudflare-context__")] = {
@@ -51,6 +49,6 @@ describe("company profiles without a filesystem", () => {
     const profile = await getCompanyProfile("google");
 
     assert.equal(profile?.displayName, "Google");
-    assert.deepEqual(requested, ["/data/company-profiles.json"]);
+    assert.deepEqual(requested, ["/data/companies/google.json"]);
   });
 });
