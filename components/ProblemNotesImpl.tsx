@@ -30,6 +30,7 @@ interface ProblemNotesImplProps {
 type SaveState = "idle" | "saving" | "saved" | "error";
 
 let syncedFullNotesUserId: string | null = null;
+const pendingRetrySlugs = new Set<string>();
 
 export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
   const { isSignedIn, user } = useUser();
@@ -62,14 +63,17 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
 
   useEffect(() => {
     if (!isSignedIn) {
-      if (isSignedIn === false) syncedFullNotesUserId = null;
+      if (isSignedIn === false) {
+        syncedFullNotesUserId = null;
+        pendingRetrySlugs.clear();
+      }
       // Drop session protection so a later sign-in uses LWW, not a stale save.
       committedSlugsRef.current.clear();
       return;
     }
     if (!userId) return;
 
-    const useFullSync = syncedFullNotesUserId !== userId;
+    const useFullSync = syncedFullNotesUserId !== userId || pendingRetrySlugs.size > 0;
     let cancelled = false;
     let retryTimer: ReturnType<typeof setTimeout> | null = null;
     let slowRetries = 0;
@@ -96,9 +100,14 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
       );
     };
 
-    const finishSync = () => {
+    const finishSync = (wasFullSync: boolean, clearedRetries?: readonly string[]) => {
       syncDone = true;
       syncedFullNotesUserId = userId;
+      if (wasFullSync && clearedRetries) {
+        for (const retriedSlug of clearedRetries) pendingRetrySlugs.delete(retriedSlug);
+      } else {
+        pendingRetrySlugs.delete(slug);
+      }
       // Protection only covers in-flight sync; further conflicts use LWW timestamps.
       committedSlugsRef.current.clear();
     };
@@ -115,6 +124,7 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
     };
 
     const runFullSync = async (attempt: number) => {
+      const retrySlugsAtStart = Array.from(pendingRetrySlugs);
       const result = await fetchUserNotes();
       if (cancelled) return;
       // Failed GET must not look like an empty account (would mass-upload local over cloud).
@@ -151,7 +161,7 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
 
         if (pending.length === 0) {
           persistFullMerged(rec);
-          if (!cancelled) finishSync();
+          if (!cancelled) finishSync(true, retrySlugsAtStart);
           return;
         }
 
@@ -180,7 +190,7 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
         scheduleRetry(attempt + 1);
         return;
       }
-      if (!cancelled) finishSync();
+      if (!cancelled) finishSync(true, retrySlugsAtStart);
     };
 
     const persistSingleMerged = (settled: ReturnType<typeof reconcileSingleNote>) => {
@@ -226,14 +236,19 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
         const noteToUpload = rec.toUpload;
         if (noteToUpload === undefined || uploaded.get(slug) === noteToUpload) {
           persistSingleMerged(rec);
-          if (!cancelled) finishSync();
+          if (!cancelled) finishSync(false);
           return;
         }
 
         const ok = await updateUserNote(slug, noteToUpload);
         if (cancelled) return;
-        if (!ok) roundFailed = true;
-        else uploaded.set(slug, noteToUpload);
+        if (!ok) {
+          roundFailed = true;
+          pendingRetrySlugs.add(slug);
+        } else {
+          uploaded.set(slug, noteToUpload);
+          pendingRetrySlugs.delete(slug);
+        }
 
         // Keep local state current even if more rounds remain.
         persistSingleMerged(snapshotSingle());
@@ -248,7 +263,7 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
         scheduleRetry(attempt + 1);
         return;
       }
-      if (!cancelled) finishSync();
+      if (!cancelled) finishSync(false);
     };
 
     const runSync = async (attempt: number) => {
@@ -288,7 +303,9 @@ export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
     setHasStored(Boolean(savedNote));
     try {
       if (isSignedIn) {
+        pendingRetrySlugs.add(slug);
         const ok = await updateUserNote(slug, text);
+        if (ok) pendingRetrySlugs.delete(slug);
         if (gen !== mutationGenRef.current) return;
         if (!ok) {
           setSaveState("error");
