@@ -159,13 +159,20 @@ export async function getProblemCompanies(): Promise<Record<string, string[]>> {
 
 // === Topic Profiles ===
 
+export interface TopicQuestion {
+  slug: string;
+  title: string;
+  difficulty: "Easy" | "Medium" | "Hard";
+  acceptance: string;
+}
+
 export interface TopicProfile {
   name: string;
   slug: string;
   questionCount: number;
   difficultyDist: { easy: number; medium: number; hard: number };
   topCompanies: { name: string; slug: string; count: number }[];
-  questionSlugs: string[];
+  questions: TopicQuestion[];
 }
 
 export async function getAllTopicProfiles(): Promise<Record<string, TopicProfile>> {
@@ -175,6 +182,28 @@ export async function getAllTopicProfiles(): Promise<Record<string, TopicProfile
 export async function getTopicProfile(slug: string): Promise<TopicProfile | null> {
   const profiles = await getAllTopicProfiles();
   return profiles[slug] ?? null;
+}
+
+// === Difficulty Profiles ===
+
+export interface DifficultyQuestion extends TopicQuestion {
+  companyCount: number;
+}
+
+export interface DifficultyProfile {
+  level: string;
+  totalQuestions: number;
+  topCompanies: { slug: string; name: string; count: number }[];
+  questions: DifficultyQuestion[];
+}
+
+export async function getAllDifficultyProfiles(): Promise<Record<string, DifficultyProfile>> {
+  return readJson(path.join(DATA_DIR, "difficulty-profiles.json"));
+}
+
+export async function getDifficultyProfile(level: string): Promise<DifficultyProfile | null> {
+  const profiles = await getAllDifficultyProfiles();
+  return profiles[level] ?? null;
 }
 
 // === Cross-Product Data ===

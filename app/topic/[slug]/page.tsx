@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getAllTopicProfiles, getTopicProfile, getQuestionsData } from "@/lib/pseo-data";
+import { getAllTopicProfiles, getTopicProfile } from "@/lib/pseo-data";
 import { topicMetadata, collectionJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
@@ -10,18 +10,6 @@ import { DifficultyBadge } from "@/components/ui/difficulty-badge";
 
 // Prerender known topics; SSR unknown/cache-miss on demand (runtime-safe data).
 export const dynamicParams = true;
-
-/* ------------------------------------------------------------------ */
-/*  Types                                                              */
-/* ------------------------------------------------------------------ */
-
-interface QuestionRecord {
-  slug: string;
-  title: string;
-  difficulty: "Easy" | "Medium" | "Hard";
-  "Acceptance %": string;
-  topics: string[];
-}
 
 /* ------------------------------------------------------------------ */
 /*  Static params                                                      */
@@ -48,27 +36,6 @@ export async function generateMetadata({
 }
 
 /* ------------------------------------------------------------------ */
-/*  Data helpers                                                       */
-/* ------------------------------------------------------------------ */
-
-async function getQuestionsForTopic(questionSlugs: string[]): Promise<QuestionRecord[]> {
-  const data = (await getQuestionsData()) as unknown as { questions: QuestionRecord[] };
-
-  const slugSet = new Set(questionSlugs);
-  const seen = new Set<string>();
-  const results: QuestionRecord[] = [];
-
-  for (const q of data.questions) {
-    if (slugSet.has(q.slug) && !seen.has(q.slug)) {
-      seen.add(q.slug);
-      results.push(q);
-    }
-  }
-
-  return results;
-}
-
-/* ------------------------------------------------------------------ */
 /*  Page                                                               */
 /* ------------------------------------------------------------------ */
 
@@ -77,9 +44,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
   const profile = await getTopicProfile(slug);
   if (!profile) return notFound();
 
-  const { name, questionCount, difficultyDist, topCompanies, questionSlugs } = profile;
-  const questions = await getQuestionsForTopic(questionSlugs);
-  const displayQuestions = questions.slice(0, 100);
+  const { name, questionCount, difficultyDist, topCompanies, questions } = profile;
 
   return (
     <div className="container mx-auto px-4 py-8 max-w-5xl">
@@ -156,7 +121,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
               </tr>
             </thead>
             <tbody>
-              {displayQuestions.map((q, i) => (
+              {questions.map((q, i) => (
                 <tr
                   key={q.slug}
                   className={`border-b transition-colors hover:bg-muted/30 ${
@@ -175,7 +140,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
                     <DifficultyBadge difficulty={q.difficulty} />
                   </td>
                   <td className="px-4 py-3 text-muted-foreground hidden sm:table-cell">
-                    {q["Acceptance %"]}
+                    {q.acceptance}
                   </td>
                 </tr>
               ))}
@@ -183,8 +148,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
           </table>
         </div>
         <p className="mt-3 text-xs text-muted-foreground">
-          Showing {displayQuestions.length.toLocaleString()} of {questionCount.toLocaleString()}{" "}
-          questions
+          Showing {questions.length.toLocaleString()} of {questionCount.toLocaleString()} questions
         </p>
       </section>
 
