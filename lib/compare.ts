@@ -1,6 +1,18 @@
 /** Minimum shared questions for a comparison page to be indexable. */
 const MIN_COMPARE_SHARED = 3;
 
+/** Detail records are grouped so the worker stays under the per-file and file-count caps. */
+export const COMPARE_SHARD_COUNT = 16;
+
+export function compareShardId(pair: string): number {
+  let hash = 2166136261;
+  for (let i = 0; i < pair.length; i++) {
+    hash ^= pair.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  return (hash >>> 0) % COMPARE_SHARD_COUNT;
+}
+
 /** Canonical pair slug: alphabetically ordered `a-vs-b`. */
 export function comparePairSlug(companyA: string, companyB: string): string {
   const [first, second] = companyA < companyB ? [companyA, companyB] : [companyB, companyA];
