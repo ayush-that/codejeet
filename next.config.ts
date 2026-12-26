@@ -1,7 +1,21 @@
 import type { NextConfig } from "next";
 
+const STATIC_ASSET_CACHE_CONTROL =
+  "public, max-age=86400, s-maxage=604800, stale-while-revalidate=86400";
+
 const nextConfig: NextConfig = {
   output: "standalone",
+  outputFileTracingExcludes: {
+    "/*": [
+      "./public/data/**",
+      "./data/**",
+      "./content/**",
+      "./.liquidslr/**",
+      "./scraper/**",
+      "./eval/**",
+      "./docs/**",
+    ],
+  },
   expireTime: 7200,
   images: {
     formats: ["image/avif", "image/webp"],
@@ -19,6 +33,14 @@ const nextConfig: NextConfig = {
             value: "public, max-age=3600, s-maxage=86400, stale-while-revalidate=3600",
           },
         ],
+      },
+      {
+        source: "/system-design/:path*",
+        headers: [{ key: "Cache-Control", value: STATIC_ASSET_CACHE_CONTROL }],
+      },
+      {
+        source: "/:asset(og-image\\.png|favicon\\.ico|icon\\.svg|apple-touch-icon\\.png)",
+        headers: [{ key: "Cache-Control", value: STATIC_ASSET_CACHE_CONTROL }],
       },
     ];
   },
