@@ -12,6 +12,7 @@ import { writeIfChanged } from "./write-if-changed";
 
 const CONTENT_ROOT = path.join(process.cwd(), "public", "system-design");
 const OUT_FILE = path.join(process.cwd(), "lib", "system-design", "generated.ts");
+const FIRST_SLUG_FILE = path.join(process.cwd(), "lib", "system-design", "first-slug.ts");
 
 interface SystemDesignChapter {
   order: number;
@@ -105,7 +106,11 @@ async function main() {
   )};\n`;
 
   const wrote = await writeIfChanged(OUT_FILE, banner + typeDef + body);
-  if (!wrote) {
+  const firstSlugBody = `${banner}export const FIRST_SYSTEM_DESIGN_SLUG = ${JSON.stringify(
+    chapters[0]?.slug ?? ""
+  )};\n`;
+  const wroteFirstSlug = await writeIfChanged(FIRST_SLUG_FILE, firstSlugBody);
+  if (!wrote && !wroteFirstSlug) {
     console.log("System design module already matched the chapter sources");
     return;
   }
