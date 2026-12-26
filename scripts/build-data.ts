@@ -185,6 +185,40 @@ export function buildDifficultyProfiles(
   );
 }
 
+const IO_CONCURRENCY = 32;
+const QUESTION_EXCERPT_LIMIT = 301;
+
+async function forEachConcurrent<T>(
+  items: readonly T[],
+  concurrency: number,
+  fn: (item: T) => Promise<void>
+): Promise<void> {
+  let cursor = 0;
+  const workerCount = Math.min(concurrency, items.length);
+  await Promise.all(
+    Array.from({ length: workerCount }, async () => {
+      while (cursor < items.length) {
+        const item = items[cursor++];
+        await fn(item);
+      }
+    })
+  );
+}
+
+/** Runtime problem JSON keeps only the fields rendered by problem and company-filter pages. */
+export function slimScrapedProblem(
+  problem: ScrapedProblem
+): Omit<ScrapedProblem, "content_markdown" | "examples" | "constraints"> {
+  const { content_markdown: _m, examples: _e, constraints: _c, ...rest } = problem;
+  return {
+    ...rest,
+    question:
+      rest.question && rest.question.length > QUESTION_EXCERPT_LIMIT
+        ? rest.question.slice(0, QUESTION_EXCERPT_LIMIT)
+        : (rest.question ?? ""),
+  };
+}
+
 export async function loadScrapedProblems(
   problemsDir = path.join(process.cwd(), "data", "problems")
 ): Promise<Map<string, ScrapedProblem>> {
@@ -197,8 +231,8 @@ export async function loadScrapedProblems(
     return map;
   }
 
-  const jsonFiles = files.filter((f) => f.endsWith(".json") && !f.startsWith("_"));
-  for (const file of jsonFiles) {
+  const jsonFiles = files.filter((f) => f.endsWith(".json") && !f.startsWith("_")).sort();
+  await forEachConcurrent(jsonFiles, IO_CONCURRENCY, async (file) => {
     try {
       const content = await fs.readFile(path.join(problemsDir, file), "utf8");
       const data = JSON.parse(content) as ScrapedProblem;
@@ -209,7 +243,7 @@ export async function loadScrapedProblems(
       const detail = err instanceof Error ? err.message : String(err);
       console.error(`Failed to load scraped problem ${file}: ${detail}`);
     }
-  }
+  });
 
   return map;
 }
@@ -309,12 +343,14 @@ async function main() {
     Title: q.Title,
     "Is Premium": q["Is Premium"],
   }));
-  const outPath = path.join(outDir, "questions.json");
+  // Keep questions.json out of public/data/ (runtime pages use dashboard.json and
+  // precomputed profiles); write it to the build cache for scripts/verify-dashboard-data.ts.
+  const cacheDir = path.join(process.cwd(), "node_modules", ".cache", "codejeet");
+  await fs.mkdir(cacheDir, { recursive: true });
+  const outPath = path.join(cacheDir, "questions.json");
   await fs.writeFile(outPath, JSON.stringify({ questions: slimQuestions, companies, topics }));
+  await fs.unlink(path.join(outDir, "questions.json")).catch(() => {});
 
-  // Compact client payload. questions.json stays as-is for the server-rendered
-  // pSEO pages; only the dashboard reads this one, at roughly a fifth the
-  // gzipped size. scripts/verify-dashboard-data.ts proves the two agree.
   const dashboardPayload = encodeDashboardData(slimQuestions);
   const dashboardPath = path.join(outDir, "dashboard.json");
   await fs.writeFile(dashboardPath, JSON.stringify(dashboardPayload));
@@ -323,22 +359,24 @@ async function main() {
       `${dashboardPayload.companies.length} companies to ${dashboardPath}`
   );
 
-  // Copy individual problem JSONs to public/data/problems/ (full content for problem pages)
+  // Write slimmed individual problem JSONs to public/data/problems/
   const problemsOutDir = path.join(outDir, "problems");
   await fs.mkdir(problemsOutDir, { recursive: true });
 
-  let copied = 0;
-  for (const [slug, problem] of scraped) {
-    if (problem.content_html) {
-      await fs.writeFile(path.join(problemsOutDir, `${slug}.json`), JSON.stringify(problem));
-      copied++;
-    }
-  }
+  const problemsWithContent = Array.from(scraped.entries()).filter(([, problem]) =>
+    Boolean(problem.content_html)
+  );
+  await forEachConcurrent(problemsWithContent, IO_CONCURRENCY, async ([slug, problem]) => {
+    await fs.writeFile(
+      path.join(problemsOutDir, `${slug}.json`),
+      JSON.stringify(slimScrapedProblem(problem))
+    );
+  });
 
   console.log(
     `Wrote ${enrichedQuestions.length} questions (${enriched} enriched), ${companies.length} companies, ${topics.length} topics to ${outPath}`
   );
-  console.log(`Copied ${copied} full problem files to ${problemsOutDir}`);
+  console.log(`Copied ${problemsWithContent.length} problem files to ${problemsOutDir}`);
 
   // === pSEO Data Generation ===
   console.log("\nGenerating pSEO aggregated data...");
@@ -396,8 +434,10 @@ async function main() {
   await fs.unlink(path.join(outDir, "company-profiles.json")).catch(() => {});
 
   const companyIndex: Record<string, Omit<CompanyProfile, "questions">> = {};
-  for (const [slug, profile] of Object.entries(companyProfiles)) {
-    if (slug.length === 0 || slug.includes("..") || slug.includes("/")) continue;
+  const safeCompanies = Object.entries(companyProfiles).filter(
+    ([slug]) => slug.length > 0 && !slug.includes("..") && !slug.includes("/")
+  );
+  for (const [slug, profile] of safeCompanies) {
     companyIndex[slug] = {
       slug: profile.slug,
       displayName: profile.displayName,
@@ -405,8 +445,10 @@ async function main() {
       difficultyDist: profile.difficultyDist,
       topTopics: profile.topTopics,
     };
-    await fs.writeFile(path.join(companiesOutDir, `${slug}.json`), JSON.stringify(profile));
   }
+  await forEachConcurrent(safeCompanies, IO_CONCURRENCY, async ([slug, profile]) => {
+    await fs.writeFile(path.join(companiesOutDir, `${slug}.json`), JSON.stringify(profile));
+  });
 
   await fs.writeFile(path.join(outDir, "company-index.json"), JSON.stringify(companyIndex));
   console.log(`Wrote ${Object.keys(companyIndex).length} company profiles`);
@@ -497,67 +539,12 @@ async function main() {
   // === Cross-Product pSEO Pages ===
   console.log("\nGenerating cross-product page data...");
 
-  // Build set of topic slugs and problem slugs with content for disambiguation
+  // Build set of topic slugs for filter lookup
   const allTopicSlugs = new Set(Object.keys(topicProfiles));
-  const problemSlugsWithContent = new Set(problemSlugs);
   const difficultyLevels = new Set(["easy", "medium", "hard"]);
 
-  // 6. Company x Filter params (topic, difficulty, problem combos)
-  const companyFilterParams: {
-    slug: string;
-    filter: string;
-    type: "topic" | "difficulty" | "problem";
-  }[] = [];
-
-  for (const [companySlug, profile] of Object.entries(companyProfiles)) {
-    // Company x Topic: generate for each topic this company has questions for
-    const companyTopics = new Map<string, number>();
-    for (const q of profile.questions) {
-      for (const t of q.topics) {
-        const ts = topicSlug(t);
-        companyTopics.set(ts, (companyTopics.get(ts) || 0) + 1);
-      }
-    }
-    for (const [ts, count] of companyTopics) {
-      if (count >= 2 && allTopicSlugs.has(ts)) {
-        companyFilterParams.push({ slug: companySlug, filter: ts, type: "topic" });
-      }
-    }
-
-    // Company x Difficulty: generate for each difficulty level with questions
-    for (const level of ["easy", "medium", "hard"] as const) {
-      const count =
-        level === "easy"
-          ? profile.difficultyDist.easy
-          : level === "medium"
-            ? profile.difficultyDist.medium
-            : profile.difficultyDist.hard;
-      if (count >= 2) {
-        companyFilterParams.push({ slug: companySlug, filter: level, type: "difficulty" });
-      }
-    }
-
-    // Company x Problem: generate for each question this company asks (with content)
-    for (const q of profile.questions) {
-      if (problemSlugsWithContent.has(q.slug)) {
-        companyFilterParams.push({ slug: companySlug, filter: q.slug, type: "problem" });
-      }
-    }
-  }
-
-  // Write filter params (used by generateStaticParams)
-  await fs.writeFile(
-    path.join(outDir, "company-filter-params.json"),
-    JSON.stringify(companyFilterParams)
-  );
-
-  const topicFilterCount = companyFilterParams.filter((p) => p.type === "topic").length;
-  const diffFilterCount = companyFilterParams.filter((p) => p.type === "difficulty").length;
-  const problemFilterCount = companyFilterParams.filter((p) => p.type === "problem").length;
-  console.log(
-    `Wrote ${companyFilterParams.length} company filter params ` +
-      `(${topicFilterCount} topic, ${diffFilterCount} difficulty, ${problemFilterCount} problem)`
-  );
+  // Remove unused legacy filter-params artifact if present from an older build.
+  await fs.unlink(path.join(outDir, "company-filter-params.json")).catch(() => {});
 
   // 7. Build comparison pairs (top 100 companies by question count)
   const sortedCompanies = Object.values(companyProfiles)
@@ -751,9 +738,9 @@ async function main() {
   const shardDir = path.join(outDir, "compare-shards");
   await fs.rm(shardDir, { recursive: true, force: true });
   await fs.mkdir(shardDir, { recursive: true });
-  for (let i = 0; i < shards.length; i++) {
-    await fs.writeFile(path.join(shardDir, `${i}.json`), JSON.stringify(shards[i]));
-  }
+  await Promise.all(
+    shards.map((shard, i) => fs.writeFile(path.join(shardDir, `${i}.json`), JSON.stringify(shard)))
+  );
 
   try {
     await fs.unlink(path.join(outDir, "comparison-pairs.json"));
@@ -811,7 +798,7 @@ async function main() {
   console.log("\nGenerating blog index...");
   try {
     const blogFiles = await fs.readdir(blogDir);
-    const mdFiles = blogFiles.filter((f) => f.endsWith(".md"));
+    const mdFiles = blogFiles.filter((f) => f.endsWith(".md")).sort();
 
     const blogIndex: {
       slug: string;
@@ -819,19 +806,23 @@ async function main() {
       description: string;
       date: string;
       category: string;
-    }[] = [];
+    }[] = new Array(mdFiles.length);
 
-    for (const file of mdFiles) {
-      const raw = await fs.readFile(path.join(blogDir, file), "utf8");
-      const { data } = matter(raw);
-      blogIndex.push({
-        slug: file.replace(/\.md$/, ""),
-        title: data.title ?? "",
-        description: data.description ?? "",
-        date: data.date ?? "",
-        category: data.category ?? "",
-      });
-    }
+    await forEachConcurrent(
+      mdFiles.map((file, idx) => ({ file, idx })),
+      IO_CONCURRENCY,
+      async ({ file, idx }) => {
+        const raw = await fs.readFile(path.join(blogDir, file), "utf8");
+        const { data } = matter(raw);
+        blogIndex[idx] = {
+          slug: file.replace(/\.md$/, ""),
+          title: data.title ?? "",
+          description: data.description ?? "",
+          date: data.date ?? "",
+          category: data.category ?? "",
+        };
+      }
+    );
 
     const datedIndex = spreadBlogDates(blogIndex);
     await fs.writeFile(path.join(outDir, "blog-index.json"), JSON.stringify(datedIndex));

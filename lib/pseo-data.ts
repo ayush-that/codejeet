@@ -7,8 +7,28 @@ import { compareShardId } from "./compare";
 const DATA_DIR = path.join(process.cwd(), "public", "data");
 const PROBLEMS_DIR = path.join(DATA_DIR, "problems");
 
-// In-memory cache to avoid re-parsing large JSON files per process
+// In-memory cache for small bounded index files (company-index, topic-profiles, etc.).
 const cache = new Map<string, unknown>();
+
+export const MAX_CACHED_COMPARE_SHARDS = 2;
+const compareShardCache = new Map<string, Record<string, ComparisonPair>>();
+
+async function readCompareShard(filePath: string): Promise<Record<string, ComparisonPair>> {
+  const cached = compareShardCache.get(filePath);
+  if (cached) {
+    compareShardCache.delete(filePath);
+    compareShardCache.set(filePath, cached);
+    return cached;
+  }
+
+  const data = await readJsonUncached<Record<string, ComparisonPair>>(filePath);
+  if (compareShardCache.size >= MAX_CACHED_COMPARE_SHARDS) {
+    const oldest = compareShardCache.keys().next().value;
+    if (oldest !== undefined) compareShardCache.delete(oldest);
+  }
+  compareShardCache.set(filePath, data);
+  return data;
+}
 
 // A read that reached the binding but could not be completed. Distinct from a
 // missing file, which is a normal miss the callers below turn into a 404.
@@ -72,16 +92,6 @@ async function readJson<T>(filePath: string): Promise<T> {
   return data;
 }
 
-// === Questions (full list, runtime-safe via ASSETS) ===
-
-export async function getQuestionsData(): Promise<{
-  questions: Record<string, unknown>[];
-  companies: string[];
-  topics: string[];
-}> {
-  return readJson(path.join(DATA_DIR, "questions.json"));
-}
-
 // === Company Profiles ===
 
 export interface CompanyIndexEntry {
@@ -111,15 +121,19 @@ export async function getAllCompanyProfiles(): Promise<Record<string, CompanyInd
   return readJson(path.join(DATA_DIR, "company-index.json"));
 }
 
-export async function getCompanyProfile(slug: string): Promise<CompanyProfile | null> {
-  if (!isSafeCompanySlug(slug)) return null;
-  try {
-    return await readJson<CompanyProfile>(path.join(DATA_DIR, "companies", `${slug}.json`));
-  } catch (error) {
-    if (error instanceof AssetReadError) throw error;
-    return null;
+export const getCompanyProfile = reactCache(
+  async (slug: string): Promise<CompanyProfile | null> => {
+    if (!isSafeCompanySlug(slug)) return null;
+    try {
+      return await readJsonUncached<CompanyProfile>(
+        path.join(DATA_DIR, "companies", `${slug}.json`)
+      );
+    } catch (error) {
+      if (error instanceof AssetReadError) throw error;
+      return null;
+    }
   }
-}
+);
 
 // === Problem Data ===
 
@@ -130,10 +144,10 @@ export interface ScrapedProblem {
   difficulty: string;
   category: string;
   content_html: string;
-  content_markdown: string;
+  content_markdown?: string;
   question: string;
-  examples: string;
-  constraints: string;
+  examples?: string;
+  constraints?: string;
   topics: string[];
   total_accepted: number;
   total_submissions: number;
@@ -266,23 +280,25 @@ export async function getComparisonIndex(): Promise<ComparisonIndexEntry[]> {
   return readJson(path.join(DATA_DIR, "comparison-index.json"));
 }
 
-export async function getComparisonPair(pair: string): Promise<ComparisonPair | null> {
-  try {
-    const shard = await readJson<Record<string, ComparisonPair>>(
-      path.join(DATA_DIR, "compare-shards", `${compareShardId(pair)}.json`)
-    );
-    return Object.hasOwn(shard, pair) ? shard[pair] : null;
-  } catch (error) {
-    if (error instanceof AssetReadError) throw error;
-  }
+export const getComparisonPair = reactCache(
+  async (pair: string): Promise<ComparisonPair | null> => {
+    try {
+      const shard = await readCompareShard(
+        path.join(DATA_DIR, "compare-shards", `${compareShardId(pair)}.json`)
+      );
+      return Object.hasOwn(shard, pair) ? shard[pair] : null;
+    } catch (error) {
+      if (error instanceof AssetReadError) throw error;
+    }
 
-  // Data built before shards existed. The prebuild step removes this directory.
-  try {
-    return await readJson<ComparisonPair>(path.join(DATA_DIR, "compare", `${pair}.json`));
-  } catch (error) {
-    if (error instanceof AssetReadError) throw error;
-    return null;
+    // Data built before shards existed. The prebuild step removes this directory.
+    try {
+      return await readJsonUncached<ComparisonPair>(path.join(DATA_DIR, "compare", `${pair}.json`));
+    } catch (error) {
+      if (error instanceof AssetReadError) throw error;
+      return null;
+    }
   }
-}
+);
 
 // === Sitemap ===
