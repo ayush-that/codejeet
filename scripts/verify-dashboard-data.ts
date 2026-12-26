@@ -18,11 +18,28 @@ interface LegacyQuestion {
 }
 
 const DATA_DIR = path.join(process.cwd(), "public", "data");
+const CACHE_QUESTIONS_PATH = path.join(
+  process.cwd(),
+  "node_modules",
+  ".cache",
+  "codejeet",
+  "questions.json"
+);
+
+async function readQuestionsJson(): Promise<{ questions: LegacyQuestion[] }> {
+  try {
+    return JSON.parse(await fs.readFile(CACHE_QUESTIONS_PATH, "utf8")) as {
+      questions: LegacyQuestion[];
+    };
+  } catch {
+    return JSON.parse(await fs.readFile(path.join(DATA_DIR, "questions.json"), "utf8")) as {
+      questions: LegacyQuestion[];
+    };
+  }
+}
 
 async function main() {
-  const legacy = JSON.parse(await fs.readFile(path.join(DATA_DIR, "questions.json"), "utf8")) as {
-    questions: LegacyQuestion[];
-  };
+  const legacy = await readQuestionsJson();
   const payload = JSON.parse(
     await fs.readFile(path.join(DATA_DIR, "dashboard.json"), "utf8")
   ) as DashboardPayload;

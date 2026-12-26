@@ -5,7 +5,7 @@ import { getProblem, getProblemCompanies } from "@/lib/pseo-data";
 import { problemMetadata, problemJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
-import { ProblemLink } from "@/components/seo/ProblemLink";
+import { ProblemLink, getAvailableProblemSlugs } from "@/components/seo/ProblemLink";
 import { DifficultyBadge } from "@/components/ui/difficulty-badge";
 import ProblemNotes from "@/components/ProblemNotes";
 import { capitalizeWords } from "@/utils/utils";
@@ -66,10 +66,12 @@ function formatNumber(n: number): string {
 
 export default async function ProblemPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const problem = await getProblem(slug);
+  const [problem, companiesMap, availableSlugs] = await Promise.all([
+    getProblem(slug),
+    getProblemCompanies(),
+    getAvailableProblemSlugs(),
+  ]);
   if (!problem) return notFound();
-
-  const companiesMap = await getProblemCompanies();
   const companies = companiesMap[slug] ?? [];
 
   const MAX_COMPANIES = 20;
@@ -202,6 +204,7 @@ export default async function ProblemPage({ params }: { params: Promise<{ slug: 
               <ProblemLink
                 key={sq.slug}
                 slug={sq.slug}
+                availableSlugs={availableSlugs}
                 className="flex items-center justify-between gap-3 px-4 py-3 rounded-lg border border-border bg-card hover:bg-accent transition-colors"
               >
                 <span className="text-sm font-medium text-card-foreground truncate">

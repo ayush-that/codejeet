@@ -12,7 +12,7 @@ import {
 } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
-import { ProblemLink } from "@/components/seo/ProblemLink";
+import { ProblemLink, getAvailableProblemSlugs } from "@/components/seo/ProblemLink";
 import { DifficultyBadge } from "@/components/ui/difficulty-badge";
 
 export const dynamicParams = true;
@@ -36,7 +36,10 @@ export async function generateMetadata({
 
 export default async function ComparePage({ params }: { params: Promise<{ pair: string }> }) {
   const { pair } = await params;
-  const data = await getComparisonPair(pair);
+  const [data, availableSlugs] = await Promise.all([
+    getComparisonPair(pair),
+    getAvailableProblemSlugs(),
+  ]);
   if (!data) return notFound();
 
   const {
@@ -196,7 +199,11 @@ export default async function ComparePage({ params }: { params: Promise<{ pair: 
           High-priority problems to practice for both {companyA.displayName} and{" "}
           {companyB.displayName}.
         </p>
-        <QuestionTable questions={sharedProblems} emptyLabel="No shared problems found." />
+        <QuestionTable
+          questions={sharedProblems}
+          emptyLabel="No shared problems found."
+          availableSlugs={availableSlugs}
+        />
         {sharedCount > sharedProblems.length && (
           <p className="mt-2 text-xs text-muted-foreground">
             Showing top {sharedProblems.length} of {sharedCount.toLocaleString()} shared problems.
@@ -216,6 +223,7 @@ export default async function ComparePage({ params }: { params: Promise<{ pair: 
           <QuestionTable
             questions={exclusiveToA}
             emptyLabel={`No exclusive ${companyA.displayName} problems to show.`}
+            availableSlugs={availableSlugs}
           />
         </section>
 
@@ -230,6 +238,7 @@ export default async function ComparePage({ params }: { params: Promise<{ pair: 
           <QuestionTable
             questions={exclusiveToB}
             emptyLabel={`No exclusive ${companyB.displayName} problems to show.`}
+            availableSlugs={availableSlugs}
           />
         </section>
       </div>
@@ -422,9 +431,11 @@ function DifficultyRow({
 function QuestionTable({
   questions,
   emptyLabel,
+  availableSlugs,
 }: {
   questions: CompareQuestion[];
   emptyLabel: string;
+  availableSlugs: ReadonlySet<string>;
 }) {
   if (questions.length === 0) {
     return <p className="text-sm text-muted-foreground">{emptyLabel}</p>;
@@ -449,7 +460,11 @@ function QuestionTable({
               }`}
             >
               <td className="px-4 py-3">
-                <ProblemLink slug={q.slug} className="font-medium text-foreground hover:underline">
+                <ProblemLink
+                  slug={q.slug}
+                  availableSlugs={availableSlugs}
+                  className="font-medium text-foreground hover:underline"
+                >
                   {q.title}
                 </ProblemLink>
               </td>

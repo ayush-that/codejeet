@@ -7,7 +7,6 @@ import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
 import rehypeSlug from "rehype-slug";
 import rehypeAutolinkHeadings from "rehype-autolink-headings";
-import rehypeHighlight from "rehype-highlight";
 import Slugger from "github-slugger";
 import TOC, { TocItem } from "@/components/TOC";
 import YouTubeEmbed from "@/components/YouTubeEmbed";
@@ -16,11 +15,9 @@ import { extractYouTubeVideoId } from "@/lib/youtube";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/seo";
 import { SYSTEM_DESIGN_CHAPTERS } from "@/lib/system-design/generated";
+import { sharedRehypeHighlight } from "@/lib/markdown-highlight";
 
 export const dynamicParams = true;
-
-const highlight = rehypeHighlight();
-const sharedHighlight = () => highlight;
 
 function findChapterBySlug(slug: string) {
   return SYSTEM_DESIGN_CHAPTERS.find((c) => c.slug === slug) ?? null;
@@ -133,7 +130,7 @@ export default async function SystemDesignDetailPage({
               rehypeRaw,
               rehypeSlug,
               [rehypeAutolinkHeadings, { behavior: "wrap" }],
-              sharedHighlight,
+              sharedRehypeHighlight,
             ]}
             className="prose dark:prose-invert max-w-none prose-headings:mt-6 prose-headings:mb-2 prose-p:my-2 prose-ul:my-2 prose-ol:my-2 prose-li:my-0 prose-pre:my-3 prose-table:my-4"
             components={{
