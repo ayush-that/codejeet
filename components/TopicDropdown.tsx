@@ -14,12 +14,21 @@ interface TopicDropdownProps {
 
 type MenuModule = typeof import("./TopicDropdownMenu");
 
-let menuPromise: Promise<MenuModule> | null = null;
-
-export function preloadTopicDropdownMenu(): Promise<MenuModule> {
-  menuPromise ??= import("./TopicDropdownMenu");
-  return menuPromise;
+export function createMenuLoader(
+  loader: () => Promise<MenuModule> = () => import("./TopicDropdownMenu")
+): () => Promise<MenuModule> {
+  let menuPromise: Promise<MenuModule> | null = null;
+  return () => {
+    menuPromise ??= loader().catch((error) => {
+      // A failed chunk load must not poison the cache: the next click retries.
+      menuPromise = null;
+      throw error;
+    });
+    return menuPromise;
+  };
 }
+
+export const preloadTopicDropdownMenu = createMenuLoader();
 
 export default function TopicDropdown({
   options,
@@ -29,6 +38,13 @@ export default function TopicDropdown({
 }: TopicDropdownProps) {
   const [Menu, setMenu] = React.useState<MenuModule["default"] | null>(null);
   const commandId = React.useId();
+  const mountedRef = React.useRef(true);
+  React.useEffect(() => {
+    mountedRef.current = true;
+    return () => {
+      mountedRef.current = false;
+    };
+  }, []);
 
   const toggleOption = (option: string) => {
     if (selectedOptions.includes(option)) {
@@ -40,7 +56,9 @@ export default function TopicDropdown({
 
   const openMenu = () => {
     preloadTopicDropdownMenu()
-      .then((mod) => setMenu(() => mod.default))
+      .then((mod) => {
+        if (mountedRef.current) setMenu(() => mod.default);
+      })
       .catch(() => {
         // Chunk load failure: stay on the closed trigger so a later click retries.
       });
@@ -63,8 +81,8 @@ export default function TopicDropdown({
           aria-controls={commandId}
           aria-expanded={false}
           className="justify-between min-w-[200px] [&>span]:line-clamp-1"
-          onMouseEnter={() => void preloadTopicDropdownMenu()}
-          onFocus={() => void preloadTopicDropdownMenu()}
+          onMouseEnter={() => void preloadTopicDropdownMenu().catch(() => {})}
+          onFocus={() => void preloadTopicDropdownMenu().catch(() => {})}
           onClick={() => void openMenu()}
         >
           <span className="line-clamp-1">

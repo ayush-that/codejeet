@@ -20,8 +20,10 @@ describe("lazy dashboard topic dropdown", () => {
 
   it("warms the chunk on hover and focus and opens on click", () => {
     const source = fs.readFileSync("components/TopicDropdown.tsx", "utf8");
-    assert.ok(source.includes("onMouseEnter={() => void preloadTopicDropdownMenu()}"));
-    assert.ok(source.includes("onFocus={() => void preloadTopicDropdownMenu()}"));
+    assert.ok(
+      source.includes("onMouseEnter={() => void preloadTopicDropdownMenu().catch(() => {})}")
+    );
+    assert.ok(source.includes("onFocus={() => void preloadTopicDropdownMenu().catch(() => {})}"));
     assert.ok(source.includes("onClick={() => void openMenu()}"));
     assert.ok(source.includes("defaultOpen"));
   });
@@ -36,6 +38,27 @@ describe("lazy dashboard topic dropdown", () => {
     assert.equal(typeof loaded.default, "function");
   });
 
+  it("clears a rejected load so the next preload retries", async () => {
+    const mod = await import("../components/TopicDropdown");
+    type MenuModule = typeof import("../components/TopicDropdownMenu");
+    const fakeModule = { default: () => null } as unknown as MenuModule;
+
+    let calls = 0;
+    const load = mod.createMenuLoader(() => {
+      calls += 1;
+      return calls === 1 ? Promise.reject(new Error("chunk failed")) : Promise.resolve(fakeModule);
+    });
+
+    await assert.rejects(load(), /chunk failed/);
+    assert.equal(
+      await load(),
+      fakeModule,
+      "a later call must retry rather than reuse the rejection"
+    );
+    assert.equal(await load(), fakeModule, "a resolved load stays cached");
+    assert.equal(calls, 2);
+  });
+
   it("renders the closed trigger and badges without the menu chunk", async () => {
     const { default: TopicDropdown } = await import("../components/TopicDropdown");
     const html = renderToStaticMarkup(
@@ -46,8 +69,8 @@ describe("lazy dashboard topic dropdown", () => {
         placeholder: "Topics",
       })
     );
-    assert.ok(html.includes('role="combobox"') || html.includes('role="combobox"'), html);
-    assert.ok(html.includes('aria-expanded="false"') || html.includes('aria-expanded="false"'));
+    assert.ok(html.includes('role="combobox"'), html);
+    assert.ok(html.includes('aria-expanded="false"'), html);
     assert.ok(html.includes("1 selected"));
     assert.ok(html.includes("Array"));
     assert.ok(!html.includes("cmdk"), "server HTML should not include the command palette");
