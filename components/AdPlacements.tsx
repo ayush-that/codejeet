@@ -1,17 +1,28 @@
 "use client";
 
-import Image from "next/image";
 import type { Sponsor } from "@/lib/advertising";
 import { useSponsor } from "@/lib/use-sponsor";
 
-function SponsorLogo({ sponsor, size }: { sponsor: Sponsor; size: number }) {
+function SponsorLogo({
+  sponsor,
+  size,
+  eager = false,
+}: {
+  sponsor: Sponsor;
+  size: number;
+  eager?: boolean;
+}) {
   if (!sponsor.logoPath) return null;
   return (
-    <Image
+    // Sponsor logos are small SVGs, so next/image only added client runtime without optimization.
+    // oxlint-disable-next-line nextjs/no-img-element
+    <img
       src={sponsor.logoPath}
       width={size}
       height={size}
       alt=""
+      decoding="async"
+      loading={eager ? "eager" : "lazy"}
       className="shrink-0 object-contain"
       style={{ width: size, height: size }}
     />
@@ -29,7 +40,7 @@ export function SponsorTopBar() {
         rel="sponsored noopener noreferrer"
         className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-muted-foreground transition-colors hover:text-foreground"
       >
-        <SponsorLogo sponsor={sponsor} size={20} />
+        <SponsorLogo sponsor={sponsor} size={20} eager />
         <span className="border border-border px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider">
           Sponsored
         </span>
