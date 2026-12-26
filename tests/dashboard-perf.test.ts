@@ -137,7 +137,7 @@ describe("TopicDropdown closed rendering", () => {
 
   it("gates the command tree on the popover open state", () => {
     const source = readFileSync(
-      new URL("../components/TopicDropdown.tsx", import.meta.url),
+      new URL("../components/TopicDropdownMenu.tsx", import.meta.url),
       "utf8"
     );
     const gatePosition = source.indexOf("{open && (");
