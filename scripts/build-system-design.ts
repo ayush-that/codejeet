@@ -88,16 +88,24 @@ async function main() {
       const order = computeOrder(folder, heading, title);
       const imageDimensions: Record<string, { width: number; height: number }> = {};
       const imagesDir = path.join(dirPath, "images");
+      let imageFiles: string[] = [];
       try {
-        const imageFiles = await fs.readdir(imagesDir);
-        for (const imageFile of imageFiles) {
-          if (!imageFile.toLowerCase().endsWith(".png")) continue;
-          const buf = await fs.readFile(path.join(imagesDir, imageFile));
+        imageFiles = await fs.readdir(imagesDir);
+      } catch (error) {
+        if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+      }
+      for (const imageFile of imageFiles) {
+        if (!imageFile.toLowerCase().endsWith(".png")) continue;
+        const imagePath = path.join(imagesDir, imageFile);
+        try {
+          const buf = await fs.readFile(imagePath);
           const dims = readPngDimensions(buf);
           if (dims) imageDimensions[`images/${imageFile}`] = dims;
+        } catch (error) {
+          console.warn(
+            `Failed to read PNG dimensions for ${imagePath}: ${(error as Error).message}`
+          );
         }
-      } catch {
-        // no images folder
       }
       const sortedDimensions = Object.fromEntries(
         Object.entries(imageDimensions).sort(([a], [b]) => a.localeCompare(b))
