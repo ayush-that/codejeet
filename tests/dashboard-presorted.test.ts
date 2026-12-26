@@ -77,9 +77,29 @@ describe("sortLinks presorted fast path", () => {
 
   it("takes the zero-comparator path on pre-sorted input without mutating it", () => {
     const descIndex = buildIndex([100, 70, 40, 10]);
+    const ascIndex = buildIndex([10, 40, 70, 100]);
     const input = Object.freeze([0, 1, 2, 3]);
+
+    const originalSort = Array.prototype.sort;
+    let sortCalls = 0;
+    Array.prototype.sort = function (this: unknown[], ...args) {
+      sortCalls += 1;
+      return originalSort.apply(this, args as []);
+    } as typeof Array.prototype.sort;
+    try {
+      assert.deepEqual(sortLinks(descIndex, input, "desc", null), [0, 1, 2, 3]);
+      assert.equal(sortCalls, 0, "pre-sorted desc must skip the comparator sort");
+
+      assert.deepEqual(sortLinks(ascIndex, input, "asc", null), [0, 1, 2, 3]);
+      assert.equal(sortCalls, 0, "pre-sorted asc must skip the comparator sort");
+
+      sortLinks(descIndex, Object.freeze([3, 2, 1, 0]), "desc", null);
+      assert.equal(sortCalls, 1, "unsorted input must fall back to the comparator sort");
+    } finally {
+      Array.prototype.sort = originalSort;
+    }
+
     const output = sortLinks(descIndex, input, "desc", null);
-    assert.deepEqual(output, [0, 1, 2, 3]);
     assert.notEqual(output, input, "output must be a copy, not the input array");
     assert.deepEqual([...input], [0, 1, 2, 3]);
   });
