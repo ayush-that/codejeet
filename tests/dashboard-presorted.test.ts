@@ -98,6 +98,19 @@ describe("sortLinks presorted fast path", () => {
     assert.deepEqual([...input], [0, 1, 2, 3], "input must not be mutated");
   });
 
+  it("falls back cleanly when a frequency is NaN", () => {
+    const nanIndex = buildIndex([100, NaN, 40, 10]);
+    const input = [0, 1, 2, 3];
+    assert.deepEqual(
+      sortLinks(nanIndex, input, "desc", null),
+      legacySort(nanIndex, input, "desc", null)
+    );
+    assert.deepEqual(
+      sortLinks(nanIndex, input, "asc", null),
+      legacySort(nanIndex, input, "asc", null)
+    );
+  });
+
   it("keeps relative order of frequency ties stable like the comparator sort", () => {
     const tiedIndex = buildIndex([50, 50, 50]);
     assert.deepEqual(sortLinks(tiedIndex, [0, 1, 2], "desc", null), [0, 1, 2]);

@@ -87,7 +87,7 @@ export function sortLinks(
     for (let i = 1; i < sorted.length; i++) {
       const prev = index.links[sorted[i - 1]][2];
       const curr = index.links[sorted[i]][2];
-      if (frequency === "desc" ? prev < curr : prev > curr) {
+      if (!(frequency === "desc" ? prev >= curr : prev <= curr)) {
         presorted = false;
         break;
       }
