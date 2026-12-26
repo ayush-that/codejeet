@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getProblem, getProblemCompanies } from "@/lib/pseo-data";
+import { loadProblemWithCompanies } from "@/lib/problem-metadata";
 import { problemMetadata, problemJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
@@ -28,10 +29,9 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const [problem, companiesMap] = await Promise.all([getProblem(slug), getProblemCompanies()]);
-  if (!problem) return { title: "Problem Not Found" };
-
-  const companies = companiesMap[slug] ?? [];
+  const loaded = await loadProblemWithCompanies(slug);
+  if (!loaded) return { title: "Problem Not Found" };
+  const { problem, companies } = loaded;
 
   return problemMetadata({
     title: problem.title,

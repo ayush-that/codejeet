@@ -1,5 +1,5 @@
 import { ImageResponse } from "next/og";
-import { getProblem, getProblemCompanies } from "@/lib/pseo-data";
+import { loadProblemWithCompanies } from "@/lib/problem-metadata";
 import { OG_CACHE_HEADERS } from "@/lib/opengraph-cache";
 
 export const size = { width: 1200, height: 630 };
@@ -15,12 +15,12 @@ const DIFFICULTY_COLORS: Record<string, string> = {
 
 export default async function OGImage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const [problem, companiesMap] = await Promise.all([getProblem(slug), getProblemCompanies()]);
-  if (!problem) {
+  const loaded = await loadProblemWithCompanies(slug);
+  if (!loaded) {
     return new Response("Not Found", { status: 404, headers: { "Cache-Control": "no-store" } });
   }
 
-  const companies = companiesMap[slug] ?? [];
+  const { problem, companies } = loaded;
 
   const title = problem.title;
   const difficulty = problem.difficulty;

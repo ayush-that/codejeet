@@ -5,6 +5,8 @@ export const DATABASE_POOL_CONFIG = {
   idleTimeoutMillis: 30_000,
   connectionTimeoutMillis: 5_000,
   statement_timeout: 10_000,
+  query_timeout: 10_000,
+  keepAlive: true,
 } as const;
 
 let pool: Pool | undefined;
