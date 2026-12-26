@@ -11,16 +11,14 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { CodeTabs } from "@/components/blog/CodeTabs";
 import { MermaidDiagram } from "@/components/blog/MermaidDiagram";
 import { comparePairFromBlogSlug } from "@/lib/compare";
-import { getBlogIndex, getBlogPost, getBlogSlugs } from "@/lib/blog-data";
+import { getBlogIndex, getBlogPost } from "@/lib/blog-data";
 import { sharedRehypeHighlight } from "@/lib/markdown-highlight";
 import "./code-theme.css";
 
-export const dynamic = "force-static";
-export const dynamicParams = false;
+export const dynamicParams = true;
 
-export async function generateStaticParams() {
-  const slugs = await getBlogSlugs();
-  return slugs.map((slug) => ({ slug }));
+export function generateStaticParams() {
+  return [];
 }
 
 export async function generateMetadata({
