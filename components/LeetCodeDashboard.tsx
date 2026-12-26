@@ -46,7 +46,10 @@ import {
   type SortOrder,
 } from "@/lib/dashboard/query";
 import { type Difficulty, type Timeframe } from "@/lib/dashboard/schema";
-import type { DashboardInitialSnapshot } from "@/lib/dashboard/initial";
+import {
+  computeInitialSnapshotStats,
+  type DashboardInitialSnapshot,
+} from "@/lib/dashboard/initial";
 
 interface LeetCodeDashboardProps {
   index: DashboardIndex | null;
@@ -230,18 +233,21 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
     [index, filteredLinks]
   );
 
-  const statistics = useMemo(() => {
-    if (uniqueProblems) return computeStatsFromIndex(uniqueProblems, checkedItems);
-    if (usingInitialSnapshot && initialSnapshot) {
+  const { statistics, solvedCountsLoading } = useMemo(() => {
+    if (uniqueProblems) {
       return {
-        ...EMPTY_STATS,
-        total: initialSnapshot.stats.total,
-        easy: initialSnapshot.stats.easy,
-        medium: initialSnapshot.stats.medium,
-        hard: initialSnapshot.stats.hard,
+        statistics: computeStatsFromIndex(uniqueProblems, checkedItems),
+        solvedCountsLoading: false,
       };
     }
-    return EMPTY_STATS;
+    if (usingInitialSnapshot && initialSnapshot) {
+      const result = computeInitialSnapshotStats(initialSnapshot, checkedItems);
+      return {
+        statistics: result.stats,
+        solvedCountsLoading: result.solvedPending,
+      };
+    }
+    return { statistics: EMPTY_STATS, solvedCountsLoading: false };
   }, [uniqueProblems, checkedItems, usingInitialSnapshot, initialSnapshot]);
 
   const handleFrequencySort = () => {
@@ -330,7 +336,16 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
               <Card className="bg-background/50">
                 <CardContent className="pt-6">
                   <div className="flex justify-between items-baseline">
-                    <div className="text-2xl font-bold">{statistics.totalSolved}</div>
+                    <div className="text-2xl font-bold">
+                      {solvedCountsLoading ? (
+                        <span
+                          className="inline-block h-7 w-10 rounded bg-muted animate-pulse align-middle"
+                          aria-label="Loading solved count"
+                        />
+                      ) : (
+                        statistics.totalSolved
+                      )}
+                    </div>
                     <div className="text-sm text-muted-foreground">/ {statistics.total}</div>
                   </div>
                   <div className="text-sm text-muted-foreground">Total Solved</div>
@@ -346,7 +361,14 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
                 <CardContent className="pt-6">
                   <div className="flex justify-between items-baseline">
                     <div className="text-2xl font-bold text-green-600 dark:text-green-400">
-                      {statistics.easySolved}
+                      {solvedCountsLoading ? (
+                        <span
+                          className="inline-block h-7 w-10 rounded bg-muted animate-pulse align-middle"
+                          aria-label="Loading solved count"
+                        />
+                      ) : (
+                        statistics.easySolved
+                      )}
                     </div>
                     <div className="text-sm text-muted-foreground">/ {statistics.easy}</div>
                   </div>
@@ -363,7 +385,14 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
                 <CardContent className="pt-6">
                   <div className="flex justify-between items-baseline">
                     <div className="text-2xl font-bold text-yellow-600 dark:text-yellow-400">
-                      {statistics.mediumSolved}
+                      {solvedCountsLoading ? (
+                        <span
+                          className="inline-block h-7 w-10 rounded bg-muted animate-pulse align-middle"
+                          aria-label="Loading solved count"
+                        />
+                      ) : (
+                        statistics.mediumSolved
+                      )}
                     </div>
                     <div className="text-sm text-muted-foreground">/ {statistics.medium}</div>
                   </div>
@@ -380,7 +409,14 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
                 <CardContent className="pt-6">
                   <div className="flex justify-between items-baseline">
                     <div className="text-2xl font-bold text-red-600 dark:text-red-400">
-                      {statistics.hardSolved}
+                      {solvedCountsLoading ? (
+                        <span
+                          className="inline-block h-7 w-10 rounded bg-muted animate-pulse align-middle"
+                          aria-label="Loading solved count"
+                        />
+                      ) : (
+                        statistics.hardSolved
+                      )}
                     </div>
                     <div className="text-sm text-muted-foreground">/ {statistics.hard}</div>
                   </div>

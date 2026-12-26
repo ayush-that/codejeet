@@ -7,7 +7,7 @@ import {
   type DisplayRow,
 } from "./decode";
 import { computeStats, filterLinks, sortLinks, type Stats } from "./query";
-import type { DashboardPayload } from "./schema";
+import type { DashboardPayload, Difficulty } from "./schema";
 
 // The server-rendered first page of the default dashboard view: free questions
 // sorted by frequency desc, page 1 of 10. Rendered into HTML so first paint
@@ -78,6 +78,65 @@ async function readDashboardPayload(): Promise<DashboardPayload | null> {
       return null;
     }
   }
+}
+
+export interface InitialSnapshotStatsResult {
+  stats: Stats;
+  solvedPending: boolean;
+}
+
+// Solved counts can only be exact when every checked slug is one of the
+// snapshot rows. A checked slug from anywhere else in the index means the
+// true counts are unknowable until the full index arrives, so report zeroes
+// with solvedPending instead of false precision.
+export function computeInitialSnapshotStats(
+  snapshot: DashboardInitialSnapshot,
+  solved: Record<string, boolean>
+): InitialSnapshotStatsResult {
+  const rowsBySlug = new Map<string, Difficulty>();
+  for (const row of snapshot.rows) {
+    if (!rowsBySlug.has(row.slug)) rowsBySlug.set(row.slug, row.difficulty);
+  }
+
+  let easySolved = 0;
+  let mediumSolved = 0;
+  let hardSolved = 0;
+  for (const [slug, isSolved] of Object.entries(solved)) {
+    if (isSolved !== true) continue;
+    const difficulty = rowsBySlug.get(slug);
+    if (difficulty === undefined) {
+      return {
+        stats: {
+          total: snapshot.stats.total,
+          totalSolved: 0,
+          easy: snapshot.stats.easy,
+          easySolved: 0,
+          medium: snapshot.stats.medium,
+          mediumSolved: 0,
+          hard: snapshot.stats.hard,
+          hardSolved: 0,
+        },
+        solvedPending: true,
+      };
+    }
+    if (difficulty === "Easy") easySolved++;
+    else if (difficulty === "Medium") mediumSolved++;
+    else hardSolved++;
+  }
+
+  return {
+    stats: {
+      total: snapshot.stats.total,
+      totalSolved: easySolved + mediumSolved + hardSolved,
+      easy: snapshot.stats.easy,
+      easySolved,
+      medium: snapshot.stats.medium,
+      mediumSolved,
+      hard: snapshot.stats.hard,
+      hardSolved,
+    },
+    solvedPending: false,
+  };
 }
 
 export async function getDashboardInitialSnapshot(): Promise<DashboardInitialSnapshot | null> {

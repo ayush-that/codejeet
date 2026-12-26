@@ -10,6 +10,7 @@ import { computeStats, filterLinks, sortLinks } from "../lib/dashboard/query";
 import type { DashboardPayload } from "../lib/dashboard/schema";
 import {
   buildDashboardInitialSnapshot,
+  computeInitialSnapshotStats,
   getDashboardInitialSnapshot,
   type DashboardInitialSnapshot,
 } from "../lib/dashboard/initial";
@@ -184,5 +185,58 @@ describe("LeetCodeDashboard SSR with initial snapshot", () => {
     assert.match(html, /role="alert"/);
     assert.match(html, /Retry/);
     assert.match(html, /boom/);
+  });
+});
+
+describe("computeInitialSnapshotStats", () => {
+  const index = loadIndex();
+  const snapshot = buildDashboardInitialSnapshot(index);
+
+  it("returns zero solved counts and no pending state for empty progress", () => {
+    const result = computeInitialSnapshotStats(snapshot, {});
+    assert.equal(result.solvedPending, false);
+    assert.equal(result.stats.totalSolved, 0);
+    assert.equal(result.stats.easySolved, 0);
+    assert.equal(result.stats.mediumSolved, 0);
+    assert.equal(result.stats.hardSolved, 0);
+    assert.equal(result.stats.total, snapshot.stats.total);
+    assert.equal(result.stats.easy, snapshot.stats.easy);
+    assert.equal(result.stats.medium, snapshot.stats.medium);
+    assert.equal(result.stats.hard, snapshot.stats.hard);
+  });
+
+  it("counts checked row slugs by difficulty and ignores false entries", () => {
+    const [first, second] = snapshot.rows;
+    const result = computeInitialSnapshotStats(snapshot, {
+      [first.slug]: true,
+      [second.slug]: true,
+      [snapshot.rows[2].slug]: false,
+    });
+    assert.equal(result.solvedPending, false);
+    assert.equal(result.stats.totalSolved, 2);
+    const byDifficulty = { Easy: 0, Medium: 0, Hard: 0 };
+    byDifficulty[first.difficulty]++;
+    byDifficulty[second.difficulty]++;
+    assert.equal(result.stats.easySolved, byDifficulty.Easy);
+    assert.equal(result.stats.mediumSolved, byDifficulty.Medium);
+    assert.equal(result.stats.hardSolved, byDifficulty.Hard);
+  });
+
+  it("counts a duplicated slug once via its row difficulty", () => {
+    const row = snapshot.rows[0];
+    const duplicated = {
+      ...snapshot,
+      rows: [row, { ...row, company: "Other Company" }, ...snapshot.rows.slice(1)],
+    };
+    const result = computeInitialSnapshotStats(duplicated, { [row.slug]: true });
+    assert.equal(result.solvedPending, false);
+    assert.equal(result.stats.totalSolved, 1);
+  });
+
+  it("reports pending when a checked slug is outside the snapshot rows", () => {
+    const result = computeInitialSnapshotStats(snapshot, { "definitely-not-a-row-slug": true });
+    assert.equal(result.solvedPending, true);
+    assert.equal(result.stats.totalSolved, 0);
+    assert.equal(result.stats.total, snapshot.stats.total);
   });
 });
