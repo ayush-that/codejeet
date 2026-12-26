@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { preload } from "react-dom";
 import DashboardClient from "./page.client";
 
 export const dynamic = "force-static";
@@ -12,5 +13,6 @@ export const metadata: Metadata = {
 };
 
 export default async function DashboardPage() {
+  preload("/data/dashboard.json", { as: "fetch", crossOrigin: "anonymous" });
   return <DashboardClient />;
 }

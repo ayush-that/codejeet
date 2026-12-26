@@ -40,6 +40,22 @@ function dropStaleCaches() {
   } catch {}
 }
 
+function writeCacheAsync(text: string, mine: number) {
+  const write = () => {
+    if (mine !== generation) return;
+    try {
+      dropStaleCaches();
+      localStorage.setItem(CACHE_KEY, text);
+    } catch {}
+  };
+
+  if (typeof window !== "undefined" && typeof window.requestIdleCallback === "function") {
+    window.requestIdleCallback(write);
+  } else {
+    setTimeout(write, 0);
+  }
+}
+
 function readCache(): DashboardIndex | null {
   try {
     const cached = localStorage.getItem(CACHE_KEY);
@@ -67,7 +83,10 @@ function load() {
 
   setStore({ data: null, loading: true, error: null });
 
-  fetch("/data/dashboard.json", { signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) })
+  fetch("/data/dashboard.json", {
+    signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+    credentials: "same-origin",
+  })
     .then((res) => {
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return res.text();
@@ -75,11 +94,9 @@ function load() {
     .then((text) => {
       // Cache the raw text so nothing is stringified twice.
       const index = decodeDashboardPayload(JSON.parse(text) as DashboardPayload);
-      try {
-        localStorage.setItem(CACHE_KEY, text);
-      } catch {}
       if (mine !== generation) return;
       setStore({ data: index, loading: false, error: null });
+      writeCacheAsync(text, mine);
     })
     .catch((err: unknown) => {
       if (mine !== generation) return;
