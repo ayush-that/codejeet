@@ -78,8 +78,8 @@ export interface BlogIndexEntry {
   category: string;
 }
 
-export async function getBlogIndex(): Promise<BlogIndexEntry[]> {
-  return readJson(path.join(DATA_DIR, "blog-index.json"));
+export async function getBlogIndex(dataDir: string = DATA_DIR): Promise<BlogIndexEntry[]> {
+  return readJson(path.join(dataDir, "blog-index.json"));
 }
 
 export async function getBlogSlugs(): Promise<string[]> {
@@ -112,17 +112,24 @@ export function buildBlogRelatedIndex(
 export async function getRelatedBlogPosts(
   slug: string,
   category: string,
-  limit = 3
+  limit = 3,
+  dataDir: string = DATA_DIR
 ): Promise<BlogIndexEntry[]> {
   try {
     const related = await readJson<Record<string, BlogIndexEntry[]>>(
-      path.join(DATA_DIR, "blog-related.json")
+      path.join(dataDir, "blog-related.json")
     );
-    const candidates = (related[category] ?? []).filter((post) => post.slug !== slug);
-    if (candidates.length >= limit) return candidates.slice(0, limit);
+    if (Object.hasOwn(related, category)) {
+      const list = related[category];
+      const candidates = list.filter((post) => post.slug !== slug);
+      // A list shorter than the per-category cap is already complete, so the
+      // full index cannot offer more. Only a capped list with too few
+      // candidates (e.g. a large custom limit) needs the fallback scan.
+      if (candidates.length >= limit || list.length < 4) return candidates.slice(0, limit);
+    }
   } catch {
     // missing or unreadable prebuilt file: fall back to the full index below
   }
-  const index = await getBlogIndex();
+  const index = await getBlogIndex(dataDir);
   return index.filter((post) => post.slug !== slug && post.category === category).slice(0, limit);
 }
