@@ -98,6 +98,7 @@ export default async function SystemDesignDetailPage({
                   <li key={c.slug} className="leading-6">
                     <Link
                       href={`/system-design/${encodeURIComponent(c.slug)}`}
+                      prefetch={false}
                       className={cn(
                         "hover:underline",
                         c.slug === slug ? "text-foreground" : "text-muted-foreground"
@@ -184,6 +185,7 @@ export default async function SystemDesignDetailPage({
                   <li key={c.slug} className="leading-6">
                     <Link
                       href={`/system-design/${encodeURIComponent(c.slug)}`}
+                      prefetch={false}
                       className={cn(
                         "hover:underline",
                         c.slug === slug ? "text-foreground" : "text-muted-foreground"
