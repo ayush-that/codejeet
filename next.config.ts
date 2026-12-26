@@ -18,6 +18,7 @@ const nextConfig: NextConfig = {
   },
   expireTime: 7200,
   images: {
+    minimumCacheTTL: 2592000,
     formats: ["image/avif", "image/webp"],
     remotePatterns: [{ protocol: "https", hostname: "i.ytimg.com", pathname: "/vi/**" }],
   },
@@ -39,7 +40,8 @@ const nextConfig: NextConfig = {
         headers: [{ key: "Cache-Control", value: STATIC_ASSET_CACHE_CONTROL }],
       },
       {
-        source: "/:asset(og-image\\.png|favicon\\.ico|icon\\.svg|apple-touch-icon\\.png)",
+        source:
+          "/:asset(og-image\\.png|favicon\\.ico|icon\\.svg|icon\\.png|apple-icon\\.png|apple-touch-icon\\.png|logo\\.png)",
         headers: [{ key: "Cache-Control", value: STATIC_ASSET_CACHE_CONTROL }],
       },
     ];

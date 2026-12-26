@@ -10,6 +10,10 @@ describe("next.config caching and output file tracing", () => {
     }
   });
 
+  it("bounds optimized image cache lifetimes", () => {
+    assert.equal(nextConfig.images?.minimumCacheTTL, 2592000);
+  });
+
   it("emits long-lived CDN cache headers for static assets and data files", async () => {
     const headerRules = (await nextConfig.headers?.()) ?? [];
     const bySource = new Map(headerRules.map((rule) => [rule.source, rule.headers]));
@@ -30,5 +34,12 @@ describe("next.config caching and output file tracing", () => {
       (h) => h.key.toLowerCase() === "cache-control"
     )?.value;
     assert.ok(brandCache?.includes("s-maxage=604800"));
+
+    const alternatives = brandRule?.source.match(/^\/:asset\((.*)\)$/)?.[1];
+    assert.ok(alternatives);
+    const brandPathPattern = new RegExp(`^/(?:${alternatives})$`);
+    for (const path of ["/icon.png", "/apple-icon.png", "/logo.png"]) {
+      assert.match(path, brandPathPattern);
+    }
   });
 });
