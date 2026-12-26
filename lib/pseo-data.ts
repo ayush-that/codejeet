@@ -12,6 +12,7 @@ const cache = new Map<string, unknown>();
 
 export const MAX_CACHED_COMPARE_SHARDS = 2;
 const compareShardCache = new Map<string, Record<string, ComparisonPair>>();
+const compareShardInflight = new Map<string, Promise<Record<string, ComparisonPair>>>();
 
 async function readCompareShard(filePath: string): Promise<Record<string, ComparisonPair>> {
   const cached = compareShardCache.get(filePath);
@@ -21,13 +22,26 @@ async function readCompareShard(filePath: string): Promise<Record<string, Compar
     return cached;
   }
 
-  const data = await readJsonUncached<Record<string, ComparisonPair>>(filePath);
-  if (compareShardCache.size >= MAX_CACHED_COMPARE_SHARDS) {
-    const oldest = compareShardCache.keys().next().value;
-    if (oldest !== undefined) compareShardCache.delete(oldest);
-  }
-  compareShardCache.set(filePath, data);
-  return data;
+  const inflight = compareShardInflight.get(filePath);
+  if (inflight) return inflight;
+
+  const promise = readJsonUncached<Record<string, ComparisonPair>>(filePath)
+    .then((data) => {
+      if (compareShardCache.has(filePath)) {
+        compareShardCache.delete(filePath);
+      } else if (compareShardCache.size >= MAX_CACHED_COMPARE_SHARDS) {
+        const oldest = compareShardCache.keys().next().value;
+        if (oldest !== undefined) compareShardCache.delete(oldest);
+      }
+      compareShardCache.set(filePath, data);
+      return data;
+    })
+    .finally(() => {
+      compareShardInflight.delete(filePath);
+    });
+
+  compareShardInflight.set(filePath, promise);
+  return promise;
 }
 
 // A read that reached the binding but could not be completed. Distinct from a
