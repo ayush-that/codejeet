@@ -108,15 +108,17 @@ export interface Stats {
   hardSolved: number;
 }
 
-// Counts are per unique slug, not per row, so a question asked by 40 companies
-// counts once. Progress is keyed by slug for the same reason.
-export function computeStats(
-  index: DashboardIndex,
-  linkIndexes: readonly number[],
-  solved: Record<string, boolean>
-): Stats {
-  const seen = new Set<string>();
-  const stats: Stats = {
+export interface UniqueProblemIndex {
+  slugs: string[];
+  difficulties: Uint8Array;
+  total: number;
+  easy: number;
+  medium: number;
+  hard: number;
+}
+
+function emptyStats(): Stats {
+  return {
     total: 0,
     totalSolved: 0,
     easy: 0,
@@ -126,27 +128,68 @@ export function computeStats(
     hard: 0,
     hardSolved: 0,
   };
+}
+
+// Counts are per unique slug, not per row, so a question asked by 40 companies
+// counts once. Progress is keyed by slug for the same reason.
+export function indexUniqueProblems(
+  index: DashboardIndex,
+  linkIndexes: readonly number[]
+): UniqueProblemIndex {
+  const seen = new Set<string>();
+  const slugs: string[] = [];
+  const difficulties: number[] = [];
+  let easy = 0;
+  let medium = 0;
+  let hard = 0;
 
   for (const linkIndex of linkIndexes) {
     const [slug, , difficulty] = index.problems[index.links[linkIndex][0]];
     if (seen.has(slug)) continue;
     seen.add(slug);
+    slugs.push(slug);
+    difficulties.push(difficulty);
+    if (difficulty === 0) easy++;
+    else if (difficulty === 1) medium++;
+    else hard++;
+  }
 
-    const isSolved = solved[slug] === true;
-    stats.total++;
-    if (isSolved) stats.totalSolved++;
+  return {
+    slugs,
+    difficulties: Uint8Array.from(difficulties),
+    total: slugs.length,
+    easy,
+    medium,
+    hard,
+  };
+}
 
-    if (difficulty === 0) {
-      stats.easy++;
-      if (isSolved) stats.easySolved++;
-    } else if (difficulty === 1) {
-      stats.medium++;
-      if (isSolved) stats.mediumSolved++;
-    } else {
-      stats.hard++;
-      if (isSolved) stats.hardSolved++;
-    }
+export function computeStatsFromIndex(
+  unique: UniqueProblemIndex,
+  solved: Record<string, boolean>
+): Stats {
+  const stats = emptyStats();
+  stats.total = unique.total;
+  stats.easy = unique.easy;
+  stats.medium = unique.medium;
+  stats.hard = unique.hard;
+
+  for (let i = 0; i < unique.slugs.length; i++) {
+    if (solved[unique.slugs[i]] !== true) continue;
+    stats.totalSolved++;
+    const difficulty = unique.difficulties[i];
+    if (difficulty === 0) stats.easySolved++;
+    else if (difficulty === 1) stats.mediumSolved++;
+    else stats.hardSolved++;
   }
 
   return stats;
+}
+
+export function computeStats(
+  index: DashboardIndex,
+  linkIndexes: readonly number[],
+  solved: Record<string, boolean>
+): Stats {
+  return computeStatsFromIndex(indexUniqueProblems(index, linkIndexes), solved);
 }
