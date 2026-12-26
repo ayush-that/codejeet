@@ -45,6 +45,12 @@ const HIGHLIGHT_ALIASES = {
   yaml: ["yml"],
 };
 
+export const SUPPORTED_HIGHLIGHT_TAGS: ReadonlySet<string> = new Set(
+  [...Object.keys(HIGHLIGHT_LANGUAGES), ...Object.values(HIGHLIGHT_ALIASES).flat()].map((tag) =>
+    tag.toLowerCase()
+  )
+);
+
 const rehypeHighlightOptions = {
   detect: false,
   languages: HIGHLIGHT_LANGUAGES,

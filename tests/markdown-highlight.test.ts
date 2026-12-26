@@ -1,11 +1,22 @@
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import ReactMarkdown from "react-markdown";
 import { describe, it } from "node:test";
-import { sharedRehypeHighlight } from "../lib/markdown-highlight";
+import { sharedRehypeHighlight, SUPPORTED_HIGHLIGHT_TAGS } from "../lib/markdown-highlight";
 import { FIRST_SYSTEM_DESIGN_SLUG } from "../lib/system-design/first-slug";
 import { SYSTEM_DESIGN_CHAPTERS } from "../lib/system-design/generated";
+
+function collectMarkdownFiles(directory: string): string[] {
+  if (!fs.existsSync(directory)) return [];
+  return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const entryPath = path.join(directory, entry.name);
+    if (entry.isDirectory()) return collectMarkdownFiles(entryPath);
+    return /\.mdx?$/.test(entry.name) ? [entryPath] : [];
+  });
+}
 
 function renderMarkdown(source: string): string {
   return renderToStaticMarkup(
@@ -52,6 +63,28 @@ describe("scoped markdown highlighting", () => {
       assert.ok(html.includes(`hljs language-${alias}`), alias);
       assert.ok(html.includes('<span class="hljs-'), alias);
     }
+  });
+
+  it("supports every fenced language tag used in markdown content", () => {
+    const files = ["content", "public/system-design"].flatMap((directory) =>
+      collectMarkdownFiles(directory)
+    );
+    const tags = new Set<string>();
+
+    for (const file of files) {
+      const source = fs.readFileSync(file, "utf8");
+      for (const match of source.matchAll(/^```([a-zA-Z0-9_+-]+)/gm)) {
+        const tag = match[1].toLowerCase();
+        if (tag !== "mermaid") tags.add(tag);
+      }
+    }
+
+    assert.ok(files.length > 0);
+    assert.ok(tags.size > 0);
+    assert.deepEqual(
+      [...tags].filter((tag) => !SUPPORTED_HIGHLIGHT_TAGS.has(tag)),
+      []
+    );
   });
 
   it("does not auto-detect unlabeled code blocks", () => {
