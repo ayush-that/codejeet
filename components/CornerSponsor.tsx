@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import Image from "next/image";
 import { useSponsor } from "@/lib/use-sponsor";
 
 const DISMISSED_KEY = "codejeet-sponsor-dismissed";
@@ -61,11 +60,15 @@ export function CornerSponsor() {
       </span>
       <div className="mt-2 flex items-start gap-3 pr-3">
         {sponsor.logoPath && (
-          <Image
+          // Sponsor logos are small SVGs, so next/image only added client runtime without optimization.
+          // oxlint-disable-next-line nextjs/no-img-element
+          <img
             src={sponsor.logoPath}
             width={32}
             height={32}
             alt=""
+            decoding="async"
+            loading="lazy"
             className="h-8 w-8 object-contain"
           />
         )}
