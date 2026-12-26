@@ -34,6 +34,34 @@ describe("ProblemLink synchronous rendering", () => {
     );
   });
 
+  it("strips Next Link props from external links and preserves anchor attributes", () => {
+    const element = ProblemLink({
+      slug: "missing-problem",
+      availableSlugs,
+      prefetch: true,
+      replace: true,
+      scroll: false,
+      onNavigate: () => {},
+      target: "_blank",
+      rel: "noopener noreferrer",
+      children: "Missing",
+    });
+
+    assert.equal(element.type, "a");
+    assert.equal("prefetch" in element.props, false);
+    assert.equal("replace" in element.props, false);
+    assert.equal("scroll" in element.props, false);
+    assert.equal("onNavigate" in element.props, false);
+    assert.equal(element.props.target, "_blank");
+    assert.equal(element.props.rel, "noopener noreferrer");
+
+    const html = renderToStaticMarkup(element);
+    assert.ok(html.includes('target="_blank"'));
+    assert.ok(html.includes('rel="noopener noreferrer"'));
+    assert.ok(!html.includes("prefetch"));
+    assert.ok(!html.includes("onNavigate"));
+  });
+
   it("keeps the async fallback when availableSlugs is omitted", async () => {
     mock.method(fs, "readFile", async () => JSON.stringify(["two-sum"]));
 
