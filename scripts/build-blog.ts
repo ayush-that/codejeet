@@ -2,9 +2,12 @@ import fs from "fs/promises";
 import path from "path";
 import matter from "gray-matter";
 import { clampBlogDate } from "../lib/blog/dates";
+import { BLOG_SHARD_COUNT, blogShardId } from "../lib/blog/shards";
 
 const BLOG_DIR = path.join(process.cwd(), "content", "blog");
-const OUT_DIR = path.join(process.cwd(), "public", "data", "blog");
+const LEGACY_OUT_DIR = path.join(process.cwd(), "public", "data", "blog");
+const SHARD_DIR = path.join(process.cwd(), "public", "data", "blog-shards");
+const READ_CONCURRENCY = 32;
 
 export interface BlogPostJson {
   slug: string;
@@ -20,7 +23,7 @@ export interface BlogPostJson {
 async function main() {
   let files: string[];
   try {
-    files = (await fs.readdir(BLOG_DIR)).filter((f) => f.endsWith(".md"));
+    files = (await fs.readdir(BLOG_DIR)).filter((f) => f.endsWith(".md")).sort();
   } catch {
     console.warn("No content/blog directory found, skipping blog JSON generation");
     return;
@@ -40,34 +43,53 @@ async function main() {
     // blog-index.json is optional when build-data has not run yet
   }
 
-  await fs.mkdir(OUT_DIR, { recursive: true });
-
   const today = new Date().toISOString().split("T")[0];
+  const shards: Record<string, BlogPostJson>[] = Array.from(
+    { length: BLOG_SHARD_COUNT },
+    () => ({})
+  );
+
+  let cursor = 0;
   let written = 0;
-  for (const file of files) {
-    const slug = file.replace(/\.md$/, "");
-    const raw = await fs.readFile(path.join(BLOG_DIR, file), "utf8");
-    const { data, content } = matter(raw);
+  const workerCount = Math.min(READ_CONCURRENCY, files.length);
+  await Promise.all(
+    Array.from({ length: workerCount }, async () => {
+      while (cursor < files.length) {
+        const file = files[cursor++];
+        const slug = file.replace(/\.md$/, "");
+        const raw = await fs.readFile(path.join(BLOG_DIR, file), "utf8");
+        const { data, content } = matter(raw);
 
-    const rawDate = dateBySlug.get(slug) ?? (data.date as string) ?? "";
-    const date = clampBlogDate(rawDate, today);
+        const rawDate = dateBySlug.get(slug) ?? (data.date as string) ?? "";
+        const date = clampBlogDate(rawDate, today);
 
-    const post: BlogPostJson = {
-      slug,
-      title: (data.title as string) ?? "",
-      description: (data.description as string) ?? "",
-      date,
-      category: (data.category as string) ?? "",
-      content,
-    };
-    if (data.company) post.company = data.company as string;
-    if (Array.isArray(data.tags)) post.tags = data.tags as string[];
+        const post: BlogPostJson = {
+          slug,
+          title: (data.title as string) ?? "",
+          description: (data.description as string) ?? "",
+          date,
+          category: (data.category as string) ?? "",
+          content,
+        };
+        if (data.company) post.company = data.company as string;
+        if (Array.isArray(data.tags)) post.tags = data.tags as string[];
 
-    await fs.writeFile(path.join(OUT_DIR, `${slug}.json`), JSON.stringify(post));
-    written++;
-  }
+        shards[blogShardId(slug)][slug] = post;
+        written++;
+      }
+    })
+  );
 
-  console.log(`Wrote ${written} blog post(s) to ${path.relative(process.cwd(), OUT_DIR)}`);
+  await fs.rm(LEGACY_OUT_DIR, { recursive: true, force: true });
+  await fs.rm(SHARD_DIR, { recursive: true, force: true });
+  await fs.mkdir(SHARD_DIR, { recursive: true });
+  await Promise.all(
+    shards.map((shard, i) => fs.writeFile(path.join(SHARD_DIR, `${i}.json`), JSON.stringify(shard)))
+  );
+
+  console.log(
+    `Wrote ${written} blog post(s) across ${BLOG_SHARD_COUNT} shard(s) in ${path.relative(process.cwd(), SHARD_DIR)}`
+  );
 }
 
 main().catch((err) => {
