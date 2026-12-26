@@ -98,6 +98,7 @@ export default async function SystemDesignDetailPage({
                   <li key={c.slug} className="leading-6">
                     <Link
                       href={`/system-design/${encodeURIComponent(c.slug)}`}
+                      prefetch={false}
                       className={cn(
                         "hover:underline",
                         c.slug === slug ? "text-foreground" : "text-muted-foreground"
@@ -157,13 +158,14 @@ export default async function SystemDesignDetailPage({
                 const finalSrc = isAbsolute
                   ? rawSrc
                   : `/system-design/${encodeURIComponent(folder)}/${normalized}`;
+                const dims = !isAbsolute ? chapter.imageDimensions?.[normalized] : undefined;
                 return (
                   <Image
                     src={finalSrc}
                     alt={props.alt ?? ""}
-                    width={800}
-                    height={600}
-                    sizes="(max-width: 768px) 100vw, 800px"
+                    width={dims?.width ?? 800}
+                    height={dims?.height ?? 600}
+                    sizes="(max-width: 1024px) 100vw, 768px"
                     className="rounded-lg border my-4 max-w-full h-auto"
                   />
                 );
@@ -184,6 +186,7 @@ export default async function SystemDesignDetailPage({
                   <li key={c.slug} className="leading-6">
                     <Link
                       href={`/system-design/${encodeURIComponent(c.slug)}`}
+                      prefetch={false}
                       className={cn(
                         "hover:underline",
                         c.slug === slug ? "text-foreground" : "text-muted-foreground"

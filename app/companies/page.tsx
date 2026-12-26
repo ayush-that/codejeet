@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getAllCompanyProfiles } from "@/lib/pseo-data";
+import { COMPANIES_PAGE_SIZE, sortCompanySummaries } from "@/lib/companies-store";
 import { collectionJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
@@ -33,15 +34,9 @@ export function generateMetadata(): Metadata {
 
 export default async function CompaniesPage() {
   const profiles = await getAllCompanyProfiles();
-  const companies = Object.values(profiles)
-    .sort((a, b) => b.questionCount - a.questionCount)
-    .map(({ slug, displayName, questionCount, difficultyDist }) => ({
-      slug,
-      displayName,
-      questionCount,
-      difficultyDist,
-    }));
+  const companies = sortCompanySummaries(Object.values(profiles));
   const totalCompanies = companies.length;
+  const initialCompanies = companies.slice(0, COMPANIES_PAGE_SIZE);
 
   return (
     <div className="container mx-auto px-4 py-8 max-w-6xl">
@@ -57,7 +52,7 @@ export default async function CompaniesPage() {
       </header>
 
       {/* Client-side search + pagination + grid */}
-      <CompaniesClient companies={companies} />
+      <CompaniesClient initialCompanies={initialCompanies} totalCount={totalCompanies} />
 
       {/* JSON-LD */}
       <JsonLd

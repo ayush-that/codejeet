@@ -60,6 +60,7 @@ export default function TopicDropdown({
   const [initialOpen, setInitialOpen] = React.useState(false);
   const [pendingOpen] = React.useState(() => createPendingOpenTracker());
   const commandId = React.useId();
+  const selectedSet = React.useMemo(() => new Set(selectedOptions), [selectedOptions]);
   const mountedRef = React.useRef(true);
   React.useEffect(() => {
     mountedRef.current = true;
@@ -70,7 +71,7 @@ export default function TopicDropdown({
   }, [pendingOpen]);
 
   const toggleOption = (option: string) => {
-    if (selectedOptions.includes(option)) {
+    if (selectedSet.has(option)) {
       setSelectedOptions(selectedOptions.filter((item) => item !== option));
     } else {
       setSelectedOptions([...selectedOptions, option]);

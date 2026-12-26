@@ -29,6 +29,7 @@ export default function TopicDropdownMenu({
 }: TopicDropdownMenuProps) {
   const [open, setOpen] = React.useState(defaultOpen);
   const commandId = React.useId();
+  const selectedSet = React.useMemo(() => new Set(selectedOptions), [selectedOptions]);
 
   return (
     <Popover open={open} onOpenChange={setOpen}>
@@ -47,25 +48,27 @@ export default function TopicDropdownMenu({
         </Button>
       </PopoverTrigger>
       <PopoverContent align="start" className="w-[300px] p-0">
-        <Command id={commandId}>
-          <CommandInput placeholder={`Search ${(placeholder || "topics").toLowerCase()}...`} />
-          <CommandEmpty>No results found.</CommandEmpty>
-          <CommandGroup className="max-h-[300px] overflow-y-auto p-0">
-            {options.map((option) => (
-              <CommandItem
-                key={option}
-                value={option}
-                onSelect={() => {
-                  toggleOption(option);
-                }}
-                className="px-3"
-              >
-                {option}
-                {selectedOptions.includes(option) && <Check className="ml-auto h-4 w-4" />}
-              </CommandItem>
-            ))}
-          </CommandGroup>
-        </Command>
+        {open && (
+          <Command id={commandId}>
+            <CommandInput placeholder={`Search ${(placeholder || "topics").toLowerCase()}...`} />
+            <CommandEmpty>No results found.</CommandEmpty>
+            <CommandGroup className="max-h-[300px] overflow-y-auto p-0">
+              {options.map((option) => (
+                <CommandItem
+                  key={option}
+                  value={option}
+                  onSelect={() => {
+                    toggleOption(option);
+                  }}
+                  className="px-3"
+                >
+                  {option}
+                  {selectedSet.has(option) && <Check className="ml-auto h-4 w-4" />}
+                </CommandItem>
+              ))}
+            </CommandGroup>
+          </Command>
+        )}
       </PopoverContent>
     </Popover>
   );

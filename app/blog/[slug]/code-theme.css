@@ -3,8 +3,8 @@
 pre code,
 pre code.hljs {
   font-family:
-    "JetBrains Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono",
-    monospace;
+    var(--font-mono), "JetBrains Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+    "Liberation Mono", monospace;
   font-size: 0.875rem;
   line-height: 1.7;
 }
@@ -92,7 +92,7 @@ pre code.hljs {
 
 /* Inline code in prose */
 .prose :where(code):not(:where(pre *)) {
-  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-family: var(--font-mono), "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
   font-size: 0.85em;
   padding: 0.15em 0.35em;
   border-radius: 0.25rem;

@@ -98,7 +98,11 @@ export default async function ComparePage({ params }: { params: Promise<{ pair: 
         </p>
         {blogSlug && (
           <p className="mt-3">
-            <Link href={`/blog/${blogSlug}`} className="text-sm text-primary hover:underline">
+            <Link
+              href={`/blog/${blogSlug}`}
+              prefetch={false}
+              className="text-sm text-primary hover:underline"
+            >
               Read the full {companyA.displayName} vs {companyB.displayName} preparation guide →
             </Link>
           </p>
@@ -260,6 +264,7 @@ export default async function ComparePage({ params }: { params: Promise<{ pair: 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <Link
             href={`/company/${companyA.slug}`}
+            prefetch={false}
             className="flex items-center justify-between px-4 py-3 rounded-lg border border-border bg-card hover:bg-accent transition-colors"
           >
             <span className="text-sm font-medium text-card-foreground">
@@ -271,6 +276,7 @@ export default async function ComparePage({ params }: { params: Promise<{ pair: 
           </Link>
           <Link
             href={`/company/${companyB.slug}`}
+            prefetch={false}
             className="flex items-center justify-between px-4 py-3 rounded-lg border border-border bg-card hover:bg-accent transition-colors"
           >
             <span className="text-sm font-medium text-card-foreground">
@@ -282,6 +288,7 @@ export default async function ComparePage({ params }: { params: Promise<{ pair: 
           </Link>
           <Link
             href="/compare"
+            prefetch={false}
             className="flex items-center justify-between px-4 py-3 rounded-lg border border-border bg-card hover:bg-accent transition-colors sm:col-span-2"
           >
             <span className="text-sm font-medium text-card-foreground">
@@ -335,6 +342,7 @@ function CompanyCard({
     <div className="rounded-lg border border-border bg-card p-5">
       <Link
         href={`/company/${slug}`}
+        prefetch={false}
         className="text-lg font-semibold text-foreground hover:underline"
       >
         {displayName}

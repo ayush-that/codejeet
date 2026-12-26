@@ -1,4 +1,5 @@
 import fs from "fs/promises";
+import { pathToFileURL } from "node:url";
 import path from "path";
 import matter from "gray-matter";
 import { writeIfChanged } from "./write-if-changed";
@@ -22,6 +23,20 @@ interface SystemDesignChapter {
   heading?: string;
   video?: string;
   content: string;
+  imageDimensions?: Record<string, { width: number; height: number }>;
+}
+
+export function readPngDimensions(buf: Buffer): { width: number; height: number } | null {
+  if (buf.length < 24) return null;
+  const signature = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a];
+  for (let i = 0; i < 8; i++) {
+    if (buf[i] !== signature[i]) return null;
+  }
+  if (buf.toString("ascii", 12, 16) !== "IHDR") return null;
+  const width = buf.readUInt32BE(16);
+  const height = buf.readUInt32BE(20);
+  if (width === 0 || height === 0) return null;
+  return { width, height };
 }
 
 function extractHeading(content: string): string | undefined {
@@ -71,7 +86,40 @@ async function main() {
       const content = parsed.content;
       const heading = extractHeading(content);
       const order = computeOrder(folder, heading, title);
-      chapters.push({ order, folder, slug, title, heading, video, content });
+      const imageDimensions: Record<string, { width: number; height: number }> = {};
+      const imagesDir = path.join(dirPath, "images");
+      let imageFiles: string[] = [];
+      try {
+        imageFiles = await fs.readdir(imagesDir);
+      } catch (error) {
+        if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+      }
+      for (const imageFile of imageFiles) {
+        if (!imageFile.toLowerCase().endsWith(".png")) continue;
+        const imagePath = path.join(imagesDir, imageFile);
+        try {
+          const buf = await fs.readFile(imagePath);
+          const dims = readPngDimensions(buf);
+          if (dims) imageDimensions[`images/${imageFile}`] = dims;
+        } catch (error) {
+          console.warn(
+            `Failed to read PNG dimensions for ${imagePath}: ${(error as Error).message}`
+          );
+        }
+      }
+      const sortedDimensions = Object.fromEntries(
+        Object.entries(imageDimensions).sort(([a], [b]) => a.localeCompare(b))
+      );
+      chapters.push({
+        order,
+        folder,
+        slug,
+        title,
+        heading,
+        video,
+        content,
+        ...(Object.keys(sortedDimensions).length > 0 ? { imageDimensions: sortedDimensions } : {}),
+      });
     } catch (err) {
       console.warn(`Skipping system-design folder ${folder}: ${(err as Error).message}`);
     }
@@ -98,6 +146,8 @@ async function main() {
     "  video?: string;\n" +
     "  /** Markdown body (frontmatter stripped). */\n" +
     "  content: string;\n" +
+    "  /** Exact pixel dimensions of bundled PNGs, keyed by normalized relative path. */\n" +
+    "  imageDimensions?: Record<string, { width: number; height: number }>;\n" +
     "}\n\n";
   const body = `export const SYSTEM_DESIGN_CHAPTERS: SystemDesignChapter[] = ${JSON.stringify(
     chapters,
@@ -119,7 +169,9 @@ async function main() {
   );
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}
