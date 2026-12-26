@@ -4,6 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import { describe, it } from "node:test";
 import { loadAllQuestions } from "../lib/data";
+import { loadCompanyProfileAndFilterType } from "../components/CompanyFilterPage";
 import { capitalizeWords } from "../utils/utils";
 
 const CSV_HEADER = "ID,Title,URL,Is Premium,Acceptance %,Difficulty,Frequency %,Topics,Timeframe\n";
@@ -85,7 +86,6 @@ describe("company filter page rendering", () => {
     const source = fs.readFileSync("components/CompanyFilterPage.tsx", "utf8");
     assert.ok(!source.includes("getAllCompanyProfiles"), "getAllCompanyProfiles import remains");
     assert.ok(source.includes('import { capitalizeWords } from "@/utils/utils"'));
-    assert.ok(source.includes("Promise.all(["));
   });
 
   it("capitalizes every committed company slug and matches generated display names", () => {
@@ -112,5 +112,90 @@ describe("company filter page rendering", () => {
       (slug) => capitalizeWords(slug) !== index[slug].displayName
     );
     assert.deepEqual(mismatches, []);
+  });
+});
+
+describe("normalizeUrl dot-segment parity with new URL", () => {
+  it("matches new URL().pathname for literal and encoded dot segments", async () => {
+    const urls = [
+      "https://leetcode.com/problems/../two-sum/",
+      "https://leetcode.com/problems/%2e%2e/two-sum/",
+      "https://leetcode.com/problems/./two-sum/",
+      "https://leetcode.com/problems/two-sum/",
+      "https://leetcode.com/problems/two-sum/?envType=study-plan-v2",
+    ];
+    const rows = urls
+      .map((url, i) => `${i + 1},T${i + 1},${url},N,50.0%,Easy,80.0%,Array,all\n`)
+      .join("");
+    const dir = fixtureDir({ "acme.csv": CSV_HEADER + rows });
+    try {
+      const { questions } = await loadAllQuestions(dir);
+      for (const [i, url] of urls.entries()) {
+        const expected = `https://leetcode.com${new URL(url).pathname}`;
+        assert.equal(questions[i].link, expected, `mismatch for ${url}`);
+        assert.equal(questions[i].URL, new URL(url).pathname, `mismatch for ${url}`);
+      }
+    } finally {
+      fs.rmSync(dir, { recursive: true, force: true });
+    }
+  });
+});
+
+describe("loadCompanyProfileAndFilterType", () => {
+  const profile = { displayName: "Acme", questions: [], slug: "acme" } as never;
+
+  function controllable<T>() {
+    let resolve!: (value: T) => void;
+    let reject!: (error: Error) => void;
+    const promise = new Promise<T>((res, rej) => {
+      resolve = res;
+      reject = rej;
+    });
+    return { promise, resolve, reject };
+  }
+
+  it("starts both lookups before either resolves", async () => {
+    const started: string[] = [];
+    const profileCtl = controllable<typeof profile>();
+    const filterCtl = controllable<"topic">();
+    const resultPromise = loadCompanyProfileAndFilterType("acme", "array", {
+      getCompanyProfile: async () => {
+        started.push("profile");
+        return profileCtl.promise;
+      },
+      resolveFilterType: async () => {
+        started.push("filter");
+        return filterCtl.promise;
+      },
+    });
+    assert.deepEqual(started.sort(), ["filter", "profile"]);
+    profileCtl.resolve(profile);
+    filterCtl.resolve("topic");
+    const result = await resultPromise;
+    assert.equal(result?.profile, profile);
+    assert.equal(result?.filterType, "topic");
+  });
+
+  it("returns null for an unknown company without unhandled rejection when the filter lookup rejects", async () => {
+    const result = await loadCompanyProfileAndFilterType("unknown", "array", {
+      getCompanyProfile: async () => null,
+      resolveFilterType: async () => {
+        throw new Error("filter boom");
+      },
+    });
+    assert.equal(result, null);
+    await new Promise((resolve) => setImmediate(resolve));
+  });
+
+  it("surfaces the filter lookup rejection for a known company", async () => {
+    await assert.rejects(
+      loadCompanyProfileAndFilterType("acme", "array", {
+        getCompanyProfile: async () => profile,
+        resolveFilterType: async () => {
+          throw new Error("filter boom");
+        },
+      }),
+      /filter boom/
+    );
   });
 });

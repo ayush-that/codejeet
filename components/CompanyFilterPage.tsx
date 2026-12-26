@@ -74,18 +74,35 @@ function canonicalFor(slug: string, filter: string, page: number): string {
   return `https://codejeet.com${companyFilterPagePath(slug, filter, page)}`;
 }
 
+export async function loadCompanyProfileAndFilterType(
+  slug: string,
+  filter: string,
+  deps: {
+    getCompanyProfile: typeof getCompanyProfile;
+    resolveFilterType: typeof resolveFilterType;
+  } = { getCompanyProfile, resolveFilterType }
+): Promise<{
+  profile: NonNullable<Awaited<ReturnType<typeof getCompanyProfile>>>;
+  filterType: FilterType;
+} | null> {
+  const profilePromise = deps.getCompanyProfile(slug);
+  const filterTypePromise = deps.resolveFilterType(filter);
+  // Keep the 404 intact when the slug is unknown even if the lookup rejects.
+  filterTypePromise.catch(() => {});
+  const profile = await profilePromise;
+  if (!profile) return null;
+  const filterType = await filterTypePromise;
+  return { profile, filterType };
+}
+
 export async function companyFilterMetadata(
   slug: string,
   filter: string,
   page = 1
 ): Promise<Metadata> {
-  const profilePromise = getCompanyProfile(slug);
-  const filterTypePromise = resolveFilterType(filter);
-  // Keep the 404 intact when the slug is unknown even if the lookup rejects.
-  filterTypePromise.catch(() => {});
-  const profile = await profilePromise;
-  if (!profile) return notFound();
-  const filterType = await filterTypePromise;
+  const loaded = await loadCompanyProfileAndFilterType(slug, filter);
+  if (!loaded) return notFound();
+  const { profile, filterType } = loaded;
 
   const { displayName, questions } = profile;
 
