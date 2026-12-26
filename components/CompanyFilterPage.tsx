@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
-  getAllCompanyProfiles,
   getCompanyProfile,
   getFilterTypeLookup,
   getProblem,
   getProblemCompanies,
   getTopicProfile,
 } from "@/lib/pseo-data";
+import { capitalizeWords } from "@/utils/utils";
 import { collectionJsonLd, problemJsonLd } from "@/lib/seo";
 import {
   COMPANY_FILTER_QUESTIONS_PER_PAGE,
@@ -74,15 +74,36 @@ function canonicalFor(slug: string, filter: string, page: number): string {
   return `https://codejeet.com${companyFilterPagePath(slug, filter, page)}`;
 }
 
+export async function loadCompanyProfileAndFilterType(
+  slug: string,
+  filter: string,
+  deps: {
+    getCompanyProfile: typeof getCompanyProfile;
+    resolveFilterType: typeof resolveFilterType;
+  } = { getCompanyProfile, resolveFilterType }
+): Promise<{
+  profile: NonNullable<Awaited<ReturnType<typeof getCompanyProfile>>>;
+  filterType: FilterType;
+} | null> {
+  const profilePromise = deps.getCompanyProfile(slug);
+  const filterTypePromise = deps.resolveFilterType(filter);
+  // Keep the 404 intact when the slug is unknown even if the lookup rejects.
+  filterTypePromise.catch(() => {});
+  const profile = await profilePromise;
+  if (!profile) return null;
+  const filterType = await filterTypePromise;
+  return { profile, filterType };
+}
+
 export async function companyFilterMetadata(
   slug: string,
   filter: string,
   page = 1
 ): Promise<Metadata> {
-  const profile = await getCompanyProfile(slug);
-  if (!profile) return notFound();
+  const loaded = await loadCompanyProfileAndFilterType(slug, filter);
+  if (!loaded) return notFound();
+  const { profile, filterType } = loaded;
 
-  const filterType = await resolveFilterType(filter);
   const { displayName, questions } = profile;
 
   if (filterType === "topic") {
@@ -524,11 +545,7 @@ async function ProblemFilterView({
   const companyQuestion = questions.find((q) => q.slug === filter);
   if (!companyQuestion) return notFound();
 
-  const problem = await getProblem(filter);
-  const [companiesMap, companyProfiles] = await Promise.all([
-    getProblemCompanies(),
-    getAllCompanyProfiles(),
-  ]);
+  const [problem, companiesMap] = await Promise.all([getProblem(filter), getProblemCompanies()]);
   const otherCompanies = (companiesMap[filter] ?? []).filter((c) => c !== slug);
 
   const description = problem?.question
@@ -621,7 +638,7 @@ async function ProblemFilterView({
                 prefetch={false}
                 className="px-2 py-1 rounded-full text-xs bg-secondary text-secondary-foreground hover:bg-accent transition-colors"
               >
-                {companyProfiles[companySlug]?.displayName ?? companySlug}
+                {capitalizeWords(companySlug)}
               </Link>
             ))}
             {otherCompanies.length > 20 && (

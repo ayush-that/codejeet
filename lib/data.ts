@@ -109,17 +109,73 @@ const deriveSlug = (
   return `${company ?? "question"}-${index ?? 0}`;
 };
 
+const LEETCODE_HOSTS = ["https://leetcode.com", "http://leetcode.com"];
+// Characters that percent-decode/encode identically through new URL().pathname,
+// so slicing is byte-for-byte the same result without constructing a URL.
+// Dots and percent signs are excluded so dot segments (literal or encoded)
+// always fall back to new URL() normalization.
+const PLAIN_PATH = /^\/[A-Za-z0-9\-_~/!$&'()*+,;=]*$/;
+
+const fastLeetcodePathname = (trimmed: string): string | null => {
+  for (const host of LEETCODE_HOSTS) {
+    if (!trimmed.startsWith(host)) continue;
+    let rest = trimmed.slice(host.length);
+    const cutoff = rest.search(/[?#]/);
+    if (cutoff >= 0) rest = rest.slice(0, cutoff);
+    if (rest === "") return "/";
+    if (PLAIN_PATH.test(rest)) return rest;
+    return null;
+  }
+  return null;
+};
+
 const normalizeUrl = (url?: string, slug?: string) => {
   if (url && url.trim() !== "") {
     const trimmed = url.trim();
     if (trimmed.startsWith("http://") || trimmed.startsWith("https://")) {
-      return new URL(trimmed).pathname;
+      return fastLeetcodePathname(trimmed) ?? new URL(trimmed).pathname;
     }
     return trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
   }
 
   return slug ? `/problems/${slug}` : "/";
 };
+
+function toQuestionRow(
+  record: RawCsvRecord,
+  index: number,
+  companySlug: string
+): QuestionWithDetails {
+  const slug = deriveSlug(record.URL, record.Title, record.ID, companySlug, index);
+  const id = Number.parseInt(record.ID || "", 10);
+  const acceptanceNumeric = parsePercentage(record["Acceptance %"]);
+  const frequencyNumeric = parsePercentage(record["Frequency %"]);
+  const topicsArray = (record.Topics || "")
+    .split(",")
+    .map((topic) => topic.trim())
+    .filter(Boolean);
+
+  return {
+    id: Number.isFinite(id) ? id : index + 1,
+    slug,
+    title: record.Title || slug,
+    difficulty: normalizeDifficulty(record.Difficulty),
+    Difficulty: normalizeDifficulty(record.Difficulty),
+    acceptance_rate: acceptanceNumeric,
+    link: `https://leetcode.com${normalizeUrl(record.URL, slug)}`,
+    company: companySlug,
+    frequency: frequencyNumeric,
+    timeframe: normalizeTimeframe(record.Timeframe),
+    topics: topicsArray,
+    "Acceptance %": ensurePercentString(record["Acceptance %"], acceptanceNumeric),
+    "Frequency %": ensurePercentString(record["Frequency %"], frequencyNumeric),
+    Topics: topicsArray.join(", "),
+    ID: slug || `${companySlug}-${index + 1}`,
+    Title: record.Title || slug,
+    URL: normalizeUrl(record.URL, slug),
+    "Is Premium": normalizePremium(record["Is Premium"]),
+  };
+}
 
 export async function loadAllQuestions(companiesDir = DATA_DIR): Promise<{
   questions: QuestionWithDetails[];
@@ -130,62 +186,59 @@ export async function loadAllQuestions(companiesDir = DATA_DIR): Promise<{
   }
 
   const files = await fs.readdir(companiesDir);
-  const csvFiles = files.filter((file) => file.toLowerCase().endsWith(".csv"));
+  const csvFiles = files
+    .filter((file) => file.toLowerCase().endsWith(".csv"))
+    .sort((a, b) => a.localeCompare(b));
 
   const questions: QuestionWithDetails[] = [];
   const companies: string[] = [];
   const failures: string[] = [];
 
-  for (const file of csvFiles) {
-    const companySlug = file.replace(/\.csv$/i, "");
-    const filePath = path.join(companiesDir, file);
-    let records: RawCsvRecord[];
-    try {
-      const content = await fs.readFile(filePath, "utf8");
-      records = parse(content, {
-        columns: true,
-        skip_empty_lines: true,
-        trim: true,
-      }) as RawCsvRecord[];
-    } catch (error) {
-      const detail = error instanceof Error ? error.message : String(error);
-      console.error(`Failed to load company ${file}: ${detail}`);
-      failures.push(`${file}: ${detail}`);
+  // Read and parse with bounded concurrency; results are consumed in sorted
+  // file order below, so output rows stay deterministic.
+  const IO_CONCURRENCY = 32;
+  const parsed: (
+    | { companySlug: string; rows: QuestionWithDetails[] }
+    | { file: string; detail: string }
+  )[] = new Array(csvFiles.length);
+  let cursor = 0;
+  async function worker() {
+    while (cursor < csvFiles.length) {
+      const i = cursor++;
+      const file = csvFiles[i];
+      const filePath = path.join(companiesDir, file);
+      try {
+        const content = await fs.readFile(filePath, "utf8");
+        const records = parse(content, {
+          columns: true,
+          skip_empty_lines: true,
+          trim: true,
+        }) as RawCsvRecord[];
+        const companySlug = file.replace(/\.csv$/i, "");
+        // Convert immediately so raw CSV objects are GC-eligible once the
+        // parse result goes out of scope instead of all 700 files' raw records
+        // staying alive until every file is read.
+        parsed[i] = {
+          companySlug,
+          rows: records.map((record, index) => toQuestionRow(record, index, companySlug)),
+        };
+      } catch (error) {
+        parsed[i] = { file, detail: error instanceof Error ? error.message : String(error) };
+      }
+    }
+  }
+  await Promise.all(
+    Array.from({ length: Math.min(IO_CONCURRENCY, csvFiles.length) }, () => worker())
+  );
+
+  for (const result of parsed) {
+    if ("detail" in result) {
+      console.error(`Failed to load company ${result.file}: ${result.detail}`);
+      failures.push(`${result.file}: ${result.detail}`);
       continue;
     }
-    companies.push(companySlug);
-
-    records.forEach((record, index) => {
-      const slug = deriveSlug(record.URL, record.Title, record.ID, companySlug, index);
-      const id = Number.parseInt(record.ID || "", 10);
-      const acceptanceNumeric = parsePercentage(record["Acceptance %"]);
-      const frequencyNumeric = parsePercentage(record["Frequency %"]);
-      const topicsArray = (record.Topics || "")
-        .split(",")
-        .map((topic) => topic.trim())
-        .filter(Boolean);
-
-      questions.push({
-        id: Number.isFinite(id) ? id : index + 1,
-        slug,
-        title: record.Title || slug,
-        difficulty: normalizeDifficulty(record.Difficulty),
-        Difficulty: normalizeDifficulty(record.Difficulty),
-        acceptance_rate: acceptanceNumeric,
-        link: `https://leetcode.com${normalizeUrl(record.URL, slug)}`,
-        company: companySlug,
-        frequency: frequencyNumeric,
-        timeframe: normalizeTimeframe(record.Timeframe),
-        topics: topicsArray,
-        "Acceptance %": ensurePercentString(record["Acceptance %"], acceptanceNumeric),
-        "Frequency %": ensurePercentString(record["Frequency %"], frequencyNumeric),
-        Topics: topicsArray.join(", "),
-        ID: slug || `${companySlug}-${index + 1}`,
-        Title: record.Title || slug,
-        URL: normalizeUrl(record.URL, slug),
-        "Is Premium": normalizePremium(record["Is Premium"]),
-      });
-    });
+    companies.push(result.companySlug);
+    questions.push(...result.rows);
   }
 
   if (failures.length > 0) {
