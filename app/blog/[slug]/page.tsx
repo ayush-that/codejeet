@@ -6,19 +6,16 @@ import { ContentSponsor } from "@/components/AdPlacements";
 import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
 import rehypeSlug from "rehype-slug";
-import rehypeHighlight from "rehype-highlight";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CodeTabs } from "@/components/blog/CodeTabs";
 import { MermaidDiagram } from "@/components/blog/MermaidDiagram";
 import { comparePairFromBlogSlug } from "@/lib/compare";
 import { getBlogIndex, getBlogPost } from "@/lib/blog-data";
+import { sharedRehypeHighlight } from "@/lib/markdown-highlight";
 import "./code-theme.css";
 
 export const dynamicParams = true;
-
-const highlight = rehypeHighlight();
-const sharedHighlight = () => highlight;
 
 export function generateStaticParams() {
   return [];
@@ -120,7 +117,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <div className="prose dark:prose-invert max-w-none prose-headings:mt-8 prose-headings:mb-3 prose-p:my-3 prose-ul:my-3 prose-ol:my-3 prose-li:my-1 prose-pre:my-4 prose-table:my-4 prose-a:text-primary">
           <ReactMarkdown
             remarkPlugins={[remarkGfm]}
-            rehypePlugins={[rehypeRaw, rehypeSlug, sharedHighlight]}
+            rehypePlugins={[rehypeRaw, rehypeSlug, sharedRehypeHighlight]}
             components={{
               a: ({ href, children }) => {
                 if (href?.startsWith("/")) {

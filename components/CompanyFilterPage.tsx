@@ -19,7 +19,7 @@ import {
 } from "@/lib/company-filter-pagination";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
-import { ProblemLink } from "@/components/seo/ProblemLink";
+import { ProblemLink, getAvailableProblemSlugs } from "@/components/seo/ProblemLink";
 import { DifficultyBadge } from "@/components/ui/difficulty-badge";
 
 const DIFFICULTY_LABELS: Record<string, string> = {
@@ -173,21 +173,46 @@ export async function CompanyFilterPage({
   filter: string;
   page?: number;
 }) {
-  const profile = await getCompanyProfile(slug);
+  const [profile, filterType, availableSlugs] = await Promise.all([
+    getCompanyProfile(slug),
+    resolveFilterType(filter),
+    getAvailableProblemSlugs(),
+  ]);
   if (!profile) return notFound();
 
-  const filterType = await resolveFilterType(filter);
-
   if (filterType === "topic") {
-    return <TopicFilterView slug={slug} filter={filter} profile={profile} page={page} />;
+    return (
+      <TopicFilterView
+        slug={slug}
+        filter={filter}
+        profile={profile}
+        page={page}
+        availableSlugs={availableSlugs}
+      />
+    );
   }
 
   if (filterType === "difficulty") {
-    return <DifficultyFilterView slug={slug} filter={filter} profile={profile} page={page} />;
+    return (
+      <DifficultyFilterView
+        slug={slug}
+        filter={filter}
+        profile={profile}
+        page={page}
+        availableSlugs={availableSlugs}
+      />
+    );
   }
 
   if (page > 1) return notFound();
-  return <ProblemFilterView slug={slug} filter={filter} profile={profile} />;
+  return (
+    <ProblemFilterView
+      slug={slug}
+      filter={filter}
+      profile={profile}
+      availableSlugs={availableSlugs}
+    />
+  );
 }
 
 export async function listedCompanyFilterCount(
@@ -272,11 +297,13 @@ async function TopicFilterView({
   filter,
   profile,
   page,
+  availableSlugs,
 }: {
   slug: string;
   filter: string;
   profile: CompanyProfile;
   page: number;
+  availableSlugs: ReadonlySet<string>;
 }) {
   const { displayName, questions } = profile;
   const topicLabel = await topicLabelFor(filter, questions);
@@ -328,7 +355,7 @@ async function TopicFilterView({
 
       <section aria-label="Questions">
         <h2 className="text-lg font-semibold mb-4">Questions</h2>
-        <QuestionTable questions={pageQuestions} />
+        <QuestionTable questions={pageQuestions} availableSlugs={availableSlugs} />
         <QuestionPagination
           slug={slug}
           filter={filter}
@@ -370,11 +397,13 @@ function DifficultyFilterView({
   filter,
   profile,
   page,
+  availableSlugs,
 }: {
   slug: string;
   filter: string;
   profile: CompanyProfile;
   page: number;
+  availableSlugs: ReadonlySet<string>;
 }) {
   const { displayName, questions } = profile;
   const diffLabel = DIFFICULTY_LABELS[filter] ?? filter;
@@ -442,7 +471,7 @@ function DifficultyFilterView({
 
       <section aria-label="Questions">
         <h2 className="text-lg font-semibold mb-4">Questions</h2>
-        <QuestionTable questions={pageQuestions} />
+        <QuestionTable questions={pageQuestions} availableSlugs={availableSlugs} />
         <QuestionPagination
           slug={slug}
           filter={filter}
@@ -483,10 +512,12 @@ async function ProblemFilterView({
   slug,
   filter,
   profile,
+  availableSlugs,
 }: {
   slug: string;
   filter: string;
   profile: CompanyProfile;
+  availableSlugs: ReadonlySet<string>;
 }) {
   const { displayName, questions } = profile;
 
@@ -607,6 +638,7 @@ async function ProblemFilterView({
       <div className="mb-8">
         <ProblemLink
           slug={filter}
+          availableSlugs={availableSlugs}
           className="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium bg-primary text-primary-foreground hover:bg-primary/90 transition-colors"
         >
           {problem ? "View Full Problem" : "View on LeetCode"}
@@ -668,7 +700,13 @@ async function ProblemFilterView({
   );
 }
 
-function QuestionTable({ questions }: { questions: CompanyQuestion[] }) {
+function QuestionTable({
+  questions,
+  availableSlugs,
+}: {
+  questions: CompanyQuestion[];
+  availableSlugs: ReadonlySet<string>;
+}) {
   return (
     <div className="overflow-x-auto rounded-lg border">
       <table className="w-full text-sm">
@@ -689,7 +727,11 @@ function QuestionTable({ questions }: { questions: CompanyQuestion[] }) {
               }`}
             >
               <td className="px-4 py-3">
-                <ProblemLink slug={q.slug} className="font-medium text-foreground hover:underline">
+                <ProblemLink
+                  slug={q.slug}
+                  availableSlugs={availableSlugs}
+                  className="font-medium text-foreground hover:underline"
+                >
                   {q.title}
                 </ProblemLink>
               </td>

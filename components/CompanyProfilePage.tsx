@@ -17,7 +17,15 @@ const paginationControlClass =
   "inline-flex h-8 items-center justify-center whitespace-nowrap rounded-[2px] border border-border bg-card px-3 text-xs font-medium text-foreground transition-colors";
 const paginationLinkClass = `${paginationControlClass} hover:border-foreground/40 hover:bg-accent`;
 
-export function CompanyProfilePage({ profile, page }: { profile: CompanyProfile; page: number }) {
+export function CompanyProfilePage({
+  profile,
+  page,
+  availableSlugs,
+}: {
+  profile: CompanyProfile;
+  page: number;
+  availableSlugs: ReadonlySet<string>;
+}) {
   const { slug, displayName, questionCount, difficultyDist, topTopics, questions } = profile;
   const pageCount = companyPageCount(questionCount);
   const displayQuestions = companyQuestionsForPage(questions, page);
@@ -114,6 +122,7 @@ export function CompanyProfilePage({ profile, page }: { profile: CompanyProfile;
                   <td className="px-4 py-3">
                     <ProblemLink
                       slug={q.slug}
+                      availableSlugs={availableSlugs}
                       className="font-medium text-foreground hover:underline"
                     >
                       {q.title}
