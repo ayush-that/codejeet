@@ -121,15 +121,33 @@ describe("getRelatedBlogPosts", () => {
     if (!fs.existsSync(realIndex)) {
       return;
     }
-    const posts = await getBlogIndex();
-    const categories = [...new Set(posts.map((post) => post.category))];
-    for (const category of categories) {
-      const inCategory = posts.filter((post) => post.category === category);
-      for (const sample of inCategory.slice(0, 4)) {
-        const expected = inCategory.filter((post) => post.slug !== sample.slug).slice(0, 3);
-        const actual = await getRelatedBlogPosts(sample.slug, category);
-        assert.deepEqual(actual, expected, `${category}/${sample.slug}`);
+    const realRelated = path.join(process.cwd(), "public", "data", "blog-related.json");
+    assert.ok(
+      fs.existsSync(realRelated),
+      "blog-index.json exists but blog-related.json is missing"
+    );
+
+    // Copy only blog-related.json into an isolated fixture: a missing or broken
+    // prebuilt file cannot pass silently through the fallback, since there is
+    // no blog-index.json to fall back to.
+    const { dir, cleanup } = (() => {
+      const dir = fs.mkdtempSync(path.join(os.tmpdir(), "blog-related-real-"));
+      fs.copyFileSync(realRelated, path.join(dir, "blog-related.json"));
+      return { dir, cleanup: () => fs.rmSync(dir, { recursive: true, force: true }) };
+    })();
+    try {
+      const posts = await getBlogIndex();
+      const categories = [...new Set(posts.map((post) => post.category))];
+      for (const category of categories) {
+        const inCategory = posts.filter((post) => post.category === category);
+        for (const sample of inCategory.slice(0, 4)) {
+          const expected = inCategory.filter((post) => post.slug !== sample.slug).slice(0, 3);
+          const actual = await getRelatedBlogPosts(sample.slug, category, 3, dir);
+          assert.deepEqual(actual, expected, `${category}/${sample.slug}`);
+        }
       }
+    } finally {
+      cleanup();
     }
   });
 });
