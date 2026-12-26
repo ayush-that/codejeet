@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
+import { SponsorLink } from "@/components/SponsorLink";
 import { useSponsor } from "@/lib/use-sponsor";
 
 const DISMISSED_KEY = "codejeet-sponsor-dismissed";
@@ -75,14 +76,12 @@ export function CornerSponsor() {
         <p className="text-sm font-semibold leading-snug text-foreground">{sponsor.headline}</p>
       </div>
       <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{sponsor.description}</p>
-      <a
+      <SponsorLink
         href={sponsor.href}
-        target="_blank"
-        rel="sponsored noopener noreferrer"
         className="mt-3 inline-block text-xs font-medium underline underline-offset-4"
       >
         Visit {sponsor.advertiser}
-      </a>
+      </SponsorLink>
     </aside>
   );
 }
