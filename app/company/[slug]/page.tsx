@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getCompanyProfile } from "@/lib/pseo-data";
+import { getAvailableProblemSlugs } from "@/components/seo/ProblemLink";
 import { companyMetadata } from "@/lib/seo";
 import { CompanyProfilePage } from "@/components/CompanyProfilePage";
 
@@ -35,8 +36,11 @@ export async function generateMetadata({
 
 export default async function CompanyPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const profile = await getCompanyProfile(slug);
+  const [profile, availableSlugs] = await Promise.all([
+    getCompanyProfile(slug),
+    getAvailableProblemSlugs(),
+  ]);
   if (!profile) return notFound();
 
-  return <CompanyProfilePage profile={profile} page={1} />;
+  return <CompanyProfilePage profile={profile} page={1} availableSlugs={availableSlugs} />;
 }

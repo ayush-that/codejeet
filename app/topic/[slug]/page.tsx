@@ -5,7 +5,7 @@ import { getAllTopicProfiles, getTopicProfile } from "@/lib/pseo-data";
 import { topicMetadata, collectionJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
-import { ProblemLink } from "@/components/seo/ProblemLink";
+import { ProblemLink, getAvailableProblemSlugs } from "@/components/seo/ProblemLink";
 import { DifficultyBadge } from "@/components/ui/difficulty-badge";
 
 // Prerender known topics; SSR unknown/cache-miss on demand (runtime-safe data).
@@ -41,7 +41,10 @@ export async function generateMetadata({
 
 export default async function TopicPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const profile = await getTopicProfile(slug);
+  const [profile, availableSlugs] = await Promise.all([
+    getTopicProfile(slug),
+    getAvailableProblemSlugs(),
+  ]);
   if (!profile) return notFound();
 
   const { name, questionCount, difficultyDist, topCompanies, questions } = profile;
@@ -132,6 +135,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
                   <td className="px-4 py-3">
                     <ProblemLink
                       slug={q.slug}
+                      availableSlugs={availableSlugs}
                       className="font-medium text-foreground hover:underline"
                     >
                       {q.title}
