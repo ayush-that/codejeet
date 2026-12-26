@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState, useSyncExternalStore } from "react";
+import { useDeferredValue, useMemo, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -12,6 +12,9 @@ import {
   blogStatusCopy,
   retryBlog,
   BLOG_PAGE_SIZE,
+  filterBlogPosts,
+  needsFullBlogIndex,
+  preloadBlogIndex,
   type BlogPost,
   type BlogStore,
 } from "@/lib/blog-store";
@@ -46,7 +49,8 @@ export function BlogClient({
   const [category, setCategory] = useState("all");
   const [search, setSearch] = useState("");
   const [page, setPage] = useState(1);
-  const needsFullIndex = category !== "all" || search.trim() !== "" || page > 1;
+  const deferredSearch = useDeferredValue(search);
+  const needsFullIndex = needsFullBlogIndex(category, search, deferredSearch, page);
   const snapshot = useSyncExternalStore(
     needsFullIndex ? subscribeToBlog : subscribeIdle,
     needsFullIndex ? getBlogSnapshot : getIdleSnapshot,
@@ -65,17 +69,10 @@ export function BlogClient({
     setPage(1);
   }
 
-  const filtered = useMemo(() => {
-    let result = posts;
-    if (category !== "all") {
-      result = result.filter((p) => p.category === category);
-    }
-    if (search.trim()) {
-      const q = search.toLowerCase();
-      result = result.filter((p) => p.title.toLowerCase().includes(q));
-    }
-    return result;
-  }, [posts, category, search]);
+  const filtered = useMemo(
+    () => filterBlogPosts(posts, category, deferredSearch),
+    [posts, category, deferredSearch]
+  );
 
   const matchCount = needsFullIndex ? filtered.length : totalCount;
   const totalPages = Math.max(1, Math.ceil(matchCount / BLOG_PAGE_SIZE));
@@ -98,6 +95,8 @@ export function BlogClient({
               key={cat.value}
               variant={category === cat.value ? "default" : "outline"}
               size="sm"
+              onMouseEnter={cat.value !== "all" ? preloadBlogIndex : undefined}
+              onFocus={cat.value !== "all" ? preloadBlogIndex : undefined}
               onClick={() => updateCategory(cat.value)}
             >
               {cat.label}
@@ -107,6 +106,8 @@ export function BlogClient({
         <Input
           placeholder="Search posts..."
           value={search}
+          onMouseEnter={preloadBlogIndex}
+          onFocus={preloadBlogIndex}
           onChange={(e) => updateSearch(e.target.value)}
           className="sm:ml-auto sm:max-w-xs"
         />
@@ -178,6 +179,8 @@ export function BlogClient({
                 variant="outline"
                 size="sm"
                 disabled={currentPage >= totalPages}
+                onMouseEnter={preloadBlogIndex}
+                onFocus={preloadBlogIndex}
                 onClick={() => setPage((p) => p + 1)}
               >
                 Next
