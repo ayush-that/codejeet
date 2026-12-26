@@ -14,6 +14,26 @@ interface TopicDropdownProps {
 
 type MenuModule = typeof import("./TopicDropdownMenu");
 
+// Tracks a click that is still waiting on the menu chunk. Escape, blur, or
+// unmount before the load resolves cancels the pop-open while still mounting
+// the menu closed so future clicks are instant.
+export function createPendingOpenTracker() {
+  let pending = false;
+  return {
+    markPending() {
+      pending = true;
+    },
+    cancel() {
+      pending = false;
+    },
+    consume() {
+      const value = pending;
+      pending = false;
+      return value;
+    },
+  };
+}
+
 export function createMenuLoader(
   loader: () => Promise<MenuModule> = () => import("./TopicDropdownMenu")
 ): () => Promise<MenuModule> {
@@ -37,14 +57,17 @@ export default function TopicDropdown({
   placeholder,
 }: TopicDropdownProps) {
   const [Menu, setMenu] = React.useState<MenuModule["default"] | null>(null);
+  const [initialOpen, setInitialOpen] = React.useState(false);
+  const [pendingOpen] = React.useState(() => createPendingOpenTracker());
   const commandId = React.useId();
   const mountedRef = React.useRef(true);
   React.useEffect(() => {
     mountedRef.current = true;
     return () => {
       mountedRef.current = false;
+      pendingOpen.cancel();
     };
-  }, []);
+  }, [pendingOpen]);
 
   const toggleOption = (option: string) => {
     if (selectedOptions.includes(option)) {
@@ -55,9 +78,16 @@ export default function TopicDropdown({
   };
 
   const openMenu = () => {
+    pendingOpen.markPending();
     preloadTopicDropdownMenu()
       .then((mod) => {
-        if (mountedRef.current) setMenu(() => mod.default);
+        if (!mountedRef.current) return;
+        // If the user pressed Escape or moved focus away while the chunk was
+        // loading, mount the menu closed: future clicks open it instantly
+        // instead of popping open unexpectedly long after the intent is gone.
+        const shouldOpen = pendingOpen.consume();
+        setInitialOpen(shouldOpen);
+        setMenu(() => mod.default);
       })
       .catch(() => {
         // Chunk load failure: stay on the closed trigger so a later click retries.
@@ -72,7 +102,7 @@ export default function TopicDropdown({
           selectedOptions={selectedOptions}
           toggleOption={toggleOption}
           placeholder={placeholder}
-          defaultOpen
+          defaultOpen={initialOpen}
         />
       ) : (
         <Button
@@ -84,6 +114,10 @@ export default function TopicDropdown({
           onMouseEnter={() => void preloadTopicDropdownMenu().catch(() => {})}
           onFocus={() => void preloadTopicDropdownMenu().catch(() => {})}
           onClick={() => void openMenu()}
+          onBlur={() => pendingOpen.cancel()}
+          onKeyDown={(event) => {
+            if (event.key === "Escape") pendingOpen.cancel();
+          }}
         >
           <span className="line-clamp-1">
             {selectedOptions.length === 0 ? placeholder : `${selectedOptions.length} selected`}

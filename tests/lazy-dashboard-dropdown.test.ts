@@ -59,6 +59,35 @@ describe("lazy dashboard topic dropdown", () => {
     assert.equal(calls, 2);
   });
 
+  it("cancels a pending open when dismissed before the chunk resolves", async () => {
+    const mod = await import("../components/TopicDropdown");
+    const tracker = mod.createPendingOpenTracker();
+
+    // click starts a pending open; load resolves while still focused
+    tracker.markPending();
+    assert.equal(tracker.consume(), true, "undismissed click opens the menu");
+
+    // Escape or blur before resolution mounts the menu closed instead
+    tracker.markPending();
+    tracker.cancel();
+    assert.equal(tracker.consume(), false, "dismissed click mounts the menu closed");
+
+    // a consumed or never-started click stays closed
+    assert.equal(tracker.consume(), false);
+
+    // cancel is idempotent and a later click can still open
+    tracker.cancel();
+    tracker.markPending();
+    assert.equal(tracker.consume(), true);
+
+    // component wires the tracker to blur, Escape, unmount, and initialOpen
+    const source = fs.readFileSync("components/TopicDropdown.tsx", "utf8");
+    assert.ok(source.includes("onBlur={() => pendingOpen.cancel()}"));
+    assert.ok(source.includes('if (event.key === "Escape") pendingOpen.cancel()'));
+    assert.ok(source.includes("defaultOpen={initialOpen}"));
+    assert.ok(source.includes("setInitialOpen(shouldOpen)"));
+  });
+
   it("renders the closed trigger and badges without the menu chunk", async () => {
     const { default: TopicDropdown } = await import("../components/TopicDropdown");
     const html = renderToStaticMarkup(
