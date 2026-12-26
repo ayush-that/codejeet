@@ -124,7 +124,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               a: ({ href, children }) => {
                 if (href?.startsWith("/")) {
                   return (
-                    <Link href={href} className="text-primary hover:underline">
+                    <Link href={href} prefetch={false} className="text-primary hover:underline">
                       {children}
                     </Link>
                   );
@@ -175,6 +175,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               <Link
                 key={p.slug}
                 href={`/blog/${p.slug}`}
+                prefetch={false}
                 className="block rounded-lg border bg-card p-4 hover:bg-accent transition-colors"
               >
                 <h3 className="font-medium text-card-foreground">{p.title}</h3>
