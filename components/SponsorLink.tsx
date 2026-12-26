@@ -1,18 +1,20 @@
 import type { ReactNode } from "react";
-import { FALLBACK_SPONSOR } from "@/lib/advertising";
+import { FALLBACK_SPONSOR, type AdPlacement, type Sponsor } from "@/lib/advertising";
 
 export function SponsorLink({
-  href,
+  sponsor,
+  placement,
   className,
   children,
 }: {
-  href: string;
+  sponsor: Sponsor;
+  placement: AdPlacement;
   className: string;
   children: ReactNode;
 }) {
   return (
     <a
-      href={href.startsWith("https://") ? href : FALLBACK_SPONSOR.href}
+      href={sponsor === FALLBACK_SPONSOR ? FALLBACK_SPONSOR.href : `/api/ads/click/${placement}`}
       target="_blank"
       rel="sponsored noopener noreferrer"
       className={className}

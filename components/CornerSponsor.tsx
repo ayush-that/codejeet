@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { SponsorLink } from "@/components/SponsorLink";
+import { FALLBACK_SPONSOR } from "@/lib/advertising";
 import { useSponsor } from "@/lib/use-sponsor";
 
 const DISMISSED_KEY = "codejeet-sponsor-dismissed";
@@ -60,11 +61,11 @@ export function CornerSponsor() {
         Sponsored · {sponsor.advertiser}
       </span>
       <div className="mt-2 flex items-start gap-3 pr-3">
-        {sponsor.logoPath && (
+        {sponsor === FALLBACK_SPONSOR && (
           // Sponsor logos are small SVGs, so next/image only added client runtime without optimization.
           // oxlint-disable-next-line nextjs/no-img-element
           <img
-            src={sponsor.logoPath}
+            src={FALLBACK_SPONSOR.logoPath}
             width={32}
             height={32}
             alt=""
@@ -77,7 +78,8 @@ export function CornerSponsor() {
       </div>
       <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{sponsor.description}</p>
       <SponsorLink
-        href={sponsor.href}
+        sponsor={sponsor}
+        placement="corner-card"
         className="mt-3 inline-block text-xs font-medium underline underline-offset-4"
       >
         Visit {sponsor.advertiser}

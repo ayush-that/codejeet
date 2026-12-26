@@ -1,6 +1,6 @@
 "use client";
 
-import type { Sponsor } from "@/lib/advertising";
+import { FALLBACK_SPONSOR, type Sponsor } from "@/lib/advertising";
 import { SponsorLink } from "@/components/SponsorLink";
 import { useSponsor } from "@/lib/use-sponsor";
 
@@ -13,12 +13,12 @@ function SponsorLogo({
   size: number;
   eager?: boolean;
 }) {
-  if (!sponsor.logoPath) return null;
+  if (sponsor !== FALLBACK_SPONSOR) return null;
   return (
     // Sponsor logos are small SVGs, so next/image only added client runtime without optimization.
     // oxlint-disable-next-line nextjs/no-img-element
     <img
-      src={sponsor.logoPath}
+      src={FALLBACK_SPONSOR.logoPath}
       width={size}
       height={size}
       alt=""
@@ -36,7 +36,8 @@ export function SponsorTopBar() {
   return (
     <div className="border-b border-border/70 bg-card/70 px-4 py-2 text-center text-xs sm:text-sm">
       <SponsorLink
-        href={sponsor.href}
+        sponsor={sponsor}
+        placement="top-bar"
         className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-muted-foreground transition-colors hover:text-foreground"
       >
         <SponsorLogo sponsor={sponsor} size={20} eager />
@@ -55,7 +56,8 @@ export function QuestionTableSponsor() {
 
   return (
     <SponsorLink
-      href={sponsor.href}
+      sponsor={sponsor}
+      placement="question-row"
       className="block rounded-sm border border-border bg-card/70 px-4 py-3 transition-colors hover:border-foreground/30 hover:bg-card"
     >
       <span className="flex items-start gap-3">
@@ -77,7 +79,8 @@ export function ContentSponsor({ className = "" }: { className?: string }) {
 
   return (
     <SponsorLink
-      href={sponsor.href}
+      sponsor={sponsor}
+      placement="content-card"
       className={`group flex flex-col rounded-lg border bg-card p-5 transition-colors hover:bg-accent ${className}`}
     >
       <span className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
