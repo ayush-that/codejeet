@@ -109,11 +109,29 @@ const deriveSlug = (
   return `${company ?? "question"}-${index ?? 0}`;
 };
 
+const LEETCODE_HOSTS = ["https://leetcode.com", "http://leetcode.com"];
+// Characters that percent-decode/encode identically through new URL().pathname,
+// so slicing is byte-for-byte the same result without constructing a URL.
+const PLAIN_PATH = /^\/[A-Za-z0-9\-._~%/@!$&'()*+,;=]*$/;
+
+const fastLeetcodePathname = (trimmed: string): string | null => {
+  for (const host of LEETCODE_HOSTS) {
+    if (!trimmed.startsWith(host)) continue;
+    let rest = trimmed.slice(host.length);
+    const cutoff = rest.search(/[?#]/);
+    if (cutoff >= 0) rest = rest.slice(0, cutoff);
+    if (rest === "") return "/";
+    if (PLAIN_PATH.test(rest)) return rest;
+    return null;
+  }
+  return null;
+};
+
 const normalizeUrl = (url?: string, slug?: string) => {
   if (url && url.trim() !== "") {
     const trimmed = url.trim();
     if (trimmed.startsWith("http://") || trimmed.startsWith("https://")) {
-      return new URL(trimmed).pathname;
+      return fastLeetcodePathname(trimmed) ?? new URL(trimmed).pathname;
     }
     return trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
   }
@@ -130,29 +148,52 @@ export async function loadAllQuestions(companiesDir = DATA_DIR): Promise<{
   }
 
   const files = await fs.readdir(companiesDir);
-  const csvFiles = files.filter((file) => file.toLowerCase().endsWith(".csv"));
+  const csvFiles = files
+    .filter((file) => file.toLowerCase().endsWith(".csv"))
+    .sort((a, b) => a.localeCompare(b));
 
   const questions: QuestionWithDetails[] = [];
   const companies: string[] = [];
   const failures: string[] = [];
 
-  for (const file of csvFiles) {
-    const companySlug = file.replace(/\.csv$/i, "");
-    const filePath = path.join(companiesDir, file);
-    let records: RawCsvRecord[];
-    try {
-      const content = await fs.readFile(filePath, "utf8");
-      records = parse(content, {
-        columns: true,
-        skip_empty_lines: true,
-        trim: true,
-      }) as RawCsvRecord[];
-    } catch (error) {
-      const detail = error instanceof Error ? error.message : String(error);
-      console.error(`Failed to load company ${file}: ${detail}`);
-      failures.push(`${file}: ${detail}`);
+  // Read and parse with bounded concurrency; results are consumed in sorted
+  // file order below, so output rows stay deterministic.
+  const IO_CONCURRENCY = 32;
+  const parsed: (
+    | { companySlug: string; records: RawCsvRecord[] }
+    | { file: string; detail: string }
+  )[] = new Array(csvFiles.length);
+  let cursor = 0;
+  async function worker() {
+    while (cursor < csvFiles.length) {
+      const i = cursor++;
+      const file = csvFiles[i];
+      const filePath = path.join(companiesDir, file);
+      try {
+        const content = await fs.readFile(filePath, "utf8");
+        const records = parse(content, {
+          columns: true,
+          skip_empty_lines: true,
+          trim: true,
+        }) as RawCsvRecord[];
+        parsed[i] = { companySlug: file.replace(/\.csv$/i, ""), records };
+      } catch (error) {
+        parsed[i] = { file, detail: error instanceof Error ? error.message : String(error) };
+      }
+    }
+  }
+  await Promise.all(
+    Array.from({ length: Math.min(IO_CONCURRENCY, csvFiles.length) }, () => worker())
+  );
+
+  for (const result of parsed) {
+    if ("detail" in result) {
+      console.error(`Failed to load company ${result.file}: ${result.detail}`);
+      failures.push(`${result.file}: ${result.detail}`);
       continue;
     }
+    const companySlug = result.companySlug;
+    const records = result.records;
     companies.push(companySlug);
 
     records.forEach((record, index) => {
