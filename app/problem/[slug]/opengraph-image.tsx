@@ -15,12 +15,11 @@ const DIFFICULTY_COLORS: Record<string, string> = {
 
 export default async function OGImage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const problem = await getProblem(slug);
+  const [problem, companiesMap] = await Promise.all([getProblem(slug), getProblemCompanies()]);
   if (!problem) {
     return new Response("Not Found", { status: 404, headers: { "Cache-Control": "no-store" } });
   }
 
-  const companiesMap = await getProblemCompanies();
   const companies = companiesMap[slug] ?? [];
 
   const title = problem.title;

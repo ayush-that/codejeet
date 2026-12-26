@@ -28,10 +28,9 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const problem = await getProblem(slug);
+  const [problem, companiesMap] = await Promise.all([getProblem(slug), getProblemCompanies()]);
   if (!problem) return { title: "Problem Not Found" };
 
-  const companiesMap = await getProblemCompanies();
   const companies = companiesMap[slug] ?? [];
 
   return problemMetadata({
