@@ -72,6 +72,9 @@ export function createBlogStore(load: () => Promise<BlogPost[]>) {
         listeners.delete(callback);
       };
     },
+    preload() {
+      startFetch();
+    },
     getSnapshot() {
       return store;
     },
@@ -85,7 +88,7 @@ export function createBlogStore(load: () => Promise<BlogPost[]>) {
 }
 
 function loadBlogIndex(): Promise<BlogPost[]> {
-  return fetch("/data/blog-index.json").then((r) => {
+  return fetch("/data/blog-index.json", { credentials: "same-origin" }).then((r) => {
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
     return r.json() as Promise<BlogPost[]>;
   });
@@ -103,6 +106,33 @@ export function getBlogSnapshot(): BlogStore {
 
 export function retryBlog(): void {
   blogStore.retry();
+}
+
+export function preloadBlogIndex(): void {
+  blogStore.preload();
+}
+
+const lowercaseTitles = new WeakMap<readonly BlogPost[], string[]>();
+
+export function filterBlogPosts(
+  posts: readonly BlogPost[],
+  category: string,
+  search: string
+): BlogPost[] {
+  let result = posts;
+  if (search.trim()) {
+    const query = search.toLowerCase();
+    let titles = lowercaseTitles.get(posts);
+    if (!titles) {
+      titles = posts.map((post) => post.title.toLowerCase());
+      lowercaseTitles.set(posts, titles);
+    }
+    result = result.filter((_, index) => titles[index].includes(query));
+  }
+  if (category !== "all") {
+    result = result.filter((post) => post.category === category);
+  }
+  return [...result];
 }
 
 // ponytail: stable reference. A fresh object each call makes useSyncExternalStore loop forever.
