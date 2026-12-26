@@ -79,6 +79,22 @@ export function sortLinks(
   const sorted = [...linkIndexes];
   if (!frequency && !acceptance) return sorted;
 
+  // dashboard.json is pre-sorted by frequency descending at build time, so the
+  // default view (and any filter that preserves relative order) is already
+  // sorted. One linear scan skips the O(N log N) comparator sort entirely.
+  if (frequency && !acceptance) {
+    let presorted = true;
+    for (let i = 1; i < sorted.length; i++) {
+      const prev = index.links[sorted[i - 1]][2];
+      const curr = index.links[sorted[i]][2];
+      if (frequency === "desc" ? prev < curr : prev > curr) {
+        presorted = false;
+        break;
+      }
+    }
+    if (presorted) return sorted;
+  }
+
   sorted.sort((a, b) => {
     if (frequency) {
       const diff = index.links[a][2] - index.links[b][2];

@@ -271,6 +271,15 @@ async function main() {
   }
   for (const r of dedupMap.values()) r.timeframes.sort();
   enrichedQuestions = Array.from(dedupMap.values());
+  // Pre-sort by frequency descending so the dashboard's default view skips its
+  // client-side sort entirely. questions.json and dashboard.json derive from
+  // this same array, so verify-dashboard-data.ts still matches row-for-row.
+  enrichedQuestions.sort(
+    (a, b) =>
+      b.frequency - a.frequency ||
+      a.company.localeCompare(b.company) ||
+      a.slug.localeCompare(b.slug)
+  );
 
   const topicSet = new Set<string>();
   for (const q of enrichedQuestions) {
