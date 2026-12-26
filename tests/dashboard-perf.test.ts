@@ -140,6 +140,10 @@ describe("TopicDropdown closed rendering", () => {
       new URL("../components/TopicDropdown.tsx", import.meta.url),
       "utf8"
     );
-    assert.ok(source.indexOf("{open && (") < source.indexOf("<Command id={commandId}>"));
+    const gatePosition = source.indexOf("{open && (");
+    const commandPosition = source.indexOf("<Command id={commandId}>");
+    assert.ok(gatePosition >= 0);
+    assert.ok(commandPosition >= 0);
+    assert.ok(gatePosition < commandPosition);
   });
 });
