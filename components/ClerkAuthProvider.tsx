@@ -2,6 +2,7 @@
 
 import dynamic from "next/dynamic";
 import {
+  Component,
   createContext,
   useCallback,
   useContext,
@@ -9,14 +10,33 @@ import {
   useMemo,
   useRef,
   useState,
+  useSyncExternalStore,
   type ReactNode,
 } from "react";
-import { hasClerkSessionSignal } from "@/lib/clerk-session";
-import type { ClerkAuthSnapshot, UserButtonHostEntry } from "@/components/ClerkRuntimeBridge";
+import { createOptionalClerkController, hasClerkSessionSignal } from "@/lib/clerk-session";
 
 const loadClerkRuntime = () => import("@/components/ClerkRuntimeBridge");
 
 const ClerkRuntimeBridge = dynamic(loadClerkRuntime, { ssr: false });
+
+export class ClerkRuntimeErrorBoundary extends Component<
+  { onError: () => void; children: ReactNode },
+  { hasError: boolean }
+> {
+  state = { hasError: false };
+
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+
+  componentDidCatch() {
+    this.props.onError();
+  }
+
+  render() {
+    return this.state.hasError ? null : this.props.children;
+  }
+}
 
 interface OptionalAuthContextValue {
   isLoaded: boolean;
@@ -39,6 +59,7 @@ const DEFAULT_AUTH_VALUE: OptionalAuthContextValue = {
 };
 
 const OptionalAuthContext = createContext<OptionalAuthContextValue>(DEFAULT_AUTH_VALUE);
+const UserButtonUnregisterContext = createContext<(host: HTMLElement) => void>(() => {});
 
 export function OptionalClerkProvider({
   publishableKey,
@@ -47,25 +68,13 @@ export function OptionalClerkProvider({
   publishableKey?: string;
   children: ReactNode;
 }) {
-  const [shouldLoad, setShouldLoad] = useState(false);
-  const [pendingSignIn, setPendingSignIn] = useState(false);
-  const [authState, setAuthState] = useState<ClerkAuthSnapshot>({
-    isLoaded: true,
-    isSignedIn: false,
-    userId: null,
-  });
-  const [userButtonHosts, setUserButtonHosts] = useState<UserButtonHostEntry[]>([]);
-  const openSignInRef = useRef<(() => void) | null>(null);
+  const [controller] = useState(() => createOptionalClerkController(publishableKey));
+  const state = useSyncExternalStore(
+    controller.subscribe,
+    controller.getSnapshot,
+    controller.getSnapshot
+  );
   const preloadedRef = useRef(false);
-  const loadedRef = useRef(false);
-  const nextHostIdRef = useRef(1);
-
-  const activateClerk = useCallback(() => {
-    if (!publishableKey || loadedRef.current) return;
-    loadedRef.current = true;
-    setAuthState({ isLoaded: false, isSignedIn: undefined, userId: null });
-    setShouldLoad(true);
-  }, [publishableKey]);
 
   useEffect(() => {
     if (!publishableKey) return;
@@ -77,7 +86,7 @@ export function OptionalClerkProvider({
           hash: window.location.hash,
         })
       ) {
-        activateClerk();
+        controller.activate();
       }
     };
     checkSession();
@@ -91,78 +100,59 @@ export function OptionalClerkProvider({
       window.removeEventListener("focus", checkSession);
       document.removeEventListener("visibilitychange", onVisibility);
     };
-  }, [publishableKey, activateClerk]);
+  }, [publishableKey, controller]);
 
   const preloadAuth = useCallback(() => {
     if (!publishableKey || preloadedRef.current) return;
     preloadedRef.current = true;
-    void loadClerkRuntime();
+    void loadClerkRuntime().catch(() => {
+      preloadedRef.current = false;
+    });
   }, [publishableKey]);
 
-  const openSignIn = useCallback(() => {
-    if (!publishableKey) return;
-    if (openSignInRef.current) {
-      openSignInRef.current();
-      return;
-    }
-    setPendingSignIn(true);
-    activateClerk();
-  }, [publishableKey, activateClerk]);
+  const handleRuntimeError = useCallback(() => {
+    preloadedRef.current = false;
+    controller.handleRuntimeError();
+  }, [controller]);
 
-  const onSignInHandled = useCallback(() => {
-    setPendingSignIn(false);
-  }, []);
-
-  const onRegisterOpenSignIn = useCallback((fn: (() => void) | null) => {
-    openSignInRef.current = fn;
-  }, []);
-
-  const registerUserButtonHost = useCallback((host: HTMLElement | null) => {
-    if (!host) return;
-    setUserButtonHosts((prev) =>
-      prev.some((entry) => entry.el === host)
-        ? prev
-        : [...prev, { id: nextHostIdRef.current++, el: host }]
-    );
-  }, []);
-
-  const unregisterUserButtonHost = useCallback((host: HTMLElement) => {
-    setUserButtonHosts((prev) => prev.filter((entry) => entry.el !== host));
-  }, []);
+  const registerUserButtonHost = useCallback(
+    (host: HTMLElement | null) => {
+      if (host) controller.registerUserButtonHost(host);
+    },
+    [controller]
+  );
 
   const value = useMemo<OptionalAuthContextValue>(
     () => ({
-      isLoaded: authState.isLoaded,
-      isSignedIn: authState.isSignedIn,
-      userId: authState.userId,
-      isOpeningSignIn: pendingSignIn,
-      openSignIn,
+      isLoaded: state.auth.isLoaded,
+      isSignedIn: state.auth.isSignedIn,
+      userId: state.auth.userId,
+      isOpeningSignIn: state.pendingSignIn,
+      openSignIn: controller.openSignIn,
       preloadAuth,
       registerUserButtonHost,
     }),
-    [authState, pendingSignIn, openSignIn, preloadAuth, registerUserButtonHost]
+    [state.auth, state.pendingSignIn, controller, preloadAuth, registerUserButtonHost]
   );
 
   return (
     <OptionalAuthContext.Provider value={value}>
-      <UserButtonUnregisterContext.Provider value={unregisterUserButtonHost}>
+      <UserButtonUnregisterContext.Provider value={controller.unregisterUserButtonHost}>
         {children}
       </UserButtonUnregisterContext.Provider>
-      {shouldLoad && publishableKey ? (
-        <ClerkRuntimeBridge
-          publishableKey={publishableKey}
-          pendingSignIn={pendingSignIn}
-          onSignInHandled={onSignInHandled}
-          onAuthState={setAuthState}
-          onRegisterOpenSignIn={onRegisterOpenSignIn}
-          userButtonHosts={userButtonHosts}
-        />
+      {state.shouldLoad && publishableKey ? (
+        <ClerkRuntimeErrorBoundary key={state.runtimeAttempt} onError={handleRuntimeError}>
+          <ClerkRuntimeBridge
+            publishableKey={publishableKey}
+            onAuthState={controller.setAuthState}
+            onRegisterOpenSignIn={controller.registerOpenSignIn}
+            userButtonHosts={state.userButtonHosts}
+          />
+        </ClerkRuntimeErrorBoundary>
       ) : null}
     </OptionalAuthContext.Provider>
   );
 }
-
-const UserButtonUnregisterContext = createContext<(host: HTMLElement) => void>(() => {});
 
 export function useOptionalAuth() {
   return useContext(OptionalAuthContext);

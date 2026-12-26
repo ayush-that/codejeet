@@ -4,30 +4,16 @@ import { useEffect } from "react";
 import { createPortal } from "react-dom";
 import { ClerkProvider, UserButton, useClerk, useUser } from "@clerk/nextjs";
 import { dark } from "@clerk/themes";
-
-export interface ClerkAuthSnapshot {
-  isLoaded: boolean;
-  isSignedIn: boolean | undefined;
-  userId: string | null;
-}
-
-export interface UserButtonHostEntry {
-  id: number;
-  el: HTMLElement;
-}
+import type { ClerkAuthSnapshot, UserButtonHostEntry } from "@/lib/clerk-session";
 
 interface ClerkRuntimeBridgeProps {
   publishableKey: string;
-  pendingSignIn: boolean;
-  onSignInHandled: () => void;
   onAuthState: (state: ClerkAuthSnapshot) => void;
   onRegisterOpenSignIn: (fn: (() => void) | null) => void;
   userButtonHosts: UserButtonHostEntry[];
 }
 
 function ClerkStateSync({
-  pendingSignIn,
-  onSignInHandled,
   onAuthState,
   onRegisterOpenSignIn,
   userButtonHosts,
@@ -37,10 +23,6 @@ function ClerkStateSync({
   const userId = user?.id ?? null;
 
   useEffect(() => {
-    onAuthState({ isLoaded, isSignedIn, userId });
-  }, [isLoaded, isSignedIn, userId, onAuthState]);
-
-  useEffect(() => {
     onRegisterOpenSignIn(() => {
       clerk.openSignIn();
     });
@@ -48,12 +30,8 @@ function ClerkStateSync({
   }, [clerk, onRegisterOpenSignIn]);
 
   useEffect(() => {
-    if (!pendingSignIn || !isLoaded) return;
-    onSignInHandled();
-    if (!isSignedIn) {
-      clerk.openSignIn();
-    }
-  }, [pendingSignIn, isLoaded, isSignedIn, clerk, onSignInHandled]);
+    onAuthState({ isLoaded, isSignedIn, userId });
+  }, [isLoaded, isSignedIn, userId, onAuthState]);
 
   if (!isSignedIn || userButtonHosts.length === 0) return null;
 
@@ -68,8 +46,6 @@ function ClerkStateSync({
 
 export default function ClerkRuntimeBridge({
   publishableKey,
-  pendingSignIn,
-  onSignInHandled,
   onAuthState,
   onRegisterOpenSignIn,
   userButtonHosts,
@@ -77,8 +53,6 @@ export default function ClerkRuntimeBridge({
   return (
     <ClerkProvider publishableKey={publishableKey} appearance={{ baseTheme: dark }}>
       <ClerkStateSync
-        pendingSignIn={pendingSignIn}
-        onSignInHandled={onSignInHandled}
         onAuthState={onAuthState}
         onRegisterOpenSignIn={onRegisterOpenSignIn}
         userButtonHosts={userButtonHosts}
