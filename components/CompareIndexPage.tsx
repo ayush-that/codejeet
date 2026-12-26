@@ -18,7 +18,7 @@ const paginationLinkClass = `${paginationControlClass} hover:border-foreground/4
 
 export function normalizeIndexableComparisons(
   entries: readonly ComparisonIndexEntry[]
-): ComparisonIndexEntry[] {
+): readonly ComparisonIndexEntry[] {
   let sorted = true;
   for (let i = 0; i < entries.length; i++) {
     const entry = entries[i];
@@ -36,13 +36,13 @@ export function normalizeIndexableComparisons(
       break;
     }
   }
-  if (sorted) return entries as ComparisonIndexEntry[];
+  if (sorted) return entries;
   return entries
     .filter((entry) => isCompareIndexable(entry.sharedCount))
     .sort((a, b) => b.sharedCount - a.sharedCount || a.pair.localeCompare(b.pair));
 }
 
-export async function loadIndexableComparisons(): Promise<ComparisonIndexEntry[]> {
+export async function loadIndexableComparisons(): Promise<readonly ComparisonIndexEntry[]> {
   return normalizeIndexableComparisons(await getComparisonIndex());
 }
 
