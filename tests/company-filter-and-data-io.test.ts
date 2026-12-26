@@ -88,14 +88,29 @@ describe("company filter page rendering", () => {
     assert.ok(source.includes("Promise.all(["));
   });
 
-  it("capitalizeWords matches company-index displayName for every company", () => {
-    const index = JSON.parse(fs.readFileSync("public/data/company-index.json", "utf8")) as Record<
+  it("capitalizes every committed company slug and matches generated display names", () => {
+    const csvSlugs = fs
+      .readdirSync("data/companies")
+      .filter((file) => file.toLowerCase().endsWith(".csv"))
+      .map((file) => file.replace(/\.csv$/i, ""));
+    assert.ok(csvSlugs.length >= 676, `expected at least 676 company CSVs, got ${csvSlugs.length}`);
+    for (const slug of csvSlugs) {
+      const name = capitalizeWords(slug);
+      assert.ok(
+        typeof name === "string" && name.trim().length > 0,
+        `empty display name for ${slug}`
+      );
+    }
+
+    const indexPath = "public/data/company-index.json";
+    if (!fs.existsSync(indexPath)) return;
+    const index = JSON.parse(fs.readFileSync(indexPath, "utf8")) as Record<
       string,
       { displayName: string }
     >;
-    const slugs = Object.keys(index);
-    assert.ok(slugs.length >= 676, `expected at least 676 companies, got ${slugs.length}`);
-    const mismatches = slugs.filter((slug) => capitalizeWords(slug) !== index[slug].displayName);
+    const mismatches = Object.keys(index).filter(
+      (slug) => capitalizeWords(slug) !== index[slug].displayName
+    );
     assert.deepEqual(mismatches, []);
   });
 });

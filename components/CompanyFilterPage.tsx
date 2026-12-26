@@ -79,11 +79,13 @@ export async function companyFilterMetadata(
   filter: string,
   page = 1
 ): Promise<Metadata> {
-  const [profile, filterType] = await Promise.all([
-    getCompanyProfile(slug),
-    resolveFilterType(filter),
-  ]);
+  const profilePromise = getCompanyProfile(slug);
+  const filterTypePromise = resolveFilterType(filter);
+  // Keep the 404 intact when the slug is unknown even if the lookup rejects.
+  filterTypePromise.catch(() => {});
+  const profile = await profilePromise;
   if (!profile) return notFound();
+  const filterType = await filterTypePromise;
 
   const { displayName, questions } = profile;
 
