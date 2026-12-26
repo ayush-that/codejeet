@@ -46,12 +46,14 @@ import {
   type SortOrder,
 } from "@/lib/dashboard/query";
 import { type Difficulty, type Timeframe } from "@/lib/dashboard/schema";
+import type { DashboardInitialSnapshot } from "@/lib/dashboard/initial";
 
 interface LeetCodeDashboardProps {
   index: DashboardIndex | null;
   loading?: boolean;
   error?: string | null;
   onRetry: () => void;
+  initialSnapshot?: DashboardInitialSnapshot | null;
 }
 
 // Client navigations update this hook. A popstate listener does not see them.
@@ -75,30 +77,31 @@ const EMPTY_STATS = {
   hardSolved: 0,
 };
 
+function readStoredCheckedItems(): Record<string, boolean> {
+  if (typeof window === "undefined") return {};
+  try {
+    const savedItems = localStorage.getItem("leetcode-checked-items");
+    if (!savedItems) return {};
+    const parsed: unknown = JSON.parse(savedItems);
+    return typeof parsed === "object" && parsed !== null ? (parsed as Record<string, boolean>) : {};
+  } catch {
+    try {
+      localStorage.removeItem("leetcode-checked-items");
+    } catch {}
+    return {};
+  }
+}
+
 const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
   index,
   loading = false,
   error = null,
   onRetry,
+  initialSnapshot = null,
 }) => {
-  const [searchQuery, setSearchQuery] = useState(
-    typeof window === "undefined" ? "" : dashboardQueryFromSearch(window.location.search)
-  );
+  const [searchQuery, setSearchQuery] = useState("");
   const [difficultyFilter, setDifficultyFilter] = useState<Difficulty[]>([]);
-  const [checkedItems, setCheckedItems] = useState<{ [key: string]: boolean }>(() => {
-    if (typeof window === "undefined") return {};
-
-    const savedItems = localStorage.getItem("leetcode-checked-items");
-    if (!savedItems) return {};
-
-    try {
-      const parsed = JSON.parse(savedItems);
-      return typeof parsed === "object" && parsed !== null ? parsed : {};
-    } catch {
-      localStorage.removeItem("leetcode-checked-items");
-      return {};
-    }
-  });
+  const [checkedItems, setCheckedItems] = useState<{ [key: string]: boolean }>({});
   const [currentPage, setCurrentPage] = useState(1);
   const appliedUrlQuery = useRef<string | null>(null);
   const applyUrlQuery = useCallback((query: string) => {
@@ -120,9 +123,35 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
   // re-runs at lower priority. The company dropdown keeps the raw value.
   const deferredSearch = useDeferredValue(searchQuery);
 
+  // The server-rendered first page only matches while every control sits at
+  // its default, so any interaction falls back to skeletons until the full
+  // index arrives. It never blocks subscribeToDashboard: the store keeps
+  // loading in the background either way.
+  const isDefaultView =
+    searchQuery === "" &&
+    deferredSearch === "" &&
+    difficultyFilter.length === 0 &&
+    selectedTopics.length === 0 &&
+    timeframeFilter === "all" &&
+    premiumFilter === "free" &&
+    frequencySort === "desc" &&
+    acceptanceSort === null &&
+    currentPage === 1 &&
+    itemsPerPage === 10;
+  const usingInitialSnapshot =
+    index === null && !error && initialSnapshot !== null && isDefaultView;
+
   const { isSignedIn } = useOptionalAuth();
   const checkedItemsRef = useRef(checkedItems);
   const touchedDuringSyncRef = useRef<Set<string>>(new Set());
+
+  useEffect(() => {
+    const stored = readStoredCheckedItems();
+    if (Object.keys(stored).length === 0) return;
+    const merged = { ...stored, ...checkedItemsRef.current };
+    checkedItemsRef.current = merged;
+    setCheckedItems(merged);
+  }, []);
 
   useEffect(() => {
     checkedItemsRef.current = checkedItems;
@@ -175,7 +204,10 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
       .sort((a, b) => b.count - a.count);
   }, [index]);
 
-  const uniqueTopics = useMemo(() => index?.topics ?? [], [index]);
+  const uniqueTopics = useMemo(
+    () => index?.topics ?? initialSnapshot?.topics ?? [],
+    [index, initialSnapshot]
+  );
 
   const filteredLinks = useMemo(() => {
     if (!index) return [];
@@ -198,10 +230,19 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
     [index, filteredLinks]
   );
 
-  const statistics = useMemo(
-    () => (uniqueProblems ? computeStatsFromIndex(uniqueProblems, checkedItems) : EMPTY_STATS),
-    [uniqueProblems, checkedItems]
-  );
+  const statistics = useMemo(() => {
+    if (uniqueProblems) return computeStatsFromIndex(uniqueProblems, checkedItems);
+    if (usingInitialSnapshot && initialSnapshot) {
+      return {
+        ...EMPTY_STATS,
+        total: initialSnapshot.stats.total,
+        easy: initialSnapshot.stats.easy,
+        medium: initialSnapshot.stats.medium,
+        hard: initialSnapshot.stats.hard,
+      };
+    }
+    return EMPTY_STATS;
+  }, [uniqueProblems, checkedItems, usingInitialSnapshot, initialSnapshot]);
 
   const handleFrequencySort = () => {
     setFrequencySort((prev) => {
@@ -220,17 +261,22 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
   };
 
   const companyQueryLower = searchQuery.toLowerCase();
-  const totalPages = Math.max(1, Math.ceil(filteredLinks.length / itemsPerPage));
+  const totalFilteredCount = index
+    ? filteredLinks.length
+    : usingInitialSnapshot
+      ? (initialSnapshot?.totalFiltered ?? 0)
+      : 0;
+  const totalPages = Math.max(1, Math.ceil(totalFilteredCount / itemsPerPage));
   const currentPageToUse = Math.min(currentPage, totalPages);
 
   // Only the visible page is materialised into display strings.
   const currentItems = useMemo(() => {
-    if (!index) return [];
+    if (!index) return usingInitialSnapshot ? (initialSnapshot?.rows ?? []) : [];
     const start = (currentPageToUse - 1) * itemsPerPage;
     return sortedLinks
       .slice(start, start + itemsPerPage)
       .map((linkIndex) => toDisplayRow(index, linkIndex));
-  }, [index, sortedLinks, currentPageToUse, itemsPerPage]);
+  }, [index, sortedLinks, currentPageToUse, itemsPerPage, usingInitialSnapshot, initialSnapshot]);
 
   const goToFirstPage = () => setCurrentPage(1);
   const goToLastPage = () => setCurrentPage(totalPages);
@@ -437,7 +483,7 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
               </Select>
             </div>
 
-            {loading ? (
+            {loading && !usingInitialSnapshot ? (
               <>
                 <div className="rounded-md border hidden md:block">
                   <Table>
@@ -546,14 +592,14 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
                   </div>
                 </div>
               </>
-            ) : error ? (
+            ) : error && !index ? (
               <div role="alert" className="flex flex-col items-center gap-3 p-8 text-center">
                 <p className="text-muted-foreground">{error}</p>
                 <Button variant="outline" size="sm" onClick={onRetry}>
                   Retry
                 </Button>
               </div>
-            ) : filteredLinks.length === 0 ? (
+            ) : totalFilteredCount === 0 ? (
               <div className="p-4 text-center text-muted-foreground">
                 No questions found , try some other filters?
               </div>
