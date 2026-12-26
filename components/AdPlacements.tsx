@@ -1,6 +1,7 @@
 "use client";
 
 import type { Sponsor } from "@/lib/advertising";
+import { SponsorLink } from "@/components/SponsorLink";
 import { useSponsor } from "@/lib/use-sponsor";
 
 function SponsorLogo({
@@ -34,10 +35,8 @@ export function SponsorTopBar() {
 
   return (
     <div className="border-b border-border/70 bg-card/70 px-4 py-2 text-center text-xs sm:text-sm">
-      <a
+      <SponsorLink
         href={sponsor.href}
-        target="_blank"
-        rel="sponsored noopener noreferrer"
         className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-muted-foreground transition-colors hover:text-foreground"
       >
         <SponsorLogo sponsor={sponsor} size={20} eager />
@@ -46,7 +45,7 @@ export function SponsorTopBar() {
         </span>
         <span className="font-medium text-foreground">{sponsor.advertiser}</span>
         <span>{sponsor.headline}</span>
-      </a>
+      </SponsorLink>
     </div>
   );
 }
@@ -55,10 +54,8 @@ export function QuestionTableSponsor() {
   const sponsor = useSponsor("question-row");
 
   return (
-    <a
+    <SponsorLink
       href={sponsor.href}
-      target="_blank"
-      rel="sponsored noopener noreferrer"
       className="block rounded-sm border border-border bg-card/70 px-4 py-3 transition-colors hover:border-foreground/30 hover:bg-card"
     >
       <span className="flex items-start gap-3">
@@ -71,7 +68,7 @@ export function QuestionTableSponsor() {
           <span className="mt-1 block text-xs text-muted-foreground">{sponsor.description}</span>
         </span>
       </span>
-    </a>
+    </SponsorLink>
   );
 }
 
@@ -79,10 +76,8 @@ export function ContentSponsor({ className = "" }: { className?: string }) {
   const sponsor = useSponsor("content-card");
 
   return (
-    <a
+    <SponsorLink
       href={sponsor.href}
-      target="_blank"
-      rel="sponsored noopener noreferrer"
       className={`group flex flex-col rounded-lg border bg-card p-5 transition-colors hover:bg-accent ${className}`}
     >
       <span className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
@@ -93,6 +88,6 @@ export function ContentSponsor({ className = "" }: { className?: string }) {
         {sponsor.headline}
       </span>
       <span className="mt-2 text-sm text-muted-foreground line-clamp-2">{sponsor.description}</span>
-    </a>
+    </SponsorLink>
   );
 }
