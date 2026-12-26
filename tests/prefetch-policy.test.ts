@@ -24,16 +24,21 @@ describe("ProblemLink prefetch policy", () => {
 });
 
 describe("high fanout list prefetch policy", () => {
-  it("disables prefetching in system design, blog, and compare list links", () => {
-    const expectations = [
-      ["app/system-design/[slug]/page.tsx", 2],
-      ["app/blog/[slug]/page.tsx", 2],
-      ["app/compare/[pair]/page.tsx", 6],
-    ] as const;
+  it("disables prefetching on every Link in system design, blog, and compare pages", () => {
+    const files = [
+      "app/system-design/[slug]/page.tsx",
+      "app/blog/[slug]/page.tsx",
+      "app/compare/[pair]/page.tsx",
+    ];
+    const linkTag = /<Link\b(?:"[^"]*"|'[^']*'|\{[^{}]*\}|[^<>])*?>/g;
 
-    for (const [file, expectedCount] of expectations) {
+    for (const file of files) {
       const source = fs.readFileSync(file, "utf8");
-      assert.equal(source.match(/prefetch=\{false\}/g)?.length ?? 0, expectedCount, file);
+      const links = source.match(linkTag) ?? [];
+      assert.ok(links.length >= 1, `${file} should contain Link elements`);
+      for (const link of links) {
+        assert.ok(link.includes("prefetch={false}"), `${file}: ${link}`);
+      }
     }
   });
 });
