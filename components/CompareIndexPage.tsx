@@ -16,11 +16,34 @@ const paginationControlClass =
   "inline-flex h-8 items-center justify-center whitespace-nowrap rounded-[2px] border border-border bg-card px-3 text-xs font-medium text-foreground transition-colors";
 const paginationLinkClass = `${paginationControlClass} hover:border-foreground/40 hover:bg-accent`;
 
-export async function loadIndexableComparisons(): Promise<ComparisonIndexEntry[]> {
-  const index = await getComparisonIndex();
-  return index
+export function normalizeIndexableComparisons(
+  entries: readonly ComparisonIndexEntry[]
+): readonly ComparisonIndexEntry[] {
+  let sorted = true;
+  for (let i = 0; i < entries.length; i++) {
+    const entry = entries[i];
+    if (!isCompareIndexable(entry.sharedCount)) {
+      sorted = false;
+      break;
+    }
+    const prev = entries[i - 1];
+    if (
+      prev &&
+      (prev.sharedCount < entry.sharedCount ||
+        (prev.sharedCount === entry.sharedCount && prev.pair.localeCompare(entry.pair) > 0))
+    ) {
+      sorted = false;
+      break;
+    }
+  }
+  if (sorted) return entries;
+  return entries
     .filter((entry) => isCompareIndexable(entry.sharedCount))
-    .sort((a, b) => b.sharedCount - a.sharedCount);
+    .sort((a, b) => b.sharedCount - a.sharedCount || a.pair.localeCompare(b.pair));
+}
+
+export async function loadIndexableComparisons(): Promise<readonly ComparisonIndexEntry[]> {
+  return normalizeIndexableComparisons(await getComparisonIndex());
 }
 
 export function CompareIndexPage({

@@ -214,6 +214,29 @@ export async function loadScrapedProblems(
   return map;
 }
 
+export interface ComparisonIndexSourcePair {
+  pair: string;
+  companyA: { displayName: string };
+  companyB: { displayName: string };
+  sharedCount: number;
+  uniqueToACount: number;
+  uniqueToBCount: number;
+}
+
+export function buildComparisonIndex(pairs: readonly ComparisonIndexSourcePair[]) {
+  return pairs
+    .filter((p) => isCompareIndexable(p.sharedCount))
+    .map((p) => ({
+      pair: p.pair,
+      companyA: { displayName: p.companyA.displayName },
+      companyB: { displayName: p.companyB.displayName },
+      sharedCount: p.sharedCount,
+      uniqueToACount: p.uniqueToACount,
+      uniqueToBCount: p.uniqueToBCount,
+    }))
+    .sort((a, b) => b.sharedCount - a.sharedCount || a.pair.localeCompare(b.pair));
+}
+
 async function main() {
   const { questions, companies } = await loadAllQuestions();
   const scraped = await loadScrapedProblems();
@@ -718,22 +741,7 @@ async function main() {
 
   await fs.rm(path.join(outDir, "compare"), { recursive: true, force: true });
 
-  const comparisonIndex = comparisonPairs.map((p) => ({
-    pair: p.pair,
-    companyA: {
-      slug: p.companyA.slug,
-      displayName: p.companyA.displayName,
-      questionCount: p.companyA.questionCount,
-    },
-    companyB: {
-      slug: p.companyB.slug,
-      displayName: p.companyB.displayName,
-      questionCount: p.companyB.questionCount,
-    },
-    sharedCount: p.sharedCount,
-    uniqueToACount: p.uniqueToACount,
-    uniqueToBCount: p.uniqueToBCount,
-  }));
+  const comparisonIndex = buildComparisonIndex(comparisonPairs);
 
   await fs.writeFile(path.join(outDir, "comparison-index.json"), JSON.stringify(comparisonIndex));
 

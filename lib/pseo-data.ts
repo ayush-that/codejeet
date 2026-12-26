@@ -255,8 +255,8 @@ export interface ComparisonPair {
 
 export interface ComparisonIndexEntry {
   pair: string;
-  companyA: { slug: string; displayName: string; questionCount: number };
-  companyB: { slug: string; displayName: string; questionCount: number };
+  companyA: { displayName: string };
+  companyB: { displayName: string };
   sharedCount: number;
   uniqueToACount: number;
   uniqueToBCount: number;
