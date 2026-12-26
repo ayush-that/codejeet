@@ -1,16 +1,8 @@
 "use client";
 
 import * as React from "react";
-import { Check, ChevronDown } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import {
-  Command,
-  CommandEmpty,
-  CommandGroup,
-  CommandInput,
-  CommandItem,
-} from "@/components/ui/command";
-import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Badge } from "@/components/ui/badge";
 
 interface TopicDropdownProps {
@@ -20,13 +12,22 @@ interface TopicDropdownProps {
   placeholder?: string;
 }
 
+type MenuModule = typeof import("./TopicDropdownMenu");
+
+let menuPromise: Promise<MenuModule> | null = null;
+
+export function preloadTopicDropdownMenu(): Promise<MenuModule> {
+  menuPromise ??= import("./TopicDropdownMenu");
+  return menuPromise;
+}
+
 export default function TopicDropdown({
   options,
   selectedOptions,
   setSelectedOptions,
   placeholder,
 }: TopicDropdownProps) {
-  const [open, setOpen] = React.useState(false);
+  const [Menu, setMenu] = React.useState<MenuModule["default"] | null>(null);
   const commandId = React.useId();
 
   const toggleOption = (option: string) => {
@@ -37,45 +38,41 @@ export default function TopicDropdown({
     }
   };
 
+  const openMenu = () => {
+    preloadTopicDropdownMenu()
+      .then((mod) => setMenu(() => mod.default))
+      .catch(() => {
+        // Chunk load failure: stay on the closed trigger so a later click retries.
+      });
+  };
+
   return (
     <div className="flex flex-col gap-2">
-      <Popover open={open} onOpenChange={setOpen}>
-        <PopoverTrigger asChild>
-          <Button
-            variant="outline"
-            role="combobox"
-            aria-controls={commandId}
-            aria-expanded={open}
-            className="justify-between min-w-[200px] [&>span]:line-clamp-1"
-          >
-            <span className="line-clamp-1">
-              {selectedOptions.length === 0 ? placeholder : `${selectedOptions.length} selected`}
-            </span>
-            <ChevronDown className="h-4 w-4 opacity-50" />
-          </Button>
-        </PopoverTrigger>
-        <PopoverContent align="start" className="w-[300px] p-0">
-          <Command id={commandId}>
-            <CommandInput placeholder={`Search ${(placeholder || "topics").toLowerCase()}...`} />
-            <CommandEmpty>No results found.</CommandEmpty>
-            <CommandGroup className="max-h-[300px] overflow-y-auto p-0">
-              {options.map((option) => (
-                <CommandItem
-                  key={option}
-                  value={option}
-                  onSelect={() => {
-                    toggleOption(option);
-                  }}
-                  className="px-3"
-                >
-                  {option}
-                  {selectedOptions.includes(option) && <Check className="ml-auto h-4 w-4" />}
-                </CommandItem>
-              ))}
-            </CommandGroup>
-          </Command>
-        </PopoverContent>
-      </Popover>
+      {Menu ? (
+        <Menu
+          options={options}
+          selectedOptions={selectedOptions}
+          toggleOption={toggleOption}
+          placeholder={placeholder}
+          defaultOpen
+        />
+      ) : (
+        <Button
+          variant="outline"
+          role="combobox"
+          aria-controls={commandId}
+          aria-expanded={false}
+          className="justify-between min-w-[200px] [&>span]:line-clamp-1"
+          onMouseEnter={() => void preloadTopicDropdownMenu()}
+          onFocus={() => void preloadTopicDropdownMenu()}
+          onClick={() => void openMenu()}
+        >
+          <span className="line-clamp-1">
+            {selectedOptions.length === 0 ? placeholder : `${selectedOptions.length} selected`}
+          </span>
+          <ChevronDown className="h-4 w-4 opacity-50" />
+        </Button>
+      )}
       {selectedOptions.length > 0 && (
         <div className="flex flex-wrap gap-1">
           {selectedOptions.map((option) => (
