@@ -3,6 +3,7 @@ import path from "path";
 import { pathToFileURL } from "node:url";
 import matter from "gray-matter";
 import { spreadBlogDates } from "../lib/blog/dates";
+import { buildBlogRelatedIndex } from "../lib/blog-data";
 import {
   COMPARE_SHARD_COUNT,
   compareShardId,
@@ -835,6 +836,10 @@ async function main() {
 
     const datedIndex = spreadBlogDates(blogIndex);
     await fs.writeFile(path.join(outDir, "blog-index.json"), JSON.stringify(datedIndex));
+    await fs.writeFile(
+      path.join(outDir, "blog-related.json"),
+      JSON.stringify(buildBlogRelatedIndex(datedIndex))
+    );
     console.log(`Wrote ${datedIndex.length} blog entries to blog-index.json`);
   } catch {
     console.warn("No blog directory found, skipping blog-index.json");

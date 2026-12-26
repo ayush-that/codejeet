@@ -11,7 +11,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { CodeTabs } from "@/components/blog/CodeTabs";
 import { MermaidDiagram } from "@/components/blog/MermaidDiagram";
 import { comparePairFromBlogSlug } from "@/lib/compare";
-import { getBlogIndex, getBlogPost, getBlogSlugs } from "@/lib/blog-data";
+import { getBlogPost, getBlogSlugs, getRelatedBlogPosts } from "@/lib/blog-data";
 import { sharedRehypeHighlight } from "@/lib/markdown-highlight";
 import "./code-theme.css";
 
@@ -61,10 +61,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     .replace(/<div class="code-group">\s*\n/g, '<div class="code-group">\n\n')
     .replace(/^([ \t]*)<\/div>/gm, "\n$1</div>\n");
 
-  const blogIndex = await getBlogIndex();
-  const related = blogIndex
-    .filter((p) => p.slug !== slug && p.category === post.category)
-    .slice(0, 3);
+  const related = await getRelatedBlogPosts(slug, post.category);
 
   return (
     <div className="container mx-auto px-4 py-8 max-w-3xl">
