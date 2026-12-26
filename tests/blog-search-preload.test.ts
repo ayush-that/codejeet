@@ -1,7 +1,12 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { describe, it } from "node:test";
-import { createBlogStore, filterBlogPosts, type BlogPost } from "../lib/blog-store";
+import {
+  createBlogStore,
+  filterBlogPosts,
+  needsFullBlogIndex,
+  type BlogPost,
+} from "../lib/blog-store";
 
 const posts: BlogPost[] = [
   {
@@ -85,9 +90,19 @@ describe("blog index preloading and search filtering", () => {
     }
   });
 
+  it("keeps the full index selected while a cleared search settles", () => {
+    assert.equal(needsFullBlogIndex("all", "", "", 1), false);
+    assert.equal(needsFullBlogIndex("all", "", "missing-from-page-1", 1), true);
+    assert.equal(needsFullBlogIndex("all", "", "", 1), false);
+    assert.equal(needsFullBlogIndex("all", "react", "", 1), true);
+    assert.equal(needsFullBlogIndex("dsa-patterns", "", "", 1), true);
+    assert.equal(needsFullBlogIndex("all", "", "", 2), true);
+  });
+
   it("wires intent preloading and deferred search in the blog client", () => {
     const source = fs.readFileSync("app/blog/page.client.tsx", "utf8");
     assert.ok(source.includes("useDeferredValue(search)"));
+    assert.ok(source.includes("needsFullBlogIndex(category, search, deferredSearch, page)"));
     assert.ok(source.includes("filterBlogPosts(posts, category, deferredSearch)"));
     assert.ok(source.includes('onMouseEnter={cat.value !== "all" ? preloadBlogIndex : undefined}'));
     assert.ok(source.includes('onFocus={cat.value !== "all" ? preloadBlogIndex : undefined}'));

@@ -13,6 +13,7 @@ import {
   retryBlog,
   BLOG_PAGE_SIZE,
   filterBlogPosts,
+  needsFullBlogIndex,
   preloadBlogIndex,
   type BlogPost,
   type BlogStore,
@@ -49,7 +50,7 @@ export function BlogClient({
   const [search, setSearch] = useState("");
   const [page, setPage] = useState(1);
   const deferredSearch = useDeferredValue(search);
-  const needsFullIndex = category !== "all" || search.trim() !== "" || page > 1;
+  const needsFullIndex = needsFullBlogIndex(category, search, deferredSearch, page);
   const snapshot = useSyncExternalStore(
     needsFullIndex ? subscribeToBlog : subscribeIdle,
     needsFullIndex ? getBlogSnapshot : getIdleSnapshot,

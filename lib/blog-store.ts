@@ -112,6 +112,15 @@ export function preloadBlogIndex(): void {
   blogStore.preload();
 }
 
+export function needsFullBlogIndex(
+  category: string,
+  search: string,
+  deferredSearch: string,
+  page: number
+): boolean {
+  return category !== "all" || search.trim() !== "" || deferredSearch.trim() !== "" || page > 1;
+}
+
 const lowercaseTitles = new WeakMap<readonly BlogPost[], string[]>();
 
 export function filterBlogPosts(
