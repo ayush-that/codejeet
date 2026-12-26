@@ -82,8 +82,8 @@ export interface BlogIndexEntry {
   category: string;
 }
 
-export async function getBlogIndex(): Promise<BlogIndexEntry[]> {
-  return readJson(path.join(DATA_DIR, "blog-index.json"));
+export async function getBlogIndex(dataDir: string = DATA_DIR): Promise<BlogIndexEntry[]> {
+  return readJson(path.join(dataDir, "blog-index.json"));
 }
 
 export const getBlogPost = reactCache(async (slug: string): Promise<BlogPost | null> => {
@@ -105,3 +105,40 @@ export const getBlogPost = reactCache(async (slug: string): Promise<BlogPost | n
     return null;
   }
 });
+
+export function buildBlogRelatedIndex(
+  index: readonly BlogIndexEntry[],
+  perCategory = 4
+): Record<string, BlogIndexEntry[]> {
+  const related: Record<string, BlogIndexEntry[]> = {};
+  for (const post of index) {
+    const list = (related[post.category] ??= []);
+    if (list.length < perCategory) list.push(post);
+  }
+  return related;
+}
+
+export async function getRelatedBlogPosts(
+  slug: string,
+  category: string,
+  limit = 3,
+  dataDir: string = DATA_DIR
+): Promise<BlogIndexEntry[]> {
+  try {
+    const related = await readJson<Record<string, BlogIndexEntry[]>>(
+      path.join(dataDir, "blog-related.json")
+    );
+    if (Object.hasOwn(related, category)) {
+      const list = related[category];
+      const candidates = list.filter((post) => post.slug !== slug);
+      // A list shorter than the per-category cap is already complete, so the
+      // full index cannot offer more. Only a capped list with too few
+      // candidates (e.g. a large custom limit) needs the fallback scan.
+      if (candidates.length >= limit || list.length < 4) return candidates.slice(0, limit);
+    }
+  } catch {
+    // missing or unreadable prebuilt file: fall back to the full index below
+  }
+  const index = await getBlogIndex(dataDir);
+  return index.filter((post) => post.slug !== slug && post.category === category).slice(0, limit);
+}
