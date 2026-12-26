@@ -15,8 +15,7 @@ interface TopicDropdownProps {
 type MenuModule = typeof import("./TopicDropdownMenu");
 
 // Tracks a click that is still waiting on the menu chunk. Escape, blur, or
-// unmount before the load resolves cancels the pop-open while still mounting
-// the menu closed so future clicks are instant.
+// unmount before the load resolves cancels the pop-open.
 export function createPendingOpenTracker() {
   let pending = false;
   return {
@@ -57,7 +56,6 @@ export default function TopicDropdown({
   placeholder,
 }: TopicDropdownProps) {
   const [Menu, setMenu] = React.useState<MenuModule["default"] | null>(null);
-  const [initialOpen, setInitialOpen] = React.useState(false);
   const [pendingOpen] = React.useState(() => createPendingOpenTracker());
   const commandId = React.useId();
   const selectedSet = React.useMemo(() => new Set(selectedOptions), [selectedOptions]);
@@ -82,12 +80,8 @@ export default function TopicDropdown({
     pendingOpen.markPending();
     preloadTopicDropdownMenu()
       .then((mod) => {
-        if (!mountedRef.current) return;
-        // If the user pressed Escape or moved focus away while the chunk was
-        // loading, mount the menu closed: future clicks open it instantly
-        // instead of popping open unexpectedly long after the intent is gone.
-        const shouldOpen = pendingOpen.consume();
-        setInitialOpen(shouldOpen);
+        // Without a pending click, keep the current trigger so it retains focus.
+        if (!mountedRef.current || !pendingOpen.consume()) return;
         setMenu(() => mod.default);
       })
       .catch(() => {
@@ -103,7 +97,7 @@ export default function TopicDropdown({
           selectedOptions={selectedOptions}
           toggleOption={toggleOption}
           placeholder={placeholder}
-          defaultOpen={initialOpen}
+          defaultOpen
         />
       ) : (
         <Button

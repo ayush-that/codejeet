@@ -67,10 +67,10 @@ describe("lazy dashboard topic dropdown", () => {
     tracker.markPending();
     assert.equal(tracker.consume(), true, "undismissed click opens the menu");
 
-    // Escape or blur before resolution mounts the menu closed instead
+    // Escape or blur before resolution keeps the closed trigger
     tracker.markPending();
     tracker.cancel();
-    assert.equal(tracker.consume(), false, "dismissed click mounts the menu closed");
+    assert.equal(tracker.consume(), false, "dismissed click does not open the menu");
 
     // a consumed or never-started click stays closed
     assert.equal(tracker.consume(), false);
@@ -80,12 +80,10 @@ describe("lazy dashboard topic dropdown", () => {
     tracker.markPending();
     assert.equal(tracker.consume(), true);
 
-    // component wires the tracker to blur, Escape, unmount, and initialOpen
+    // component wires the tracker to blur and Escape
     const source = fs.readFileSync("components/TopicDropdown.tsx", "utf8");
     assert.ok(source.includes("onBlur={() => pendingOpen.cancel()}"));
     assert.ok(source.includes('if (event.key === "Escape") pendingOpen.cancel()'));
-    assert.ok(source.includes("defaultOpen={initialOpen}"));
-    assert.ok(source.includes("setInitialOpen(shouldOpen)"));
   });
 
   it("renders the closed trigger and badges without the menu chunk", async () => {
