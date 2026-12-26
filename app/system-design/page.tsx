@@ -1,18 +1,10 @@
 import { redirect } from "next/navigation";
-import { SYSTEM_DESIGN_CHAPTERS } from "@/lib/system-design/generated";
+import { FIRST_SYSTEM_DESIGN_SLUG } from "@/lib/system-design/first-slug";
 
+export const dynamic = "force-static";
 export const dynamicParams = true;
 
 export default async function SystemDesignIndexRedirect() {
-  const items = SYSTEM_DESIGN_CHAPTERS.map((chapter) => {
-    const title = chapter.title || chapter.heading || chapter.folder;
-    return { slug: chapter.slug, order: chapter.order, title };
-  });
-
-  if (items.length === 0) {
-    redirect("/");
-  }
-
-  items.sort((a, b) => (a.order !== b.order ? a.order - b.order : a.title.localeCompare(b.title)));
-  redirect(`/system-design/${encodeURIComponent(items[0].slug)}`);
+  if (!FIRST_SYSTEM_DESIGN_SLUG) redirect("/");
+  redirect(`/system-design/${encodeURIComponent(FIRST_SYSTEM_DESIGN_SLUG)}`);
 }
