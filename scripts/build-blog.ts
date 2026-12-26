@@ -84,7 +84,13 @@ async function main() {
   await fs.rm(SHARD_DIR, { recursive: true, force: true });
   await fs.mkdir(SHARD_DIR, { recursive: true });
   await Promise.all(
-    shards.map((shard, i) => fs.writeFile(path.join(SHARD_DIR, `${i}.json`), JSON.stringify(shard)))
+    shards.map((shard, i) => {
+      const ordered: Record<string, BlogPostJson> = {};
+      for (const key of Object.keys(shard).sort()) {
+        ordered[key] = shard[key];
+      }
+      return fs.writeFile(path.join(SHARD_DIR, `${i}.json`), JSON.stringify(ordered));
+    })
   );
 
   console.log(
