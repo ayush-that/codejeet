@@ -1,15 +1,12 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { Boldonse, JetBrains_Mono, Open_Sans } from "next/font/google";
-import { ClerkProvider } from "@clerk/nextjs";
-import { dark } from "@clerk/themes";
-import { ThemeProvider } from "@/components/theme-provider";
+import { OptionalClerkProvider } from "@/components/ClerkAuthProvider";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { SponsorTopBar } from "@/components/AdPlacements";
 import { CornerSponsor } from "@/components/CornerSponsor";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
-import { Toaster } from "@/components/ui/toaster";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { websiteJsonLd, organizationJsonLd, siteNavigationJsonLd } from "@/lib/seo";
 import {
@@ -28,7 +25,6 @@ import "./globals.css";
 const openSans = Open_Sans({
   subsets: ["latin"],
   variable: "--font-sans",
-  weight: ["300", "400", "500", "600", "700", "800"],
 });
 
 const boldonse = Boldonse({
@@ -40,6 +36,7 @@ const boldonse = Boldonse({
 const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
   variable: "--font-mono",
+  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -77,55 +74,52 @@ export const revalidate = 3600;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <ClerkProvider publishableKey={clerkPublishableKey} appearance={{ baseTheme: dark }}>
-      <html lang={SITE_LANG} suppressHydrationWarning>
-        <head>
-          <JsonLd data={websiteJsonLd()} />
-          <JsonLd data={organizationJsonLd()} />
-          <JsonLd data={siteNavigationJsonLd()} />
-          {process.env.NODE_ENV === "development" && (
-            <Script
-              src="//unpkg.com/react-scan/dist/auto.global.js"
-              crossOrigin="anonymous"
-              strategy="beforeInteractive"
-            />
-          )}
-          {process.env.NODE_ENV === "development" && (
-            <Script
-              src="//unpkg.com/react-grab/dist/index.global.js"
-              crossOrigin="anonymous"
-              strategy="beforeInteractive"
-            />
-          )}
-        </head>
-        <body
-          // !pr-0 kills the scrollbar-compensation padding modals (Clerk, Radix) put on
-          // <body>; the stable scrollbar gutter on <html> already reserves that space.
-          className={`${openSans.variable} ${boldonse.variable} ${jetbrainsMono.variable} font-sans font-normal tracking-normal !pr-0`}
-          suppressHydrationWarning
-        >
-          <GoogleAnalytics measurementId={process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID} />
-          <ThemeProvider
-            attribute="class"
-            defaultTheme="dark"
-            forcedTheme="dark"
-            disableTransitionOnChange
-          >
-            <div className="min-h-screen bg-background flex flex-col">
-              {/* Outside the sticky wrapper: the sticky header stays one navbar
-                  tall, which is what the sticky sidebars offset against. */}
-              <SponsorTopBar />
-              <div className="sticky top-0 z-50 bg-background">
-                <Navbar />
-              </div>
-              <main className="flex-1 overflow-x-clip">{children}</main>
-              <CornerSponsor />
-              <Footer />
-              <Toaster />
+    <html
+      lang={SITE_LANG}
+      className="dark"
+      style={{ colorScheme: "dark" }}
+      suppressHydrationWarning
+    >
+      <head>
+        <JsonLd data={websiteJsonLd()} />
+        <JsonLd data={organizationJsonLd()} />
+        <JsonLd data={siteNavigationJsonLd()} />
+        {process.env.NODE_ENV === "development" && (
+          <Script
+            src="//unpkg.com/react-scan/dist/auto.global.js"
+            crossOrigin="anonymous"
+            strategy="beforeInteractive"
+          />
+        )}
+        {process.env.NODE_ENV === "development" && (
+          <Script
+            src="//unpkg.com/react-grab/dist/index.global.js"
+            crossOrigin="anonymous"
+            strategy="beforeInteractive"
+          />
+        )}
+      </head>
+      <body
+        // !pr-0 kills the scrollbar-compensation padding modals (Clerk, Radix) put on
+        // <body>; the stable scrollbar gutter on <html> already reserves that space.
+        className={`${openSans.variable} ${boldonse.variable} ${jetbrainsMono.variable} font-sans font-normal tracking-normal !pr-0`}
+        suppressHydrationWarning
+      >
+        <GoogleAnalytics measurementId={process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID} />
+        <OptionalClerkProvider publishableKey={clerkPublishableKey}>
+          <div className="min-h-screen bg-background flex flex-col">
+            {/* Outside the sticky wrapper: the sticky header stays one navbar
+                tall, which is what the sticky sidebars offset against. */}
+            <SponsorTopBar />
+            <div className="sticky top-0 z-50 bg-background">
+              <Navbar />
             </div>
-          </ThemeProvider>
-        </body>
-      </html>
-    </ClerkProvider>
+            <main className="flex-1 overflow-x-clip">{children}</main>
+            <CornerSponsor />
+            <Footer />
+          </div>
+        </OptionalClerkProvider>
+      </body>
+    </html>
   );
 }

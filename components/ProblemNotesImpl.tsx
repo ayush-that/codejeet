@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { useUser } from "@clerk/nextjs";
+import { useOptionalAuth } from "@/components/ClerkAuthProvider";
 import { Button } from "@/components/ui/button";
 import {
   MAX_NOTE_LENGTH,
@@ -33,8 +33,7 @@ let syncedFullNotesUserId: string | null = null;
 const pendingRetrySlugs = new Set<string>();
 
 export function ProblemNotesImpl({ slug }: ProblemNotesImplProps) {
-  const { isSignedIn, user } = useUser();
-  const userId = user?.id ?? null;
+  const { isSignedIn, userId } = useOptionalAuth();
   const [initialNote] = useState(() => getLocalNote(slug));
   const [text, setText] = useState(initialNote);
   const [hasStored, setHasStored] = useState(Boolean(initialNote));

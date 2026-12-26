@@ -11,16 +11,14 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { CodeTabs } from "@/components/blog/CodeTabs";
 import { MermaidDiagram } from "@/components/blog/MermaidDiagram";
 import { comparePairFromBlogSlug } from "@/lib/compare";
-import { getBlogPost, getBlogSlugs, getRelatedBlogPosts } from "@/lib/blog-data";
+import { getBlogPost, getRelatedBlogPosts } from "@/lib/blog-data";
 import { sharedRehypeHighlight } from "@/lib/markdown-highlight";
 import "./code-theme.css";
 
-export const dynamic = "force-static";
-export const dynamicParams = false;
+export const dynamicParams = true;
 
-export async function generateStaticParams() {
-  const slugs = await getBlogSlugs();
-  return slugs.map((slug) => ({ slug }));
+export function generateStaticParams() {
+  return [];
 }
 
 export async function generateMetadata({
@@ -121,7 +119,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               a: ({ href, children }) => {
                 if (href?.startsWith("/")) {
                   return (
-                    <Link href={href} className="text-primary hover:underline">
+                    <Link href={href} prefetch={false} className="text-primary hover:underline">
                       {children}
                     </Link>
                   );
@@ -172,6 +170,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               <Link
                 key={p.slug}
                 href={`/blog/${p.slug}`}
+                prefetch={false}
                 className="block rounded-lg border bg-card p-4 hover:bg-accent transition-colors"
               >
                 <h3 className="font-medium text-card-foreground">{p.title}</h3>

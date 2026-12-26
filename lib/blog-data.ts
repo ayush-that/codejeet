@@ -1,15 +1,16 @@
+import { cache as reactCache } from "react";
 import fs from "fs/promises";
 import path from "path";
+import { blogShardId } from "./blog/shards";
 
 const DATA_DIR = path.join(process.cwd(), "public", "data");
 const BLOG_DIR = path.join(DATA_DIR, "blog");
+const BLOG_SHARDS_DIR = path.join(DATA_DIR, "blog-shards");
 
 const cache = new Map<string, unknown>();
 
 class AssetReadError extends Error {}
 
-// `public/` is not in the worker bundle: on Cloudflare Workers it is served
-// through the ASSETS binding, so `fs` cannot see it at request time.
 async function assetsBinding() {
   try {
     const { getCloudflareContext } = await import("@opennextjs/cloudflare");
@@ -54,9 +55,12 @@ async function readJson<T>(filePath: string): Promise<T> {
   if (cached) return cached as T;
 
   const data = await readJsonUncached<T>(filePath);
-
   cache.set(filePath, data);
   return data;
+}
+
+function isSafeBlogSlug(slug: string): boolean {
+  return slug.length > 0 && !slug.includes("..") && !slug.includes("/");
 }
 
 export interface BlogPost {
@@ -82,20 +86,25 @@ export async function getBlogIndex(dataDir: string = DATA_DIR): Promise<BlogInde
   return readJson(path.join(dataDir, "blog-index.json"));
 }
 
-export async function getBlogSlugs(): Promise<string[]> {
-  const index = await getBlogIndex();
-  return index.map((p) => p.slug);
-}
+export const getBlogPost = reactCache(async (slug: string): Promise<BlogPost | null> => {
+  if (!isSafeBlogSlug(slug)) return null;
 
-export async function getBlogPost(slug: string): Promise<BlogPost | null> {
   try {
-    const filePath = path.join(BLOG_DIR, `${slug}.json`);
-    const data = await fs.readFile(filePath, "utf8");
-    return JSON.parse(data) as BlogPost;
-  } catch {
+    const shard = await readJsonUncached<Record<string, BlogPost>>(
+      path.join(BLOG_SHARDS_DIR, `${blogShardId(slug)}.json`)
+    );
+    return Object.hasOwn(shard, slug) ? shard[slug] : null;
+  } catch (error) {
+    if (error instanceof AssetReadError) throw error;
+  }
+
+  try {
+    return await readJsonUncached<BlogPost>(path.join(BLOG_DIR, `${slug}.json`));
+  } catch (error) {
+    if (error instanceof AssetReadError) throw error;
     return null;
   }
-}
+});
 
 export function buildBlogRelatedIndex(
   index: readonly BlogIndexEntry[],
