@@ -149,16 +149,16 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
   const touchedDuringSyncRef = useRef<Set<string>>(new Set());
 
   useEffect(() => {
+    checkedItemsRef.current = checkedItems;
+  }, [checkedItems]);
+
+  useEffect(() => {
     const stored = readStoredCheckedItems();
     if (Object.keys(stored).length === 0) return;
     const merged = { ...stored, ...checkedItemsRef.current };
     checkedItemsRef.current = merged;
     setCheckedItems(merged);
   }, []);
-
-  useEffect(() => {
-    checkedItemsRef.current = checkedItems;
-  }, [checkedItems]);
 
   // On sign-in: adopt server progress, then sync only local marks not on server.
   useEffect(() => {
@@ -186,7 +186,7 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
 
   const handleCheckboxChange = (id: string, value: boolean) => {
     touchedDuringSyncRef.current.add(id);
-    const next = { ...checkedItemsRef.current, [id]: value };
+    const next = { ...readStoredCheckedItems(), ...checkedItemsRef.current, [id]: value };
     checkedItemsRef.current = next;
     setCheckedItems(next);
     localStorage.setItem("leetcode-checked-items", JSON.stringify(next));
