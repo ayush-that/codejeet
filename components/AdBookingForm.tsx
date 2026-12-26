@@ -36,10 +36,9 @@ export function AdBookingForm() {
       });
       const data = await res.json();
       const checkoutUrl: string = data.checkoutUrl ?? "";
-      if (
-        checkoutUrl.startsWith("https://checkout.dodopayments.com/") ||
-        checkoutUrl.startsWith("https://test.checkout.dodopayments.com/")
-      ) {
+      if (checkoutUrl.startsWith("https://checkout.dodopayments.com/")) {
+        window.location.assign(checkoutUrl);
+      } else if (checkoutUrl.startsWith("https://test.checkout.dodopayments.com/")) {
         window.location.assign(checkoutUrl);
       } else {
         throw new Error(data.error ?? "Checkout is unavailable");
