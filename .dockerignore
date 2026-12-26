@@ -12,3 +12,7 @@ docs
 .liquidslr
 tests
 .agents
+eval
+coverage
+.github
+*.log
