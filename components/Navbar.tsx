@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { SignedIn, SignedOut, SignInButton, UserButton } from "@clerk/nextjs";
+import { UserButtonSlot, useOptionalAuth } from "@/components/ClerkAuthProvider";
 import { BrandLockup } from "@/components/BrandWordmark";
 
 const NAV_LINKS = [
@@ -17,6 +17,27 @@ const navLinkClass =
 
 const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const { isSignedIn, isOpeningSignIn, openSignIn, preloadAuth } = useOptionalAuth();
+
+  const authControl = isSignedIn ? (
+    <UserButtonSlot />
+  ) : isSignedIn === undefined && !isOpeningSignIn ? (
+    <span className="inline-flex items-center min-h-7 min-w-7" aria-hidden="true" />
+  ) : (
+    <button
+      type="button"
+      className={navLinkClass}
+      onMouseEnter={preloadAuth}
+      onFocus={preloadAuth}
+      onClick={() => {
+        setMobileOpen(false);
+        openSignIn();
+      }}
+      aria-busy={isOpeningSignIn || undefined}
+    >
+      Sign in
+    </button>
+  );
 
   return (
     <div className="border-b bg-background">
@@ -41,16 +62,7 @@ const Navbar = () => {
               {link.label}
             </Link>
           ))}
-          <SignedOut>
-            <SignInButton mode="modal">
-              <button type="button" className={navLinkClass}>
-                Sign in
-              </button>
-            </SignInButton>
-          </SignedOut>
-          <SignedIn>
-            <UserButton afterSignOutUrl="/" />
-          </SignedIn>
+          {authControl}
         </nav>
 
         {/* Mobile hamburger */}
@@ -100,18 +112,7 @@ const Navbar = () => {
               {link.label}
             </Link>
           ))}
-          <div className="px-4 py-3">
-            <SignedOut>
-              <SignInButton mode="modal">
-                <button type="button" className={navLinkClass}>
-                  Sign in
-                </button>
-              </SignInButton>
-            </SignedOut>
-            <SignedIn>
-              <UserButton afterSignOutUrl="/" />
-            </SignedIn>
-          </div>
+          <div className="px-4 py-3">{authControl}</div>
         </nav>
       )}
     </div>

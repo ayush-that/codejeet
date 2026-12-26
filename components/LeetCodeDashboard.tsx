@@ -10,7 +10,7 @@ import React, {
   useCallback,
 } from "react";
 import { useSearchParams } from "next/navigation";
-import { useUser } from "@clerk/nextjs";
+import { useOptionalAuth } from "@/components/ClerkAuthProvider";
 import { syncSignedInProgress, updateQuestionProgress } from "@/utils/progressUtils";
 import { Card, CardContent } from "@/components/ui/card";
 import {
@@ -108,7 +108,7 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
   // re-runs at lower priority. The company dropdown keeps the raw value.
   const deferredSearch = useDeferredValue(searchQuery);
 
-  const { isSignedIn } = useUser();
+  const { isSignedIn } = useOptionalAuth();
   const checkedItemsRef = useRef(checkedItems);
   const touchedDuringSyncRef = useRef<Set<string>>(new Set());
 
