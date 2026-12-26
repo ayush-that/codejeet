@@ -43,6 +43,39 @@ describe("system design images", () => {
     assert.equal(readPngDimensions(Buffer.from("not a png at all, definitely")), null);
   });
 
+  it("rejects zero-width or zero-height PNG headers", () => {
+    const header = (width: number, height: number) => {
+      const buf = Buffer.alloc(24);
+      buf.set([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a], 0);
+      buf.write("IHDR", 12, "ascii");
+      buf.writeUInt32BE(width, 16);
+      buf.writeUInt32BE(height, 20);
+      return buf;
+    };
+    assert.equal(readPngDimensions(header(0, 100)), null);
+    assert.equal(readPngDimensions(header(100, 0)), null);
+    assert.deepEqual(readPngDimensions(header(1202, 184)), { width: 1202, height: 184 });
+  });
+
+  it("resolves every local markdown image reference to baked dimensions", () => {
+    let checked = 0;
+    for (const chapter of SYSTEM_DESIGN_CHAPTERS) {
+      const refs = chapter.content.match(/<img\s+[^>]*src=["']([^"']+)["']/g) ?? [];
+      for (const tag of refs) {
+        const src = tag.match(/src=["']([^"']+)["']/)?.[1] ?? "";
+        if (/^([a-z]+:)?\/\//i.test(src) || src.startsWith("/")) continue;
+        const normalized = src.replace(/^\.\/?/, "");
+        if (!normalized.toLowerCase().endsWith(".png")) continue;
+        assert.ok(
+          chapter.imageDimensions?.[normalized],
+          `${chapter.slug}: markdown ref ${normalized} missing baked dimensions`
+        );
+        checked++;
+      }
+    }
+    assert.ok(checked >= 100, `expected at least 100 markdown image refs, checked ${checked}`);
+  });
+
   it("stays below the compressed size budget", () => {
     const files = collectPngs(CONTENT_ROOT);
     const total = files.reduce((sum, file) => sum + fs.statSync(file).size, 0);

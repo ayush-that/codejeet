@@ -1,4 +1,5 @@
 import fs from "fs/promises";
+import { pathToFileURL } from "node:url";
 import path from "path";
 import matter from "gray-matter";
 import { writeIfChanged } from "./write-if-changed";
@@ -32,7 +33,10 @@ export function readPngDimensions(buf: Buffer): { width: number; height: number 
     if (buf[i] !== signature[i]) return null;
   }
   if (buf.toString("ascii", 12, 16) !== "IHDR") return null;
-  return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+  const width = buf.readUInt32BE(16);
+  const height = buf.readUInt32BE(20);
+  if (width === 0 || height === 0) return null;
+  return { width, height };
 }
 
 function extractHeading(content: string): string | undefined {
@@ -157,7 +161,9 @@ async function main() {
   );
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

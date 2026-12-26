@@ -201,7 +201,7 @@ A **message queue** is a durable component, stored in memory, that supports asyn
 communication. It serves as a buffer and distributes asynchronous requests.
 
 <div style="margin-left:3rem">
-   <img src="./images//message-queue.png" width="500" />
+   <img src="./images/message-queue.png" width="500" />
 </div>
 
 - Input services, called producers/publishers, create messages, and publish them to a message queue.
