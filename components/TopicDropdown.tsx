@@ -1,16 +1,8 @@
 "use client";
 
 import * as React from "react";
-import { Check, ChevronDown } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import {
-  Command,
-  CommandEmpty,
-  CommandGroup,
-  CommandInput,
-  CommandItem,
-} from "@/components/ui/command";
-import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Badge } from "@/components/ui/badge";
 
 interface TopicDropdownProps {
@@ -20,14 +12,62 @@ interface TopicDropdownProps {
   placeholder?: string;
 }
 
+type MenuModule = typeof import("./TopicDropdownMenu");
+
+// Tracks a click that is still waiting on the menu chunk. Escape, blur, or
+// unmount before the load resolves cancels the pop-open while still mounting
+// the menu closed so future clicks are instant.
+export function createPendingOpenTracker() {
+  let pending = false;
+  return {
+    markPending() {
+      pending = true;
+    },
+    cancel() {
+      pending = false;
+    },
+    consume() {
+      const value = pending;
+      pending = false;
+      return value;
+    },
+  };
+}
+
+export function createMenuLoader(
+  loader: () => Promise<MenuModule> = () => import("./TopicDropdownMenu")
+): () => Promise<MenuModule> {
+  let menuPromise: Promise<MenuModule> | null = null;
+  return () => {
+    menuPromise ??= loader().catch((error) => {
+      // A failed chunk load must not poison the cache: the next click retries.
+      menuPromise = null;
+      throw error;
+    });
+    return menuPromise;
+  };
+}
+
+export const preloadTopicDropdownMenu = createMenuLoader();
+
 export default function TopicDropdown({
   options,
   selectedOptions,
   setSelectedOptions,
   placeholder,
 }: TopicDropdownProps) {
-  const [open, setOpen] = React.useState(false);
+  const [Menu, setMenu] = React.useState<MenuModule["default"] | null>(null);
+  const [initialOpen, setInitialOpen] = React.useState(false);
+  const [pendingOpen] = React.useState(() => createPendingOpenTracker());
   const commandId = React.useId();
+  const mountedRef = React.useRef(true);
+  React.useEffect(() => {
+    mountedRef.current = true;
+    return () => {
+      mountedRef.current = false;
+      pendingOpen.cancel();
+    };
+  }, [pendingOpen]);
 
   const toggleOption = (option: string) => {
     if (selectedOptions.includes(option)) {
@@ -37,45 +77,54 @@ export default function TopicDropdown({
     }
   };
 
+  const openMenu = () => {
+    pendingOpen.markPending();
+    preloadTopicDropdownMenu()
+      .then((mod) => {
+        if (!mountedRef.current) return;
+        // If the user pressed Escape or moved focus away while the chunk was
+        // loading, mount the menu closed: future clicks open it instantly
+        // instead of popping open unexpectedly long after the intent is gone.
+        const shouldOpen = pendingOpen.consume();
+        setInitialOpen(shouldOpen);
+        setMenu(() => mod.default);
+      })
+      .catch(() => {
+        // Chunk load failure: stay on the closed trigger so a later click retries.
+      });
+  };
+
   return (
     <div className="flex flex-col gap-2">
-      <Popover open={open} onOpenChange={setOpen}>
-        <PopoverTrigger asChild>
-          <Button
-            variant="outline"
-            role="combobox"
-            aria-controls={commandId}
-            aria-expanded={open}
-            className="justify-between min-w-[200px] [&>span]:line-clamp-1"
-          >
-            <span className="line-clamp-1">
-              {selectedOptions.length === 0 ? placeholder : `${selectedOptions.length} selected`}
-            </span>
-            <ChevronDown className="h-4 w-4 opacity-50" />
-          </Button>
-        </PopoverTrigger>
-        <PopoverContent align="start" className="w-[300px] p-0">
-          <Command id={commandId}>
-            <CommandInput placeholder={`Search ${(placeholder || "topics").toLowerCase()}...`} />
-            <CommandEmpty>No results found.</CommandEmpty>
-            <CommandGroup className="max-h-[300px] overflow-y-auto p-0">
-              {options.map((option) => (
-                <CommandItem
-                  key={option}
-                  value={option}
-                  onSelect={() => {
-                    toggleOption(option);
-                  }}
-                  className="px-3"
-                >
-                  {option}
-                  {selectedOptions.includes(option) && <Check className="ml-auto h-4 w-4" />}
-                </CommandItem>
-              ))}
-            </CommandGroup>
-          </Command>
-        </PopoverContent>
-      </Popover>
+      {Menu ? (
+        <Menu
+          options={options}
+          selectedOptions={selectedOptions}
+          toggleOption={toggleOption}
+          placeholder={placeholder}
+          defaultOpen={initialOpen}
+        />
+      ) : (
+        <Button
+          variant="outline"
+          role="combobox"
+          aria-controls={commandId}
+          aria-expanded={false}
+          className="justify-between min-w-[200px] [&>span]:line-clamp-1"
+          onMouseEnter={() => void preloadTopicDropdownMenu().catch(() => {})}
+          onFocus={() => void preloadTopicDropdownMenu().catch(() => {})}
+          onClick={() => void openMenu()}
+          onBlur={() => pendingOpen.cancel()}
+          onKeyDown={(event) => {
+            if (event.key === "Escape") pendingOpen.cancel();
+          }}
+        >
+          <span className="line-clamp-1">
+            {selectedOptions.length === 0 ? placeholder : `${selectedOptions.length} selected`}
+          </span>
+          <ChevronDown className="h-4 w-4 opacity-50" />
+        </Button>
+      )}
       {selectedOptions.length > 0 && (
         <div className="flex flex-wrap gap-1">
           {selectedOptions.map((option) => (
