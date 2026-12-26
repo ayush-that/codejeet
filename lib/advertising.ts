@@ -1,4 +1,4 @@
-const AD_PLACEMENTS = ["question-row", "top-bar", "corner-card", "content-card"] as const;
+export const AD_PLACEMENTS = ["question-row", "top-bar", "corner-card", "content-card"] as const;
 export type AdPlacement = (typeof AD_PLACEMENTS)[number];
 export type AdPackageId = AdPlacement | "bundle";
 
