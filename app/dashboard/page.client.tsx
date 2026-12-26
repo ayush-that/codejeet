@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import LeetCodeDashboard from "@/components/LeetCodeDashboard";
-import type { DashboardInitialSnapshot } from "@/lib/dashboard/initial";
+import type { DashboardInitialSnapshot } from "@/lib/dashboard/initial-shared";
 import {
   subscribeToDashboard,
   getDashboardSnapshot,

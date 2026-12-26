@@ -49,7 +49,7 @@ import { type Difficulty, type Timeframe } from "@/lib/dashboard/schema";
 import {
   computeInitialSnapshotStats,
   type DashboardInitialSnapshot,
-} from "@/lib/dashboard/initial";
+} from "@/lib/dashboard/initial-shared";
 
 interface LeetCodeDashboardProps {
   index: DashboardIndex | null;
