@@ -73,7 +73,33 @@ async function main() {
     "  priority: number;\n" +
     '  changeFrequency: "weekly" | "monthly" | "daily";\n' +
     "}\n\n";
-  const body = `export const SITEMAP_ENTRIES: SitemapEntry[] = ${JSON.stringify(entries, null, 2)};\n`;
+  const frequencies = ["daily", "weekly", "monthly"] as const;
+  const frequencyIds = new Map<string, number>(
+    frequencies.map((frequency, index) => [frequency, index])
+  );
+  const packedRows = entries.map((entry) => {
+    if (/[\t\r\n`\\$]/.test(entry.path)) {
+      throw new Error(`Unsafe packed sitemap path: ${entry.path}`);
+    }
+    const frequencyId = frequencyIds.get(entry.changeFrequency);
+    if (frequencyId === undefined) {
+      throw new Error(`Unknown sitemap change frequency: ${entry.changeFrequency}`);
+    }
+    return `${entry.path}\t${entry.priority}\t${frequencyId}`;
+  });
+  const body =
+    'const CHANGE_FREQUENCIES = ["daily", "weekly", "monthly"] as const;\n\n' +
+    `const PACKED_SITEMAP_ENTRIES = \`${packedRows.join("\n")}\`;\n\n` +
+    "export const SITEMAP_ENTRIES: SitemapEntry[] = PACKED_SITEMAP_ENTRIES\n" +
+    '  ? PACKED_SITEMAP_ENTRIES.split("\\n").map((row) => {\n' +
+    '      const [entryPath, priority, frequencyId] = row.split("\\t");\n' +
+    "      return {\n" +
+    "        path: entryPath,\n" +
+    "        priority: Number(priority),\n" +
+    "        changeFrequency: CHANGE_FREQUENCIES[Number(frequencyId) as 0 | 1 | 2],\n" +
+    "      };\n" +
+    "    })\n" +
+    "  : [];\n";
 
   const wrote = await writeIfChanged(OUT_FILE, banner + typeDef + body);
 
