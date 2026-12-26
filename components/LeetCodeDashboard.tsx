@@ -38,8 +38,9 @@ import TopicDropdown from "@/components/TopicDropdown";
 import { QuestionTableSponsor } from "@/components/AdPlacements";
 import { toDisplayRow, type DashboardIndex } from "@/lib/dashboard/decode";
 import {
-  computeStats,
+  computeStatsFromIndex,
   dashboardQueryFromSearch,
+  indexUniqueProblems,
   filterLinks,
   sortLinks,
   type SortOrder,
@@ -62,6 +63,17 @@ function DashboardUrlSearch({ onQuery }: { onQuery: (query: string) => void }) {
   }, [onQuery, serialized]);
   return null;
 }
+
+const EMPTY_STATS = {
+  total: 0,
+  totalSolved: 0,
+  easy: 0,
+  easySolved: 0,
+  medium: 0,
+  mediumSolved: 0,
+  hard: 0,
+  hardSolved: 0,
+};
 
 const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
   index,
@@ -158,6 +170,7 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
         slug,
         name: index.companyNames[i],
         count: index.companyCounts[i],
+        searchKey: index.companyLower[i],
       }))
       .sort((a, b) => b.count - a.count);
   }, [index]);
@@ -180,21 +193,15 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
     return sortLinks(index, filteredLinks, frequencySort, acceptanceSort);
   }, [index, filteredLinks, frequencySort, acceptanceSort]);
 
-  const statistics = useMemo(() => {
-    if (!index) {
-      return {
-        total: 0,
-        totalSolved: 0,
-        easy: 0,
-        easySolved: 0,
-        medium: 0,
-        mediumSolved: 0,
-        hard: 0,
-        hardSolved: 0,
-      };
-    }
-    return computeStats(index, filteredLinks, checkedItems);
-  }, [index, filteredLinks, checkedItems]);
+  const uniqueProblems = useMemo(
+    () => (index ? indexUniqueProblems(index, filteredLinks) : null),
+    [index, filteredLinks]
+  );
+
+  const statistics = useMemo(
+    () => (uniqueProblems ? computeStatsFromIndex(uniqueProblems, checkedItems) : EMPTY_STATS),
+    [uniqueProblems, checkedItems]
+  );
 
   const handleFrequencySort = () => {
     setFrequencySort((prev) => {
@@ -212,6 +219,7 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
     });
   };
 
+  const companyQueryLower = searchQuery.toLowerCase();
   const totalPages = Math.max(1, Math.ceil(filteredLinks.length / itemsPerPage));
   const currentPageToUse = Math.min(currentPage, totalPages);
 
@@ -368,11 +376,7 @@ const LeetCodeDashboard: React.FC<LeetCodeDashboardProps> = ({
                   <div className="absolute left-0 right-0 mt-1 z-20 rounded-md border bg-popover text-popover-foreground shadow-md max-h-64 overflow-y-auto">
                     <ul className="py-1 text-sm">
                       {companyStats
-                        .filter(
-                          (c) =>
-                            c.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                            c.slug.toLowerCase().includes(searchQuery.toLowerCase())
-                        )
+                        .filter((c) => c.searchKey.includes(companyQueryLower))
                         .slice(0, 10)
                         .map((c) => (
                           <li
