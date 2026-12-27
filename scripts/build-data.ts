@@ -2,7 +2,7 @@ import fs from "fs/promises";
 import path from "path";
 import { pathToFileURL } from "node:url";
 import matter from "gray-matter";
-import { BLOG_PUBLISHED_DATE } from "../lib/blog/dates";
+import { BLOG_PUBLISHED_DATE, clampBlogDate } from "../lib/blog/dates";
 import {
   COMPARE_SHARD_COUNT,
   compareShardId,
@@ -825,6 +825,7 @@ async function main() {
       category: string;
     }[] = new Array(mdFiles.length);
 
+    const today = new Date().toISOString().slice(0, 10);
     await forEachConcurrent(
       mdFiles.map((file, idx) => ({ file, idx })),
       IO_CONCURRENCY,
@@ -837,7 +838,7 @@ async function main() {
           description: data.description ?? "",
           // YAML reads an unquoted date as a Date object.
           date: data.published
-            ? new Date(data.published).toISOString().slice(0, 10)
+            ? clampBlogDate(new Date(data.published).toISOString().slice(0, 10), today)
             : BLOG_PUBLISHED_DATE,
           category: data.category ?? "",
         };
