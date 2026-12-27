@@ -5,6 +5,7 @@ import { collectionJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { CompaniesClient } from "./page.client";
+import { OG_DEFAULTS } from "@/lib/site";
 
 export const dynamic = "force-static";
 
@@ -20,6 +21,7 @@ export function generateMetadata(): Metadata {
       "Find company-specific problems sorted by frequency to prepare for your next tech interview.",
     alternates: { canonical: "https://codejeet.com/companies" },
     openGraph: {
+      ...OG_DEFAULTS,
       title: "All Companies - LeetCode Interview Questions | CodeJeet",
       description: "Browse LeetCode interview questions from 700+ companies.",
       type: "website",

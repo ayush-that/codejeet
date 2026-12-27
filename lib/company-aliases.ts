@@ -37,6 +37,12 @@ function aliasFor(slug: string): string | undefined {
   return Object.hasOwn(COMPANY_ALIASES, slug) ? COMPANY_ALIASES[slug] : undefined;
 }
 
+/** The pair slug under today's company names, in the canonical order. */
+export function currentComparePair(pair: string): string {
+  const sides = pair.split("-vs-").map((side) => aliasFor(side) ?? side);
+  return sides.toSorted().join("-vs-");
+}
+
 /**
  * Returns the path an old company URL should permanently redirect to, or null
  * when the path is already current.

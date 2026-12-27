@@ -21,6 +21,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { ProblemLink, getAvailableProblemSlugs } from "@/components/seo/ProblemLink";
 import { DifficultyBadge } from "@/components/ui/difficulty-badge";
+import { OG_DEFAULTS } from "@/lib/site";
 
 const DIFFICULTY_LABELS: Record<string, string> = {
   easy: "Easy",
@@ -122,6 +123,7 @@ export async function companyFilterMetadata(
       alternates: { canonical },
       robots: { index: false, follow: true },
       openGraph: {
+        ...OG_DEFAULTS,
         title: companyFilterDocumentTitle(
           `${displayName} ${topicLabel} Interview Questions | CodeJeet`,
           page
@@ -149,6 +151,7 @@ export async function companyFilterMetadata(
       alternates: { canonical },
       robots: { index: false, follow: true },
       openGraph: {
+        ...OG_DEFAULTS,
         title: companyFilterDocumentTitle(
           `${displayName} ${diffLabel} Interview Questions | CodeJeet`,
           page
@@ -177,6 +180,7 @@ export async function companyFilterMetadata(
     },
     robots: { index: false, follow: true },
     openGraph: {
+      ...OG_DEFAULTS,
       title: `${title} \u2014 ${displayName} Interview Question | CodeJeet`,
       description: `${title} at ${displayName}. ${difficulty}, ${acceptance} acceptance.`,
       type: "article",
@@ -345,7 +349,7 @@ async function TopicFilterView({
     <div className="container mx-auto px-4 py-8 max-w-5xl">
       <Breadcrumbs
         items={[
-          { name: "Companies", href: "/dashboard" },
+          { name: "Companies", href: "/companies" },
           { name: displayName, href: `/company/${slug}` },
           { name: topicLabel, href: `/company/${slug}/${filter}` },
           ...(page > 1
@@ -449,7 +453,7 @@ function DifficultyFilterView({
     <div className="container mx-auto px-4 py-8 max-w-5xl">
       <Breadcrumbs
         items={[
-          { name: "Companies", href: "/dashboard" },
+          { name: "Companies", href: "/companies" },
           { name: displayName, href: `/company/${slug}` },
           { name: diffLabel, href: `/company/${slug}/${filter}` },
           ...(page > 1
@@ -565,7 +569,7 @@ async function ProblemFilterView({
     <div className="container mx-auto px-4 py-8 max-w-4xl">
       <Breadcrumbs
         items={[
-          { name: "Companies", href: "/dashboard" },
+          { name: "Companies", href: "/companies" },
           { name: displayName, href: `/company/${slug}` },
           { name: companyQuestion.title, href: `/company/${slug}/${filter}` },
         ]}

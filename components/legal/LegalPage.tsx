@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_NAME, SITE_URL, OG_DEFAULTS, pageTitle } from "@/lib/site";
 
 const PROSE =
   "max-w-none space-y-4 text-muted-foreground leading-relaxed prose dark:prose-invert prose-p:my-3 prose-a:text-primary";
@@ -12,10 +12,11 @@ export function legalMetadata(opts: {
 }): Metadata {
   const canonical = `${SITE_URL}${opts.path}`;
   return {
-    title: opts.title,
+    title: pageTitle(opts.title),
     description: opts.description,
     alternates: { canonical },
     openGraph: {
+      ...OG_DEFAULTS,
       title: `${opts.title} | ${SITE_NAME}`,
       description: opts.description,
       type: "website",

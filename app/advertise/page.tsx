@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Check, Mail } from "lucide-react";
 import { AdBookingForm } from "@/components/AdBookingForm";
-import { CONTACT_EMAIL, SITE_URL } from "@/lib/site";
+import { CONTACT_EMAIL, pageTitle, SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Advertise on CodeJeet",
+  title: pageTitle("Advertise on CodeJeet"),
   description:
     "Sponsor a clearly labelled placement on CodeJeet, a company-wise DSA and system design interview prep site for developers.",
   alternates: { canonical: `${SITE_URL}/advertise` },

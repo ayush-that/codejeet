@@ -9,17 +9,7 @@ import { CornerSponsor } from "@/components/CornerSponsor";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { websiteJsonLd, organizationJsonLd, siteNavigationJsonLd } from "@/lib/seo";
-import {
-  OG_IMAGE_ALT,
-  OG_IMAGE_HEIGHT,
-  OG_IMAGE_PATH,
-  OG_IMAGE_WIDTH,
-  OG_TYPE,
-  SITE_DESCRIPTION,
-  SITE_LANG,
-  SITE_NAME,
-  SITE_URL,
-} from "@/lib/site";
+import { OG_DEFAULTS, OG_TYPE, SITE_DESCRIPTION, SITE_LANG, SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const openSans = Open_Sans({
@@ -46,24 +36,11 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
-  openGraph: {
-    type: OG_TYPE,
-    siteName: SITE_NAME,
-    locale: "en_US",
-    images: [
-      {
-        url: OG_IMAGE_PATH,
-        width: OG_IMAGE_WIDTH,
-        height: OG_IMAGE_HEIGHT,
-        alt: OG_IMAGE_ALT,
-      },
-    ],
-  },
+  openGraph: { type: OG_TYPE, ...OG_DEFAULTS },
   twitter: {
     card: "summary_large_image",
     site: "@codejeet",
     creator: "@codejeet",
-    images: [OG_IMAGE_PATH],
   },
   robots: { index: true, follow: true },
 };

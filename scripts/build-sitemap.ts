@@ -2,6 +2,7 @@ import fs from "fs/promises";
 import path from "path";
 import { pathToFileURL } from "node:url";
 import { dedupeSitemapEntries } from "../lib/sitemap/dedupe";
+import { isCompareIndexable } from "../lib/compare";
 import { classifySitemapPath, shouldIncludeInSitemap } from "../lib/sitemap/filters";
 import { writeIfChanged } from "./write-if-changed";
 
@@ -29,12 +30,13 @@ async function loadSystemDesignSlugs(): Promise<string[]> {
 }
 
 export async function assembleSitemapEntries(
-  urls: { path: string; priority: number; changeFrequency: string }[]
+  urls: { path: string; priority: number; changeFrequency: string }[],
+  comparePairs?: ReadonlySet<string>
 ): Promise<SitemapEntry[]> {
   const entries: SitemapEntry[] = [];
 
   for (const u of urls) {
-    if (!shouldIncludeInSitemap(u.path)) continue;
+    if (!shouldIncludeInSitemap(u.path, comparePairs)) continue;
 
     entries.push({
       path: u.path,
@@ -103,7 +105,13 @@ async function main() {
     priority: number;
     changeFrequency: string;
   }[];
-  const entries = await assembleSitemapEntries(urls);
+  const comparisons = JSON.parse(
+    await fs.readFile(path.join(DATA_DIR, "comparison-index.json"), "utf8")
+  ) as { pair: string; sharedCount: number }[];
+  const comparePairs = new Set(
+    comparisons.filter((c) => isCompareIndexable(c.sharedCount)).map((c) => c.pair)
+  );
+  const entries = await assembleSitemapEntries(urls, comparePairs);
   const wrote = await writeIfChanged(OUT_FILE, renderSitemapModule(entries));
 
   const groups: Record<string, number> = {};

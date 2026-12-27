@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
 import { CompareIndexPage, loadIndexableComparisons } from "@/components/CompareIndexPage";
 import { comparePageCount, comparePagePath, parseComparePage } from "@/lib/compare-pagination";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_NAME, SITE_URL, OG_DEFAULTS } from "@/lib/site";
 
 export const dynamicParams = true;
 
@@ -41,6 +41,7 @@ export async function generateMetadata({
     description,
     alternates: { canonical: url },
     openGraph: {
+      ...OG_DEFAULTS,
       title: `${title} | ${SITE_NAME}`,
       description: "Side-by-side LeetCode interview question comparisons for top tech companies.",
       type: "website",

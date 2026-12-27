@@ -6,7 +6,6 @@ import { SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
 
-const BUILD_DATE = new Date("2026-07-07");
 const TRUST_PAGE_PATHS = new Set(STATIC_TRUST_PAGES.map((entry) => entry.path));
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -16,7 +15,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...entries.map((entry) => ({
       url: `${SITE_URL}${entry.path}`,
-      lastModified: TRUST_PAGE_PATHS.has(entry.path) ? TRUST_PAGES_LAST_MODIFIED : BUILD_DATE,
+      // Only the trust pages have a date we can stand behind.
+      lastModified: TRUST_PAGE_PATHS.has(entry.path) ? TRUST_PAGES_LAST_MODIFIED : undefined,
       changeFrequency: entry.changeFrequency,
       priority: entry.priority,
     })),

@@ -293,7 +293,9 @@ export function SystemDesignPreview({ active = true }: { active?: boolean } = {}
         ))}
       </ul>
       <div className="lg:col-span-6 prose dark:prose-invert max-w-none prose-headings:mt-6 prose-headings:mb-2 prose-p:my-2">
-        <h1 className="!mt-0 underline">Chapter 1: Scale from Zero to Millions of Users</h1>
+        <div className="mb-2 text-[2.25em] font-extrabold leading-[1.1111111] text-[color:var(--tw-prose-headings)] underline">
+          Chapter 1: Scale from Zero to Millions of Users
+        </div>
         <div className="relative my-4 aspect-video overflow-hidden rounded-lg border">
           {active && (
             <Image

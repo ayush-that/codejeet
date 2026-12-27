@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { ProblemLink, getAvailableProblemSlugs } from "@/components/seo/ProblemLink";
 import { DifficultyBadge } from "@/components/ui/difficulty-badge";
+import { OG_DEFAULTS } from "@/lib/site";
 
 // Prerender known levels; SSR on cache-miss on demand (runtime-safe data).
 export const dynamicParams = true;
@@ -47,6 +48,7 @@ export async function generateMetadata({
       `Sorted by company popularity. Filter and practice for your next tech interview.`,
     alternates: { canonical: `https://codejeet.com/difficulty/${level}` },
     openGraph: {
+      ...OG_DEFAULTS,
       title: `${label} LeetCode Questions | CodeJeet`,
       description: `Browse all ${label.toLowerCase()} difficulty LeetCode problems sorted by company frequency.`,
       type: "website",

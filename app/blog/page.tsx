@@ -5,6 +5,7 @@ import { collectionJsonLd } from "@/lib/seo";
 import { getBlogIndex } from "@/lib/blog-data";
 import { BLOG_PAGE_SIZE } from "@/lib/blog-store";
 import { BlogClient } from "./page.client";
+import { OG_DEFAULTS } from "@/lib/site";
 
 export const dynamic = "force-static";
 
@@ -16,6 +17,7 @@ export function generateMetadata(): Metadata {
       "DSA patterns, problem-solving strategies, and company-specific preparation tips.",
     alternates: { canonical: "https://codejeet.com/blog" },
     openGraph: {
+      ...OG_DEFAULTS,
       title: "Blog - Interview Prep Guides & Tips | CodeJeet",
       description:
         "In-depth guides on cracking tech interviews at top companies. DSA patterns and strategies.",

@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "openseo": {
+      "source": {
+        "source": "github",
+        "repo": "every-app/open-seo",
+        "sparsePaths": [".claude-plugin", "plugins"]
+      }
+    }
+  },
+  "enabledPlugins": {
+    "openseo@openseo": true
+  }
+}
