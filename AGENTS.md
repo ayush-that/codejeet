@@ -17,6 +17,12 @@
   - `pnpm exec tsc --noEmit` and `pnpm knip`
   - `pnpm run build:worker` enforces Cloudflare Workers asset limits (`<= 8,000` files, `<= 25 MiB` per file via `scripts/check-worker-assets.ts`).
 
+## SEO (OpenSEO)
+
+- [OpenSEO](https://github.com/every-app/open-seo) is wired in as an MCP server: `.claude/settings.json` (plugin with its SEO skills; run `claude plugin install openseo@openseo --scope project` once), `.cursor/mcp.json`, and `.codex/config.toml`. These point at the hosted app, which needs an OpenSEO account. Cursor and Codex get only the tools this way; add the skills with `npx skills add https://github.com/every-app/open-seo/tree/main/plugins/openseo/skills` and pick the agent.
+- `pnpm seo:audit [url]` runs its site audit (default `https://codejeet.com`, 500 pages) and writes `seo-audit-report.json`; it exits non-zero on critical issues. It needs a server: `OPENSEO_MCP_URL` (default `http://localhost:3001/mcp`) plus `OPENSEO_API_KEY` if that server requires sign-in. The site audit needs no DataForSEO key. To run one locally, clone OpenSEO and follow its `docs/SELF_HOSTING_DOCKER.md` with `AUTH_MODE=local_noauth`. It refuses to crawl `localhost`, so audit a public URL.
+- `tests/seo-pages.e2e.mjs BASE_URL REPORT_PATH` checks the rendered head tags, headings, structured data, robots, and sitemap of a running build.
+
 ## Agent tooling eval
 
 - `eval/agent-tooling/` contains the standalone 20-case Claude Code fleet-failure eval harness and editable tooling surfaces (see `eval/agent-tooling/README.md`). `eval/agent-tooling/results/` is gitignored.

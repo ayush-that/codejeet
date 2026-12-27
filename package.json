@@ -5,6 +5,7 @@
     "dev": "next dev --turbopack",
     "prebuild": "tsx scripts/build-data.ts && tsx scripts/verify-dashboard-data.ts && tsx scripts/build-blog.ts && tsx scripts/build-system-design.ts && tsx scripts/build-sitemap.ts",
     "import:data": "node scripts/import-liquidslr.mjs",
+    "seo:audit": "tsx scripts/seo-audit.ts",
     "build": "NODE_OPTIONS='--max-old-space-size=6144' next build",
     "build:worker": "opennextjs-cloudflare build --minify && tsx scripts/prune-worker-assets.ts && tsx scripts/check-worker-assets.ts",
     "preview": "opennextjs-cloudflare preview",
