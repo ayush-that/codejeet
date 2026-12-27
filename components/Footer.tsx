@@ -1,6 +1,9 @@
 import Link from "next/link";
 
 const FOOTER_LINKS = [
+  { href: "/companies", label: "Companies" },
+  { href: "/compare", label: "Compare" },
+  { href: "/leetcode-company-tags", label: "Company tags" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
   { href: "/privacy", label: "Privacy" },

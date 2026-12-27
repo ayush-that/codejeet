@@ -2,24 +2,25 @@ import type { MetadataRoute } from "next";
 
 export const dynamic = "force-static";
 
-const USER_AGENTS = [
-  "*",
-  "GPTBot",
-  "ChatGPT-User",
-  "Google-Extended",
+const TRAINING_CRAWLERS = [
+  "Amazonbot",
+  "anthropic-ai",
   "Applebot-Extended",
-  "PerplexityBot",
+  "Bytespider",
+  "CCBot",
   "ClaudeBot",
+  "cohere-ai",
+  "GPTBot",
+  "meta-externalagent",
 ];
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    // A named group replaces "*" for that bot, so each one needs the full disallow list.
-    rules: USER_AGENTS.map((userAgent) => ({
-      userAgent,
-      allow: "/",
-      disallow: ["/data/", "/api/"],
-    })),
+    rules: [
+      // Search engines, AI search and AI assistants (OAI-SearchBot, ChatGPT-User, Claude-User, ...).
+      { userAgent: "*", allow: "/", disallow: ["/data/", "/api/"] },
+      { userAgent: TRAINING_CRAWLERS, disallow: "/" },
+    ],
     sitemap: "https://codejeet.com/sitemap.xml",
     host: "codejeet.com",
   };

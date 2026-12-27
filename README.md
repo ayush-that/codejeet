@@ -1,6 +1,6 @@
 ## CodeJeet
 
-Browse 17,000+ company-wise LeetCode interview questions from 660+ companies. Filter by company, topic, and difficulty. Fully static, no server required.
+**[codejeet.com](https://codejeet.com)** lists the LeetCode problems reported in interviews at 660+ companies (3,400+ unique problems), free and without an account. It is a free way to see [LeetCode company tags](https://codejeet.com/leetcode-company-tags) without LeetCode Premium.
 
 > Company-wise interview questions are sourced from [liquidslr/leetcode-company-wise-problems](https://github.com/liquidslr/leetcode-company-wise-problems).
 
@@ -8,27 +8,24 @@ Browse 17,000+ company-wise LeetCode interview questions from 660+ companies. Fi
 
 ### Features
 
-- **Company-wise questions** — 676 companies with frequency-sorted questions (Google, Amazon, Meta, Apple, Microsoft, etc.)
-- **Filtering** — by company, difficulty (Easy/Medium/Hard), topic, premium status, and timeframe
-- **Full-text search** — search across titles, companies, and topics
-- **Progress tracking** — checkbox each question, persisted in localStorage
-- **Company comparison** — side-by-side comparison of question sets between two companies
+- **Company-wise questions** — frequency-sorted lists for 660+ companies (Google, Amazon, Meta, Apple, Microsoft, etc.)
+- **Filtering** — by company, difficulty, topic, premium status, and timeframe
+- **Full-text search** — across titles, companies, and topics
+- **Progress tracking and notes** — kept in the browser, synced across devices if you sign in
+- **Company comparison** — shared and unique problems for two companies
 - **System design** — 16 chapters covering scaling, rate limiting, consistent hashing, URL shortener, chat systems, and more
 - **Blog** — 2,700+ articles on DSA and interview prep
 
 ### Tech Stack
 
-- **Next.js 16** (static export) with React 19
-- **TypeScript**
-- **Tailwind CSS** with OKLCH color tokens
-- **shadcn/ui** (new-york style) + Radix primitives
-- **Cloudflare Pages** for deployment
+- **Next.js 16** (App Router, standalone server) with React 19
+- **TypeScript**, **Tailwind CSS**, shadcn/ui + Radix primitives
+- **Clerk** for optional sign-in, **PostgreSQL** for synced progress
+- **Docker** behind Cloudflare
 
 ### How It Works
 
-Question data lives in 700 CSV files (`data/companies/`), one per company. At build time, a prebuild script parses all CSVs into a single `public/data/questions.json`. The dashboard fetches this JSON client-side and caches it in localStorage.
-
-No API routes. No database. No auth. Everything is statically generated.
+Question data lives in CSV files (`data/companies/`), one per company. At build time, a prebuild script turns them into the JSON the pages and the tracker read.
 
 ### Development
 
@@ -40,8 +37,8 @@ pnpm install
 pnpm dev
 
 # Build for production
-pnpm run prebuild   # generates public/data/questions.json from CSVs
-pnpm build          # static export to out/
+pnpm run prebuild   # generates page data from the CSVs
+pnpm build          # production build
 
 # Lint & format
 pnpm lint
@@ -50,11 +47,7 @@ pnpm format
 
 ### Deployment
 
-```bash
-pnpm run build:worker   # build for Cloudflare
-pnpm run preview        # local preview with Wrangler
-pnpm run deploy         # deploy to Cloudflare Pages
-```
+Merges to `main` are built from the `Dockerfile` and deployed. `pnpm run build:worker` and `pnpm run preview` cover the Cloudflare Workers build.
 
 ### Project Structure
 
@@ -65,7 +58,7 @@ components/           React components (shadcn/ui + custom)
   magic-ui/           animation components
 lib/                  data loading, stores, SEO, utilities
 data/companies/       700 CSV files (one per company)
-public/system-design/ 16 markdown-based chapters
+public/system-design/ markdown-based chapters
 content/              blog markdown files
 scripts/              build-data.ts (CSV → JSON prebuild)
 ```

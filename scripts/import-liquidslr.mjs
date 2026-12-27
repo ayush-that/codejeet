@@ -280,4 +280,8 @@ export function importCompanies({ companiesDir, liquidDir }) {
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   syncLiquidslr();
   importCompanies({ companiesDir: COMPANIES_DIR, liquidDir: LIQUID_DIR });
+  const updated = execFileSync("git", ["-C", LIQUID_DIR, "log", "-1", "--format=%cs"])
+    .toString()
+    .trim();
+  fs.writeFileSync(path.join(REPO, "data", "snapshot.json"), `{ "updated": "${updated}" }\n`);
 }

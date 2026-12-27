@@ -1,5 +1,7 @@
 /** Canonical CodeJeet identity used by metadata, JSON-LD, and agent files. */
 
+import snapshot from "../data/snapshot.json";
+
 export const SITE_URL = "https://codejeet.com";
 export const SITE_NAME = "CodeJeet";
 export const SITE_LANG = "en";
@@ -10,7 +12,7 @@ const OG_IMAGE_HEIGHT = 630;
 const OG_IMAGE_ALT = "CodeJeet — company-wise LeetCode interview questions";
 
 export const SITE_DESCRIPTION =
-  "Browse 15,000+ company-wise LeetCode interview questions from 700+ companies. " +
+  "Browse 15,000+ company-wise LeetCode interview questions from 660+ companies. " +
   "Filter by company, topic, and difficulty. Prep smarter for your next interview.";
 
 /*
@@ -31,6 +33,14 @@ export function pageTitle(title: string) {
   const tooLong = title.length + SITE_NAME.length + 3 > 60;
   return tooLong || title.includes(SITE_NAME) ? { absolute: title } : title;
 }
+
+const DATA_UPDATED = snapshot.updated;
+export const DATA_UPDATED_LABEL = new Date(DATA_UPDATED).toLocaleDateString("en-US", {
+  dateStyle: "long",
+  timeZone: "UTC",
+});
+export const DATA_SOURCE_URL = "https://github.com/liquidslr/leetcode-company-wise-problems";
+export const COMPANY_TAGS_PATH = "/leetcode-company-tags";
 
 export const CONTACT_EMAIL = "ayush1337@hotmail.com";
 export const CONTACT_GITHUB = "https://github.com/ayush-that/codejeet";

@@ -1,16 +1,17 @@
 # CodeJeet
 
-> CodeJeet (https://codejeet.com) is a free interview-prep site for browsing 15,000+ company-wise LeetCode questions from 700+ companies, plus system-design chapters and interview guides.
+> CodeJeet (https://codejeet.com) is a free interview-prep site for browsing company-wise LeetCode question lists for 660+ companies (3,400+ unique problems), plus system-design chapters and interview guides.
 
-CodeJeet is not LeetCode, not an official company careers site, and not a coding judge. It does not accept solution submissions on problem pages. Company-wise lists are compiled from public interview-question reports.
+CodeJeet is not LeetCode, not an official company careers site, and not a coding judge. It does not accept solution submissions on problem pages. Company-wise lists come from the public liquidslr/leetcode-company-wise-problems dataset.
 
 ## When to use this
 
 Use CodeJeet when the job is:
 
-- Look up which LeetCode problems a named company asks (Google, Amazon, Meta, Apple, Microsoft, and 700+ others), ranked by reported frequency
+- Look up which LeetCode problems a named company asks (Google, Amazon, Meta, Apple, Microsoft, and 660+ others), ranked by reported frequency
 - Compare two companies' interview question overlap before preparing for both
 - Filter problems by topic (arrays, trees, graphs, dynamic programming) or difficulty with company context
+- See company-tagged LeetCode questions without LeetCode Premium
 - Study system-design interview building blocks (rate limiter, URL shortener, chat, news feed, unique ID generation)
 - Read a company-specific or topic-specific written prep guide
 
@@ -32,6 +33,7 @@ Do not use CodeJeet when the job is:
 ## Optional
 
 - [Home](https://codejeet.com/)
+- [Free LeetCode company tags](https://codejeet.com/leetcode-company-tags)
 - [Question tracker](https://codejeet.com/dashboard)
 - [Company directory](https://codejeet.com/companies)
 - [Compare companies](https://codejeet.com/compare)

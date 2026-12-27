@@ -89,6 +89,7 @@ for (const path of [
   "/difficulty/easy",
   "/system-design/design-a-rate-limiter",
   "/about",
+  "/leetcode-company-tags",
 ]) {
   await check(path, (html) => {
     assert.ok(meta(html, "og:image"), "og:image");
@@ -114,8 +115,15 @@ for (const path of ["/company/apple", "/compare/apple-vs-flipkart"]) {
   });
 }
 
-for (const path of ["/", "/company/apple"]) {
-  await check(path, (html) => assert.equal(ofType(html, "FAQPage").length, 0, "hidden FAQ"));
+for (const path of ["/", "/company/apple", "/leetcode-company-tags"]) {
+  await check(path, (html) => {
+    const visible = html.replace(/<script[\s\S]*?<\/script>/g, "").replaceAll("&#x27;", "'");
+    const [faq] = ofType(html, "FAQPage");
+    for (const { name, acceptedAnswer } of faq.mainEntity) {
+      assert.ok(visible.includes(name), `hidden FAQ question: ${name}`);
+      assert.ok(visible.includes(acceptedAnswer.text), `hidden FAQ answer: ${name}`);
+    }
+  });
 }
 
 for (const [slug, expected] of [
@@ -167,7 +175,7 @@ for (const slug of [
 
 await check("/robots.txt", (text) => {
   for (const group of text.split(/\n\n/).filter((block) => block.includes("User-Agent"))) {
-    assert.match(group, /Disallow: \/api\//, group.split("\n")[0]);
+    assert.match(group, /Disallow: \/(api\/)?$/m, group.split("\n")[0]);
   }
 });
 

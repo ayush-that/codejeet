@@ -7,7 +7,8 @@ import {
   companyPagePath,
   companyQuestionsForPage,
 } from "@/lib/company-pagination";
-import { SITE_URL } from "@/lib/site";
+import { DATA_SOURCE_URL, DATA_UPDATED_LABEL, SITE_URL } from "@/lib/site";
+import { Faq } from "@/components/seo/Faq";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { ProblemLink } from "@/components/seo/ProblemLink";
@@ -32,6 +33,27 @@ export function CompanyProfilePage({
   const firstQuestion = (page - 1) * COMPANY_QUESTIONS_PER_PAGE + 1;
   const lastQuestion = firstQuestion + displayQuestions.length - 1;
   const pagePath = companyPagePath(slug, page);
+  const mostFrequent = questions
+    .slice(0, 3)
+    .map((q) => q.title)
+    .join(", ");
+  const faqs = [
+    {
+      question: `How many LeetCode questions does ${displayName} ask in interviews?`,
+      answer: `CodeJeet lists ${questionCount} LeetCode ${questionCount === 1 ? "problem" : "problems"} reported in ${displayName} interviews: ${difficultyDist.easy} Easy, ${difficultyDist.medium} Medium and ${difficultyDist.hard} Hard.`,
+    },
+    {
+      question: `Which LeetCode problems does ${displayName} ask most often?`,
+      answer: `By reported frequency, the top ${displayName} problems are ${mostFrequent}.`,
+    },
+    {
+      question: `What are the most common topics in ${displayName} coding interviews?`,
+      answer: `The most common topics are ${topTopics
+        .slice(0, 5)
+        .map((t) => `${t.name} (${t.count})`)
+        .join(", ")}.`,
+    },
+  ].filter((_, i) => i < 2 || topTopics.length > 0);
 
   return (
     <div className="container mx-auto px-4 py-8 max-w-5xl">
@@ -49,6 +71,12 @@ export function CompanyProfilePage({
         <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{displayName}</h1>
         <p className="mt-2 text-muted-foreground">
           {questionCount} LeetCode interview {questionCount === 1 ? "question" : "questions"}
+        </p>
+        <p className="mt-1 text-sm text-muted-foreground">
+          Updated {DATA_UPDATED_LABEL} from{" "}
+          <a href={DATA_SOURCE_URL} className="underline underline-offset-2 hover:text-foreground">
+            reported interview data
+          </a>
         </p>
       </header>
 
@@ -199,6 +227,7 @@ export function CompanyProfilePage({
           numberOfItems: questionCount,
         })}
       />
+      <Faq items={faqs} />
     </div>
   );
 }

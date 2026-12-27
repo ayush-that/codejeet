@@ -24,6 +24,10 @@ const nextConfig: NextConfig = {
   },
   productionBrowserSourceMaps: false,
   poweredByHeader: false,
+  async redirects() {
+    // AI assistants still link the removed Learn section.
+    return [{ source: "/learn/:path*", destination: "/dashboard", permanent: true }];
+  },
   async headers() {
     return [
       {

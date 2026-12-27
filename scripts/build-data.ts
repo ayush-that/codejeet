@@ -2,7 +2,7 @@ import fs from "fs/promises";
 import path from "path";
 import { pathToFileURL } from "node:url";
 import matter from "gray-matter";
-import { spreadBlogDates } from "../lib/blog/dates";
+import { BLOG_PUBLISHED_DATE, clampBlogDate } from "../lib/blog/dates";
 import {
   COMPARE_SHARD_COUNT,
   compareShardId,
@@ -673,10 +673,10 @@ async function main() {
 
       const topicCounts = new Map<string, number>();
       const sharedProblems: CompareQuestion[] = [];
-      for (const slug of shared.slice(0, 30)) {
+      for (const slug of shared) {
         const q = questionsA.get(slug) ?? questionsB.get(slug);
         if (!q) continue;
-        sharedProblems.push(q);
+        if (sharedProblems.length < 30) sharedProblems.push(q);
         for (const topic of q.topics) {
           topicCounts.set(topic, (topicCounts.get(topic) || 0) + 1);
         }
@@ -825,6 +825,7 @@ async function main() {
       category: string;
     }[] = new Array(mdFiles.length);
 
+    const today = new Date().toISOString().slice(0, 10);
     await forEachConcurrent(
       mdFiles.map((file, idx) => ({ file, idx })),
       IO_CONCURRENCY,
@@ -835,13 +836,16 @@ async function main() {
           slug: file.replace(/\.md$/, ""),
           title: data.title ?? "",
           description: data.description ?? "",
-          date: data.date ?? "",
+          // YAML reads an unquoted date as a Date object.
+          date: data.published
+            ? clampBlogDate(new Date(data.published).toISOString().slice(0, 10), today)
+            : BLOG_PUBLISHED_DATE,
           category: data.category ?? "",
         };
       }
     );
 
-    const datedIndex = spreadBlogDates(blogIndex);
+    const datedIndex = blogIndex.sort((a, b) => b.date.localeCompare(a.date));
     await fs.writeFile(path.join(outDir, "blog-index.json"), JSON.stringify(datedIndex));
     console.log(`Wrote ${datedIndex.length} blog entries to blog-index.json`);
   } catch {
