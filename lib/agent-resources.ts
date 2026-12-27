@@ -23,8 +23,8 @@ This URL is not a page on [${SITE_NAME}](${SITE_URL}). HTTP status is 404.
 
 export const ABOUT_H1 = `About ${SITE_NAME}`;
 export const ABOUT_PARAGRAPHS = [
-  `${SITE_NAME} is an open-source interview prep site at ${SITE_URL}. It lists 15,000+ LeetCode questions grouped by the companies that ask them, plus system-design chapters, company comparisons, and written guides.`,
-  "Question data is sourced from the public liquidslr/interview-company-wise-problems dataset. Each company, topic, difficulty, and problem has its own page. The tracker at /dashboard filters that same set.",
+  `${SITE_NAME} is an open-source interview prep site at ${SITE_URL}. It lists 3,400+ LeetCode problems grouped by the 660+ companies reported to ask them, plus system-design chapters, company comparisons, and written guides.`,
+  "Question data is sourced from the public liquidslr/leetcode-company-wise-problems dataset. Topics, difficulties, free problems and companies with enough questions have their own pages. The tracker at /dashboard filters that same set.",
   "The site is free. Signing in is optional and only needed to sync progress and notes across devices. Source is GPL-3.0 at GitHub. CodeJeet is not affiliated with LeetCode or with the employers named on the company pages.",
 ];
 
@@ -76,17 +76,18 @@ export function developersVisibleText(): string {
 
 export const LLMS_TXT = `# ${SITE_NAME}
 
-> ${SITE_NAME} (${SITE_URL}) is a free interview-prep site for browsing 15,000+ company-wise LeetCode questions from 700+ companies, plus system-design chapters and interview guides.
+> ${SITE_NAME} (${SITE_URL}) is a free interview-prep site for browsing company-wise LeetCode question lists for 660+ companies (3,400+ unique problems), plus system-design chapters and interview guides.
 
-${SITE_NAME} is not LeetCode, not an official company careers site, and not a coding judge. It does not accept solution submissions on problem pages. Company-wise lists are compiled from public interview-question reports.
+${SITE_NAME} is not LeetCode, not an official company careers site, and not a coding judge. It does not accept solution submissions on problem pages. Company-wise lists come from the public liquidslr/leetcode-company-wise-problems dataset.
 
 ## When to use this
 
 Use ${SITE_NAME} when the job is:
 
-- Look up which LeetCode problems a named company asks (Google, Amazon, Meta, Apple, Microsoft, and 700+ others), ranked by reported frequency
+- Look up which LeetCode problems a named company asks (Google, Amazon, Meta, Apple, Microsoft, and 660+ others), ranked by reported frequency
 - Compare two companies' interview question overlap before preparing for both
 - Filter problems by topic (arrays, trees, graphs, dynamic programming) or difficulty with company context
+- See company-tagged LeetCode questions without LeetCode Premium
 - Study system-design interview building blocks (rate limiter, URL shortener, chat, news feed, unique ID generation)
 - Read a company-specific or topic-specific written prep guide
 
@@ -108,6 +109,7 @@ Do not use ${SITE_NAME} when the job is:
 ## Optional
 
 - [Home](${SITE_URL}/)
+- [Free LeetCode company tags](${SITE_URL}/leetcode-company-tags)
 - [Question tracker](${SITE_URL}/dashboard)
 - [Company directory](${SITE_URL}/companies)
 - [Compare companies](${SITE_URL}/compare)

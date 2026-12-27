@@ -1,7 +1,7 @@
 import fs from "fs/promises";
 import path from "path";
 import matter from "gray-matter";
-import { clampBlogDate } from "../lib/blog/dates";
+import { BLOG_PUBLISHED_DATE, clampBlogDate } from "../lib/blog/dates";
 import { BLOG_SHARD_COUNT, blogShardId } from "../lib/blog/shards";
 import { relatedByCategory, type BlogIndexEntry, type BlogPost } from "../lib/blog-data";
 
@@ -48,7 +48,7 @@ async function main() {
         // The page renders the frontmatter title as its h1.
         const content = body.replace(/^\s*# [^\n]*\n/, "");
 
-        const rawDate = dateBySlug.get(slug) ?? (data.date as string) ?? "";
+        const rawDate = dateBySlug.get(slug) ?? BLOG_PUBLISHED_DATE;
         const date = clampBlogDate(rawDate, today);
 
         const post: BlogPost = {
