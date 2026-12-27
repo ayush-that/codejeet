@@ -69,6 +69,7 @@ const PACKED_SITEMAP_ENTRIES = `/	1	1
 /blog/airbnb-matrix-interview-questions	0.7	2
 /blog/airbnb-medium-interview-questions-guide	0.7	2
 /blog/airbnb-string-interview-questions	0.7	2
+/blog/airbnb-vs-morgan-stanley-interview-comparison	0.7	2
 /blog/amazon-array-interview-questions	0.7	2
 /blog/amazon-binary-search-interview-questions	0.7	2
 /blog/amazon-breadth-first-search-interview-questions	0.7	2
@@ -1013,6 +1014,7 @@ const PACKED_SITEMAP_ENTRIES = `/	1	1
 /blog/morgan-stanley-stack-interview-questions	0.7	2
 /blog/morgan-stanley-string-interview-questions	0.7	2
 /blog/morgan-stanley-two-pointers-interview-questions	0.7	2
+/blog/morgan-stanley-vs-twitter-interview-comparison	0.7	2
 /blog/myntra-array-interview-questions	0.7	2
 /blog/myntra-binary-search-interview-questions	0.7	2
 /blog/myntra-breadth-first-search-interview-questions	0.7	2

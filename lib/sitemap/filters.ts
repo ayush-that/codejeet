@@ -1,8 +1,14 @@
+import { currentComparePair } from "../company-aliases";
 import { comparePairFromBlogSlug } from "../compare";
 
-export function shouldIncludeInSitemap(path: string): boolean {
+/**
+ * A comparison post is left out because it canonicalises to its /compare page.
+ * Given the indexable pairs, a post whose pair is not among them stays in.
+ */
+export function shouldIncludeInSitemap(path: string, comparePairs?: ReadonlySet<string>): boolean {
   if (path === "/system-design") return false;
-  if (path.startsWith("/blog/") && comparePairFromBlogSlug(path.slice(6))) return false;
+  const pair = path.startsWith("/blog/") ? comparePairFromBlogSlug(path.slice(6)) : null;
+  if (pair && (comparePairs?.has(currentComparePair(pair)) ?? true)) return false;
   if (/^\/company\/[^/]+\/[^/]+$/.test(path)) return false;
   return true;
 }

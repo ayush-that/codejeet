@@ -56,10 +56,9 @@ for (const [path, missingSlug] of [
 }
 
 await check("/sitemap.xml", (xml) => {
-  assert.doesNotMatch(
-    xml,
-    /<loc>https:\/\/codejeet.com\/blog\/[^<]*-vs-[^<]*-interview-comparison<\/loc>/
-  );
+  // Only comparison posts with no /compare page to point at are listed.
+  assert.doesNotMatch(xml, /\/blog\/amazon-vs-google-interview-comparison<\/loc>/);
+  assert.match(xml, /\/blog\/airbnb-vs-morgan-stanley-interview-comparison<\/loc>/);
   assert.doesNotMatch(xml, /<loc>https:\/\/codejeet.com\/system-design<\/loc>/);
   assert.match(xml, /<loc>https:\/\/codejeet.com\/system-design\/[^<]+<\/loc>/);
   assert.match(xml, /<loc>https:\/\/codejeet.com\/problem\/two-sum<\/loc>/);
@@ -146,6 +145,25 @@ await check("/problem/subarrays-with-k-different-integers", (html) => {
   assert.ok(meta(html, "description").length <= 160, meta(html, "description"));
   assert.ok(title(html).length <= 60 || !title(html).endsWith("| CodeJeet"), title(html));
 });
+
+// Posts in one category link to different neighbours, not all to the same first few.
+const relatedSeen = new Set();
+for (const slug of [
+  "quickselect-interview-questions-patterns",
+  "trie-interview-questions-patterns",
+]) {
+  await check(`/blog/${slug}`, (html) => {
+    const section = html.slice(html.indexOf("Related Articles"));
+    const links = [...section.matchAll(/href="\/blog\/([^"]+)"/g)].map(([, link]) => link);
+    assert.equal(links.length, 3, "related link count");
+    assert.ok(!links.includes(slug), "self link");
+    assert.ok(
+      links.every((link) => !relatedSeen.has(link)),
+      `repeated: ${links}`
+    );
+    links.forEach((link) => relatedSeen.add(link));
+  });
+}
 
 await check("/robots.txt", (text) => {
   for (const group of text.split(/\n\n/).filter((block) => block.includes("User-Agent"))) {
