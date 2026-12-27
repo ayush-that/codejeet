@@ -10,10 +10,13 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CodeTabs } from "@/components/blog/CodeTabs";
 import { MermaidDiagram } from "@/components/blog/MermaidDiagram";
-import { comparePairFromBlogSlug } from "@/lib/compare";
-import { getBlogPost, getRelatedBlogPosts } from "@/lib/blog-data";
+import { comparePairFromBlogSlug, isCompareIndexable } from "@/lib/compare";
+import { getBlogPost } from "@/lib/blog-data";
 import { sharedRehypeHighlight } from "@/lib/markdown-highlight";
 import "./code-theme.css";
+import { OG_DEFAULTS, pageTitle } from "@/lib/site";
+import { currentComparePair } from "@/lib/company-aliases";
+import { getComparisonPair } from "@/lib/pseo-data";
 
 export const dynamicParams = true;
 
@@ -30,16 +33,20 @@ export async function generateMetadata({
   const post = await getBlogPost(slug);
   if (!post) return { title: "Blog Post Not Found" };
 
-  const comparePair = comparePairFromBlogSlug(slug);
-  const canonical = comparePair
-    ? `https://codejeet.com/compare/${comparePair}`
-    : `https://codejeet.com/blog/${slug}`;
+  const slugPair = comparePairFromBlogSlug(slug);
+  const comparePair = slugPair ? await getComparisonPair(currentComparePair(slugPair)) : null;
+  // A noindex compare page must not be the canonical of an indexable post.
+  const canonical =
+    comparePair && isCompareIndexable(comparePair.sharedCount)
+      ? `https://codejeet.com/compare/${comparePair.pair}`
+      : `https://codejeet.com/blog/${slug}`;
 
   return {
-    title: post.title,
+    title: pageTitle(post.title),
     description: post.description,
     alternates: { canonical },
     openGraph: {
+      ...OG_DEFAULTS,
       title: `${post.title} | CodeJeet`,
       description: post.description,
       type: "article",
@@ -59,7 +66,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     .replace(/<div class="code-group">\s*\n/g, '<div class="code-group">\n\n')
     .replace(/^([ \t]*)<\/div>/gm, "\n$1</div>\n");
 
-  const related = await getRelatedBlogPosts(slug, post.category);
+  const related = post.related ?? [];
 
   return (
     <div className="container mx-auto px-4 py-8 max-w-3xl">

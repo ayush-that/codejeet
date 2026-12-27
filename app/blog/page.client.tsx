@@ -147,9 +147,9 @@ export function BlogClient({
                   prefetch={false}
                   className="group block rounded-lg border bg-card p-5 hover:bg-accent transition-colors"
                 >
-                  <h3 className="font-semibold text-card-foreground group-hover:text-accent-foreground">
+                  <h2 className="font-semibold text-card-foreground group-hover:text-accent-foreground">
                     {post.title}
-                  </h3>
+                  </h2>
                   <p className="mt-2 text-sm text-muted-foreground line-clamp-2">
                     {post.description}
                   </p>

@@ -3,7 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getComparisonPair, type CompareQuestion } from "@/lib/pseo-data";
 import {
-  breadcrumbJsonLd,
   buildCompareFaqs,
   collectionJsonLd,
   compareMetadata,
@@ -309,12 +308,6 @@ export default async function ComparePage({ params }: { params: Promise<{ pair: 
           url: `https://codejeet.com/compare/${pair}`,
           numberOfItems: sharedCount,
         })}
-      />
-      <JsonLd
-        data={breadcrumbJsonLd([
-          { name: "Compare", url: "/compare" },
-          { name: `${companyA.displayName} vs ${companyB.displayName}`, url: `/compare/${pair}` },
-        ])}
       />
       <JsonLd data={faqJsonLd(faqs)} />
     </div>

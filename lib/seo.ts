@@ -4,7 +4,10 @@ import { companyPagePath } from "./company-pagination";
 import { isCompareIndexable } from "./compare";
 import {
   CONTACT_EMAIL,
+  OG_DEFAULTS,
   OG_IMAGE_PATH,
+  OG_SITE,
+  pageTitle,
   SAME_AS,
   SITE_DESCRIPTION,
   SITE_NAME,
@@ -136,18 +139,21 @@ export function companyMetadata(profile: CompanyProfile, page = 1): Metadata {
     .slice(0, 3)
     .map((t) => t.name)
     .join(", ");
-  const pageTitle = page === 1 ? "" : ` - Page ${page}`;
+  const pageSuffix = page === 1 ? "" : ` - Page ${page}`;
   const url = `${SITE_URL}${companyPagePath(profile.slug, page)}`;
 
   return {
-    title: `${displayName} Interview Questions${pageTitle} (${questionCount} LeetCode Problems)`,
+    title: pageTitle(
+      `${displayName} Interview Questions${pageSuffix} (${questionCount} LeetCode Problems)`
+    ),
     description:
       `Practice ${questionCount} ${displayName} LeetCode interview questions. ` +
       `${difficultyDist.easy} Easy, ${difficultyDist.medium} Medium, ${difficultyDist.hard} Hard. ` +
       `Top topics: ${topTopicNames}.`,
     alternates: { canonical: url },
     openGraph: {
-      title: `${displayName} Interview Questions${pageTitle} | ${SITE_NAME}`,
+      ...(page === 1 ? OG_SITE : OG_DEFAULTS),
+      title: `${displayName} Interview Questions${pageSuffix} | ${SITE_NAME}`,
       description: `Browse ${questionCount} ${displayName} LeetCode problems sorted by frequency.`,
       type: "website",
       url,
@@ -165,16 +171,26 @@ export function problemMetadata(problem: {
 }): Metadata {
   const topicList = problem.topics.slice(0, 4).join(", ");
   const companyCount = problem.companies.length;
+  const topicText = topicList ? ` Topics: ${topicList}.` : "";
+  const companyText = companyCount
+    ? ` Asked by ${companyCount} ${companyCount === 1 ? "company" : "companies"}.`
+    : "";
+
+  const summary = `${problem.title}. ${problem.difficulty} difficulty, ${problem.acceptance_rate} acceptance rate.`;
+  // Search results cut descriptions off at about 160 characters.
+  const description =
+    [`${summary}${topicText}${companyText}`, `${summary}${companyText}`].find(
+      (text) => text.length <= 160
+    ) ?? summary;
 
   return {
-    title: `${problem.title} - LeetCode ${problem.difficulty}`,
-    description:
-      `${problem.title}. ${problem.difficulty} difficulty, ${problem.acceptance_rate} acceptance rate. ` +
-      `Topics: ${topicList}. Asked by ${companyCount} companies.`,
+    title: pageTitle(`${problem.title} - LeetCode ${problem.difficulty}`),
+    description,
     alternates: { canonical: `${SITE_URL}/problem/${problem.slug}` },
     openGraph: {
+      ...OG_SITE,
       title: `${problem.title} - LeetCode ${problem.difficulty} | ${SITE_NAME}`,
-      description: `${problem.title}. Topics: ${topicList}. Asked by ${companyCount} companies.`,
+      description: `${problem.title}.${topicText}${companyText}`,
       type: "article",
       url: `${SITE_URL}/problem/${problem.slug}`,
     },
@@ -186,13 +202,15 @@ export function topicMetadata(topic: {
   slug: string;
   questionCount: number;
 }): Metadata {
+  const noun = topic.questionCount === 1 ? "Problem" : "Problems";
   return {
-    title: `${topic.name} LeetCode Questions (${topic.questionCount} Problems)`,
+    title: pageTitle(`${topic.name} LeetCode Questions (${topic.questionCount} ${noun})`),
     description:
       `Practice ${topic.questionCount} ${topic.name} LeetCode problems. ` +
       `Filter by difficulty and company. Sorted by frequency.`,
     alternates: { canonical: `${SITE_URL}/topic/${topic.slug}` },
     openGraph: {
+      ...OG_DEFAULTS,
       title: `${topic.name} Questions | ${SITE_NAME}`,
       description: `Browse ${topic.questionCount} ${topic.name} problems from top tech companies.`,
       type: "website",
@@ -202,29 +220,27 @@ export function topicMetadata(topic: {
 }
 
 export function compareMetadata(data: ComparisonPair): Metadata {
-  const { pair, companyA, companyB, sharedCount, uniqueToACount, uniqueToBCount, topSharedTopics } =
-    data;
+  const { pair, companyA, companyB, sharedCount, topSharedTopics } = data;
   const topicNames = topSharedTopics
-    .slice(0, 4)
+    .slice(0, 2)
     .map((t) => t.name)
     .join(", ");
-  const overlapA =
-    companyA.questionCount > 0 ? Math.round((sharedCount / companyA.questionCount) * 100) : 0;
-  const overlapB =
-    companyB.questionCount > 0 ? Math.round((sharedCount / companyB.questionCount) * 100) : 0;
-
-  const description =
-    `${companyA.displayName} (${companyA.questionCount} questions) vs ` +
-    `${companyB.displayName} (${companyB.questionCount} questions): ${sharedCount} shared LeetCode ` +
-    `problems (${overlapA}% of ${companyA.displayName}, ${overlapB}% of ${companyB.displayName}). ` +
-    `${uniqueToACount} unique to ${companyA.displayName}, ${uniqueToBCount} unique to ` +
-    `${companyB.displayName}. Top shared topics: ${topicNames || "Array, Dynamic Programming"}.`;
+  const summary =
+    `${companyA.displayName} (${companyA.questionCount}) vs ` +
+    `${companyB.displayName} (${companyB.questionCount}): ${sharedCount} shared LeetCode ` +
+    `interview problems.`;
+  const withTopics = topicNames ? `${summary} Top shared topics: ${topicNames}.` : summary;
+  // Search results cut descriptions off at about 160 characters.
+  const description = withTopics.length <= 160 ? withTopics : summary;
 
   const meta: Metadata = {
-    title: `${companyA.displayName} vs ${companyB.displayName} Interview Questions Comparison`,
+    title: pageTitle(
+      `${companyA.displayName} vs ${companyB.displayName} Interview Questions Comparison`
+    ),
     description,
     alternates: { canonical: `${SITE_URL}/compare/${pair}` },
     openGraph: {
+      ...OG_DEFAULTS,
       title: `${companyA.displayName} vs ${companyB.displayName} | ${SITE_NAME}`,
       description,
       type: "website",

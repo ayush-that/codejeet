@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { CompanyProfile } from "@/lib/pseo-data";
-import { collectionJsonLd, faqJsonLd, breadcrumbJsonLd } from "@/lib/seo";
+import { collectionJsonLd } from "@/lib/seo";
 import {
   COMPANY_QUESTIONS_PER_PAGE,
   companyPageCount,
@@ -38,7 +38,7 @@ export function CompanyProfilePage({
       {/* Breadcrumbs */}
       <Breadcrumbs
         items={[
-          { name: "Companies", href: "/dashboard" },
+          { name: "Companies", href: "/companies" },
           { name: displayName, href: `/company/${slug}` },
           ...(page > 1 ? [{ name: `Page ${page}`, href: pagePath }] : []),
         ]}
@@ -198,35 +198,6 @@ export function CompanyProfilePage({
           url: `${SITE_URL}${pagePath}`,
           numberOfItems: questionCount,
         })}
-      />
-      <JsonLd
-        data={breadcrumbJsonLd([
-          { name: "Companies", url: "/companies" },
-          { name: displayName, url: `/company/${slug}` },
-          ...(page > 1 ? [{ name: `Page ${page}`, url: pagePath }] : []),
-        ])}
-      />
-      <JsonLd
-        data={faqJsonLd([
-          {
-            question: `How many LeetCode questions does ${displayName} ask in interviews?`,
-            answer: `${displayName} has ${questionCount} known LeetCode interview questions. The difficulty breakdown is ${difficultyDist.easy} Easy, ${difficultyDist.medium} Medium, and ${difficultyDist.hard} Hard problems.`,
-          },
-          {
-            question: `What are the most common topics in ${displayName} coding interviews?`,
-            answer: `The most frequently asked topics at ${displayName} are ${topTopics
-              .slice(0, 5)
-              .map((t) => `${t.name} (${t.count} questions)`)
-              .join(", ")}. Focus on these topics to maximize your preparation.`,
-          },
-          {
-            question: `How should I prepare for a ${displayName} coding interview?`,
-            answer: `Start with the most frequently asked ${displayName} problems on CodeJeet, sorted by frequency. Focus on ${difficultyDist.medium > difficultyDist.easy ? "Medium" : "Easy"} difficulty first since ${displayName} asks ${difficultyDist.medium} Medium problems. Practice the top topics: ${topTopics
-              .slice(0, 3)
-              .map((t) => t.name)
-              .join(", ")}.`,
-          },
-        ])}
       />
     </div>
   );

@@ -3,22 +3,12 @@ import path from "path";
 import matter from "gray-matter";
 import { clampBlogDate } from "../lib/blog/dates";
 import { BLOG_SHARD_COUNT, blogShardId } from "../lib/blog/shards";
+import { relatedByCategory, type BlogIndexEntry, type BlogPost } from "../lib/blog-data";
 
 const BLOG_DIR = path.join(process.cwd(), "content", "blog");
 const LEGACY_OUT_DIR = path.join(process.cwd(), "public", "data", "blog");
 const SHARD_DIR = path.join(process.cwd(), "public", "data", "blog-shards");
 const READ_CONCURRENCY = 32;
-
-export interface BlogPostJson {
-  slug: string;
-  title: string;
-  description: string;
-  date: string;
-  category: string;
-  company?: string;
-  tags?: string[];
-  content: string;
-}
 
 async function main() {
   let files: string[];
@@ -31,11 +21,10 @@ async function main() {
 
   const indexPath = path.join(process.cwd(), "public", "data", "blog-index.json");
   const dateBySlug = new Map<string, string>();
+  let related = new Map<string, BlogPost["related"]>();
   try {
-    const index = JSON.parse(await fs.readFile(indexPath, "utf8")) as {
-      slug: string;
-      date: string;
-    }[];
+    const index = JSON.parse(await fs.readFile(indexPath, "utf8")) as BlogIndexEntry[];
+    related = relatedByCategory(index);
     for (const entry of index) {
       dateBySlug.set(entry.slug, entry.date);
     }
@@ -44,10 +33,7 @@ async function main() {
   }
 
   const today = new Date().toISOString().split("T")[0];
-  const shards: Record<string, BlogPostJson>[] = Array.from(
-    { length: BLOG_SHARD_COUNT },
-    () => ({})
-  );
+  const shards: Record<string, BlogPost>[] = Array.from({ length: BLOG_SHARD_COUNT }, () => ({}));
 
   let cursor = 0;
   let written = 0;
@@ -58,18 +44,21 @@ async function main() {
         const file = files[cursor++];
         const slug = file.replace(/\.md$/, "");
         const raw = await fs.readFile(path.join(BLOG_DIR, file), "utf8");
-        const { data, content } = matter(raw);
+        const { data, content: body } = matter(raw);
+        // The page renders the frontmatter title as its h1.
+        const content = body.replace(/^\s*# [^\n]*\n/, "");
 
         const rawDate = dateBySlug.get(slug) ?? (data.date as string) ?? "";
         const date = clampBlogDate(rawDate, today);
 
-        const post: BlogPostJson = {
+        const post: BlogPost = {
           slug,
           title: (data.title as string) ?? "",
           description: (data.description as string) ?? "",
           date,
           category: (data.category as string) ?? "",
           content,
+          related: related.get(slug),
         };
         if (data.company) post.company = data.company as string;
         if (Array.isArray(data.tags)) post.tags = data.tags as string[];
@@ -85,7 +74,7 @@ async function main() {
   await fs.mkdir(SHARD_DIR, { recursive: true });
   await Promise.all(
     shards.map((shard, i) => {
-      const ordered: Record<string, BlogPostJson> = {};
+      const ordered: Record<string, BlogPost> = {};
       for (const key of Object.keys(shard).sort()) {
         ordered[key] = shard[key];
       }

@@ -65,6 +65,98 @@ await check("/sitemap.xml", (xml) => {
   assert.match(xml, /<loc>https:\/\/codejeet.com\/problem\/two-sum<\/loc>/);
 });
 
+const meta = (html, key) =>
+  html.match(new RegExp(`<meta (?:property|name)="${key}" content="([^"]*)"`))?.[1];
+const canonical = (html) => html.match(/<link rel="canonical" href="([^"]*)"/)?.[1];
+const title = (html) => html.match(/<title>([^<]*)<\/title>/)?.[1];
+const h1Count = (html) => html.match(/<h1[ >]/g)?.length ?? 0;
+const jsonLd = (html) =>
+  [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(
+    ([, body]) => JSON.parse(body)
+  );
+const ofType = (html, type) => jsonLd(html).filter((data) => data["@type"] === type);
+
+for (const path of [
+  "/",
+  "/dashboard",
+  "/blog",
+  "/blog/amazon-easy-interview-questions-guide",
+  "/companies",
+  "/company/apple/page/2",
+  "/company/apple/easy",
+  "/compare",
+  "/compare/apple-vs-flipkart",
+  "/topic/two-pointers",
+  "/difficulty/easy",
+  "/system-design/design-a-rate-limiter",
+  "/about",
+]) {
+  await check(path, (html) => {
+    assert.ok(meta(html, "og:image"), "og:image");
+    assert.equal(meta(html, "og:site_name"), "CodeJeet");
+    assert.equal(meta(html, "twitter:image"), meta(html, "og:image"));
+    assert.equal(h1Count(html), 1, "h1 count");
+    assert.doesNotMatch(title(html), /CodeJeet.*\| CodeJeet/);
+  });
+}
+
+for (const path of ["/company/apple", "/problem/two-sum"]) {
+  await check(path, (html) => {
+    assert.match(meta(html, "og:image"), /opengraph-image/);
+    assert.equal(meta(html, "twitter:image"), meta(html, "og:image"));
+  });
+}
+
+for (const path of ["/company/apple", "/compare/apple-vs-flipkart"]) {
+  await check(path, (html) => {
+    const trails = ofType(html, "BreadcrumbList");
+    assert.equal(trails.length, 1, "BreadcrumbList count");
+    assert.ok(!JSON.stringify(trails).includes("codejeet.com/dashboard"), "crumb target");
+  });
+}
+
+for (const path of ["/", "/company/apple"]) {
+  await check(path, (html) => assert.equal(ofType(html, "FAQPage").length, 0, "hidden FAQ"));
+}
+
+for (const [slug, expected] of [
+  ["airbnb-vs-morgan-stanley", "/blog/airbnb-vs-morgan-stanley-interview-comparison"],
+  ["accenture-vs-snapchat", "/compare/accenture-vs-snap"],
+]) {
+  await check(`/blog/${slug}-interview-comparison`, (html) => {
+    assert.equal(canonical(html), `https://codejeet.com${expected}`);
+  });
+}
+
+await check("/blog/quickselect-interview-questions-patterns", (html) => {
+  assert.equal(h1Count(html), 1, "h1 count");
+});
+
+await check("/blog/accenture-binary-search-interview-questions", (html) => {
+  assert.ok(title(html).length <= 60 || !title(html).endsWith("| CodeJeet"), title(html));
+});
+
+for (const slug of ["abbreviating-the-product-of-a-range", "add-two-promises"]) {
+  await check(`/problem/${slug}`, (html) => {
+    assert.doesNotMatch(meta(html, "description"), /Asked by (0|1) companies|Topics: \./);
+  });
+}
+
+await check("/problem/subarrays-with-k-different-integers", (html) => {
+  assert.ok(meta(html, "description").length <= 160, meta(html, "description"));
+  assert.ok(title(html).length <= 60 || !title(html).endsWith("| CodeJeet"), title(html));
+});
+
+await check("/robots.txt", (text) => {
+  for (const group of text.split(/\n\n/).filter((block) => block.includes("User-Agent"))) {
+    assert.match(group, /Disallow: \/api\//, group.split("\n")[0]);
+  }
+});
+
+await check("/sitemap.xml", (xml) => {
+  assert.doesNotMatch(xml, /<lastmod>2026-07-07/);
+});
+
 await fs.writeFile(
   reportPath,
   JSON.stringify({ baseUrl, checkedAt: new Date().toISOString(), results }, null, 2) + "\n"

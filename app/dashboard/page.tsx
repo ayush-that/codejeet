@@ -16,5 +16,10 @@ export const metadata: Metadata = {
 export default async function DashboardPage() {
   preload("/data/dashboard.json", { as: "fetch", crossOrigin: "anonymous" });
   const initialSnapshot = await getDashboardInitialSnapshot();
-  return <DashboardClient initialSnapshot={initialSnapshot} />;
+  return (
+    <>
+      <h1 className="sr-only">Practice Questions</h1>
+      <DashboardClient initialSnapshot={initialSnapshot} />
+    </>
+  );
 }

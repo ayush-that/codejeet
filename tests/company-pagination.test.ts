@@ -67,7 +67,10 @@ describe("companyMetadata", () => {
 
     assert.equal(first.title, "Acme Interview Questions (101 LeetCode Problems)");
     assert.equal(first.alternates?.canonical, `${SITE_URL}/company/acme`);
-    assert.equal(second.title, "Acme Interview Questions - Page 2 (101 LeetCode Problems)");
+    // Past 60 characters the "| CodeJeet" suffix is dropped.
+    assert.deepEqual(second.title, {
+      absolute: "Acme Interview Questions - Page 2 (101 LeetCode Problems)",
+    });
     assert.equal(second.alternates?.canonical, `${SITE_URL}/company/acme/page/2`);
   });
 });

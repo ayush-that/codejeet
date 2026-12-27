@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CompareIndexPage, loadIndexableComparisons } from "@/components/CompareIndexPage";
+import { OG_DEFAULTS } from "@/lib/site";
 
 export const dynamic = "force-static";
 
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "difficulty breakdowns, and unique questions side by side.",
   alternates: { canonical: "https://codejeet.com/compare" },
   openGraph: {
+    ...OG_DEFAULTS,
     title: "Company Interview Question Comparisons | CodeJeet",
     description: "Side-by-side LeetCode interview question comparisons for top tech companies.",
     type: "website",

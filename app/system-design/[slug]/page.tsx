@@ -16,6 +16,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/seo";
 import { SYSTEM_DESIGN_CHAPTERS } from "@/lib/system-design/generated";
 import { sharedRehypeHighlight } from "@/lib/markdown-highlight";
+import { OG_DEFAULTS, pageTitle } from "@/lib/site";
 
 export const dynamicParams = true;
 
@@ -33,10 +34,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (chapter) {
     const title = chapter.title || chapter.heading || "System Design";
     return {
-      title: `${title} - System Design Interview`,
+      title: pageTitle(`${title} - System Design Interview`),
       description: `Learn ${title} for system design interviews. In-depth guide with diagrams, examples, and video explanations.`,
       alternates: { canonical: `https://codejeet.com/system-design/${slug}` },
       openGraph: {
+        ...OG_DEFAULTS,
         title: `${title} - System Design Interview | CodeJeet`,
         description: `Learn ${title} for system design interviews. In-depth guide with diagrams and examples.`,
         type: "article",
